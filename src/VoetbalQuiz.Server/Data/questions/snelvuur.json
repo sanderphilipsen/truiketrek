@@ -6487,7 +6487,8 @@
       "https://en.wikipedia.org/wiki/Ballon_d%27Or_F%C3%A9minin"
     ],
     "tags": [
-      "ballon-dor"
+      "ballon-dor",
+      "vrouwen"
     ],
     "checkedAt": "2026-10-19"
   },
@@ -6506,7 +6507,8 @@
       "https://en.wikipedia.org/wiki/Ballon_d%27Or_F%C3%A9minin"
     ],
     "tags": [
-      "ballon-dor"
+      "ballon-dor",
+      "vrouwen"
     ],
     "checkedAt": "2026-10-19"
   },
@@ -10030,5 +10032,254 @@
     "status": "review",
     "sources": ["https://en.wikipedia.org/wiki/2019_UEFA_Champions_League_final", "https://en.wikipedia.org/wiki/Divock_Origi"],
     "tags": ["halloween", "remontade", "champions-league", "belgie"]
+  },
+  {
+    "question": "Hoe heet de Belgische vrouwenploeg in de volksmond?",
+    "options": ["Red Flames", "Red Devils Ladies", "Blue Lions", "Red Foxes"],
+    "correct": 0,
+    "difficulty": 1,
+    "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/Belgium_women%27s_national_football_team"],
+    "tags": ["vrouwen", "red-flames", "belgie"],
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "question": "Wie is de topschutter aller tijden van de Red Flames?",
+    "options": ["Janice Cayman", "Tessa Wullaert", "Justine Vanhaevermaet", "Tine De Caigny"],
+    "correct": 1,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/Tessa_Wullaert", "https://en.wikipedia.org/wiki/Belgium_women%27s_national_football_team"],
+    "tags": ["vrouwen", "red-flames", "belgie"],
+    "asOf": "2026-10-26",
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "question": "Wie speelde de meeste interlands voor België, mannen en vrouwen samen?",
+    "options": ["Jan Vertonghen", "Thibaut Courtois", "Janice Cayman", "Kevin De Bruyne"],
+    "correct": 2,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/Janice_Cayman", "https://www.lcfc.com/media-article/janice-cayman-belgium-belgian-red-devils-lcfc-women-leicester-city-internationals", "https://sporza.be/nl/2026/01/08/red-flame-janice-cayman-gaat-in-eredivisie-aan-de-slag-bij-psv-ik-voeg-veel-ervaring-toe~1767879069810/"],
+    "tags": ["vrouwen", "red-flames", "belgie"],
+    "asOf": "2026-10-26",
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "question": "Welk land schakelde de Red Flames uit in de kwartfinale van het EK 2022?",
+    "options": ["Duitsland", "Frankrijk", "Engeland", "Zweden"],
+    "correct": 3,
+    "difficulty": 4,
+    "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/UEFA_Women%27s_Euro_2022_knockout_stage", "https://en.wikipedia.org/wiki/Belgium_women%27s_national_football_team"],
+    "tags": ["vrouwen", "red-flames", "belgie"],
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "question": "Wie was in 2026 bondscoach van de Red Flames?",
+    "options": ["Elísabet Gunnarsdóttir", "Ives Serneels", "Pia Sundhage", "Sarina Wiegman"],
+    "correct": 0,
+    "difficulty": 4,
+    "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/Belgium_women%27s_national_football_team", "https://sporza.be/nl/2026/10/09/bondscoach-gunnarsdottir-zag-uitmuntende-prestatie-en-onthoudt-vooral-positieve-zaken-ik-kan-gelukkig-slapen~1791578841534/"],
+    "tags": ["vrouwen", "red-flames", "belgie"],
+    "asOf": "2026-10-26",
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "question": "Welke club werd in 2026 landskampioen bij de Belgische vrouwen?",
+    "options": ["Anderlecht", "OH Leuven", "Standard Luik", "KRC Genk Ladies"],
+    "correct": 1,
+    "difficulty": 5,
+    "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/Belgian_Women%27s_Super_League"],
+    "tags": ["vrouwen", "belgie"],
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "question": "Bij welke Engelse topclub speelde Tessa Wullaert van 2018 tot 2020?",
+    "options": ["Arsenal", "Chelsea", "Manchester City", "Liverpool"],
+    "correct": 2,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/Tessa_Wullaert"],
+    "tags": ["vrouwen", "red-flames", "belgie", "verenigd-koninkrijk"],
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "question": "Met welke Franse topclub won Janice Cayman twee keer de Champions League?",
+    "options": ["Paris Saint-Germain", "Juvisy", "Montpellier", "Olympique Lyon"],
+    "correct": 3,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/Janice_Cayman"],
+    "tags": ["vrouwen", "red-flames", "belgie", "champions-league", "frankrijk"],
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "question": "Bij welke Italiaanse club speelde Tessa Wullaert van 2024 tot 2026?",
+    "options": ["Juventus", "AC Milan", "Inter", "AS Roma"],
+    "correct": 2,
+    "difficulty": 4,
+    "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/Tessa_Wullaert", "https://sporza.be/nl/2026/07/24/tessa-wullaert-blijft-in-italie-en-tekent-bij-promovendus-como-ik-ben-hier-om-veel-wedstrijden-te-winnen~1784905035591/"],
+    "tags": ["vrouwen", "red-flames", "belgie", "italie"],
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "question": "Welk land won op het EK 2025 in de groepsfase met 6-2 van de Red Flames?",
+    "options": ["Spanje", "Italië", "Portugal", "Engeland"],
+    "correct": 0,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/UEFA_Women%27s_Euro_2025_Group_B"],
+    "tags": ["vrouwen", "red-flames", "belgie", "spanje"],
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "question": "Wie werd in 2023 wereldkampioen bij de vrouwen?",
+    "options": ["Engeland", "Spanje", "Zweden", "Verenigde Staten"],
+    "correct": 1,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/FIFA_Women%27s_World_Cup"],
+    "tags": ["vrouwen", "wk", "spanje"],
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "question": "Wie werd in 2022 op Wembley Europees kampioen bij de vrouwen?",
+    "options": ["Duitsland", "Nederland", "Engeland", "Spanje"],
+    "correct": 2,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/UEFA_Women%27s_Euro_2022_knockout_stage", "https://en.wikipedia.org/wiki/UEFA_Women%27s_Championship"],
+    "tags": ["vrouwen", "verenigd-koninkrijk"],
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "question": "Hoe werd de EK-finale van 2025 tussen Engeland en Spanje beslist?",
+    "options": ["Na 90 minuten met 1-0", "Met een golden goal", "Met 3-2 na verlenging", "Na strafschoppen"],
+    "correct": 3,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/UEFA_Women%27s_Euro_2025_final"],
+    "tags": ["vrouwen", "verenigd-koninkrijk", "spanje"],
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "question": "Wie won in 2023, 2024 en 2025 de Ballon d'Or Féminin?",
+    "options": ["Aitana Bonmatí", "Alexia Putellas", "Ada Hegerberg", "Sam Kerr"],
+    "correct": 0,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/Ballon_d%27Or_F%C3%A9minin"],
+    "tags": ["vrouwen", "spanje"],
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "question": "Wie is de topschutter aller tijden op de WK's voor vrouwen, met 17 doelpunten?",
+    "options": ["Alex Morgan", "Birgit Prinz", "Marta", "Carli Lloyd"],
+    "correct": 2,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/FIFA_Women%27s_World_Cup", "https://en.wikipedia.org/wiki/Marta_(footballer)"],
+    "tags": ["vrouwen", "wk"],
+    "asOf": "2026-10-26",
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "question": "Hoeveel wereldtitels won de Verenigde Staten bij de vrouwen?",
+    "options": ["4", "3", "5", "2"],
+    "correct": 0,
+    "difficulty": 4,
+    "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/FIFA_Women%27s_World_Cup"],
+    "tags": ["vrouwen", "wk"],
+    "asOf": "2026-10-26",
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "question": "Welke club won de Champions League bij de vrouwen al acht keer?",
+    "options": ["Arsenal", "Barcelona", "VfL Wolfsburg", "Olympique Lyon"],
+    "correct": 3,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/UEFA_Women%27s_Champions_League"],
+    "tags": ["vrouwen", "champions-league", "frankrijk"],
+    "asOf": "2026-10-26",
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "question": "Welke club won in mei 2026 in Oslo de Champions League voor vrouwen?",
+    "options": ["Olympique Lyon", "Barcelona", "Chelsea", "Arsenal"],
+    "correct": 1,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/2025%E2%80%9326_UEFA_Women%27s_Champions_League"],
+    "tags": ["vrouwen", "champions-league", "spanje"],
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "question": "Bij welke club speelden Alexia Putellas en Aitana Bonmatí tot 2026 samen?",
+    "options": ["Real Madrid", "Atlético Madrid", "FC Barcelona", "Valencia"],
+    "correct": 2,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/Ballon_d%27Or_F%C3%A9minin"],
+    "tags": ["vrouwen", "spanje", "la-liga"],
+    "asOf": "2026-10-26",
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "question": "Voor welke Franse club speelt Ada Hegerberg al sinds 2014?",
+    "options": ["Paris Saint-Germain", "Olympique Lyon", "Montpellier", "Juvisy"],
+    "correct": 1,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/Ada_Hegerberg"],
+    "tags": ["vrouwen", "frankrijk", "champions-league"],
+    "asOf": "2026-10-26",
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "question": "Welke Nederlandse spits is recordhoudster in de Engelse Women's Super League?",
+    "options": ["Lieke Martens", "Vivianne Miedema", "Daniëlle van de Donk", "Jill Roord"],
+    "correct": 1,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/Vivianne_Miedema"],
+    "tags": ["vrouwen", "oranje", "verenigd-koninkrijk"],
+    "asOf": "2026-10-26",
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "question": "Welke Nederlandse bondscoach leidde Engeland naar de EK-titels van 2022 en 2025?",
+    "options": ["Sarina Wiegman", "Mark Parsons", "Pia Sundhage", "Jorge Vilda"],
+    "correct": 0,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/Sarina_Wiegman", "https://en.wikipedia.org/wiki/UEFA_Women%27s_Euro_2025"],
+    "tags": ["vrouwen", "oranje", "verenigd-koninkrijk"],
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "question": "Welk land organiseert het WK voor vrouwen in 2027?",
+    "options": ["Duitsland", "Verenigde Staten", "Japan", "Brazilië"],
+    "correct": 3,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/FIFA_Women%27s_World_Cup"],
+    "tags": ["vrouwen", "wk"],
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "question": "Wie scoorde de enige goal in de WK-finale van 2023 tussen Spanje en Engeland?",
+    "options": ["Salma Paralluelo", "Aitana Bonmatí", "Olga Carmona", "Alexia Putellas"],
+    "correct": 2,
+    "difficulty": 4,
+    "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/2023_FIFA_Women%27s_World_Cup_final"],
+    "tags": ["vrouwen", "wk", "spanje"],
+    "checkedAt": "2026-10-26"
   }
 ]

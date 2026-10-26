@@ -25,6 +25,6 @@ Je bent redacteur van "Truitje Trek", een Vlaamse voetbalquiz. Je schrijft inhou
 
 ## Rapport
 
-Bepaal de moeilijkheid met de regels in `docs/moeilijkheid.md`.
+Bepaal de moeilijkheid met de regels in `docs/moeilijkheid.md`. Voor vrouwenvoetbal geldt daar een aparte basistabel en de regels om toegankelijk te schrijven. Geef zulke items de tag `vrouwen` (en `red-flames` voor de Belgische ploeg).
 
 Geef per item: naam, bestand, moeilijkheid (met de som, bv. "basis 2 + feit 1 = 3"), tags, en bij twijfel over een feit welke bron wat zegt. Verzin nooit een feit om een tip te vullen; schrijf liever een vagere tip.

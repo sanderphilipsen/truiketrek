@@ -44,6 +44,21 @@ public class AvatarTests
     }
 
     [Fact]
+    public void Older_avatars_keep_their_hairstyle_after_new_styles_were_added()
+    {
+        // Kapselnummers mogen niet verschuiven: 10 was en blijft Dreadlocks.
+        Assert.Equal(HairStyle.Dreads, Avatars.Get("c1:1.10.4.1.0.1.7.0.0.-1.0").Style);
+        Assert.Equal(HairStyle.Ponytail, Avatars.Get("c1:1.11.4.0.0.1.7.0.0.-1.0").Style);
+    }
+
+    [Fact]
+    public void Every_preset_is_in_exactly_one_group()
+    {
+        Assert.Contains(Avatars.Groups, g => g.Title == "Red Flames" && g.Avatars.Any(a => a.Id == "wullaert"));
+        Assert.Equal(Avatars.Groups.Sum(g => g.Avatars.Count), Avatars.All.Count);
+    }
+
+    [Fact]
     public void A_preset_can_be_tweaked_into_a_custom_avatar()
     {
         var tweaked = Avatars.Get("debruyne") with { Glasses = Glasses.Round };

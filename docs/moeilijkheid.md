@@ -65,6 +65,23 @@ Let op:
 Opvragen (geen sleutel nodig, met de paginatitel zoals op nl.wikipedia, spaties als `_`):
 `https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/nl.wikipedia/all-access/user/<Titel>/monthly/<JJJJMM0100>/<JJJJMMDD00>`, en tel de `views` van de maanden op.
 
+### Vrouwenvoetbal (tag `vrouwen`)
+
+Onze fan volgt het vrouwenvoetbal weinig. Een paar namen en grote momenten kent die uit het journaal, maar de rest niet. Bepaal de basis daarom **vanuit dezelfde fan**, niet vanuit iemand die het vrouwenvoetbal volgt. Concreet ligt de basis **één tot twee sterren hoger** dan bij een vergelijkbare man:
+
+| Basis | Wie of wat |
+|---|---|
+| **1** | Bijna niets. Alleen wat je kan afleiden of wat iedereen weet: hoe heet de Belgische vrouwenploeg (Red Flames), een meerkeuzevraag waarbij de foute opties duidelijk niet kunnen. |
+| **2** | De allergrootste namen en momenten: Tessa Wullaert (Gouden Schoen, topschutter van België), Megan Rapinoe, Spanje wereldkampioen in 2023, Engeland Europees kampioen in 2022, de Red Flames op hun eerste EK (2017). |
+| **3** | Wereldsterren voor wie het wat volgt (Putellas, Marta, Bonmatí), de grote toernooien en hun winnaars, Lyon en Barcelona als topclubs. |
+| **4** | Andere Red Flames (Cayman, De Caigny, Evrard), andere internationale sterren (Hegerberg, Miedema, Bronze, Kerr) en hun clubs. |
+| **5** | Details: transfers, uitslagen, aantallen interlands, rugnummers, de Super League en minder bekende speelsters. |
+
+- De weergaven op nl.wikipedia liggen bij vrouwen veel lager. Lees de tabel hierboven dus één basis milder: 5.000 weergaven voor een speelster is eerder basis 3 dan 4.
+- **Schrijf toegankelijk.** Liever meerkeuze, opties die je kan uitsluiten, en geen obscure statistieken. Bij "Wie ben ik?" mogen de eerste tips meer prijsgeven dan bij een man. Maak in de tips duidelijk dat het over vrouwenvoetbal gaat (Red Flames, Lionesses, vrouwen-WK), anders zoekt de speler bij de mannen. De laatste tip moet het voor bijna iedereen weggeven.
+- Bij "wie hoort er niet bij?" geen mannen en vrouwen door elkaar.
+- In de daily komt hoogstens één vraag met de tag `vrouwen` (`QuestionRules.MaxVrouwenPerDay`). Een special rond vrouwenvoetbal kent die grens niet.
+
 ## Stap 2: hoe groot is het feit?
 
 | Correctie | Wat er gevraagd wordt |

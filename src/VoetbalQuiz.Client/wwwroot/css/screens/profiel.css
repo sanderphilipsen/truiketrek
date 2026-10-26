@@ -12,6 +12,8 @@
 .xp-details td { padding: 6px 0; border-bottom: 1px solid var(--divider); }
 .xp-details td:last-child { text-align: right; font-weight: 700; }
 
+.avatar-group-title { margin: 16px 0 8px; font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+.avatar-group-title:first-of-type { margin-top: 4px; }
 .avatar-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 8px; }
 .avatar-option {
     display: flex;

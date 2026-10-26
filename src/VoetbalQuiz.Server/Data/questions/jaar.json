@@ -2916,7 +2916,8 @@
       "https://en.wikipedia.org/wiki/Ballon_d%27Or_F%C3%A9minin"
     ],
     "tags": [
-      "ballon-dor"
+      "ballon-dor",
+      "vrouwen"
     ],
     "checkedAt": "2026-10-19"
   },
@@ -3913,5 +3914,104 @@
     "status": "review",
     "sources": ["https://en.wikipedia.org/wiki/2016%E2%80%9317_UEFA_Champions_League_knockout_phase"],
     "tags": ["halloween", "remontade", "champions-league", "spanje"]
+  },
+  {
+    "event": "Het allereerste officiële WK voor vrouwen wordt in China gespeeld; de Verenigde Staten winnen de finale tegen Noorwegen.",
+    "year": 1991,
+    "difficulty": 4,
+    "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/FIFA_Women%27s_World_Cup"],
+    "tags": ["vrouwen", "wk"],
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "event": "De Verenigde Staten winnen het WK in eigen land na strafschoppen tegen China, in een volgepakt Rose Bowl.",
+    "year": 1999,
+    "difficulty": 4,
+    "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/FIFA_Women%27s_World_Cup"],
+    "tags": ["vrouwen", "wk"],
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "event": "De Verenigde Staten winnen de WK-finale in Lyon met 2-0 van Nederland; Megan Rapinoe wordt topschutter en beste speelster.",
+    "year": 2019,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/FIFA_Women%27s_World_Cup"],
+    "tags": ["vrouwen", "wk", "frankrijk"],
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "event": "Spanje wordt voor het eerst wereldkampioen bij de vrouwen: 1-0 tegen Engeland in de finale in Sydney.",
+    "year": 2023,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/FIFA_Women%27s_World_Cup"],
+    "tags": ["vrouwen", "wk", "spanje"],
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "event": "Nederland wordt in eigen land Europees kampioen bij de vrouwen, met een 4-2 in de finale tegen Denemarken.",
+    "year": 2017,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/UEFA_Women%27s_Championship"],
+    "tags": ["vrouwen", "oranje"],
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "event": "De Red Flames spelen voor het eerst op een EK voor vrouwen, in Nederland, en winnen daar met 2-0 van Noorwegen.",
+    "year": 2017,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/Belgium_women%27s_national_football_team", "https://en.wikipedia.org/wiki/Belgium_at_the_UEFA_Women%27s_Championship"],
+    "tags": ["vrouwen", "red-flames", "belgie"],
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "event": "Engeland wordt Europees kampioen bij de vrouwen na een 2-1 in verlenging tegen Duitsland op Wembley.",
+    "year": 2022,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/UEFA_Women%27s_Championship"],
+    "tags": ["vrouwen", "verenigd-koninkrijk"],
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "event": "De Red Flames bereiken voor het eerst de kwartfinales van een EK en verliezen in blessuretijd met 1-0 van Zweden.",
+    "year": 2022,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/UEFA_Women%27s_Euro_2022_knockout_stage", "https://en.wikipedia.org/wiki/Belgium_women%27s_national_football_team"],
+    "tags": ["vrouwen", "red-flames", "belgie"],
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "event": "Engeland wint het EK in Zwitserland na strafschoppen tegen Spanje en prolongeert zo zijn titel.",
+    "year": 2025,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/UEFA_Women%27s_Euro_2025", "https://en.wikipedia.org/wiki/UEFA_Women%27s_Euro_2025_final"],
+    "tags": ["vrouwen", "verenigd-koninkrijk", "spanje"],
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "event": "FC Barcelona wint voor het eerst de Champions League bij de vrouwen, met 4-0 tegen Chelsea in Göteborg.",
+    "year": 2021,
+    "difficulty": 4,
+    "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/UEFA_Women%27s_Champions_League"],
+    "tags": ["vrouwen", "champions-league", "spanje"],
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "event": "Arsenal wint in Lissabon de Champions League bij de vrouwen met 1-0 tegen het Barcelona van Bonmatí en Putellas.",
+    "year": 2025,
+    "difficulty": 4,
+    "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/UEFA_Women%27s_Champions_League"],
+    "tags": ["vrouwen", "champions-league", "verenigd-koninkrijk"],
+    "checkedAt": "2026-10-26"
   }
 ]

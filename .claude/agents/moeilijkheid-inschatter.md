@@ -13,7 +13,7 @@ Elke daily en special volgt een vast plan (`Difficulty.Plan` in `src/VoetbalQuiz
 
 ## De regels
 
-Lees eerst **`docs/moeilijkheid.md`** en volg het helemaal. Daar staan het publiek (een Vlaamse fan van 30 tot 40 jaar), de schaal met de toogtest, de vijf stappen (basis, feit, tijd, vraagtype, optellen) en de ijkpunten. Wijk je af van wat de som geeft, zeg dan waarom.
+Lees eerst **`docs/moeilijkheid.md`** en volg het helemaal. Daar staan het publiek (een Vlaamse fan van 30 tot 40 jaar), de schaal met de toogtest, de vijf stappen (basis, feit, tijd, vraagtype, optellen) en de ijkpunten. Wijk je af van wat de som geeft, zeg dan waarom. Voor items met de tag `vrouwen` geldt de aparte basistabel "Vrouwenvoetbal": de fan kent het veel minder, dus de basis ligt hoger dan bij een vergelijkbare man.
 
 Twijfel je over hoe bekend iemand is? Zoek het op: het aantal interlands, hoeveel seizoenen bij welke Belgische club, grote prijzen, of het onlangs in het nieuws was. Vraag ook de weergaven op nl.wikipedia op met WebFetch (de URL staat in het regeldocument) en vermeld ze in je reden. Bij Nederlandse spelers, trainers, clubs en gebeurtenissen tellen ze minder zwaar.
 

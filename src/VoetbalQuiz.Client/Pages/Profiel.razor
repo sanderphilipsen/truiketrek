@@ -80,7 +80,7 @@ else
                 case ProfileTab.Avatar:
                     <section class="card">
                         <div class="tabs light">
-                            <button class="@(_build ? "" : "active")" aria-pressed="@(_build ? "false" : "true")" @onclick="() => _build = false"><Icon Name="soccer-ball" /> Voetballer kiezen</button>
+                            <button class="@(_build ? "" : "active")" aria-pressed="@(_build ? "false" : "true")" @onclick="() => _build = false"><Icon Name="soccer-ball" /> Idool kiezen</button>
                             <button class="@(_build ? "active" : "")" aria-pressed="@(_build ? "true" : "false")" @onclick="() => _build = true"><Icon Name="palette" /> Zelf maken</button>
                         </div>
                         @if (_avatarSaved)
@@ -94,15 +94,19 @@ else
                         }
                         else
                         {
-                            <div class="avatar-grid">
-                                @foreach (var a in Avatars.All)
-                                {
-                                    <button class="avatar-option @(a.Id == _profile.AvatarId ? "selected" : "")" @onclick="() => PickAsync(a.Id)" disabled="@_saving" title="@a.Name">
-                                        <Avatar Id="@a.Id" Size="60" />
-                                        <small>@a.Name</small>
-                                    </button>
-                                }
-                            </div>
+                            @foreach (var group in Avatars.Groups)
+                            {
+                                <h3 class="avatar-group-title">@group.Title</h3>
+                                <div class="avatar-grid">
+                                    @foreach (var a in group.Avatars)
+                                    {
+                                        <button class="avatar-option @(a.Id == _profile.AvatarId ? "selected" : "")" @onclick="() => PickAsync(a.Id)" disabled="@_saving" title="@a.Name">
+                                            <Avatar Id="@a.Id" Size="60" />
+                                            <small>@a.Name</small>
+                                        </button>
+                                    }
+                                </div>
+                            }
                         }
                     </section>
                     break;

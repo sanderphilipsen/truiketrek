@@ -55,7 +55,7 @@ public class QuestionPicker(QuizDbContext db, TimeProvider clock, ILogger<Questi
         var country = (await db.DailySchedule.SingleOrDefaultAsync(d => d.Day == date.DayOfWeek))?.KaartCountry;
         return await BuildMixAsync(types, null, kaartCountry: country)
                ?? await BuildAsync(QuestionType.WieBenIk, GameRules.QuestionsPerDay, null,
-                   targets: Difficulty.Plan(GameRules.QuestionsPerDay));
+                   targets: Difficulty.Plan(GameRules.QuestionsPerDay), vrouwenLeft: QuestionRules.MaxVrouwenPerDay);
     }
 
     /// <summary>De vragen van een special (thema en spelerspool van de special); null als een type te weinig vragen heeft.</summary>
@@ -146,13 +146,16 @@ public class QuestionPicker(QuizDbContext db, TimeProvider clock, ILogger<Questi
         var plan = questions is null
             ? new Queue<int>(Difficulty.Plan(mix.Values.Sum()).OrderBy(_ => Random.Shared.Next()))
             : null;
+        // Vrouwenvoetbal: hoogstens één vraag in de daily of een special met een ander thema (online kiest vrij).
+        int? vrouwenLeft = plan is not null && !PlayerTags.Split(tag).Contains(QuestionRules.VrouwenTag) ? QuestionRules.MaxVrouwenPerDay : null;
         foreach (var (type, count) in mix)
         {
             var targets = plan is null ? null : Enumerable.Range(0, count).Select(_ => plan.Dequeue()).ToList();
             var part = await BuildAsync(type, count, tag, QuestionTypes.Get(type).FromPlayers ? playerPool : null, usedPlayers, excludeItems, targets,
-                kaartCountry);
+                kaartCountry, vrouwenLeft);
             if (part is null) return null;
             all.AddRange(part);
+            vrouwenLeft -= part.Count(IsVrouwen);
         }
         // Afwisselen tussen de types in plaats van ze te groeperen. Daily en specials lopen op van makkelijk naar moeilijk
         // (stabiel gesorteerd: binnen dezelfde moeilijkheid blijven de types afwisselen en de delen van een kaart op volgorde).
@@ -168,15 +171,17 @@ public class QuestionPicker(QuizDbContext db, TimeProvider clock, ILogger<Questi
     /// </summary>
     private async Task<List<DailyQuestion>?> BuildAsync(
         QuestionType type, int count, string? tag, List<Player>? playerPool = null, HashSet<int>? usedPlayers = null,
-        HashSet<int>? excludeItems = null, List<int>? targets = null, string? kaartCountry = null)
+        HashSet<int>? excludeItems = null, List<int>? targets = null, string? kaartCountry = null, int? vrouwenLeft = null)
     {
         if (QuestionTypes.Get(type).FromPlayers)
         {
             usedPlayers ??= [];
             var perQuestion = type == QuestionType.Counter ? QuestionRules.CounterPlayers : 1;
             // Counter: elke speler van de vraag krijgt de moeilijkheid van die vraag als doel.
+            // Geen speelsters in een counter van de daily: één ervan tussen de mannen zou meteen opvallen.
             var players = await PickPlayersAsync(count * perQuestion, playerPool, usedPlayers,
-                targets?.SelectMany(t => Enumerable.Repeat(t, perQuestion)).ToList());
+                targets?.SelectMany(t => Enumerable.Repeat(t, perQuestion)).ToList(),
+                type == QuestionType.Counter && vrouwenLeft is not null ? 0 : vrouwenLeft);
             if (players.Count < count * perQuestion) return null;
             usedPlayers.UnionWith(players.Select(p => p.Id));
 
@@ -198,7 +203,7 @@ public class QuestionPicker(QuizDbContext db, TimeProvider clock, ILogger<Questi
                 .Take(count).ToList();
         }
 
-        var items = await PickItemsAsync(type, count, tag, excludeItems, targets);
+        var items = await PickItemsAsync(type, count, tag, excludeItems, targets, vrouwenLeft);
         return items.Count < count
             ? null
             : items.OrderBy(i => i.Difficulty).ThenBy(_ => Random.Shared.Next())
@@ -216,15 +221,19 @@ public class QuestionPicker(QuizDbContext db, TimeProvider clock, ILogger<Questi
     /// Kiest de spelers die het langst geleden gevraagd werden (nooit gebruikt eerst), maximaal twee klassiekers.
     /// Goedgekeurde spelers eerst; te keuren spelers enkel als er niet genoeg goedgekeurde zijn.
     /// </summary>
-    private async Task<List<Player>> PickPlayersAsync(int count, List<Player>? pool, HashSet<int> exclude, List<int>? targets = null)
+    private async Task<List<Player>> PickPlayersAsync(int count, List<Player>? pool, HashSet<int> exclude, List<int>? targets = null,
+        int? vrouwenLeft = null)
     {
+        bool VrouwenOk(List<Player> picked, Player p) =>
+            vrouwenLeft is not { } left || !QuestionRules.IsVrouwen(p.Tags) || picked.Count(x => QuestionRules.IsVrouwen(x.Tags)) < left;
+
         if (pool is not null)
         {
             // Een special: liefst spelers die nog niet in de reeks zitten; is de pool te klein, dan mag iemand terugkomen.
             var shuffled = pool.OrderBy(p => p.Status == PlayerStatus.Approved ? 0 : 1).ThenBy(_ => Random.Shared.Next()).ToList();
             if (targets is not null)
                 return PickByPlan(shuffled, targets, p => p.Difficulty,
-                    p => (exclude.Contains(p.Id) ? 2 : 0) + (p.Status == PlayerStatus.Approved ? 0 : 1), (_, _) => true);
+                    p => (exclude.Contains(p.Id) ? 2 : 0) + (p.Status == PlayerStatus.Approved ? 0 : 1), VrouwenOk);
             var fresh = shuffled.Where(p => !exclude.Contains(p.Id)).ToList();
             return (fresh.Count >= count ? fresh : fresh.Concat(shuffled.Where(p => exclude.Contains(p.Id)))).Take(count).ToList();
         }
@@ -250,7 +259,8 @@ public class QuestionPicker(QuizDbContext db, TimeProvider clock, ILogger<Questi
 
         if (targets is not null)
             return PickByPlan(candidates.ToList(), targets, p => p.Difficulty, p => p.Status == PlayerStatus.Approved ? 0 : 1,
-                (picked, p) => p.Era != QuestionRules.ClassicEra || picked.Count(x => x.Era == QuestionRules.ClassicEra) < QuestionRules.MaxClassicPerDay);
+                (picked, p) => (p.Era != QuestionRules.ClassicEra || picked.Count(x => x.Era == QuestionRules.ClassicEra) < QuestionRules.MaxClassicPerDay)
+                               && VrouwenOk(picked, p));
 
         var picked = new List<Player>();
         foreach (var p in candidates)
@@ -268,7 +278,7 @@ public class QuestionPicker(QuizDbContext db, TimeProvider clock, ILogger<Questi
     /// <paramref name="exclude"/> (online): deze vragen niet, en verder willekeurig, zodat de rotatie van de daily ongemoeid blijft.
     /// </summary>
     private async Task<List<QuizItem>> PickItemsAsync(QuestionType type, int count, string? tag, HashSet<int>? exclude = null,
-        List<int>? targets = null)
+        List<int>? targets = null, int? vrouwenLeft = null)
     {
         var lastUsed = exclude is not null ? new Dictionary<int, DateOnly>() : await db.DailyQuestions
             .Where(q => q.QuizItemId != null)
@@ -297,7 +307,9 @@ public class QuestionPicker(QuizDbContext db, TimeProvider clock, ILogger<Questi
         {
             List<QuizItem> Plan(bool apart) => PickByPlan(ordered, targets, i => i.Difficulty,
                 i => (PlayerTags.Any(i.Tags, tag) ? 0 : 2) + (i.Status == PlayerStatus.Approved ? 0 : 1),
-                (picked, i) => picked.All(p => Subject(p) != Subject(i) && (!apart || !QuestionEngine.KrantClash(p.Data, i.Data))));
+                (picked, i) => picked.All(p => Subject(p) != Subject(i) && (!apart || !QuestionEngine.KrantClash(p.Data, i.Data)))
+                               && (vrouwenLeft is not { } left || !QuestionRules.IsVrouwen(i.Tags)
+                                   || picked.Count(p => QuestionRules.IsVrouwen(p.Tags)) < left));
             // De Zondag: geen twee artikels die elkaars antwoorden tonen. Lukt dat niet (bv. een kleine special), dan toch.
             if (type != QuestionType.Krant) return Plan(apart: false);
             var apart = Plan(apart: true);
@@ -349,6 +361,12 @@ public class QuestionPicker(QuizDbContext db, TimeProvider clock, ILogger<Questi
             .ThenBy(_ => Random.Shared.Next())
             .First().Item;
     }
+
+    /// <summary>Gaat de vraag over vrouwenvoetbal (de speler, een speler van de counter of het item heeft het thema)?</summary>
+    private static bool IsVrouwen(DailyQuestion q) =>
+        QuestionRules.IsVrouwen(q.Player?.Tags ?? [])
+        || q.CounterPlayers.Any(p => QuestionRules.IsVrouwen(p.Tags))
+        || QuestionRules.IsVrouwen(q.QuizItem?.Tags ?? []);
 
     /// <summary>Het land van een kaart, of null als de kaart weg of niet te lezen is.</summary>
     private static string? LandOf(QuizItem? item)

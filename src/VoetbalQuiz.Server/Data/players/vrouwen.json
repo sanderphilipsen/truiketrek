@@ -1,0 +1,336 @@
+[
+  {
+    "name": "Tessa Wullaert",
+    "answers": ["Wullaert", "Tessa"],
+    "country": "België",
+    "competition": "Serie A Femminile",
+    "era": "modern",
+    "difficulty": 2,
+    "hints": [
+      "Ik ben een Belgische aanvalster uit Tielt, geboren in 1993.",
+      "Ik begon bij Zulte Waregem en speelde voor Anderlecht en Standard, voor ik als Red Flame naar het buitenland trok.",
+      "In Duitsland en Engeland speelde ik voor Wolfsburg en Manchester City, later ook in Nederland en Italië.",
+      "Ik won al zes keer de Gouden Schoen voor vrouwen, en scoorde in één match zeven keer voor Fortuna Sittard.",
+      "Ik ben de topschutter aller tijden van de Red Flames, met meer interlanddoelpunten dan Romelu Lukaku bij de Rode Duivels."
+    ],
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tessa_Wullaert",
+      "https://sporza.be/nl/2026/07/24/tessa-wullaert-blijft-in-italie-en-tekent-bij-promovendus-como-ik-ben-hier-om-veel-wedstrijden-te-winnen~1784905035591/"
+    ],
+    "tags": ["vrouwen", "red-flames", "belgie"],
+    "asOf": "2026-10-26",
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "name": "Janice Cayman",
+    "answers": ["Cayman", "Janice"],
+    "country": "België",
+    "competition": "Eredivisie Vrouwen",
+    "era": "modern",
+    "difficulty": 4,
+    "hints": [
+      "Ik ben een Red Flame uit Brasschaat, geboren in 1988.",
+      "Ik trok als jonge vrouw naar de Verenigde Staten, waar ik voor Florida State speelde.",
+      "In Frankrijk speelde ik voor Juvisy en Montpellier, en later voor een clubreus uit Lyon.",
+      "Ik ben de recordinternational van de Red Flames, met meer interlands dan welke Belgische voetbalster ook.",
+      "Met die club uit Lyon won ik twee keer de Champions League en twee keer de Franse titel, en ik kreeg twee keer de Gouden Schoen voor vrouwen."
+    ],
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Janice_Cayman",
+      "https://sporza.be/nl/2026/01/08/red-flame-janice-cayman-gaat-in-eredivisie-aan-de-slag-bij-psv-ik-voeg-veel-ervaring-toe~1767879069810/"
+    ],
+    "tags": ["vrouwen", "red-flames", "belgie"],
+    "asOf": "2026-10-26",
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "name": "Tine De Caigny",
+    "answers": ["De Caigny", "Caigny"],
+    "country": "België",
+    "competition": "Super League Vrouwen",
+    "era": "modern",
+    "difficulty": 4,
+    "hints": [
+      "Ik ben een Belgische middenveldster uit Beveren, geboren in 1997.",
+      "Ik begon bij Club Brugge, speelde voor Lierse en even in Noorwegen, en won de beker met Lierse in 2016.",
+      "Met Anderlecht werd ik meerdere keren landskampioen bij de vrouwen.",
+      "Ik trok naar Hoffenheim in de Bundesliga, maar keerde in 2023 terug naar Anderlecht.",
+      "Ik won in 2020 de Gouden Schoen voor vrouwen en speelde al meer dan honderd interlands voor de Red Flames."
+    ],
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tine_De_Caigny",
+      "https://www.rsca.be/en/Tine-De-Caigny-2027"
+    ],
+    "tags": ["vrouwen", "red-flames", "belgie"],
+    "asOf": "2026-10-26",
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "name": "Justine Vanhaevermaet",
+    "answers": ["Vanhaevermaet", "Justine"],
+    "country": "België",
+    "competition": "Women's Super League",
+    "era": "modern",
+    "difficulty": 5,
+    "hints": [
+      "Ik ben een Red Flame uit Sint-Niklaas, geboren in 1992.",
+      "Ik ben een middenveldster van 1,85 meter, wat in het vrouwenvoetbal uitzonderlijk lang is.",
+      "Ik won de beker met Lierse en Anderlecht en werd in 2018 kampioen met Anderlecht.",
+      "Ik speelde ook in Noorwegen, onder meer voor LSK Kvinner.",
+      "Ik stond met de Red Flames op het EK van 2022 en 2025, en speel nu als middenveldster bij Crystal Palace."
+    ],
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Justine_Vanhaevermaet",
+      "https://sporza.be/nl/2025/08/13/nog-geen-terugkeer-naar-belgie-red-flame-justine-vanhaevermaet-ruilt-everton-voor-tweedeklasser-crystal-palace~1755105415555/"
+    ],
+    "tags": ["vrouwen", "red-flames", "belgie"],
+    "asOf": "2026-10-26",
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "name": "Nicky Evrard",
+    "answers": ["Evrard", "Nicky"],
+    "country": "België",
+    "competition": "Eredivisie Vrouwen",
+    "era": "modern",
+    "difficulty": 4,
+    "hints": [
+      "Ik ben een Red Flame uit Zottegem, geboren in 1995.",
+      "Ik begon bij AA Gent en trok daarna naar FC Twente in Nederland.",
+      "Op de EK's van 2017 en 2022 stond ik in de selectie, en in 2022 haalde ik met België de kwartfinale.",
+      "In 2023 tekende ik bij Chelsea en werd ik daarna uitgeleend aan Brighton.",
+      "Als doelvrouw van de Red Flames en van PSV houd ik al jaren de nul."
+    ],
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nicky_Evrard",
+      "https://sporza.be/nl/2025/08/18/nicky-evrard-blijft-tot-2028-tussen-de-palen-staan-bij-psv-wil~1755544355716/"
+    ],
+    "tags": ["vrouwen", "red-flames", "belgie"],
+    "asOf": "2026-10-26",
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "name": "Alexia Putellas",
+    "answers": ["Putellas", "Alexia"],
+    "country": "Spanje",
+    "competition": "Women's Super League",
+    "era": "modern",
+    "difficulty": 3,
+    "hints": [
+      "Ik ben een Spaanse middenveldster, geboren in 1994 in Catalonië.",
+      "Ik speelde bij Espanyol en Levante, en daarna meer dan dertien jaar bij een Catalaanse topclub.",
+      "Een zware kruisbandblessure net voor het EK van 2022 hield me maandenlang aan de kant.",
+      "Ik won twee keer na elkaar de Ballon d'Or Féminin, in 2021 en 2022.",
+      "Ik ben recordinternational van Spanje, won het WK van 2023 en ruilde in 2026 FC Barcelona voor Londen."
+    ],
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alexia_Putellas"
+    ],
+    "tags": ["vrouwen"],
+    "asOf": "2026-10-26",
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "name": "Aitana Bonmatí",
+    "answers": ["Bonmatí", "Bonmati", "Aitana"],
+    "country": "Spanje",
+    "competition": "Liga F",
+    "era": "modern",
+    "difficulty": 3,
+    "hints": [
+      "Ik ben een Spaanse middenveldster, geboren in 1998 in Vilanova i la Geltrú.",
+      "Al sinds mijn jeugd zit ik bij dezelfde Catalaanse topclub, waar ik doorbrak tot sterspeelster.",
+      "Op het WK van 2023 werd ik wereldkampioen met Spanje en uitgeroepen tot beste speelster van het toernooi.",
+      "Op het EK van 2025 werd ik speelster van het toernooi, al verloor Spanje de finale na strafschoppen.",
+      "Ik won de Ballon d'Or Féminin in 2023, 2024 en 2025, als eerste speelster ooit drie keer."
+    ],
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aitana_Bonmat%C3%AD",
+      "https://en.wikipedia.org/wiki/Ballon_d%27Or_F%C3%A9minin"
+    ],
+    "tags": ["vrouwen"],
+    "asOf": "2026-10-26",
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "name": "Marta",
+    "answers": ["Marta"],
+    "country": "Brazilië",
+    "competition": "NWSL",
+    "era": "modern",
+    "difficulty": 3,
+    "hints": [
+      "Ik ben een Braziliaanse aanvalster, geboren in 1986 in een klein dorp in het noordoosten van mijn land.",
+      "Ik trok op mijn achttiende naar Zweden, waar ik voor Umeå en later Rosengård speelde.",
+      "Ik werd zes keer uitgeroepen tot Wereldspeelster van het jaar, vijf keer op rij van 2006 tot 2010.",
+      "Ik won drie keer zilver op de Olympische Spelen en scoorde op WK's meer doelpunten dan eender wie, man of vrouw.",
+      "In Brazilië noemen ze me 'Rainha', de koningin, en ik ben recordschutter van de Seleção met 122 doelpunten."
+    ],
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marta_(footballer)"
+    ],
+    "tags": ["vrouwen"],
+    "asOf": "2026-10-26",
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "name": "Megan Rapinoe",
+    "answers": ["Rapinoe", "Megan"],
+    "country": "Verenigde Staten",
+    "competition": "NWSL",
+    "era": "modern",
+    "difficulty": 2,
+    "hints": [
+      "Ik ben een Amerikaanse flankaanvalster, geboren in 1985 en ik heb een tweelingzus.",
+      "Ik won in 2012 goud op de Olympische Spelen van Londen en speelde jarenlang voor Seattle.",
+      "In 2016 knielde ik tijdens het volkslied en ik voerde actie voor gelijk loon voor vrouwelijke voetbalsters.",
+      "Ik won met de Verenigde Staten het WK van 2015 en 2019, en in 2019 werd ik topschutter en beste speelster van het toernooi.",
+      "Ik won in 2019 de Ballon d'Or Féminin en stopte in 2023 met voetballen."
+    ],
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Megan_Rapinoe"
+    ],
+    "tags": ["vrouwen"],
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "name": "Ada Hegerberg",
+    "answers": ["Hegerberg", "Ada"],
+    "country": "Noorwegen",
+    "competition": "Première Ligue",
+    "era": "modern",
+    "difficulty": 4,
+    "hints": [
+      "Ik ben een Noorse voetbalster en spits, geboren in 1995 in Molde.",
+      "Ik speelde bij Turbine Potsdam en sinds 2014 bij Olympique Lyon.",
+      "Ik weigerde jarenlang voor mijn land te spelen uit protest tegen hoe de vrouwen behandeld werden, en miste daardoor het WK van 2019.",
+      "In 2019 scoorde ik een hattrick in de Champions League-finale tegen Barcelona.",
+      "In 2018 werd ik de allereerste winnares van de Ballon d'Or Féminin."
+    ],
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ada_Hegerberg",
+      "https://en.wikipedia.org/wiki/Ballon_d%27Or_F%C3%A9minin"
+    ],
+    "tags": ["vrouwen"],
+    "asOf": "2026-10-26",
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "name": "Vivianne Miedema",
+    "answers": ["Miedema", "Vivianne"],
+    "country": "Nederland",
+    "competition": "Women's Super League",
+    "era": "modern",
+    "difficulty": 4,
+    "hints": [
+      "Ik ben een Nederlandse spits van de Leeuwinnen, geboren in 1996 in Hoogeveen.",
+      "Ik begon bij Heerenveen en trok al als zeventienjarige naar Bayern München.",
+      "In 2017 werd ik met de Leeuwinnen Europees kampioen op eigen bodem en scoorde ik twee keer in de finale tegen Denemarken.",
+      "Ik speelde zeven jaar voor Arsenal en werd twee keer topschutter van de Engelse competitie.",
+      "Met meer dan honderd doelpunten ben ik de topschutter aller tijden van Oranje, vrouwen én mannen."
+    ],
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vivianne_Miedema"
+    ],
+    "tags": ["vrouwen"],
+    "asOf": "2026-10-26",
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "name": "Lucy Bronze",
+    "answers": ["Bronze", "Lucy"],
+    "country": "Engeland",
+    "competition": "Women's Super League",
+    "era": "modern",
+    "difficulty": 4,
+    "hints": [
+      "Ik ben een Engelse verdedigster, geboren in 1991 in Berwick-upon-Tweed.",
+      "Ik speelde voor Sunderland, Everton, Liverpool en twee keer voor Manchester City.",
+      "In 2019 werd ik als eerste Engelse ooit uitgeroepen tot UEFA-speelster van het jaar.",
+      "Ik won vijf keer de Champions League, drie keer met Lyon en twee keer met Barcelona.",
+      "Met de Lionesses won ik het EK van 2022 en 2025, en dat laatste toernooi speelde ik met een gebroken scheenbeen."
+    ],
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lucy_Bronze"
+    ],
+    "tags": ["vrouwen"],
+    "asOf": "2026-10-26",
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "name": "Sam Kerr",
+    "answers": ["Kerr", "Sam Kerr"],
+    "country": "Australië",
+    "competition": "NWSL",
+    "era": "modern",
+    "difficulty": 4,
+    "hints": [
+      "Ik ben een Australische voetbalster en spits, geboren in 1993 in het westen van mijn land.",
+      "Na een doelpunt maak ik vaak een achterwaartse salto.",
+      "Ik speelde in de Verenigde Staten voor Sky Blue en de Chicago Red Stars, voor ik naar Londen verhuisde.",
+      "Op het WK van 2023 in eigen land was ik aanvoerster van de Matildas en maakte ik in de halve finale gelijk tegen Engeland.",
+      "Ik ben recordschutter van de Matildas, speelde zes jaar voor Chelsea en trok in 2026 naar Gotham FC."
+    ],
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sam_Kerr"
+    ],
+    "tags": ["vrouwen"],
+    "asOf": "2026-10-26",
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "name": "Lieke Martens",
+    "answers": ["Martens", "Lieke"],
+    "country": "Nederland",
+    "competition": "Première Ligue",
+    "era": "modern",
+    "difficulty": 4,
+    "hints": [
+      "Ik ben een Nederlandse Oranjeleeuwin en vleugelspeelster, geboren in 1992 in Limburg.",
+      "Ik speelde een seizoen voor Standard Luik, voor ik naar Duitsland en Zweden trok.",
+      "Bij Barcelona won ik in 2021 de treble met de Champions League, de landstitel en de beker.",
+      "In 2017 werd ik met de Leeuwinnen Europees kampioen op eigen bodem en uitgeroepen tot speelster van het toernooi.",
+      "Datzelfde jaar koos FIFA me tot Wereldspeelster van het jaar; in 2025 stopte ik na een passage bij Paris Saint-Germain."
+    ],
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lieke_Martens"
+    ],
+    "tags": ["vrouwen"],
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "name": "Mia Hamm",
+    "answers": ["Hamm", "Mia Hamm"],
+    "country": "Verenigde Staten",
+    "competition": "WUSA",
+    "era": "classic",
+    "difficulty": 4,
+    "hints": [
+      "Ik ben een Amerikaanse spits, geboren in 1972 in Alabama, en groeide uit tot de grootste vrouwelijke voetbalster van mijn tijd.",
+      "Ik studeerde in North Carolina en speelde in de eerste profcompetitie voor vrouwen voor Washington Freedom.",
+      "Ik won goud op de Olympische Spelen van 1996 en 2004, en zilver in 2000.",
+      "Ik won het WK in 1991 en 1999, en trouwde met een honkbalspeler van de Boston Red Sox.",
+      "Toen ik in 2004 stopte, had niemand, man of vrouw, ooit meer interlanddoelpunten gemaakt dan mijn 158."
+    ],
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mia_Hamm"
+    ],
+    "tags": ["vrouwen"],
+    "checkedAt": "2026-10-26"
+  }
+]

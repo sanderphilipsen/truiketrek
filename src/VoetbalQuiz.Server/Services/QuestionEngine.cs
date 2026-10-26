@@ -66,6 +66,9 @@ public static class QuestionEngine
     };
 
     /// <summary>Wat de speler nu ziet. Nooit het antwoord: dat komt pas in <see cref="Result"/>.</summary>
+    /// <summary>"speelster" bij een vraag over vrouwenvoetbal, anders zou de speler het antwoord bij de mannen zoeken.</summary>
+    private static string Speler(IQuizQuestion q) => QuestionRules.IsVrouwen(q.QuizItem?.Tags ?? []) ? "speelster" : "speler";
+
     public static (List<string> Hints, QuestionView View) Visible(IQuizQuestion q, AttemptState a, double elapsed)
     {
         switch (q.Type)
@@ -82,7 +85,7 @@ public static class QuestionEngine
                 var d = Data<CarriereData>(q);
                 var step = QuestionRules.CarriereVisible(elapsed, d.Clubs.Count);
                 return (d.Clubs.Take(step).ToList(),
-                    new QuestionView("Welke speler had deze carrière?", Step: step, Steps: d.Clubs.Count));
+                    new QuestionView($"Welke {Speler(q)} had deze carrière?", Step: step, Steps: d.Clubs.Count));
             }
             case QuestionType.NietBij:
             {
@@ -94,7 +97,7 @@ public static class QuestionEngine
             case QuestionType.Emoji:
             {
                 var d = Data<EmojiData>(q);
-                return ([], new QuestionView(d.Emojis, Note: d.Kind == "club" ? "Welke club is dit?" : "Welke speler is dit?"));
+                return ([], new QuestionView(d.Emojis, Note: d.Kind == "club" ? "Welke club is dit?" : $"Welke {Speler(q)} is dit?"));
             }
             case QuestionType.Opstelling:
             {
@@ -106,7 +109,7 @@ public static class QuestionEngine
             {
                 var step = Step(elapsed);
                 return (WisselFacts(Data<WisselData>(q)).Take(step).ToList(),
-                    new QuestionView("Welke speler maakte deze transfer?", Step: step, Steps: QuestionRules.RevealSteps));
+                    new QuestionView($"Welke {Speler(q)} maakte deze transfer?", Step: step, Steps: QuestionRules.RevealSteps));
             }
             case QuestionType.Rugnummer:
             {

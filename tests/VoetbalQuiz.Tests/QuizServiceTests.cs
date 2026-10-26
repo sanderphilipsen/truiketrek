@@ -296,6 +296,24 @@ public sealed class QuizServiceTests : IDisposable
     }
 
     [Fact]
+    public async Task Daily_has_at_most_one_question_about_womens_football()
+    {
+        foreach (var p in _db.Players.AsEnumerable().Where(p => int.Parse(p.Name.Split(' ')[1]) <= 8))
+            p.Tags = [QuestionRules.VrouwenTag];
+        for (var i = 16; i <= 25; i++)
+            _db.Players.Add(new Player { Name = $"Speler {i}", Era = "modern", Difficulty = 3, Hints = ["Tip"] });
+        await _db.SaveChangesAsync();
+
+        for (var day = 0; day < 3; day++)
+        {
+            var questions = (await _quiz.GetOrCreateChallengeAsync(_quiz.Today)).Questions;
+            Assert.Equal(10, questions.Count);
+            Assert.True(questions.Count(q => QuestionRules.IsVrouwen(q.Player!.Tags)) <= QuestionRules.MaxVrouwenPerDay);
+            _clock.Advance(TimeSpan.FromDays(1));
+        }
+    }
+
+    [Fact]
     public async Task Daily_follows_the_difficulty_plan_when_every_level_is_available()
     {
         foreach (var p in _db.Players) p.Era = "modern";

@@ -1,6 +1,7 @@
 namespace VoetbalQuiz.Shared;
 
-public enum HairStyle { Bald, Buzz, Short, Slick, Curly, Afro, BigAfro, Long, Bun, Mohawk, Dreads }
+// Nieuwe kapsels altijd achteraan: een zelfgemaakte avatar bewaart het kapsel als nummer.
+public enum HairStyle { Bald, Buzz, Short, Slick, Curly, Afro, BigAfro, Long, Bun, Mohawk, Dreads, Ponytail, Braids, Bob, LongWavy, Pigtails, Pixie }
 public enum FacialHair { None, Stubble, Moustache, Goatee, Beard }
 public enum ShirtPattern { Plain, Stripes, Hoops, Halves, Sash }
 public enum Glasses { None, Round, Square, Sunglasses, Sport }
@@ -52,10 +53,11 @@ public static class Avatars
         "#9aa0a6", // 17 grijs
     ];
 
-    // Huid: 0 bleek … 5 donker. Haar: 0 zwart, 2 bruin, 4 rood, 5 blond, 6 grijs.
-    public static readonly List<AvatarDef> All =
+    // Huid: 0 bleek … 5 donker. Haar: 0 zwart, 2 bruin, 4 rood, 5 blond, 6 grijs, 9 roze.
+    /// <summary>De voetballers en voetbalsters om uit te kiezen, per groep zoals het profiel ze toont.</summary>
+    public static readonly List<(string Title, List<AvatarDef> Avatars)> Groups =
     [
-        // Rode Duivels
+        ("Rode Duivels", [
         new("debruyne", "Kevin De Bruyne", 1, HairStyle.Short, 4, FacialHair.Stubble, 0, 1, 7),
         new("hazard", "Eden Hazard", 1, HairStyle.Short, 2, FacialHair.Beard, 0, 1, 10),
         new("lukaku", "Romelu Lukaku", 4, HairStyle.Buzz, 0, FacialHair.None, 0, 1, 9),
@@ -73,8 +75,15 @@ public static class Avatars
         new("gerets", "Eric Gerets", 1, HairStyle.Curly, 1, FacialHair.Beard, 0, 2, 2),
         new("vanderelst", "Franky Van der Elst", 1, HairStyle.Short, 2, FacialHair.None, 12, 3, 6, ShirtPattern.Stripes),
         new("vanhimst", "Paul Van Himst", 0, HairStyle.Short, 5, FacialHair.None, 14, 2, 10),
-
-        // Wereldsterren
+        ]),
+        ("Red Flames", [
+        new("wullaert", "Tessa Wullaert", 1, HairStyle.Ponytail, 5, FacialHair.None, 0, 1, 9),
+        new("cayman", "Janice Cayman", 1, HairStyle.Ponytail, 2, FacialHair.None, 0, 1, 11),
+        new("decaigny", "Tine De Caigny", 1, HairStyle.Braids, 5, FacialHair.None, 0, 1, 6),
+        new("vanhaevermaet", "Justine Vanhaevermaet", 1, HairStyle.Pixie, 3, FacialHair.None, 0, 1, 8),
+        new("evrard", "Nicky Evrard", 1, HairStyle.Ponytail, 2, FacialHair.None, 4, 3, 1),
+        ]),
+        ("Wereldsterren", [
         new("messi", "Lionel Messi", 1, HairStyle.Short, 2, FacialHair.Beard, 5, 2, 10, ShirtPattern.Stripes),
         new("ronaldo", "Cristiano Ronaldo", 2, HairStyle.Slick, 0, FacialHair.None, 6, 7, 7),
         new("mbappe", "Kylian Mbappé", 4, HairStyle.Buzz, 0, FacialHair.None, 8, 2, 10),
@@ -93,9 +102,24 @@ public static class Avatars
         new("gullit", "Ruud Gullit", 3, HairStyle.Dreads, 0, FacialHair.None, 10, 3, 10),
         new("rensenbrink", "Rob Rensenbrink", 1, HairStyle.Long, 2, FacialHair.Moustache, 14, 2, 11),
         new("rummenigge", "Karl-Heinz Rummenigge", 0, HairStyle.Short, 3, FacialHair.None, 0, 2, 11),
+        ]),
+        ("Topspeelsters", [
+        new("putellas", "Alexia Putellas", 1, HairStyle.Ponytail, 1, FacialHair.None, 6, 1, 11),
+        new("bonmati", "Aitana Bonmatí", 1, HairStyle.Bun, 2, FacialHair.None, 6, 1, 6),
+        new("marta", "Marta", 3, HairStyle.LongWavy, 0, FacialHair.None, 1, 11, 10),
+        new("rapinoe", "Megan Rapinoe", 0, HairStyle.Pixie, 9, FacialHair.None, 2, 8, 15),
+        new("hegerberg", "Ada Hegerberg", 1, HairStyle.LongWavy, 5, FacialHair.None, 0, 8, 14),
+        new("miedema", "Vivianne Miedema", 1, HairStyle.Ponytail, 4, FacialHair.None, 10, 3, 9),
+        new("bronze", "Lucy Bronze", 2, HairStyle.Braids, 1, FacialHair.None, 2, 8, 2),
+        new("kerr", "Sam Kerr", 2, HairStyle.Pigtails, 0, FacialHair.None, 1, 7, 20),
+        new("martens", "Lieke Martens", 0, HairStyle.LongWavy, 5, FacialHair.None, 10, 3, 11),
+        new("hamm", "Mia Hamm", 1, HairStyle.Bob, 2, FacialHair.None, 2, 8, 9),
+        ]),
     ];
 
-    public static readonly AvatarDef Default = new("default", "Voetballer", 2, HairStyle.Short, 2, FacialHair.None, 13, 2, 0);
+    public static readonly List<AvatarDef> All = Groups.SelectMany(g => g.Avatars).ToList();
+
+    public static readonly AvatarDef Default = new("default", "Voetbalfan", 2, HairStyle.Short, 2, FacialHair.None, 13, 2, 0);
 
     private const string CustomPrefix = "c1:";
 
@@ -136,7 +160,7 @@ public static class Avatars
 
     public static AvatarDef Random(Random rng) => new("", "Eigen avatar",
         rng.Next(Skins.Length), (HairStyle)rng.Next(Enum.GetValues<HairStyle>().Length), rng.Next(HairColors.Length - 2),
-        (FacialHair)rng.Next(Enum.GetValues<FacialHair>().Length), rng.Next(Colors.Length), rng.Next(Colors.Length),
+        rng.Next(2) == 0 ? (FacialHair)rng.Next(1, Enum.GetValues<FacialHair>().Length) : FacialHair.None, rng.Next(Colors.Length), rng.Next(Colors.Length),
         rng.Next(1, 100), (ShirtPattern)rng.Next(Enum.GetValues<ShirtPattern>().Length),
         rng.Next(4) == 0 ? (Glasses)rng.Next(1, Enum.GetValues<Glasses>().Length) : Glasses.None,
         rng.Next(5) == 0 ? rng.Next(Colors.Length) : -1,

@@ -8127,5 +8127,238 @@
       "turkije"
     ],
     "checkedAt": "2026-10-22"
+  },
+  {
+    "answer": "Tessa Wullaert",
+    "aliases": ["Wullaert"],
+    "clubs": [
+      "Zulte Waregem (2008–2012)",
+      "Anderlecht (2012–2013)",
+      "Standard Luik (2013–2015)",
+      "VfL Wolfsburg (2015–2018)",
+      "Manchester City (2018–2020)",
+      "Anderlecht (2020–2022)",
+      "Fortuna Sittard (2022–2024)",
+      "Inter (2024–2026)",
+      "Como (2026–)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/Tessa_Wullaert", "https://sporza.be/nl/2026/07/24/tessa-wullaert-blijft-in-italie-en-tekent-bij-promovendus-como-ik-ben-hier-om-veel-wedstrijden-te-winnen~1784905035591/"],
+    "tags": ["vrouwen", "red-flames", "belgie"],
+    "asOf": "2026-10-26",
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "answer": "Janice Cayman",
+    "aliases": ["Cayman"],
+    "clubs": [
+      "OH Leuven (2007–2008)",
+      "KVK Tienen (2008–2009)",
+      "Florida State Seminoles (2010–2011)",
+      "FCF Juvisy (2012–2016)",
+      "Western New York Flash (2016)",
+      "Montpellier (2017–2019)",
+      "Olympique Lyon (2019–2023)",
+      "Leicester City (2023–2026)",
+      "PSV (2026–)"
+    ],
+    "difficulty": 4,
+    "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/Janice_Cayman", "https://sporza.be/nl/2026/01/08/red-flame-janice-cayman-gaat-in-eredivisie-aan-de-slag-bij-psv-ik-voeg-veel-ervaring-toe~1767879069810/"],
+    "tags": ["vrouwen", "red-flames", "belgie", "frankrijk"],
+    "asOf": "2026-10-26",
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "answer": "Nicky Evrard",
+    "aliases": ["Evrard"],
+    "clubs": [
+      "AA Gent (2013–2016)",
+      "FC Twente (2016–2019)",
+      "Sporting Huelva (2019–2020)",
+      "AA Gent (2020–2022)",
+      "OH Leuven (2022–2023)",
+      "Chelsea (2023–2024)",
+      "Brighton & Hove Albion (2023–2024, huur)",
+      "PSV (2024–)"
+    ],
+    "difficulty": 5,
+    "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/Nicky_Evrard", "https://africa.espn.com/soccer/player/_/id/257550"],
+    "tags": ["vrouwen", "red-flames", "belgie"],
+    "asOf": "2026-10-26",
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "answer": "Justine Vanhaevermaet",
+    "aliases": ["Vanhaevermaet"],
+    "clubs": [
+      "Anderlecht (2012–2013)",
+      "Lierse (2013–2016)",
+      "Anderlecht (2016–2018)",
+      "SC Sand (2018)",
+      "Røa (2019)",
+      "LSK Kvinner (2020–2021)",
+      "Reading (2021–2023)",
+      "Everton (2023–2025)",
+      "Crystal Palace (2025–)"
+    ],
+    "difficulty": 5,
+    "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/Justine_Vanhaevermaet", "https://womensfootballmagazine.com/?p=6450"],
+    "tags": ["vrouwen", "red-flames", "belgie"],
+    "asOf": "2026-10-26",
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "answer": "Tine De Caigny",
+    "aliases": ["De Caigny", "Tinne De Caigny"],
+    "clubs": [
+      "Club Brugge (2013–2015)",
+      "Lierse (2015–2016)",
+      "Vålerenga (2016)",
+      "Anderlecht (2017–2021)",
+      "Hoffenheim (2021–2023)",
+      "Anderlecht (2023–)"
+    ],
+    "difficulty": 5,
+    "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/Tine_De_Caigny", "https://www.rsca.be/en/Tine-De-Caigny-2027"],
+    "tags": ["vrouwen", "red-flames", "belgie", "club-brugge", "anderlecht"],
+    "asOf": "2026-10-26",
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "answer": "Marta",
+    "aliases": ["Marta Vieira da Silva"],
+    "clubs": [
+      "Vasco da Gama (2000–2002)",
+      "Santa Cruz (2002–2004)",
+      "Umeå IK (2004–2008)",
+      "Los Angeles Sol (2009)",
+      "Santos (2009–2010)",
+      "FC Gold Pride (2010)",
+      "Santos (2011)",
+      "Western New York Flash (2011)",
+      "Tyresö FF (2012–2014)",
+      "FC Rosengård (2014–2017)",
+      "Orlando Pride (2017–)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/Marta_(footballer)"],
+    "tags": ["vrouwen", "wk"],
+    "asOf": "2026-10-26",
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "answer": "Vivianne Miedema",
+    "aliases": ["Miedema"],
+    "clubs": [
+      "SC Heerenveen (2011–2014)",
+      "Bayern München (2014–2017)",
+      "Arsenal (2017–2024)",
+      "Manchester City (2024–)"
+    ],
+    "difficulty": 4,
+    "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/Vivianne_Miedema"],
+    "tags": ["vrouwen", "oranje", "verenigd-koninkrijk"],
+    "asOf": "2026-10-26",
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "answer": "Ada Hegerberg",
+    "aliases": ["Hegerberg"],
+    "clubs": [
+      "Kolbotn (2010–2011)",
+      "Stabæk (2012–2013)",
+      "Turbine Potsdam (2013–2014)",
+      "Olympique Lyon (2014–)"
+    ],
+    "difficulty": 4,
+    "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/Ada_Hegerberg"],
+    "tags": ["vrouwen", "frankrijk", "champions-league"],
+    "asOf": "2026-10-26",
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "answer": "Alex Morgan",
+    "aliases": ["Morgan"],
+    "clubs": [
+      "Western New York Flash (2011)",
+      "Seattle Sounders Women (2012)",
+      "Portland Thorns (2013–2015)",
+      "Orlando Pride (2016)",
+      "Olympique Lyon (2017)",
+      "Orlando Pride (2017–2020)",
+      "Tottenham Hotspur (2020)",
+      "Orlando Pride (2021)",
+      "San Diego Wave (2022–2024)"
+    ],
+    "difficulty": 4,
+    "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/Alex_Morgan"],
+    "tags": ["vrouwen", "wk"],
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "answer": "Lucy Bronze",
+    "aliases": ["Bronze"],
+    "clubs": [
+      "Sunderland (2007–2010)",
+      "Everton (2010–2012)",
+      "Liverpool (2012–2014)",
+      "Manchester City (2014–2017)",
+      "Olympique Lyon (2017–2020)",
+      "Manchester City (2020–2022)",
+      "Barcelona (2022–2024)",
+      "Chelsea (2024–)"
+    ],
+    "difficulty": 4,
+    "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/Lucy_Bronze"],
+    "tags": ["vrouwen", "verenigd-koninkrijk", "champions-league"],
+    "asOf": "2026-10-26",
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "answer": "Sam Kerr",
+    "aliases": ["Kerr", "Samantha Kerr"],
+    "clubs": [
+      "Perth Glory (2008–2011)",
+      "Sydney FC (2012–2014)",
+      "Western New York Flash (2013–2014)",
+      "Perth Glory (2014–2019)",
+      "Sky Blue FC (2015–2017)",
+      "Chicago Red Stars (2018–2019)",
+      "Chelsea (2020–2026)",
+      "Gotham FC (2026–)"
+    ],
+    "difficulty": 4,
+    "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/Sam_Kerr"],
+    "tags": ["vrouwen", "verenigd-koninkrijk"],
+    "asOf": "2026-10-26",
+    "checkedAt": "2026-10-26"
+  },
+  {
+    "answer": "Alessia Russo",
+    "aliases": ["Russo"],
+    "clubs": [
+      "Chelsea (2016–2017)",
+      "Brighton & Hove Albion (2017)",
+      "North Carolina Tar Heels (2017–2019)",
+      "Manchester United (2020–2023)",
+      "Arsenal (2023–)"
+    ],
+    "difficulty": 5,
+    "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/Alessia_Russo"],
+    "tags": ["vrouwen", "verenigd-koninkrijk"],
+    "asOf": "2026-10-26",
+    "checkedAt": "2026-10-26"
   }
 ]

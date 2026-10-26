@@ -40,6 +40,18 @@
                     <path d="M30 34 L26 66 M35 30 L32 68 M65 30 L68 68 M70 34 L74 66" />
                 </g>
                 break;
+            case HairStyle.Ponytail:
+                <path d="M62 21 Q84 24 81 48 Q79 62 71 68 Q77 50 66 32 Z" fill="@hair" />
+                break;
+            case HairStyle.Bob:
+                <path d="M27 40 Q27 15 50 15 Q73 15 73 40 L73 58 Q73 62 68 62 L32 62 Q27 62 27 58 Z" fill="@hair" />
+                break;
+            case HairStyle.LongWavy:
+                <path d="M27 38 Q26 14 50 14 Q74 14 73 38 Q79 48 73 56 Q79 64 75 72 L25 72 Q21 64 27 56 Q21 48 27 38 Z" fill="@hair" />
+                break;
+            case HairStyle.Pigtails:
+                <path d="M31 30 Q13 32 17 60 Q23 50 32 42 Z M69 30 Q87 32 83 60 Q77 50 68 42 Z" fill="@hair" />
+                break;
         }
 
         @* Shirt met patroon *@
@@ -112,6 +124,34 @@
             case HairStyle.Mohawk:
                 <path d="M33 36 Q33 26 50 25 Q67 26 67 36 Q58 31 50 31 Q42 31 33 36 Z" fill="@hair" opacity=".5" />
                 <path d="M44 31 Q43 12 50 9 Q57 12 56 31 Z" fill="@hair" />
+                break;
+            case HairStyle.Ponytail:
+                <path d="M30 40 Q29 18 50 17 Q71 18 70 40 Q64 26 50 26 Q36 26 30 40 Z" fill="@hair" />
+                <circle cx="66" cy="23" r="2.5" fill="@a.AccentHex" />
+                break;
+            case HairStyle.Braids:
+            case HairStyle.Pigtails:
+                @* Middenscheiding *@
+                <path d="M30 42 Q28 17 50 17 Q72 17 70 42 Q68 28 52 27 L50 21 L48 27 Q32 28 30 42 Z" fill="@hair" />
+                @if (a.Style == HairStyle.Braids)
+                {
+                    <g fill="@hair">
+                        <ellipse cx="29" cy="47" rx="3.6" ry="4.2" /><ellipse cx="29" cy="54.5" rx="3.4" ry="4" /><ellipse cx="29" cy="62" rx="3.2" ry="3.8" /><ellipse cx="29" cy="69" rx="3" ry="3.6" />
+                        <ellipse cx="71" cy="47" rx="3.6" ry="4.2" /><ellipse cx="71" cy="54.5" rx="3.4" ry="4" /><ellipse cx="71" cy="62" rx="3.2" ry="3.8" /><ellipse cx="71" cy="69" rx="3" ry="3.6" />
+                    </g>
+                }
+                break;
+            case HairStyle.Bob:
+                @* Pony recht over het voorhoofd *@
+                <path d="M30 42 Q28 16 50 16 Q72 16 70 42 L69 34 Q50 30 31 34 Z" fill="@hair" />
+                break;
+            case HairStyle.LongWavy:
+                @* Scheiding opzij *@
+                <path d="M31 40 Q30 19 50 18 Q70 19 70 42 Q63 27 44 27 Q35 30 31 40 Z" fill="@hair" />
+                break;
+            case HairStyle.Pixie:
+                @* Kort met een lok opzij over het voorhoofd *@
+                <path d="M30 41 Q27 17 50 16 Q73 17 70 39 Q68 30 61 28 Q49 35 35 32 Q31 35 30 41 Z" fill="@hair" />
                 break;
         }
 

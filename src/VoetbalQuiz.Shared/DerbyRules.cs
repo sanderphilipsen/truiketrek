@@ -19,7 +19,7 @@ public static class DerbyRules
         new(DerbyWeapon.Trump, "Trump booster", "megaphone", "Jouw antwoord wordt het juiste. Wie het echte antwoord gaf, heeft het fout. Enkel bij Snelvuur, Wie hoort er niet bij en Raad het jaar."),
         new(DerbyWeapon.Gokchinees, "Gokchinees", "dice-five", $"Dubbel of niks: haal je punten, dan worden ze verdubbeld. Lukt het niet, dan verlies je {GamblePenalty} punten. Je mag eerst de vraag zien."),
         new(DerbyWeapon.Verlenging, "Verlenging", "timer", $"Jij krijgt {ExtensionSeconds} seconden extra om te antwoorden."),
-        new(DerbyWeapon.PropereHanden, "Propere handen", "hand", "Kies een tegenstander: de helft van de punten die hij bij deze vraag haalt, gaat naar jou."),
+        new(DerbyWeapon.PropereHanden, "Propere handen", "hand", "Kies een tegenstander: de helft van de punten die die tegenstander bij deze vraag haalt, gaat naar jou."),
     ];
 
     public static DerbyWeaponInfo Get(DerbyWeapon weapon) => All.First(w => w.Weapon == weapon);

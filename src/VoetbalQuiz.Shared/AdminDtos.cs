@@ -51,6 +51,9 @@ public static class PlayerTags
         ("gouden-schoen", "Gouden Schoen-winnaar"),
         ("ballon-dor", "Ballon d'Or-winnaar"),
         ("rode-duivels", "Rode Duivel"),
+        // Vrouwenvoetbal: in de daily hoogstens één zo'n vraag per dag (QuestionRules.MaxVrouwenPerDay).
+        ("vrouwen", "Vrouwenvoetbal"),
+        ("red-flames", "Red Flame"),
         ("kerst", "Geboren rond Kerstmis (24–26/12)"),
         ("nieuwjaar", "Geboren op oudjaar/nieuwjaar"),
         ("halloween", "Geboren op Halloween (31/10)"),

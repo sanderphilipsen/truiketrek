@@ -3228,7 +3228,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/FIFA_Women%27s_World_Cup"
     ],
-    "tags": ["spanje", "duitsland"],
+    "tags": ["spanje", "duitsland", "vrouwen"],
     "checkedAt": "2026-10-22"
   },
   {
@@ -3244,7 +3244,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/FIFA_Women%27s_World_Cup"
     ],
-    "tags": ["wk"],
+    "tags": ["wk", "vrouwen"],
     "checkedAt": "2026-10-22"
   },
   {
@@ -3261,7 +3261,7 @@
       "https://en.wikipedia.org/wiki/FIFA_Women%27s_World_Cup",
       "https://theanalyst.com/2023/06/most-womens-world-cup-goals/"
     ],
-    "tags": ["wk"],
+    "tags": ["wk", "vrouwen"],
     "asOf": "2026-10-26",
     "checkedAt": "2026-10-26"
   },
@@ -3278,7 +3278,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/UEFA_Women%27s_Championship"
     ],
-    "tags": ["oranje"],
+    "tags": ["oranje", "vrouwen"],
     "checkedAt": "2026-10-22"
   },
   {
@@ -3989,7 +3989,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Ballon_d%27Or_F%C3%A9minin"
     ],
-    "tags": ["ballon-dor", "spanje"],
+    "tags": ["ballon-dor", "spanje", "vrouwen"],
     "checkedAt": "2026-10-22"
   },
   {

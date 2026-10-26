@@ -16,7 +16,7 @@
     {
       "name": "voetbalquiz-published",
       "runtimeExecutable": "pwsh",
-      "runtimeArgs": ["-NoProfile", "-Command", "$out=Join-Path $env:TEMP 'voetbalquiz-published'; Remove-Item $out -Recurse -Force -ErrorAction SilentlyContinue; dotnet publish src/VoetbalQuiz.Server -c Release -o $out \"-p:InformationalVersion=$(Get-Date -Format 'yyyyMMdd.HHmmss')\"; if ($LASTEXITCODE) { exit $LASTEXITCODE }; $env:ASPNETCORE_ENVIRONMENT='Development'; $env:ASPNETCORE_URLS='http://localhost:5177'; $env:ConnectionStrings__Quiz=((Get-Content src/VoetbalQuiz.Server/appsettings.Development.json | ConvertFrom-Json).ConnectionStrings.Quiz -replace 'Database=voetbalquiz;','Database=voetbalquiz_preview;'); Set-Location $out; dotnet VoetbalQuiz.Server.dll"],
+      "runtimeArgs": ["-NoProfile", "-Command", "$out=Join-Path $env:TEMP 'voetbalquiz-published'; Remove-Item $out -Recurse -Force -ErrorAction SilentlyContinue; dotnet publish src/VoetbalQuiz.Server -c Release --artifacts-path artifacts/published-build -o $out \"-p:InformationalVersion=$(Get-Date -Format 'yyyyMMdd.HHmmss')\"; if ($LASTEXITCODE) { exit $LASTEXITCODE }; $env:ASPNETCORE_ENVIRONMENT='Development'; $env:ASPNETCORE_URLS='http://localhost:5177'; $env:Admins__1='regadmin'; $env:ConnectionStrings__Quiz=((Get-Content src/VoetbalQuiz.Server/appsettings.Development.json | ConvertFrom-Json).ConnectionStrings.Quiz -replace 'Database=voetbalquiz;','Database=voetbalquiz_preview;'); Set-Location $out; dotnet VoetbalQuiz.Server.dll"],
       "port": 5177
     },
     {
@@ -120,6 +120,12 @@
       "runtimeExecutable": "pwsh",
       "runtimeArgs": ["-NoProfile", "-Command", "$env:ASPNETCORE_ENVIRONMENT='Development'; $env:ASPNETCORE_URLS='http://localhost:5216'; $env:ConnectionStrings__Quiz=((Get-Content src/VoetbalQuiz.Server/appsettings.Development.json | ConvertFrom-Json).ConnectionStrings.Quiz -replace 'Database=voetbalquiz;','Database=voetbalquiz_snelwinst;'); dotnet run --project src/VoetbalQuiz.Server -c Snelwinst --no-launch-profile"],
       "port": 5216
+    },
+    {
+      "name": "voetbalquiz-vrouwen",
+      "runtimeExecutable": "pwsh",
+      "runtimeArgs": ["-NoProfile", "-Command", "$env:ASPNETCORE_ENVIRONMENT='Development'; $env:ASPNETCORE_URLS='http://localhost:5218'; $env:Admins__0='proefvrouwen'; $env:ConnectionStrings__Quiz=((Get-Content src/VoetbalQuiz.Server/appsettings.Development.json | ConvertFrom-Json).ConnectionStrings.Quiz -replace 'Database=voetbalquiz;','Database=voetbalquiz_vrouwen;'); dotnet run --project src/VoetbalQuiz.Server -c Vrouwen --no-launch-profile"],
+      "port": 5218
     }
   ]
 }

@@ -408,6 +408,17 @@ public static class QuestionRules
     /// <summary>Een daily (of special) heeft maximaal zoveel klassiekers bij de spelersvragen.</summary>
     public const int MaxClassicPerDay = 2;
 
+    /// <summary>Thema van vragen en spelers over vrouwenvoetbal.</summary>
+    public const string VrouwenTag = "vrouwen";
+
+    /// <summary>
+    /// Een daily (of een special met een ander thema) heeft hoogstens zoveel vragen over vrouwenvoetbal: de meeste spelers
+    /// kennen het nog weinig, zo leren ze het kennen zonder dat een hele reeks onhaalbaar wordt.
+    /// </summary>
+    public const int MaxVrouwenPerDay = 1;
+
+    public static bool IsVrouwen(IEnumerable<string> tags) => tags.Contains(VrouwenTag);
+
     /// <summary>
     /// Types waarbij het antwoord het onderwerp is (een speler of club): die komt nooit twee keer voor in één reeks
     /// (bv. een feit- én een rebus-raadsel over dezelfde speler). Bij de andere types mag een antwoord terugkomen.

@@ -73,6 +73,18 @@ public sealed class NoLeakTests : IDisposable
         Assert.True(leaks.Count == 0, $"{leaks.Count} lekken:\n" + string.Join("\n", leaks.Take(20)));
     }
 
+    [Fact]
+    public void A_career_path_about_womens_football_asks_for_a_speelster()
+    {
+        var data = QuestionEngine.Serialize(new CarriereData("Tessa Wullaert", [], ["Anderlecht", "Wolfsburg"]));
+        QuestionView Prompt(List<string> tags) => QuestionEngine.Visible(
+            new Question(1, QuestionType.Carriere, QuizItem: new QuizItem { Key = "carriere-test", Type = QuestionType.Carriere, Data = data, Tags = tags }),
+            new FreshAttempt(), 0).View;
+
+        Assert.Equal("Welke speelster had deze carrière?", Prompt([QuestionRules.VrouwenTag]).Prompt);
+        Assert.Equal("Welke speler had deze carrière?", Prompt([]).Prompt);
+    }
+
     private static IEnumerable<IQuizQuestion> Questions(QuestionTypeInfo info, List<Player> players, List<QuizItem> items)
     {
         if (info.FromPlayers)
