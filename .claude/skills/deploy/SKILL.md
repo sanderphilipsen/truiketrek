@@ -20,7 +20,7 @@ Enkel uitvoeren wanneer de gebruiker er zelf om vraagt (`/deploy`). Dit verander
 
 ## Releasenota
 
-Schrijf de nota zelf en vraag er niet naar: de admin wil dit niet bij elke deploy doen.
+Schrijf de nota zelf, toon ze daarna letterlijk aan de admin en publiceer pas na een akkoord: de admin wil de tekst die naar alle spelers gaat kunnen bijsturen.
 
 1. **Wat is er veranderd?** Neem de jongste tag `deploy/*` (`git tag -l "deploy/*" --sort=-creatordate | head -1`) en lees `git log <tag>..HEAD`. Is er nog geen tag, gebruik dan de live versie: `version` uit https://truitje-trek.azurewebsites.net/api/status is de deploytijd (`yyyyMMdd.HHmmss`, UTC), dus `git log --since="<die tijd>Z"`. Kijk ook naar niet-gecommitte wijzigingen die mee gaan.
 2. **Merkt een speler het?** Tel enkel mee wat een speler ziet of voelt: nieuwe vraagtypes, specials, badges, schermen, spelregels, zichtbare bugfixes, meer vragen of spelers. Laat weg: refactors, tests, scripts, deploy, pakketupgrades, beveiliging achter de schermen, admin-only wijzigingen en het herlabelen of herschrijven van bestaande vragen. Blijft er niets over, deploy dan zonder nota.

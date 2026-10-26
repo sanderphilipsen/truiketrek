@@ -190,17 +190,8 @@ else if (TopReady && ActiveSpecial is { } active && active.Id != HeroSpecial?.Id
         }
         else
         {
-            @* Klaar: een rustig resultaat met de aftelling naar morgen. De gele knop gaat naar wat de academie aanraadt,
-               tenzij de special nog open staat (dan is die de hoofdactie). *@
+            @* Klaar: een rustig resultaat met de aftelling naar morgen, zonder knop. *@
             <p class="home-daily-next">Nieuwe daily over @DutchDates.Countdown(QuizDay.UntilTomorrow()) · <a href="daily">je score</a></p>
-            @if (!SpecialIsMain && _suggestion is { } s)
-            {
-                <button type="button" class="btn primary home-daily-play" @onclick="() => StartTrainingAsync(s.Day)" disabled="@_startingTraining">
-                    <Icon Name="graduation-cap" />
-                    <span>@(s.Revenge ? "Revanche" : "Bijspelen"): @Training.Title(s.Day) <small>· telt niet mee</small></span>
-                    <span aria-hidden="true">›</span>
-                </button>
-            }
         }
     }
 </section>;
@@ -328,7 +319,6 @@ else if (TopReady && ActiveSpecial is { } active && active.Id != HeroSpecial?.Id
             if (daily.Questions.Count > 0 && daily.Questions.All(q => q.Status == QuestionStatus.Answered))
             {
                 await RememberIntroHiddenAsync(); // eerste daily gespeeld: de uitleg is niet meer nodig
-                await LoadSuggestionAsync(); // vóór de tegel verschijnt, zodat de knop er niet achteraf onder schuift
             }
             _daily = daily;
             _dailyError = null;
@@ -338,31 +328,6 @@ else if (TopReady && ActiveSpecial is { } active && active.Id != HeroSpecial?.Id
             _dailyError = ex is ApiException api ? api.Message : "De daily kon niet geladen worden. Controleer je verbinding.";
         }
         StateHasChanged();
-    }
-
-    // Na de daily: wat de academie aanraadt (een gemiste dag of een revanche). Een extraatje: lukt het niet, dan geen knop.
-    private TrainingSuggestion? _suggestion;
-    private bool _startingTraining;
-
-    private async Task LoadSuggestionAsync()
-    {
-        try { _suggestion = (await Api.GetTrainingArchiveAsync()).Suggestion; }
-        catch (Exception ex) when (ex is ApiException or HttpRequestException) { _suggestion = null; }
-    }
-
-    private async Task StartTrainingAsync(TrainingDay day)
-    {
-        _startingTraining = true;
-        try
-        {
-            var run = day.Special is { } sp ? await Api.StartTrainingSpecialRunAsync(sp.Id) : await Api.StartTrainingRunAsync(day.Date);
-            Nav.NavigateTo($"academie/poging/{run.Id}/vraag/1");
-        }
-        catch (Exception ex) when (ex is ApiException or HttpRequestException)
-        {
-            // Niet gelukt (bv. de dag zit intussen in een special): dan naar de academie zelf.
-            Nav.NavigateTo("academie");
-        }
     }
 
     private async Task LoadSpecialsAsync()

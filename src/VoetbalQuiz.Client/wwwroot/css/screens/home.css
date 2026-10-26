@@ -21,7 +21,6 @@
 .daily-end-next { margin: 10px 0 0; font-size: .9rem; }
 .home-daily-next { margin: 12px 0 0; color: var(--muted); font-size: .92rem; }
 .home-fact.warn { color: var(--sb-digit); }
-.home-daily-play small { font-weight: 600; opacity: .8; }
 
 /* ---------- Home ---------- */
 /* Bovenaan Home, in plaats van een topbar: de begroeting (een naam van 20 tekens mag breken) en je avatar. */
