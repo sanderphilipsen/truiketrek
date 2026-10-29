@@ -10785,5 +10785,482 @@
       "champions-league"
     ],
     "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Yann Sommer",
+    "aliases": [
+      "Sommer"
+    ],
+    "clubs": [
+      "Basel (2010–2014)",
+      "Borussia Mönchengladbach (2014–2023)",
+      "Bayern München (2023)",
+      "Inter (2023–2026)",
+      "Club Brugge (2026–)"
+    ],
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yann_Sommer"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "club-brugge",
+      "champions-league"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Junya Itō",
+    "aliases": [
+      "Itō",
+      "Ito"
+    ],
+    "clubs": [
+      "Ventforet Kofu (2015)",
+      "Kashiwa Reysol (2016–2020)",
+      "Genk (2019–2022)",
+      "Reims (2022–2025)",
+      "Genk (2025–)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Junya_It%C5%8D"
+    ],
+    "tags": [
+      "jupiler-pro-league"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Benito Raman",
+    "aliases": [
+      "Raman"
+    ],
+    "clubs": [
+      "Gent (2011–2016)",
+      "Standard (2016–2018)",
+      "Fortuna Düsseldorf (2017–2019)",
+      "Schalke 04 (2019–2021)",
+      "Anderlecht (2021–2024)",
+      "Samsunspor (2024)",
+      "Mechelen (2024–)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Benito_Raman"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "rode-duivels",
+      "belgie"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Dennis Eckert",
+    "aliases": [
+      "Eckert",
+      "Dargahi"
+    ],
+    "clubs": [
+      "Borussia Mönchengladbach II (2015–2017)",
+      "Celta (2017–2019)",
+      "Excelsior (2019)",
+      "FC Ingolstadt (2019–2022)",
+      "Union SG (2022–2024)",
+      "Standard (2024–)"
+    ],
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dennis_Eckert"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "standard"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Ludwig Augustinsson",
+    "aliases": [
+      "Augustinsson"
+    ],
+    "clubs": [
+      "IF Brommapojkarna (2011–2012)",
+      "IFK Göteborg (2013–2014)",
+      "Kopenhagen (2015–2017)",
+      "Werder Bremen (2017–2021)",
+      "Sevilla (2021–2024)",
+      "Aston Villa (2022–2023)",
+      "Mallorca (2023)",
+      "Anderlecht (2023–)"
+    ],
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ludwig_Augustinsson"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "anderlecht"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Nikola Storm",
+    "aliases": [
+      "Storm"
+    ],
+    "clubs": [
+      "Club Brugge (2013–2018)",
+      "Zulte Waregem (2015–2016)",
+      "OH Leuven (2017–2018)",
+      "Mechelen (2018–2025)",
+      "Antalyaspor (2025–2026)",
+      "Westerlo (2026–)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nikola_Storm"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "club-brugge",
+      "belgie"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "László Bénes",
+    "aliases": [
+      "Bénes",
+      "Benes"
+    ],
+    "clubs": [
+      "ETO Győr (2014–2015)",
+      "MŠK Žilina (2015–2016)",
+      "Borussia Mönchengladbach (2016–2022)",
+      "Holstein Kiel (2019)",
+      "Augsburg (2021)",
+      "Hamburger SV (2022–2024)",
+      "Union Berlin (2024–2026)",
+      "Kayserispor (2025–2026)",
+      "Gent (2026–)"
+    ],
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/L%C3%A1szl%C3%B3_B%C3%A9nes"
+    ],
+    "tags": [
+      "jupiler-pro-league"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Birger Verstraete",
+    "aliases": [
+      "Verstraete"
+    ],
+    "clubs": [
+      "Club Brugge (2011–2015)",
+      "Moeskroen (2014–2015)",
+      "Kortrijk (2015–2017)",
+      "Gent (2017–2019)",
+      "1. FC Köln (2019–2020)",
+      "Antwerp (2020–2023)",
+      "Mechelen (2022–2023)",
+      "Aris (2023–2024)",
+      "OH Leuven (2024–)"
+    ],
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Birger_Verstraete"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "club-brugge",
+      "rode-duivels",
+      "belgie"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Shōgo Taniguchi",
+    "aliases": [
+      "Taniguchi"
+    ],
+    "clubs": [
+      "Kawasaki Frontale (2014–2022)",
+      "Al-Rayyan (2023–2024)",
+      "Sint-Truiden (2024–)"
+    ],
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sh%C5%8Dgo_Taniguchi"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "wk"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Bradley Barcola",
+    "aliases": [
+      "Barcola"
+    ],
+    "clubs": [
+      "Olympique Lyon (2021–2023)",
+      "Paris Saint-Germain (2023–2026)",
+      "Liverpool (2026–)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bradley_Barcola"
+    ],
+    "tags": [
+      "ligue-1",
+      "premier-league"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Sandro Tonali",
+    "aliases": [
+      "Tonali"
+    ],
+    "clubs": [
+      "Brescia (2017–2020)",
+      "AC Milan (2020–2023)",
+      "Newcastle United (2023–2026)",
+      "Tottenham Hotspur (2026–)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sandro_Tonali"
+    ],
+    "tags": [
+      "premier-league",
+      "serie-a"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Anthony Gordon",
+    "aliases": [
+      "Gordon"
+    ],
+    "clubs": [
+      "Everton (2017–2023)",
+      "Preston North End (2021)",
+      "Newcastle United (2023–2026)",
+      "Barcelona (2026–)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Anthony_Gordon_(footballer)"
+    ],
+    "tags": [
+      "la-liga",
+      "premier-league"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Gonçalo Ramos",
+    "aliases": [
+      "Gonçalo",
+      "Goncalo Ramos"
+    ],
+    "clubs": [
+      "Benfica (2020–2023)",
+      "Paris Saint-Germain (2023–2026)",
+      "AC Milan (2026–)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gon%C3%A7alo_Ramos"
+    ],
+    "tags": [
+      "serie-a",
+      "ligue-1"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Serhou Guirassy",
+    "aliases": [
+      "Guirassy"
+    ],
+    "clubs": [
+      "Laval (2013–2015)",
+      "Lille (2015–2016)",
+      "Auxerre (2016)",
+      "1. FC Köln (2016–2019)",
+      "Amiens (2019–2020)",
+      "Rennes (2020–2022)",
+      "VfB Stuttgart (2022–2024)",
+      "Borussia Dortmund (2024–)"
+    ],
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Serhou_Guirassy"
+    ],
+    "tags": [
+      "bundesliga",
+      "ligue-1"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Igor Thiago",
+    "aliases": [
+      "Igor Thiago",
+      "Igor"
+    ],
+    "clubs": [
+      "Cruzeiro (2020–2022)",
+      "Ludogorets Razgrad (2022–2023)",
+      "Club Brugge (2023–2024)",
+      "Brentford (2024–)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Igor_Thiago"
+    ],
+    "tags": [
+      "premier-league",
+      "club-brugge"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Florian Thauvin",
+    "aliases": [
+      "Thauvin"
+    ],
+    "clubs": [
+      "Grenoble (2010–2011)",
+      "Bastia (2011–2013)",
+      "Marseille (2013–2015)",
+      "Newcastle United (2015–2017)",
+      "Marseille (2016–2021, eerst op huurbasis)",
+      "Tigres UANL (2021–2023)",
+      "Udinese (2023–2025)",
+      "Lens (2025–)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Florian_Thauvin"
+    ],
+    "tags": [
+      "ligue-1",
+      "serie-a",
+      "premier-league"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Elliot Anderson",
+    "aliases": [
+      "Anderson"
+    ],
+    "clubs": [
+      "Newcastle United (2019–2024)",
+      "Bristol Rovers (2022)",
+      "Nottingham Forest (2024–2026)",
+      "Manchester City (2026–)"
+    ],
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Elliot_Anderson_(footballer)"
+    ],
+    "tags": [
+      "premier-league"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Antoine Semenyo",
+    "aliases": [
+      "Semenyo"
+    ],
+    "clubs": [
+      "Bristol City (2018–2023)",
+      "Bath City (2018)",
+      "Newport County (2018–2019)",
+      "Sunderland (2019–2020)",
+      "Bournemouth (2023–2026)",
+      "Manchester City (2026–)"
+    ],
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Antoine_Semenyo"
+    ],
+    "tags": [
+      "premier-league"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Luka Vušković",
+    "aliases": [
+      "Vušković",
+      "Vuskovic"
+    ],
+    "clubs": [
+      "Hajduk Split (2023–2025)",
+      "Radomiak Radom (2024)",
+      "Westerlo (2024–2025)",
+      "Tottenham Hotspur (2025–2026)",
+      "Hamburger SV (2025–2026)",
+      "Brighton & Hove Albion (2026–)"
+    ],
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luka_Vu%C5%A1kovi%C4%87"
+    ],
+    "tags": [
+      "premier-league",
+      "bundesliga"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
   }
 ]

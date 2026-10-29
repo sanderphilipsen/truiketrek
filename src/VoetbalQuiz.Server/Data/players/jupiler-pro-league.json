@@ -1,0 +1,666 @@
+[
+  {
+    "name": "Nicolò Tresoldi",
+    "answers": [
+      "Tresoldi"
+    ],
+    "country": "Duitsland",
+    "competition": "Jupiler Pro League",
+    "era": "modern",
+    "difficulty": 3,
+    "hints": [
+      "Ik werd in 2004 geboren op het Italiaanse eiland Sardinië, maar ik voetbal onder de Duitse vlag.",
+      "Mijn ouders zijn Italiaans en Argentijns en ik spreek vier talen.",
+      "Ik groeide uit bij Hannover 96 en haalde in 2025 met Duitsland de finale van het EK onder 21, die we verloren van Engeland.",
+      "In mijn eerste seizoen in België werd ik landskampioen en topschutter van de competitie.",
+      "Ik draag nummer 7 bij Club Brugge en maakte in oktober 2026 een hattrick op bezoek bij Inter in de Champions League."
+    ],
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nicol%C3%B2_Tresoldi",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Belgian_Pro_League",
+      "https://en.wikipedia.org/wiki/Club_Brugge_KV"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "club-brugge",
+      "champions-league"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "name": "Yann Sommer",
+    "answers": [
+      "Sommer"
+    ],
+    "country": "Zwitserland",
+    "competition": "Jupiler Pro League",
+    "era": "modern",
+    "difficulty": 2,
+    "hints": [
+      "Ik werd in 1988 geboren in Morges, in het Franstalige deel van Zwitserland.",
+      "Ik ben doelman en sta bekend om mijn rust en mijn reflexen.",
+      "Ik werd vier keer kampioen met Basel en speelde daarna bijna negen jaar in Duitsland bij Borussia Mönchengladbach.",
+      "In augustus 2022 stopte ik 19 doelpogingen in één match tegen Bayern München, een record in de Bundesliga.",
+      "Ik stopte op het EK 2020 de strafschop van Mbappé in de shoot-out tegen Frankrijk en kwam in 2026 na mijn tijd bij Inter naar Brugge."
+    ],
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yann_Sommer",
+      "https://en.wikipedia.org/wiki/Club_Brugge_KV"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "club-brugge",
+      "champions-league"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "name": "Brandon Mechele",
+    "answers": [
+      "Mechele"
+    ],
+    "country": "België",
+    "competition": "Jupiler Pro League",
+    "era": "modern",
+    "difficulty": 2,
+    "hints": [
+      "Ik werd in 1993 geboren in Bredene, aan de Belgische kust.",
+      "Ik ben centrale verdediger en kwam al op mijn zesde bij mijn club.",
+      "Ik werd maar één keer uitgeleend, een halfjaar aan Sint-Truiden.",
+      "Ik won zeven landstitels, twee keer de beker en drie keer de Supercup.",
+      "In augustus 2025 speelde ik mijn 500ste match voor Club Brugge, met nummer 44 op de rug."
+    ],
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brandon_Mechele",
+      "https://en.wikipedia.org/wiki/Club_Brugge_KV"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "club-brugge",
+      "rode-duivels",
+      "belgie"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "name": "Colin Coosemans",
+    "answers": [
+      "Coosemans"
+    ],
+    "country": "België",
+    "competition": "Jupiler Pro League",
+    "era": "modern",
+    "difficulty": 3,
+    "hints": [
+      "Ik werd in 1992 geboren in Gent.",
+      "Ik ben doelman en mijn profcarrière startte in 2010 bij Club Brugge.",
+      "Daarna speelde ik voor Waasland-Beveren, Mechelen en Gent.",
+      "In het seizoen 2024-25 hield ik 17 keer de nul in de competitie en werd ik uitgeroepen tot Keeper van het Jaar in België.",
+      "Sinds 2021 sta ik onder de lat bij Anderlecht, waar ik nummer 26 draag en aanvoerder ben."
+    ],
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Colin_Coosemans",
+      "https://en.wikipedia.org/wiki/R.S.C._Anderlecht"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "anderlecht",
+      "belgie"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "name": "Mihajlo Cvetković",
+    "answers": [
+      "Cvetković",
+      "Cvetkovic"
+    ],
+    "country": "Servië",
+    "competition": "Jupiler Pro League",
+    "era": "modern",
+    "difficulty": 4,
+    "hints": [
+      "Ik werd in januari 2007 geboren in Niš.",
+      "Ik ben spits en maakte in maart 2025 als invaller mijn debuut voor Servië, in een 1-1 tegen Oostenrijk.",
+      "In november 2024 scoorde ik na negen seconden het snelste doelpunt uit de geschiedenis van de Servische SuperLiga.",
+      "In 2025 verliet ik Čukarički voor een Belgische topclub.",
+      "Bij Anderlecht scoorde ik tegen Standard mijn eerste goal en in 2026 ook in de bekerfinale tegen Union."
+    ],
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mihajlo_Cvetkovi%C4%87",
+      "https://en.wikipedia.org/wiki/2026_Belgian_Cup_final"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "anderlecht",
+      "beker-van-belgie"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "name": "Ludwig Augustinsson",
+    "answers": [
+      "Augustinsson"
+    ],
+    "country": "Zweden",
+    "competition": "Jupiler Pro League",
+    "era": "modern",
+    "difficulty": 4,
+    "hints": [
+      "Ik werd in 1994 geboren in Stockholm.",
+      "Ik ben verdediger en speelde meer dan 50 keer voor Zweden.",
+      "In 2015 werd ik Europees kampioen onder 21 en won ik daarna twee keer de landstitel in Denemarken met Kopenhagen.",
+      "Daarna speelde ik voor Werder Bremen en Sevilla, en op huurbasis voor Aston Villa en Mallorca.",
+      "In 2023 kwam ik op huurbasis naar Anderlecht en in 2024 tekende ik er definitief, met nummer 6."
+    ],
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ludwig_Augustinsson",
+      "https://en.wikipedia.org/wiki/R.S.C._Anderlecht"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "anderlecht"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "name": "Kevin Mac Allister",
+    "answers": [
+      "Mac Allister",
+      "MacAllister"
+    ],
+    "country": "Argentinië",
+    "competition": "Jupiler Pro League",
+    "era": "modern",
+    "difficulty": 3,
+    "hints": [
+      "Ik werd in 1997 geboren in Buenos Aires.",
+      "Ik speelde mijn eerste profjaren bij Argentinos Juniors, met een uitleenbeurt aan Boca Juniors.",
+      "Ik heb twee broers die ook voetballen, en een van hen werd in 2022 wereldkampioen met Argentinië.",
+      "In 2023 trok ik naar Brussel en werd ik landskampioen in 2025 en bekerwinnaar in 2024 en 2026.",
+      "In de bekerfinale van 2026 tegen Anderlecht scoorde ik in de 74ste minuut het eerste doelpunt van mijn ploeg; ik draag nummer 5 bij Union."
+    ],
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kevin_Mac_Allister",
+      "https://en.wikipedia.org/wiki/2026_Belgian_Cup_final",
+      "https://en.wikipedia.org/wiki/Royale_Union_Saint-Gilloise"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "familie",
+      "beker-van-belgie"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "name": "Adem Zorgane",
+    "answers": [
+      "Zorgane"
+    ],
+    "country": "Algerije",
+    "competition": "Jupiler Pro League",
+    "era": "modern",
+    "difficulty": 3,
+    "hints": [
+      "Ik werd in 2000 geboren in Sétif.",
+      "Ik ben middenvelder en speel voor Algerije.",
+      "Ik begon mijn profcarrière bij Paradou AC, in mijn thuisland.",
+      "Daarna speelde ik vier seizoenen voor Charleroi.",
+      "In 2025 trok ik naar Union, waar ik met nummer 8 de beker en de Supercup won."
+    ],
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Adem_Zorgane",
+      "https://en.wikipedia.org/wiki/Royale_Union_Saint-Gilloise"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "beker-van-belgie"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "name": "Darius Olaru",
+    "answers": [
+      "Olaru"
+    ],
+    "country": "Roemenië",
+    "competition": "Jupiler Pro League",
+    "era": "modern",
+    "difficulty": 4,
+    "hints": [
+      "Ik werd in 1998 geboren in Mediaș, in Roemenië.",
+      "Ik ben middenvelder en groeide vooral op bij mijn grootouders omdat mijn ouders in het buitenland werkten.",
+      "Hoewel ik rechtsvoetig ben, scoorde ik in 2023-24 zes keer met links.",
+      "Met FCSB won ik twee keer de Roemeense landstitel, en mijn volley tegen Basel werd door de fans gekozen tot doelpunt van de league phase in de Europa League.",
+      "In juni 2026 tekende ik voor vier jaar bij Union, waar ik nummer 28 draag."
+    ],
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darius_Olaru",
+      "https://en.wikipedia.org/wiki/Royale_Union_Saint-Gilloise"
+    ],
+    "tags": [
+      "jupiler-pro-league"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "name": "Bryan Heynen",
+    "answers": [
+      "Heynen"
+    ],
+    "country": "België",
+    "competition": "Jupiler Pro League",
+    "era": "modern",
+    "difficulty": 2,
+    "hints": [
+      "Ik werd in 1997 geboren in Bree, in Limburg.",
+      "Ik ben een verdedigende middenvelder en speel nog altijd voor de enige profclub van mijn carrière.",
+      "In november 2017 liep ik op training een zware knieblessure op.",
+      "In 2022 won ik de Goal van het Jaar, met een knaller tegen Antwerp.",
+      "Ik ben aanvoerder van Genk, won met hen de landstitel in 2019 en de beker in 2021, en speelde in 2025 één keer voor de Rode Duivels."
+    ],
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bryan_Heynen",
+      "https://en.wikipedia.org/wiki/K.R.C._Genk"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "rode-duivels",
+      "belgie"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "name": "Junya Itō",
+    "answers": [
+      "Itō",
+      "Ito"
+    ],
+    "country": "Japan",
+    "competition": "Jupiler Pro League",
+    "era": "modern",
+    "difficulty": 3,
+    "hints": [
+      "Ik werd in 1993 geboren in Yokosuka.",
+      "Ik ben een aanvaller en speel meer dan 75 keer voor mijn land.",
+      "Ik begon bij Ventforet Kofu en daarna Kashiwa Reysol.",
+      "In 2019 kwam ik op huurbasis naar België, bleef tot 2022, vertrok naar het Franse Reims en kwam in 2025 terug.",
+      "Ik won hier in 2019 de landstitel en in 2021 de beker met Genk, waar ik nummer 10 draag."
+    ],
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Junya_It%C5%8D",
+      "https://en.wikipedia.org/wiki/K.R.C._Genk"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "beker-van-belgie"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "name": "Davy Roef",
+    "answers": [
+      "Roef"
+    ],
+    "country": "België",
+    "competition": "Jupiler Pro League",
+    "era": "modern",
+    "difficulty": 3,
+    "hints": [
+      "Ik werd in 1994 geboren in Antwerpen.",
+      "Ik ben doelman en meet 1,87 meter.",
+      "Mijn eerste competitiematch speelde ik als invaller voor een geblesseerde Silvio Proto, in een 2-1 nederlaag tegen Mechelen.",
+      "Ik werd uitgeleend aan Deportivo La Coruña en Waasland-Beveren.",
+      "In 2022 won ik de beker met Gent, waar ik nummer 33 draag."
+    ],
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Davy_Roef",
+      "https://en.wikipedia.org/wiki/K.A.A._Gent"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "beker-van-belgie",
+      "belgie"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "name": "László Bénes",
+    "answers": [
+      "Bénes",
+      "Benes"
+    ],
+    "country": "Slowakije",
+    "competition": "Jupiler Pro League",
+    "era": "modern",
+    "difficulty": 4,
+    "hints": [
+      "Ik werd in 1997 geboren in Dunajská Streda, in een Hongaarstalig gezin.",
+      "Ik ben middenvelder en speel voor Slowakije, waar ik ruim veertig caps haalde.",
+      "Ik speelde zes jaar bij Borussia Mönchengladbach, met uitleenbeurten aan Holstein Kiel en Augsburg.",
+      "Daarna speelde ik bij Hamburger SV, waar ik negentien keer scoorde, en bij Union Berlin.",
+      "Na een uitleenbeurt aan het Turkse Kayserispor tekende ik in 2026 bij Gent, met nummer 8."
+    ],
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/L%C3%A1szl%C3%B3_B%C3%A9nes",
+      "https://en.wikipedia.org/wiki/K.A.A._Gent"
+    ],
+    "tags": [
+      "jupiler-pro-league"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "name": "Michael Frey",
+    "answers": [
+      "Frey"
+    ],
+    "country": "Zwitserland",
+    "competition": "Jupiler Pro League",
+    "era": "modern",
+    "difficulty": 3,
+    "hints": [
+      "Ik werd in 1994 geboren in Münsingen, in Zwitserland.",
+      "Ik ben een stevige spits van 1,88 meter.",
+      "Ik speelde bij Young Boys, Lille, FC Zürich en Fenerbahçe.",
+      "In augustus 2021 scoorde ik in één match alle vijf de goals van mijn team, in een 5-2 tegen Standard.",
+      "In 2026 keerde ik na een halfjaar bij Grasshopper terug naar Antwerp, waar ik nummer 9 draag."
+    ],
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Michael_Frey_(footballer)",
+      "https://en.wikipedia.org/wiki/Royal_Antwerp_F.C."
+    ],
+    "tags": [
+      "jupiler-pro-league"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "name": "Arthur Vermeeren",
+    "answers": [
+      "Vermeeren"
+    ],
+    "country": "België",
+    "competition": "Jupiler Pro League",
+    "era": "modern",
+    "difficulty": 3,
+    "hints": [
+      "Ik werd in 2005 geboren in Lier.",
+      "Ik ben een middenvelder en speelde al jong voor de Rode Duivels.",
+      "In 2023 won ik de landstitel en de beker en werd ik uitgeroepen tot Belgisch Jong Profvoetballer van het Jaar.",
+      "Ik trok naar Atlético Madrid en speelde daarna bij RB Leipzig en Marseille.",
+      "In september 2026 kwam ik op huurbasis terug naar Antwerp, waar ik nummer 48 draag."
+    ],
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Vermeeren",
+      "https://en.wikipedia.org/wiki/Royal_Antwerp_F.C."
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "rode-duivels",
+      "belgie"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "name": "Dennis Eckert",
+    "answers": [
+      "Eckert",
+      "Dargahi"
+    ],
+    "country": "Duitsland",
+    "competition": "Jupiler Pro League",
+    "era": "modern",
+    "difficulty": 4,
+    "hints": [
+      "Ik werd in 1997 geboren in Bonn.",
+      "Ik ben aanvaller en heb zowel een Duits als een Spaans paspoort.",
+      "Ik speelde in Spanje bij Celta en kort in Nederland bij Excelsior.",
+      "Bij Ingolstadt scoorde ik 25 keer in 78 matchen.",
+      "Ik won de beker en de Supercup met Union, speel sinds 2024 bij Standard met nummer 10 en zat in 2026 in de WK-selectie van Iran."
+    ],
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dennis_Eckert",
+      "https://en.wikipedia.org/wiki/Standard_Li%C3%A8ge"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "standard",
+      "beker-van-belgie"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "name": "Marlon Fossey",
+    "answers": [
+      "Fossey"
+    ],
+    "country": "Verenigde Staten",
+    "competition": "Jupiler Pro League",
+    "era": "modern",
+    "difficulty": 4,
+    "hints": [
+      "Ik werd in 1998 geboren in Los Angeles.",
+      "Ik heb zowel een Amerikaans als een Brits paspoort.",
+      "Ik begon bij Fulham, maar speelde er amper voor het eerste elftal.",
+      "Ik werd uitgeleend aan Shrewsbury Town en Bolton Wanderers.",
+      "Sinds 2022 speel ik in Luik, met nummer 13, en ik heb twee caps voor de VS."
+    ],
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marlon_Fossey",
+      "https://en.wikipedia.org/wiki/Standard_Li%C3%A8ge"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "standard"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "name": "Benito Raman",
+    "answers": [
+      "Raman"
+    ],
+    "country": "België",
+    "competition": "Jupiler Pro League",
+    "era": "modern",
+    "difficulty": 3,
+    "hints": [
+      "Ik werd in 1994 geboren in Gent.",
+      "Ik ben een snelle aanvaller met één cap voor de Rode Duivels, in 2019 tegen Schotland.",
+      "Ik brak door bij mijn jeugdclub, waar ik in 2015 landskampioen werd.",
+      "Ik speelde in Duitsland bij Fortuna Düsseldorf en Schalke 04.",
+      "Ik speelde ook voor Standard en Anderlecht en draag sinds 2024 nummer 14 bij Mechelen."
+    ],
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Benito_Raman",
+      "https://en.wikipedia.org/wiki/K.V._Mechelen"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "rode-duivels",
+      "belgie"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "name": "Dante Vanzeir",
+    "answers": [
+      "Vanzeir"
+    ],
+    "country": "België",
+    "competition": "Jupiler Pro League",
+    "era": "modern",
+    "difficulty": 3,
+    "hints": [
+      "Ik werd in 1998 geboren in Beringen, in Limburg.",
+      "Ik ben aanvaller en speelde in 2021 één keer voor de Rode Duivels.",
+      "In 2021 werd ik met 19 goals gedeeld topschutter in de tweede klasse en uitgeroepen tot Voetballer van het Jaar in die reeks.",
+      "In 2023 trok ik naar Amerika, naar de New York Red Bulls.",
+      "Ik ben nu door Gent uitgeleend aan Cercle Brugge, waar ik nummer 13 draag."
+    ],
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dante_Vanzeir",
+      "https://en.wikipedia.org/wiki/Cercle_Brugge_K.S.V."
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "rode-duivels",
+      "belgie"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "name": "Nikola Storm",
+    "answers": [
+      "Storm"
+    ],
+    "country": "België",
+    "competition": "Jupiler Pro League",
+    "era": "modern",
+    "difficulty": 3,
+    "hints": [
+      "Ik werd in 1994 geboren in Maldegem.",
+      "Ik ben een creatieve aanvaller.",
+      "Ik won in 2016 de Supercup met Club Brugge, waar ik werd opgeleid.",
+      "In 2019 won ik de beker en werd ik kampioen in 1B met mijn volgende club, waar ik zeven jaar bleef.",
+      "Na een jaar bij het Turkse Antalyaspor tekende ik in september 2026 bij Westerlo."
+    ],
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nikola_Storm",
+      "https://en.wikipedia.org/wiki/K.V.C._Westerlo"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "belgie",
+      "beker-van-belgie"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "name": "Norman Bassette",
+    "answers": [
+      "Bassette"
+    ],
+    "country": "België",
+    "competition": "Jupiler Pro League",
+    "era": "modern",
+    "difficulty": 4,
+    "hints": [
+      "Ik werd in 2004 geboren in Arlon, in het zuiden van België.",
+      "Ik ben een jonge spits en speelde in de jeugdreeksen van de Rode Duivels.",
+      "Ik groeide uit in de jeugdopleiding van het Franse Caen.",
+      "Ik werd uitgeleend aan Mechelen, Reims en Kaiserslautern.",
+      "Ik ben eigendom van het Engelse Coventry City en speel in 2026-27 op huurbasis bij Westerlo, met nummer 9."
+    ],
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Norman_Bassette",
+      "https://en.wikipedia.org/wiki/K.V.C._Westerlo"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "rode-duivels",
+      "belgie"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "name": "Birger Verstraete",
+    "answers": [
+      "Verstraete"
+    ],
+    "country": "België",
+    "competition": "Jupiler Pro League",
+    "era": "modern",
+    "difficulty": 3,
+    "hints": [
+      "Ik werd in 1994 geboren in Oostende.",
+      "Ik ben middenvelder en speelde in 2018 één keer voor de Rode Duivels, tegen Schotland.",
+      "Ik begon bij Club Brugge en speelde daarna voor Kortrijk en Gent.",
+      "Ik speelde in Duitsland bij 1. FC Köln en in Griekenland bij Aris.",
+      "Sinds 2024 draag ik nummer 4 bij OH Leuven."
+    ],
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Birger_Verstraete",
+      "https://en.wikipedia.org/wiki/Oud-Heverlee_Leuven"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "rode-duivels",
+      "belgie"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "name": "Shōgo Taniguchi",
+    "answers": [
+      "Taniguchi"
+    ],
+    "country": "Japan",
+    "competition": "Jupiler Pro League",
+    "era": "modern",
+    "difficulty": 4,
+    "hints": [
+      "Ik werd in 1991 geboren in Kumamoto.",
+      "Ik ben centrale verdediger en zat in de WK-selecties van Japan in 2022 en 2026.",
+      "Ik won vier keer de landstitel in Japan met Kawasaki Frontale.",
+      "Na een passage in Qatar, bij Al-Rayyan, trok ik in 2024 naar Europa.",
+      "Ik speel bij Sint-Truiden als centrale verdediger en draag er nummer 5."
+    ],
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sh%C5%8Dgo_Taniguchi",
+      "https://en.wikipedia.org/wiki/Sint-Truidense_V.V."
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "wk"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  }
+]

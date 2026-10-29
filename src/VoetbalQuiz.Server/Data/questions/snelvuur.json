@@ -10281,5 +10281,1378 @@
     "sources": ["https://en.wikipedia.org/wiki/2023_FIFA_Women%27s_World_Cup_final"],
     "tags": ["vrouwen", "wk", "spanje"],
     "checkedAt": "2026-10-26"
+  },
+  {
+    "question": "Welke club werd in 2025-26 tweede in de Jupiler Pro League, achter Club Brugge?",
+    "options": [
+      "Anderlecht",
+      "Union SG",
+      "Sint-Truiden",
+      "KAA Gent"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Belgian_Pro_League"
+    ],
+    "tags": [
+      "jupiler-pro-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Wie werd topschutter van de Jupiler Pro League in 2025-26?",
+    "options": [
+      "Hans Vanaken",
+      "Nicolò Tresoldi",
+      "Christos Tzolis",
+      "Mihajlo Cvetković"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Belgian_Pro_League",
+      "https://en.wikipedia.org/wiki/Nicol%C3%B2_Tresoldi"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "club-brugge"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Tegen welke club won Union in mei 2026 de bekerfinale (3-1 na verlengingen)?",
+    "options": [
+      "Anderlecht",
+      "Club Brugge",
+      "KAA Gent",
+      "Standard"
+    ],
+    "correct": 0,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Belgian_Cup_final",
+      "https://www.brusselstimes.com/belgium/2132465/union-saint-gilloise-wins-first-ever-100-brussels-final-to-take-belgian-cup-tbtb/"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "beker-van-belgie",
+      "anderlecht"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Wie scoorde het eerste doelpunt van Union in de bekerfinale van 2026 tegen Anderlecht?",
+    "options": [
+      "Mohammed Fuseini",
+      "Kevin Rodríguez",
+      "Kevin Mac Allister",
+      "Adem Zorgane"
+    ],
+    "correct": 2,
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Belgian_Cup_final",
+      "https://www.thestar.com.my/sport/football/2026/05/15/soccer-union-saint-gilloise-beat-anderlecht-to-win-belgian-cup"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "beker-van-belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Wie werd tweede bij de Gouden Schoen-verkiezing van januari 2026, achter winnaar Ardon Jashari?",
+    "options": [
+      "Christos Tzolis",
+      "Nicolò Tresoldi",
+      "Brandon Mechele",
+      "Hans Vanaken"
+    ],
+    "correct": 3,
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belgian_Golden_Shoe",
+      "https://sporza.be/nl/2026/01/11/verrassing-op-de-gouden-schoen-ardon-jashari-ac-milan-troeft-ex-ploegmaats-van-club-brugge-af-met-1-stemronde~1768135631811/"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "gouden-schoen",
+      "club-brugge"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Met hoeveel clubs wordt de Jupiler Pro League in 2026-27 gespeeld?",
+    "options": [
+      "16",
+      "18",
+      "20",
+      "14"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_Belgian_Pro_League"
+    ],
+    "tags": [
+      "jupiler-pro-league"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Hoeveel clubs degraderen er op het einde van 2026-27 rechtstreeks uit de Jupiler Pro League?",
+    "options": [
+      "Eén",
+      "Drie",
+      "Vier",
+      "Twee"
+    ],
+    "correct": 3,
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_Belgian_Pro_League"
+    ],
+    "tags": [
+      "jupiler-pro-league"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke club won in 2025-26 de Challenger Pro League?",
+    "options": [
+      "Lommel",
+      "Beveren",
+      "Lierse",
+      "RWDM"
+    ],
+    "correct": 1,
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_Belgian_Pro_League"
+    ],
+    "tags": [
+      "jupiler-pro-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Wie werd in juni 2026 de nieuwe trainer van Anderlecht?",
+    "options": [
+      "Besnik Hasi",
+      "Brian Riemer",
+      "David Hubert",
+      "Vítor Bruno"
+    ],
+    "correct": 3,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://sporza.be/nl/2026/06/23/anderlecht-gaat-de-portugese-toer-op-met-vitor-bruno-als-nieuwe-hoofdcoach~1782239001353/",
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_Belgian_Pro_League"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "anderlecht"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Naar welke Engelse club vertrok Nicky Hayen in de zomer van 2026 als trainer van Genk?",
+    "options": [
+      "Leeds United",
+      "Southampton",
+      "Middlesbrough",
+      "Burnley"
+    ],
+    "correct": 3,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://sporza.be/nl/2026/07/14/tweede-keer-goede-keer-racing-genk-kiest-voor-oude-bekende-jess-thorup-als-opvolger-van-nicky-hayen~1784031590395/",
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_Belgian_Pro_League"
+    ],
+    "tags": [
+      "jupiler-pro-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke Deen werd in juli 2026 trainer van Genk, voor de tweede keer na 2020?",
+    "options": [
+      "Jess Thorup",
+      "Thomas Frank",
+      "Kasper Hjulmand",
+      "Brian Riemer"
+    ],
+    "correct": 0,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://sporza.be/nl/2026/07/14/tweede-keer-goede-keer-racing-genk-kiest-voor-oude-bekende-jess-thorup-als-opvolger-van-nicky-hayen~1784031590395/",
+      "https://www.voetbalkrant.com/nieuws/2026-07-14/officieel-krc-genk-stelt-nieuwe-trainer-voor"
+    ],
+    "tags": [
+      "jupiler-pro-league"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke oud-Rode Duivel werd in juni 2026 trainer van OH Leuven?",
+    "options": [
+      "Thomas Vermaelen",
+      "Philippe Clement",
+      "Frank Vercauteren",
+      "Timmy Simons"
+    ],
+    "correct": 3,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_Belgian_Pro_League",
+      "https://en.wikipedia.org/wiki/Oud-Heverlee_Leuven"
+    ],
+    "tags": [
+      "jupiler-pro-league"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke Engelse trainer (ex-QPR, Rangers en Sunderland) leidt sinds mei 2026 Zulte Waregem?",
+    "options": [
+      "Steven Gerrard",
+      "Michael Beale",
+      "Frank Lampard",
+      "Graham Potter"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://sporza.be/nl/2026/05/19/zulte-waregem-kiest-voor-engelsman-michael-beale-als-nieuwe-t1-bekend-om-zijn-offensieve-speelstijl~1779186547995/",
+      "https://en.wikipedia.org/wiki/Michael_Beale_(football_coach)"
+    ],
+    "tags": [
+      "jupiler-pro-league"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke club leidde de Jupiler Pro League na 9 speeldagen in 2026-27?",
+    "options": [
+      "Club Brugge",
+      "Union SG",
+      "KAA Gent",
+      "Charleroi"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_Belgian_Pro_League",
+      "https://www.voetbalkrant.com/belgie/jupiler-pro-league/stand"
+    ],
+    "tags": [
+      "jupiler-pro-league"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Naar welke club trok Genk-doelman Lucca Brughmans in 2026 voor een recordbedrag voor een doelman uit de Belgische competitie (33 miljoen euro plus bonussen)?",
+    "options": [
+      "Chelsea",
+      "Manchester United",
+      "Liverpool",
+      "Brighton"
+    ],
+    "correct": 2,
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://sporza.be/nl/2026/08/31/de-duurste-tienerkeeper-ooit-en-lid-van-historisch-lijstje-deze-cijfers-bewijzen-hoe-straf-recorddeal-van-brughmans-is~1788186269105/",
+      "https://www.voetbalkrant.com/nieuws/2026-09-04/jupiler-pro-league-troeft-eredivisie-af-genk-anderlecht-en-club-brugge-superrijk-geworden"
+    ],
+    "tags": [
+      "jupiler-pro-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Naar welke Duitse club verkocht Genk in de zomer van 2026 Konstantinos Karetsas voor ongeveer 30 miljoen euro?",
+    "options": [
+      "Bayer Leverkusen",
+      "RB Leipzig",
+      "Bayern München",
+      "Borussia Dortmund"
+    ],
+    "correct": 3,
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://www.voetbalkrant.com/nieuws/2026-09-04/jupiler-pro-league-troeft-eredivisie-af-genk-anderlecht-en-club-brugge-superrijk-geworden"
+    ],
+    "tags": [
+      "jupiler-pro-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Hoeveel euro incasseerden de Jupiler Pro League-clubs samen ongeveer aan transfers in de zomer van 2026?",
+    "options": [
+      "190 miljoen",
+      "290 miljoen",
+      "390 miljoen",
+      "590 miljoen"
+    ],
+    "correct": 2,
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://www.voetbalkrant.com/nieuws/2026-09-04/jupiler-pro-league-troeft-eredivisie-af-genk-anderlecht-en-club-brugge-superrijk-geworden"
+    ],
+    "tags": [
+      "jupiler-pro-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Tegen welke Italiaanse club maakte Nicolò Tresoldi in oktober 2026 een hattrick in de Champions League?",
+    "options": [
+      "AC Milan",
+      "Juventus",
+      "Inter",
+      "Napoli"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nicol%C3%B2_Tresoldi",
+      "https://www.brusselstimes.com/2293629/club-brugge-find-out-champions-league-opponents",
+      "https://www.voetbalkrant.com/europa/champions-league/geschiedenis/2026-2027"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "club-brugge",
+      "champions-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke Engelse club was de eerste tegenstander van Club Brugge in de league phase van de Champions League 2026-27?",
+    "options": [
+      "Liverpool",
+      "Aston Villa",
+      "Newcastle United",
+      "Arsenal"
+    ],
+    "correct": 1,
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://www.brusselstimes.com/2293629/club-brugge-find-out-champions-league-opponents"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "club-brugge",
+      "champions-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Tegen welke Noorse club sluit Club Brugge de league phase van de Champions League op 27 januari 2027 af?",
+    "options": [
+      "Molde",
+      "Rosenborg",
+      "Brann",
+      "Bodø/Glimt"
+    ],
+    "correct": 3,
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://www.brusselstimes.com/2293629/club-brugge-find-out-champions-league-opponents"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "club-brugge",
+      "champions-league"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Tegen welke Franse club speelde Anderlecht op 16 september 2026 zijn eerste match in de league phase van de Europa League?",
+    "options": [
+      "Marseille",
+      "Lyon",
+      "Lille",
+      "Monaco"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://sporza.be/nl/2026/09/15/-ik-denk-dat-we-de-underdog-zijn-vitor-bruno-blikt-vooruit-op-clash-met-lyon-en-ontmoeting-met-oude-bekende~1789484378919/"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "anderlecht"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke doelman is in 2026-27 aanvoerder van Anderlecht?",
+    "options": [
+      "Justin Heekeren",
+      "Mattis Seghers",
+      "Nordin Jackers",
+      "Colin Coosemans"
+    ],
+    "correct": 3,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/R.S.C._Anderlecht"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "anderlecht"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Wie is in 2026-27 aanvoerder van Club Brugge?",
+    "options": [
+      "Hugo Siquet",
+      "Brandon Mechele",
+      "Hans Vanaken",
+      "Hugo Vetlesen"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Club_Brugge_KV"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "club-brugge"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Van welke Italiaanse topclub kwam doelman Yann Sommer in juli 2026 naar Club Brugge?",
+    "options": [
+      "AC Milan",
+      "Juventus",
+      "Napoli",
+      "Inter"
+    ],
+    "correct": 3,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yann_Sommer"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "club-brugge"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Van welke Roemeense topclub kwam Darius Olaru in 2026 naar Union?",
+    "options": [
+      "Dinamo Boekarest",
+      "CFR Cluj",
+      "FCSB",
+      "Rapid Boekarest"
+    ],
+    "correct": 2,
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darius_Olaru"
+    ],
+    "tags": [
+      "jupiler-pro-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Van welke Duitse club huurt Antwerp middenvelder Arthur Vermeeren in 2026-27?",
+    "options": [
+      "Borussia Dortmund",
+      "RB Leipzig",
+      "Bayer Leverkusen",
+      "Bayern München"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Vermeeren"
+    ],
+    "tags": [
+      "jupiler-pro-league"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke Antwerp-spits scoorde in augustus 2021 alle vijf de goals in een 5-2 tegen Standard?",
+    "options": [
+      "Michael Frey",
+      "Dieumerci Mbokani",
+      "Lior Refaelov",
+      "Vincent Janssen"
+    ],
+    "correct": 0,
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Michael_Frey_(footballer)"
+    ],
+    "tags": [
+      "jupiler-pro-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Van welke Belgische club kwam Dennis Praet in juli 2026 naar Mechelen?",
+    "options": [
+      "Anderlecht",
+      "Gent",
+      "Antwerp",
+      "Club Brugge"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dennis_Praet"
+    ],
+    "tags": [
+      "jupiler-pro-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke Turkse club verliet Nikola Storm in september 2026 voor Westerlo?",
+    "options": [
+      "Galatasaray",
+      "Antalyaspor",
+      "Trabzonspor",
+      "Başakşehir"
+    ],
+    "correct": 1,
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nikola_Storm"
+    ],
+    "tags": [
+      "jupiler-pro-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke club won in 2026 na strafschoppen (5-4) de Europese play-off tegen Genk en plaatste zich zo voor de Conference League?",
+    "options": [
+      "Sint-Truiden",
+      "Mechelen",
+      "KAA Gent",
+      "Anderlecht"
+    ],
+    "correct": 2,
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Belgian_Pro_League"
+    ],
+    "tags": [
+      "jupiler-pro-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke club werd in 2025-26 na 22 jaar weer landskampioen van Engeland?",
+    "options": [
+      "Manchester City",
+      "Liverpool",
+      "Arsenal",
+      "Chelsea"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://www.premierleague.com/en/news/4668605/everything-thats-been-decided-in-202526-premier-league"
+    ],
+    "tags": [
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Wie won de Champions League-finale van 2026 in Boedapest?",
+    "options": [
+      "Arsenal",
+      "Paris Saint-Germain",
+      "Bayern München",
+      "Real Madrid"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://www.dawn.com/news/2004042",
+      "https://www.arabnews.pk/node/2645485"
+    ],
+    "tags": [
+      "champions-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke club won de Europa League in 2026?",
+    "options": [
+      "SC Freiburg",
+      "Aston Villa",
+      "Real Betis",
+      "AS Roma"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_UEFA_Europa_League_final"
+    ],
+    "tags": [
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke Rode Duivel scoorde in de Europa League-finale van 2026 voor Aston Villa tegen Freiburg?",
+    "options": [
+      "Leandro Trossard",
+      "Amadou Onana",
+      "Youri Tielemans",
+      "Dodi Lukebakio"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_UEFA_Europa_League_final"
+    ],
+    "tags": [
+      "rode-duivels",
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welk land won het WK 2026?",
+    "options": [
+      "Argentinië",
+      "Spanje",
+      "Engeland",
+      "Frankrijk"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup",
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_final"
+    ],
+    "tags": [
+      "wk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welk land werd derde op het WK 2026?",
+    "options": [
+      "Argentinië",
+      "Frankrijk",
+      "Engeland",
+      "Brazilië"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup",
+      "https://www.thescore.com/news/3567778"
+    ],
+    "tags": [
+      "wk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welk land schakelde de Rode Duivels uit in de kwartfinale van het WK 2026?",
+    "options": [
+      "Frankrijk",
+      "Spanje",
+      "Argentinië",
+      "Engeland"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://worldcupranking.com/blog/world-cup-2026-match-98-spain-vs-belgium/",
+      "https://qna.org.qa/en/News-Area/News/2026-7/11/spain-reach-world-cup-2026-semi-finals-after-late-winner-against-belgium"
+    ],
+    "tags": [
+      "rode-duivels",
+      "wk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Wie won de Gouden Bal voor beste speler van het WK 2026?",
+    "options": [
+      "Lamine Yamal",
+      "Kylian Mbappé",
+      "Lionel Messi",
+      "Rodri"
+    ],
+    "correct": 3,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "tags": [
+      "wk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Wie werd met tien goals topschutter van het WK 2026?",
+    "options": [
+      "Harry Kane",
+      "Lionel Messi",
+      "Kylian Mbappé",
+      "Erling Haaland"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+    ],
+    "tags": [
+      "wk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Wie won op het WK 2026 de prijs voor beste jonge speler?",
+    "options": [
+      "Lamine Yamal",
+      "Pau Cubarsí",
+      "Désiré Doué",
+      "Nico Williams"
+    ],
+    "correct": 1,
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup",
+      "https://en.wikipedia.org/wiki/Pau_Cubars%C3%AD"
+    ],
+    "tags": [
+      "wk",
+      "la-liga"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Wie won in 2026 de Ballon d'Or?",
+    "options": [
+      "Harry Kane",
+      "Kylian Mbappé",
+      "Lamine Yamal",
+      "Ousmane Dembélé"
+    ],
+    "correct": 0,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://www.espn.com/soccer/story/_/id/50236983/harry-kane-2026-ballon-dor-kylian-mbappe-lamine-yamal",
+      "https://www.skysports.com/football/video/13604240/moment-harry-kane-claims-2026-ballon-dor-award"
+    ],
+    "tags": [
+      "ballon-dor",
+      "bundesliga"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Wie won in 2026 de Ballon d'Or bij de vrouwen?",
+    "options": [
+      "Alexia Putellas",
+      "Aitana Bonmatí",
+      "Lauren James",
+      "Ewa Pajor"
+    ],
+    "correct": 0,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://www.espn.com/soccer/story/_/id/50236983/harry-kane-2026-ballon-dor-kylian-mbappe-lamine-yamal"
+    ],
+    "tags": [
+      "ballon-dor",
+      "vrouwen"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Wie werd met 27 goals topschutter van de Premier League in 2025-26?",
+    "options": [
+      "Igor Thiago",
+      "Mohamed Salah",
+      "Erling Haaland",
+      "Antoine Semenyo"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://www.premierleague.com/en/news/4668605/everything-thats-been-decided-in-202526-premier-league"
+    ],
+    "tags": [
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Wie werd met 22 goals tweede in de topschutterslijst van de Premier League in 2025-26?",
+    "options": [
+      "Antoine Semenyo",
+      "Mohamed Salah",
+      "Ollie Watkins",
+      "Igor Thiago"
+    ],
+    "correct": 3,
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://www.premierleague.com/en/news/4668605/everything-thats-been-decided-in-202526-premier-league",
+      "https://en.wikipedia.org/wiki/Igor_Thiago"
+    ],
+    "tags": [
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Wie gaf in 2025-26 met 21 assists een nieuw record in de Premier League?",
+    "options": [
+      "Cole Palmer",
+      "Mohamed Salah",
+      "Rayan Cherki",
+      "Bruno Fernandes"
+    ],
+    "correct": 3,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://www.premierleague.com/en/news/4668605/everything-thats-been-decided-in-202526-premier-league"
+    ],
+    "tags": [
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke club degradeerde in 2025-26 uit de Premier League?",
+    "options": [
+      "Tottenham Hotspur",
+      "Everton",
+      "West Ham United",
+      "Leeds United"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://www.premierleague.com/en/news/4668605/everything-thats-been-decided-in-202526-premier-league"
+    ],
+    "tags": [
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke club won de FA Cup-finale van 2026 met 1-0 van Chelsea?",
+    "options": [
+      "Arsenal",
+      "Leeds United",
+      "Manchester City",
+      "Liverpool"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://www.foxsports.com/articles/soccer/manchester-city-wins-the-fa-cup-after-beating-chelsea-10-in-the-final",
+      "https://en.wikipedia.org/wiki/Antoine_Semenyo"
+    ],
+    "tags": [
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke club werd in 2025-26 landskampioen van Spanje?",
+    "options": [
+      "Real Madrid",
+      "Atlético Madrid",
+      "Barcelona",
+      "Villarreal"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_La_Liga",
+      "https://www.football-espana.net/2026/05/10/barcelona-real-madrid-la-liga-report-2"
+    ],
+    "tags": [
+      "la-liga"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Wie won in 2025-26 met 25 goals de Pichichi, de topschutterstrofee van LaLiga?",
+    "options": [
+      "Raphinha",
+      "Kylian Mbappé",
+      "Vinícius Júnior",
+      "Lamine Yamal"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/mbappe-gana-el-trofeo-pichichi-2025-26-23-05-2026",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_La_Liga"
+    ],
+    "tags": [
+      "la-liga"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke club won de Copa del Rey van 2026 na strafschoppen tegen Atlético Madrid?",
+    "options": [
+      "Athletic Club",
+      "Real Betis",
+      "Sevilla",
+      "Real Sociedad"
+    ],
+    "correct": 3,
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Copa_del_Rey_final",
+      "https://www.rte.ie/sport/soccer/2026/0418/1568981-sociedad-beat-atletico-on-penalties-to-claim-copa-del-rey/"
+    ],
+    "tags": [
+      "la-liga"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke doelman won in 2025-26 de Zamora-trofee voor de doelman met de minste tegendoelpunten per wedstrijd in LaLiga?",
+    "options": [
+      "Joan García",
+      "Thibaut Courtois",
+      "Jan Oblak",
+      "Unai Simón"
+    ],
+    "correct": 0,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://www.fcbarcelona.com/en/football/first-team/news/4508895/joan-garcia-20252026-laliga-zamora-trophy-winner",
+      "https://en.wikipedia.org/wiki/Joan_Garc%C3%ADa"
+    ],
+    "tags": [
+      "la-liga"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke trainer leidde Inter in 2025-26 naar de Italiaanse landstitel en de beker?",
+    "options": [
+      "Simone Inzaghi",
+      "Cristian Chivu",
+      "Antonio Conte",
+      "Massimiliano Allegri"
+    ],
+    "correct": 1,
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.legaseriea.it/serie-a/news/federico-dimarco-mvp-best-overall-for-serie-a-2025-2026",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Serie_A"
+    ],
+    "tags": [
+      "serie-a"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Wie werd met 17 goals topschutter van de Serie A in 2025-26?",
+    "options": [
+      "Marcus Thuram",
+      "Dušan Vlahović",
+      "Scott McTominay",
+      "Lautaro Martínez"
+    ],
+    "correct": 3,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://www.inter.it/en/news/lautaro-martinez-top-scorer-serie-a-2025-26",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Serie_A"
+    ],
+    "tags": [
+      "serie-a"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Wie werd uitgeroepen tot MVP van de Serie A in 2025-26?",
+    "options": [
+      "Lautaro Martínez",
+      "Nico Paz",
+      "Federico Dimarco",
+      "Kenan Yıldız"
+    ],
+    "correct": 2,
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.legaseriea.it/serie-a/news/federico-dimarco-mvp-best-overall-for-serie-a-2025-2026",
+      "https://www.lapresse.it/calcio/2026/05/22/dimarco-miglior-giocatore-della-serie-a-2025-2026/"
+    ],
+    "tags": [
+      "serie-a"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Hoeveel competitiegoals scoorde Harry Kane in 2025-26 in de Bundesliga?",
+    "options": [
+      "36",
+      "31",
+      "41",
+      "44"
+    ],
+    "correct": 0,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://www.bundesliga.com/en/bundesliga/news/harry-kane-top-scorer-2025-26-third-time-bayern-munich-37407",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Bundesliga"
+    ],
+    "tags": [
+      "bundesliga"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Wie werd tweede in de topschutterslijst van de Bundesliga in 2025-26, met 19 goals?",
+    "options": [
+      "Serhou Guirassy",
+      "Deniz Undav",
+      "Patrik Schick",
+      "Luis Díaz"
+    ],
+    "correct": 1,
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://www.bundesliga.com/en/bundesliga/news/harry-kane-top-scorer-2025-26-third-time-bayern-munich-37407"
+    ],
+    "tags": [
+      "bundesliga"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Wie werd door de Bundesliga zelf (stemming van fans, clubs en experts) uitgeroepen tot Speler van het Seizoen 2025-26?",
+    "options": [
+      "Harry Kane",
+      "Joshua Kimmich",
+      "Yan Diomande",
+      "Michael Olise"
+    ],
+    "correct": 3,
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Michael_Olise",
+      "https://www.flashscore.de/news/fu-ball-bundesliga-top-xi-der-bundesliga-saison-2025-26-zwei-19-jahrige-vier-bayern-profis/nqNToJKb/"
+    ],
+    "tags": [
+      "bundesliga"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Hoeveel Franse landstitels op rij won PSG met die van 2025-26?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ligue_1"
+    ],
+    "tags": [
+      "ligue-1"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Wie werd in 2025-26 met 21 goals topschutter van de Ligue 1?",
+    "options": [
+      "Mason Greenwood",
+      "Florian Thauvin",
+      "Ousmane Dembélé",
+      "Esteban Lepaul"
+    ],
+    "correct": 3,
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Esteban_Lepaul",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ligue_1"
+    ],
+    "tags": [
+      "ligue-1"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke club won de Coupe de France van 2026 met 3-1 van Nice?",
+    "options": [
+      "Paris Saint-Germain",
+      "Olympique Marseille",
+      "Lens",
+      "Lyon"
+    ],
+    "correct": 2,
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Coupe_de_France",
+      "https://en.wikipedia.org/wiki/Florian_Thauvin"
+    ],
+    "tags": [
+      "ligue-1"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke club versloeg PSG in augustus 2026 met 1-0 in de Franse Supercup (Trophée des Champions)?",
+    "options": [
+      "Marseille",
+      "Lens",
+      "Monaco",
+      "Lille"
+    ],
+    "correct": 1,
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://www.beinsports.com/en-us/soccer/trophe-des-champions/articles/lens-1-0-paris-saint-germain-thauvin-clinches-trophee-des-champions-2026-08-16",
+      "https://www.psg.fr/matchs/football-masculin/20262027/lens-vs-paris-2026-08-16"
+    ],
+    "tags": [
+      "ligue-1"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Naar welke club verhuisde Enzo Fernández in de zomer van 2026 voor de duurste transfer van dat jaar?",
+    "options": [
+      "Real Madrid",
+      "Manchester City",
+      "Barcelona",
+      "Liverpool"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://www.football365.com/news/summer-transfer-window-2026-most-expensive-players-biggest-deals",
+      "https://www.thenationalnews.com/sport/football/2026/09/23/top-20-most-expensive-summer-transfers-of-2026-including-fernandez-anderson-and-barcola/",
+      "https://www.beinsports.com/en-us/soccer/articles/top-10-most-expensive-signings-of-the-european-transfer-window-2026-09-02"
+    ],
+    "tags": [
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke Engelse speler verhuisde in 2026 voor een Engels recordbedrag (ongeveer 117 miljoen pond) van Aston Villa naar Chelsea?",
+    "options": [
+      "Declan Rice",
+      "Jude Bellingham",
+      "Morgan Rogers",
+      "Harry Maguire"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Morgan_Rogers",
+      "https://www.thenationalnews.com/sport/football/2026/09/23/top-20-most-expensive-summer-transfers-of-2026-including-fernandez-anderson-and-barcola/"
+    ],
+    "tags": [
+      "premier-league"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Naar welke club verhuisde Bradley Barcola in 2026 van PSG?",
+    "options": [
+      "Liverpool",
+      "Arsenal",
+      "Chelsea",
+      "Bayern München"
+    ],
+    "correct": 0,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bradley_Barcola",
+      "https://www.liverpoolfc.com/news/revealed-bradley-barcolas-shirt-number-liverpool"
+    ],
+    "tags": [
+      "premier-league",
+      "ligue-1"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke winger werd in 2026 met zijn overstap van RB Leipzig naar Real Madrid de duurste Afrikaanse speler ooit?",
+    "options": [
+      "Yan Diomande",
+      "Antoine Semenyo",
+      "Victor Osimhen",
+      "Mohammed Kudus"
+    ],
+    "correct": 0,
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yan_Diomande",
+      "https://www.football365.com/news/summer-transfer-window-2026-most-expensive-players-biggest-deals"
+    ],
+    "tags": [
+      "la-liga",
+      "bundesliga"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Wie volgde Pep Guardiola in de zomer van 2026 op als trainer van Manchester City?",
+    "options": [
+      "Xabi Alonso",
+      "Enzo Maresca",
+      "Vincent Kompany",
+      "Thomas Frank"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://www.thestar.com.my/sport/football/2026/06/29/soccer-man-city-appoint-maresca-as-manager-to-follow-guardiola",
+      "https://www.skysports.com/football/news/13574814/premier-league-managers-2026-27-record-new-bosses-manager-changes-and-tenure"
+    ],
+    "tags": [
+      "premier-league"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Wie volgde Arne Slot in de zomer van 2026 op als trainer van Liverpool?",
+    "options": [
+      "Oliver Glasner",
+      "Xabi Alonso",
+      "Andoni Iraola",
+      "Marco Rose"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://www.skysports.com/football/news/13574814/premier-league-managers-2026-27-record-new-bosses-manager-changes-and-tenure",
+      "https://global.espn.com/football/story/_/id/48918413/arne-slot-leaves-liverpool-immediate-effect"
+    ],
+    "tags": [
+      "premier-league"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Wie werd in juni 2026 aangesteld als trainer van Real Madrid?",
+    "options": [
+      "Zinédine Zidane",
+      "Álvaro Arbeloa",
+      "José Mourinho",
+      "Xabi Alonso"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://www.realmadrid.com/en-US/news/club/latest-news/comunicado-oficial-mourinho-11-06-2026",
+      "https://www.beinsports.com/en-us/soccer/la-liga/articles/real-madrid-announce-jos%C3%A9-mourinho-as-new-head-coach-on-world-cup-2026-opening-day-2026-06-11"
+    ],
+    "tags": [
+      "la-liga"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
   }
 ]

@@ -5002,5 +5002,381 @@
     "tags": ["vrouwen", "belgie"],
     "asOf": "2026-10-26",
     "checkedAt": "2026-10-26"
+  },
+  {
+    "prompt": "Wie speelt in 2026-27 niet bij Club Brugge?",
+    "options": [
+      "Nicolò Tresoldi",
+      "Yann Sommer",
+      "Brandon Mechele",
+      "Colin Coosemans"
+    ],
+    "odd": 3,
+    "explanation": "Tresoldi, Sommer en Mechele staan in de A-kern van Club Brugge; Coosemans is doelman en aanvoerder van Anderlecht.",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Club_Brugge_KV",
+      "https://en.wikipedia.org/wiki/R.S.C._Anderlecht"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "club-brugge"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "prompt": "Wie speelt in 2026-27 niet bij Union?",
+    "options": [
+      "Kevin Mac Allister",
+      "Adem Zorgane",
+      "Dennis Eckert",
+      "Darius Olaru"
+    ],
+    "odd": 2,
+    "explanation": "Mac Allister, Zorgane en Olaru spelen bij Union; Eckert speelde er tot 2025 maar is nu van Standard.",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Royale_Union_Saint-Gilloise",
+      "https://en.wikipedia.org/wiki/Dennis_Eckert"
+    ],
+    "tags": [
+      "jupiler-pro-league"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "prompt": "Wie speelt in 2026-27 niet bij Genk?",
+    "options": [
+      "Bryan Heynen",
+      "László Bénes",
+      "Junya Itō",
+      "Rafiu Durosinmi"
+    ],
+    "odd": 1,
+    "explanation": "Heynen (aanvoerder), Itō en Durosinmi staan in de kern van Genk; Bénes tekende in 2026 bij Gent.",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/K.R.C._Genk",
+      "https://en.wikipedia.org/wiki/L%C3%A1szl%C3%B3_B%C3%A9nes"
+    ],
+    "tags": [
+      "jupiler-pro-league"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "prompt": "Wie van deze Jupiler Pro League-spelers is geen Japanner?",
+    "options": [
+      "Junya Itō",
+      "Shōgo Taniguchi",
+      "Dennis Eckert",
+      "Shunsuke Saito"
+    ],
+    "odd": 2,
+    "explanation": "Itō (Genk), Taniguchi (Sint-Truiden) en Saito (Westerlo) zijn Japanners; Eckert (Standard) is een Duitser met ook een Spaans paspoort.",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/K.R.C._Genk",
+      "https://en.wikipedia.org/wiki/Sint-Truidense_V.V.",
+      "https://en.wikipedia.org/wiki/K.V.C._Westerlo",
+      "https://en.wikipedia.org/wiki/Dennis_Eckert"
+    ],
+    "tags": [
+      "jupiler-pro-league"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "prompt": "Welke huidige JPL-speler speelde nooit voor Anderlecht?",
+    "options": [
+      "Dennis Praet",
+      "Benito Raman",
+      "Davy Roef",
+      "Birger Verstraete"
+    ],
+    "odd": 3,
+    "explanation": "Praet (2011–2016), Raman (2021–2024) en Roef (2012–2020) speelden voor Anderlecht; Verstraete niet (Club Brugge, Kortrijk, Gent, Köln, Antwerp, Mechelen, Aris, OH Leuven).",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dennis_Praet",
+      "https://en.wikipedia.org/wiki/Benito_Raman",
+      "https://en.wikipedia.org/wiki/Davy_Roef",
+      "https://en.wikipedia.org/wiki/Birger_Verstraete"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "anderlecht"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "prompt": "Wie speelde nooit voor Gent?",
+    "options": [
+      "Dennis Praet",
+      "Benito Raman",
+      "Davy Roef",
+      "Colin Coosemans"
+    ],
+    "odd": 0,
+    "explanation": "Raman (2011–2016), Roef (2020–) en Coosemans (2018–2021) speelden voor Gent; Praet nooit (Anderlecht, Sampdoria, Leicester, Torino, Antwerp, Mechelen).",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dennis_Praet",
+      "https://en.wikipedia.org/wiki/Benito_Raman",
+      "https://en.wikipedia.org/wiki/Davy_Roef",
+      "https://en.wikipedia.org/wiki/Colin_Coosemans"
+    ],
+    "tags": [
+      "jupiler-pro-league"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "prompt": "Wie speelde nooit voor Mechelen?",
+    "options": [
+      "Nikola Storm",
+      "Benito Raman",
+      "Davy Roef",
+      "Colin Coosemans"
+    ],
+    "odd": 2,
+    "explanation": "Storm (2018–2025), Raman (2024–) en Coosemans (2015–2018) speelden voor Mechelen; Roef speelde bij Anderlecht, Deportivo, Waasland-Beveren en Gent.",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nikola_Storm",
+      "https://en.wikipedia.org/wiki/Benito_Raman",
+      "https://en.wikipedia.org/wiki/Davy_Roef",
+      "https://en.wikipedia.org/wiki/Colin_Coosemans"
+    ],
+    "tags": [
+      "jupiler-pro-league"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "prompt": "Wie speelde nooit in Duitsland?",
+    "options": [
+      "Yann Sommer",
+      "László Bénes",
+      "Nikola Storm",
+      "Benito Raman"
+    ],
+    "odd": 2,
+    "explanation": "Sommer (Gladbach, Bayern), Bénes (Gladbach, HSV, Union Berlin) en Raman (Fortuna Düsseldorf, Schalke) speelden in Duitsland; Storm speelde in België en Turkije.",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yann_Sommer",
+      "https://en.wikipedia.org/wiki/L%C3%A1szl%C3%B3_B%C3%A9nes",
+      "https://en.wikipedia.org/wiki/Benito_Raman",
+      "https://en.wikipedia.org/wiki/Nikola_Storm"
+    ],
+    "tags": [
+      "jupiler-pro-league"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "prompt": "Wie tekende in de zomer van 2026 niet bij Manchester City?",
+    "options": [
+      "Elliot Anderson",
+      "Enzo Fernández",
+      "Iliman Ndiaye",
+      "Morgan Rogers"
+    ],
+    "odd": 3,
+    "explanation": "Anderson (van Nottingham Forest), Fernández (van Chelsea) en Ndiaye (van Everton) gingen naar City; Rogers verliet Aston Villa voor Chelsea.",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://www.football365.com/news/summer-transfer-window-2026-most-expensive-players-biggest-deals",
+      "https://www.thenationalnews.com/sport/football/2026/09/23/top-20-most-expensive-summer-transfers-of-2026-including-fernandez-anderson-and-barcola/"
+    ],
+    "tags": [
+      "premier-league"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "prompt": "Wie werd in 2025-26 geen topschutter van zijn competitie?",
+    "options": [
+      "Harry Kane",
+      "Kylian Mbappé",
+      "Lautaro Martínez",
+      "Ousmane Dembélé"
+    ],
+    "odd": 3,
+    "explanation": "Kane (Bundesliga, 36), Mbappé (LaLiga, 25) en Lautaro (Serie A, 17) werden topschutter; Dembélé won wel de prijs voor Speler van het Jaar in Frankrijk, maar niet de topschutterstitel (Lepaul, 21).",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://www.bundesliga.com/en/bundesliga/news/harry-kane-top-scorer-2025-26-third-time-bayern-munich-37407",
+      "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/mbappe-gana-el-trofeo-pichichi-2025-26-23-05-2026",
+      "https://www.inter.it/en/news/lautaro-martinez-top-scorer-serie-a-2025-26",
+      "https://en.wikipedia.org/wiki/Esteban_Lepaul"
+    ],
+    "tags": [
+      "premier-league",
+      "la-liga",
+      "serie-a",
+      "bundesliga",
+      "ligue-1"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "prompt": "Welke club werd in 2025-26 geen landskampioen?",
+    "options": [
+      "Arsenal",
+      "Inter",
+      "Real Madrid",
+      "Paris Saint-Germain"
+    ],
+    "odd": 2,
+    "explanation": "Arsenal (Engeland), Inter (Italië) en PSG (Frankrijk) werden kampioen; Real Madrid werd tweede in Spanje achter Barcelona.",
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://www.premierleague.com/en/news/4668605/everything-thats-been-decided-in-202526-premier-league",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Serie_A",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_La_Liga",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ligue_1"
+    ],
+    "tags": [
+      "premier-league",
+      "la-liga",
+      "serie-a",
+      "ligue-1"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "prompt": "Welke club stond in 2026 in geen enkele Europese finale (Champions League, Europa League of Conference League)?",
+    "options": [
+      "Aston Villa",
+      "Crystal Palace",
+      "Bayern München",
+      "Arsenal"
+    ],
+    "odd": 2,
+    "explanation": "Arsenal (Champions League), Aston Villa (Europa League) en Crystal Palace (Conference League) stonden in een finale; Bayern München haalde geen enkele finale.",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://www.dawn.com/news/2004042",
+      "https://en.wikipedia.org/wiki/2026_UEFA_Europa_League_final",
+      "https://www.foxsports.com/articles/soccer/crystal-palace-wins-its-firstever-european-trophy-by-beating-rayo-vallecano-in-conference-league-final"
+    ],
+    "tags": [
+      "champions-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "prompt": "Wie speelde nooit in de Belgische competitie?",
+    "options": [
+      "Igor Thiago",
+      "Luka Vušković",
+      "Kevin De Bruyne",
+      "Morgan Rogers"
+    ],
+    "odd": 3,
+    "explanation": "Igor Thiago speelde voor Club Brugge, Vušković voor Westerlo en De Bruyne voor Genk; Rogers speelde nooit in België.",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Igor_Thiago",
+      "https://en.wikipedia.org/wiki/Luka_Vu%C5%A1kovi%C4%87",
+      "https://en.wikipedia.org/wiki/Kevin_De_Bruyne",
+      "https://en.wikipedia.org/wiki/Morgan_Rogers"
+    ],
+    "tags": [
+      "premier-league",
+      "rode-duivels"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "prompt": "Welke club won in 2025-26 geen nationale beker?",
+    "options": [
+      "Lens",
+      "Inter",
+      "Real Sociedad",
+      "Chelsea"
+    ],
+    "odd": 3,
+    "explanation": "Lens won de Coupe de France, Inter de Coppa Italia en Real Sociedad de Copa del Rey; Chelsea verloor de FA Cup-finale van Manchester City.",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Coupe_de_France",
+      "https://en.wikipedia.org/wiki/2026_Coppa_Italia_final",
+      "https://en.wikipedia.org/wiki/2026_Copa_del_Rey_final",
+      "https://www.foxsports.com/articles/soccer/manchester-city-wins-the-fa-cup-after-beating-chelsea-10-in-the-final"
+    ],
+    "tags": [
+      "premier-league",
+      "la-liga",
+      "serie-a",
+      "ligue-1"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "prompt": "Welk land haalde op het WK 2026 geen podium?",
+    "options": [
+      "Spanje",
+      "Argentinië",
+      "Engeland",
+      "Frankrijk"
+    ],
+    "odd": 3,
+    "explanation": "Spanje werd wereldkampioen, Argentinië verloor de finale en Engeland won de troostfinale met 6-4; Frankrijk werd vierde.",
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup",
+      "https://www.thescore.com/news/3567778"
+    ],
+    "tags": [
+      "wk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "prompt": "Wie won in 2025-26 geen van de drie Premier League-trofeeën voor topschutter, meeste assists of meeste clean sheets?",
+    "options": [
+      "Erling Haaland",
+      "David Raya",
+      "Bruno Fernandes",
+      "Mohamed Salah"
+    ],
+    "odd": 3,
+    "explanation": "Haaland won de Golden Boot (27 goals), Raya de Golden Glove (19 clean sheets) en Fernandes de Playmaker-prijs (21 assists); Salah won geen van de drie.",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://www.premierleague.com/en/news/4668605/everything-thats-been-decided-in-202526-premier-league"
+    ],
+    "tags": [
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
   }
 ]
