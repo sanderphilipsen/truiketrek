@@ -41,6 +41,7 @@ public static class QuestionEngine
             : "",
         QuestionType.Lijst => Data<LijstData>(q).Question,
         QuestionType.Fiche => Data<FicheData>(q).Answer,
+        QuestionType.Makelaar => Data<MakelaarData>(q).Title,
         _ => "",
     };
 
@@ -62,6 +63,7 @@ public static class QuestionEngine
         QuestionType.Kaart => QuestionRules.KaartSeconds,
         QuestionType.Lijst => QuestionRules.LijstSeconds,
         QuestionType.Fiche => QuestionRules.FicheLimit,
+        QuestionType.Makelaar => QuestionRules.MakelaarSeconds,
         _ => GameRules.TimeLimitSeconds,
     };
 
@@ -206,6 +208,13 @@ public static class QuestionEngine
                 return ([], new QuestionView("Van wie is dit fiche?", Step: step, Steps: QuestionRules.FicheSteps,
                     // De peildatum zegt "nog actief": pas tonen als de interlands open staan.
                     Note: step >= QuestionRules.FicheCapsStep ? FicheAsOf(d) : null, Fiche: FicheVelden(d, QuestionRules.FicheOpenFields(step))));
+            }
+            case QuestionType.Makelaar:
+            {
+                // Enkel het huidige telefoontje; wie erbij past, staat pas in de deal nadat je verkocht hebt.
+                var d = Data<MakelaarData>(q);
+                return ([], new QuestionView(d.Title, MaxPoints: QuestionTypes.Get(QuestionType.Makelaar).MaxPoints,
+                    Makelaar: MakelaarViewOf(q, d, a, elapsed)));
             }
             default:
                 return ([], new QuestionView());
@@ -510,6 +519,107 @@ public static class QuestionEngine
             ? (pin, answer.Trim())
             : null;
 
+    /// <summary>
+    /// De Makelaar: in welke volgorde de portefeuille getoond wordt (indexen in Portfolio). Geschud, maar vast per vraag:
+    /// herladen verandert niets, en de volgorde van het bestand verraadt niet wie bij welk telefoontje hoort.
+    /// </summary>
+    public static List<int> MakelaarShown(IQuizQuestion q)
+    {
+        var count = Data<MakelaarData>(q).Portfolio.Count;
+        var rng = new Random(q.Id * 31 + 13);
+        return [.. Enumerable.Range(0, count).OrderBy(_ => rng.Next())];
+    }
+
+    /// <summary>
+    /// De Makelaar: wat bij een gespeelde ronde vastligt: de portefeuille (volgorde en namen) en het antwoord per telefoontje.
+    /// Pogingen onthouden spelers op hun plaats in de portefeuille; eisen, clubs en uitleg mogen nog wijzigen.
+    /// </summary>
+    public static List<string> MakelaarCast(string data) =>
+        Parse<MakelaarData>(data) is var d ? [.. d.Portfolio, .. d.Calls.Select(c => "antwoord:" + c.Answer)] : [];
+
+    /// <summary>
+    /// Spelers die een vraag van een ander type zou verklappen (genormaliseerd): het antwoord van een spelersfiche en de
+    /// portefeuille van De Makelaar. Na een Makelaar-ronde ken je lengte, positie en geboortejaar van die spelers, en
+    /// omgekeerd. De picker zet zulke vragen liefst niet samen in één reeks (en online niet naast de daily).
+    /// </summary>
+    public static IEnumerable<string> SpoilerNames(QuestionType type, string data)
+    {
+        try
+        {
+            return type switch
+            {
+                QuestionType.Fiche => [AnswerMatcher.Normalize(Parse<FicheData>(data).Answer)],
+                QuestionType.Makelaar => Parse<MakelaarData>(data).Portfolio.Select(AnswerMatcher.Normalize).ToList(),
+                _ => [],
+            };
+        }
+        catch (JsonException) { return []; }
+    }
+
+    /// <summary>De Makelaar: de plaats in Portfolio van een naam, of -1.</summary>
+    private static int MakelaarIndex(MakelaarData d, string? name) =>
+        name is null ? -1 : d.Portfolio.FindIndex(p => string.Equals(p.Trim(), name.Trim(), StringComparison.OrdinalIgnoreCase));
+
+    /// <summary>
+    /// De Makelaar: hoeveel deals juist zijn. Found houdt per afgehandeld telefoontje de verkochte speler bij (index in
+    /// Portfolio); de scout staat in Choice (de weggevallen speler, null = niet gebeld).
+    /// </summary>
+    private static int MakelaarRight(MakelaarData d, AttemptState a) =>
+        a.Found.Where((sold, call) => call < d.Calls.Count && sold == MakelaarIndex(d, d.Calls[call].Answer)).Count();
+
+    /// <summary>De Makelaar: de punten nu, met commissie als alle telefoontjes afgehandeld zijn.</summary>
+    private static int MakelaarPointsOf(MakelaarData d, AttemptState a, double elapsed) =>
+        QuestionRules.MakelaarPoints(MakelaarRight(d, a), a.Found.Count >= d.Calls.Count,
+            QuestionRules.MakelaarSeconds - Math.Max(0, elapsed - GameRules.LatencyGraceSeconds), a.Choice is not null);
+
+    /// <summary>
+    /// De Makelaar: wie de scout laat wegvallen bij het huidige telefoontje: de lokker van dat telefoontje, anders een andere
+    /// speler die nog in de portefeuille zit en bij geen enkel open telefoontje past. -1 als er niemand meer weg kan.
+    /// </summary>
+    private static int MakelaarScoutTarget(MakelaarData d, AttemptState a)
+    {
+        var call = a.Found.Count;
+        if (call >= d.Calls.Count) return -1;
+        var open = d.Calls.Skip(call).Select(c => MakelaarIndex(d, c.Answer)).ToHashSet();
+        bool Free(int i) => i >= 0 && !a.Found.Contains(i) && !open.Contains(i);
+        var decoy = MakelaarIndex(d, d.Calls[call].Decoy);
+        return Free(decoy) ? decoy : Enumerable.Range(0, d.Portfolio.Count).FirstOrDefault(Free, -1);
+    }
+
+    private static MakelaarView MakelaarViewOf(IQuizQuestion q, MakelaarData d, AttemptState a, double elapsed)
+    {
+        var call = a.Found.Count;
+        var current = call < d.Calls.Count && a.AnsweredAt is null ? d.Calls[call] : null;
+        return new MakelaarView(
+            MakelaarShown(q).Select(i => new MakelaarKaart(d.Portfolio[i], a.Found.Contains(i), a.Choice == i)).ToList(),
+            current?.Club, current?.Eisen.Select(e => e.Text).ToList() ?? [], Math.Min(call + 1, d.Calls.Count), d.Calls.Count,
+            a.Found.Select((sold, i) => MakelaarDealOf(d, i, sold)).ToList(),
+            current is not null && a.Choice is null && MakelaarScoutTarget(d, a) >= 0,
+            MakelaarPointsOf(d, a, elapsed));
+    }
+
+    private static MakelaarDeal MakelaarDealOf(MakelaarData d, int call, int sold)
+    {
+        var right = sold == MakelaarIndex(d, d.Calls[call].Answer);
+        return new MakelaarDeal(d.Calls[call].Club, d.Portfolio[sold], right, right ? null : d.Calls[call].Answer);
+    }
+
+    /// <summary>"3:5" → telefoontje 3 en getoonde kaart 5. Null zonder geldige getallen.</summary>
+    private static (int Call, int Card)? MakelaarParse(string guess) =>
+        guess.Split(QuestionRules.KaartPinPrefix, 2) is [var call, var card] && int.TryParse(call, out var c) && int.TryParse(card, out var k)
+            ? (c, k)
+            : null;
+
+    /// <summary>De Makelaar: één regel van het resultaat per telefoontje, met wat jij verkocht en waarom het de juiste was.</summary>
+    private static string MakelaarLine(MakelaarData d, int call, AttemptState a)
+    {
+        var c = d.Calls[call];
+        var why = string.IsNullOrWhiteSpace(c.Why) ? "" : $" · {c.Why}";
+        if (call >= a.Found.Count) return $"⌛ {c.Club}: {c.Answer}{why}";
+        var deal = MakelaarDealOf(d, call, a.Found[call]);
+        return deal.Right ? $"✅ {c.Club}: {c.Answer}{why}" : $"❌ {c.Club}: {c.Answer} (jij: {deal.Sold}){why}";
+    }
+
     /// <summary>Counter: de duidelijkste tip (de laatste) van een speler.</summary>
     private static string CounterClue(Player p) => p.Hints.LastOrDefault() ?? "";
 
@@ -695,6 +805,32 @@ public static class QuestionEngine
                 return new(done, done && right == total, QuestionRules.KaartPoints(right, total), false);
             }
 
+            case QuestionType.Makelaar:
+            {
+                // "/scout" laat één lokker wegvallen (één keer, kost punten); "telefoontje:kaart" sluit de deal. Een deal is
+                // definitief: fout kost de kaart en het telefoontje. Een deal voor een ander telefoontje (dubbele tik), een
+                // verkochte of weggevallen kaart of een tweede scout telt niet: niets wijzigt en het is geen poging.
+                var d = Data<MakelaarData>(q);
+                var points = MakelaarPointsOf(d, a, elapsed);
+                if (a.Found.Count >= d.Calls.Count) return new(true, MakelaarRight(d, a) == d.Calls.Count, points, false);
+
+                if (guess == QuestionRules.MakelaarScout)
+                {
+                    var target = MakelaarScoutTarget(d, a);
+                    if (a.Choice is not null || target < 0) return new(false, false, points, false, Ignored: true);
+                    a.Choice = target;
+                    return new(false, false, MakelaarPointsOf(d, a, elapsed), false);
+                }
+
+                var shown = MakelaarShown(q);
+                if (MakelaarParse(guess) is not { } g || g.Call != a.Found.Count + 1 || g.Card < 0 || g.Card >= shown.Count
+                    || a.Found.Contains(shown[g.Card]) || a.Choice == shown[g.Card])
+                    return new(false, false, points, false, Ignored: true);
+                a.Found = [.. a.Found, shown[g.Card]];
+                var done = a.Found.Count == d.Calls.Count;
+                return new(done, done && MakelaarRight(d, a) == d.Calls.Count, MakelaarPointsOf(d, a, elapsed), false);
+            }
+
             case QuestionType.Lijst:
             {
                 // Een naam vult al zijn rijen en telt één keer. Fout of al gevonden kost niets (zoals bij een opstelling).
@@ -763,6 +899,10 @@ public static class QuestionEngine
         QuestionType.Krant => KrantPointsOf(Krant(q), a),
         QuestionType.Kaart => QuestionRules.KaartPoints(a.Found.Sum(), KaartTotal(q, Data<KaartData>(q))),
         QuestionType.Lijst => QuestionRules.LijstPoints(a.Found.Count, Data<LijstData>(q).Names.Count),
+        // Niet alle telefoontjes afgehandeld: geen commissie, de verstreken tijd telt dus niet.
+        QuestionType.Makelaar => Data<MakelaarData>(q) is var d
+            ? QuestionRules.MakelaarPoints(MakelaarRight(d, a), false, 0, a.Choice is not null)
+            : 0,
         _ => 0,
     };
 
@@ -855,6 +995,13 @@ public static class QuestionEngine
                     Explanation = $"{a.Found.Count} van de {l.Names.Count} namen gevonden",
                 }
                 : baseResult,
+            QuestionType.Makelaar => Data<MakelaarData>(q) is var m
+                ? baseResult with
+                {
+                    AllHints = Enumerable.Range(0, m.Calls.Count).Select(i => MakelaarLine(m, i, a)).ToList(),
+                    Explanation = $"{MakelaarRight(m, a)} van de {m.Calls.Count} deals rond" + (a.Choice is null ? "" : $", de scout kostte {QuestionRules.MakelaarScoutCost} punten"),
+                }
+                : baseResult,
             _ => baseResult,
         };
     }
@@ -912,6 +1059,9 @@ public static class QuestionEngine
             ? ($"{d.Land} · {d.Competition} {d.Season} ({d.Pins?.Count ?? 0} spelden)", string.Join(", ", (d.Pins ?? []).SelectMany(p => p.Clubs ?? [])))
             : ("", ""),
         QuestionType.Lijst => Parse<LijstData>(data) is var d ? (d.Question, $"{d.Names?.Count ?? 0} namen, {d.Rows?.Count ?? 0} rijen") : ("", ""),
+        QuestionType.Makelaar => Parse<MakelaarData>(data) is var d
+            ? (d.Title, string.Join(", ", (d.Calls ?? []).Select(c => $"{c.Club}: {c.Answer}")))
+            : ("", ""),
         _ => ("", ""),
     };
 
@@ -1010,6 +1160,7 @@ public static class QuestionEngine
                 QuestionType.Detective => DetectiveProblems(Parse<DetectiveData>(data)).ToList(),
                 QuestionType.Kaart => Parse<KaartData>(data) is var d ? KaartProblems(d) : [],
                 QuestionType.Lijst => Parse<LijstData>(data) is var d ? LijstProblems(d) : [],
+                QuestionType.Makelaar => Parse<MakelaarData>(data) is var d ? MakelaarProblems(d) : [],
                 _ => ["Dit type hoort niet in de vragenbank."],
             };
         }
@@ -1068,6 +1219,38 @@ public static class QuestionEngine
             .Concat(Check(unused.Count == 0, $"Staat in geen enkele rij: {string.Join(", ", unused)}."))
             .Concat(Check(rows.All(r => !string.IsNullOrWhiteSpace(r.Answer) || !string.IsNullOrWhiteSpace(r.Note)),
                 "Een rij zonder naam heeft een uitleg nodig (bv. \"niet uitgereikt\").")).ToList();
+    }
+
+    /// <summary>
+    /// De Makelaar: een vaste portefeuille en vaste telefoontjes, elk met een eigen antwoord uit de portefeuille, zodat er
+    /// altijd lokkers overblijven. Of het antwoord echt de enige is die past, controleert QuestionBankTests tegen de fiches.
+    /// </summary>
+    private static List<string> MakelaarProblems(MakelaarData d)
+    {
+        var portfolio = (d.Portfolio ?? []).Select(p => p?.Trim() ?? "").ToList();
+        var calls = d.Calls ?? [];
+        bool InPortfolio(string? name) => name is not null && portfolio.Contains(name.Trim(), StringComparer.OrdinalIgnoreCase);
+        var answers = calls.Select(c => c.Answer?.Trim() ?? "").ToList();
+        return Check(!string.IsNullOrWhiteSpace(d.Title), "Geef de ronde een titel.")
+            .Concat(Check(portfolio.Count == QuestionRules.MakelaarPortfolio && portfolio.All(p => p.Length > 0),
+                $"De portefeuille heeft precies {QuestionRules.MakelaarPortfolio} spelers (nu {portfolio.Count})."))
+            .Concat(Check(portfolio.Distinct(StringComparer.OrdinalIgnoreCase).Count() == portfolio.Count, "Een speler staat twee keer in de portefeuille."))
+            .Concat(Check(calls.Count == QuestionRules.MakelaarCalls, $"Er zijn precies {QuestionRules.MakelaarCalls} telefoontjes nodig (nu {calls.Count})."))
+            .Concat(Check(calls.All(c => !string.IsNullOrWhiteSpace(c.Club) && c.Eisen is { Count: >= 2 and <= 3 }
+                    && c.Eisen.All(e => !string.IsNullOrWhiteSpace(e.Text))),
+                "Elk telefoontje heeft een club en 2 of 3 eisen."))
+            .Concat(Check(calls.All(c => (c.Eisen ?? []).Count(e => string.IsNullOrWhiteSpace(e.Veld)) <= 1),
+                "Hoogstens één vrije eis per telefoontje; de rest gebruikt een veld van de spelersfiche."))
+            .Concat(Check(calls.SelectMany(c => c.Eisen ?? []).Where(e => !string.IsNullOrWhiteSpace(e.Veld))
+                    .All(e => QuestionRules.MakelaarVelden.Contains(e.Veld) && !string.IsNullOrWhiteSpace(e.Waarde)),
+                $"Een eis met een veld gebruikt een van {string.Join(", ", QuestionRules.MakelaarVelden)} en heeft een waarde."))
+            .Concat(Check(answers.All(a => InPortfolio(a)), "Het antwoord van elk telefoontje staat in de portefeuille."))
+            .Concat(Check(answers.Distinct(StringComparer.OrdinalIgnoreCase).Count() == answers.Count,
+                "Twee telefoontjes hebben hetzelfde antwoord: elke speler verkoop je maar één keer."))
+            // Een lokker mag wel het antwoord van een later telefoontje zijn (wie hem te vroeg verkoopt, mist hem later);
+            // de scout laat zo iemand nooit wegvallen.
+            .Concat(Check(calls.All(c => c.Decoy is null || (InPortfolio(c.Decoy) && !string.Equals(c.Decoy.Trim(), c.Answer?.Trim(), StringComparison.OrdinalIgnoreCase))),
+                "Een lokker staat in de portefeuille en is niet het antwoord van zijn eigen telefoontje.")).ToList();
     }
 
     private static IEnumerable<string> Check(bool ok, string problem) => ok ? [] : [problem];

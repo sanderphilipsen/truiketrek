@@ -50,6 +50,11 @@ public sealed class NoLeakTests : IDisposable
         // Deel 1 noemt nooit een stadion; in deel 2 staan clubs en stadions op het scherm, daar bewaakt Answer het antwoord.
         QuestionType.Kaart => q.Part == QuestionRules.KaartStadiumsPart ? [] : Data<KaartData>(q).Pins.Select(p => p.Stadium),
         QuestionType.Lijst => Data<LijstData>(q).Names.Select(n => n.Name),
+        // De portefeuille staat op het scherm; geheim zijn de telefoontjes die nog niet belden en de uitleg.
+        QuestionType.Makelaar => Data<MakelaarData>(q) is var m
+            ? m.Calls.Skip(1).SelectMany(c => c.Eisen.Select(e => e.Text)).Except(m.Calls[0].Eisen.Select(e => e.Text))
+                .Concat(m.Calls.Select(c => c.Why ?? ""))
+            : [],
         _ => throw new InvalidOperationException($"Geen geheimen voor {q.Type}: voeg ze toe aan {nameof(NoLeakTests)}.{nameof(Secrets)}."),
     };
 

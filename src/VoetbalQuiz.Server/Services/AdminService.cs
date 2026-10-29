@@ -324,6 +324,13 @@ public class AdminService(QuizDbContext db, QuestionPicker picker, TimeProvider 
             && !DetectiveCast(solved.Data).SequenceEqual(DetectiveCast(edit.Data)))
             throw new QuizException("Deze zaak is al gespeeld: de verdachten (volgorde) en de dader kunnen niet meer wijzigen. Maak een nieuwe zaak.");
 
+        // De Makelaar: pogingen onthouden spelers op hun plaats in de portefeuille. Een ronde in een reeks (daily of online) houdt dezelfde
+        // portefeuille en dezelfde antwoorden; eisen, clubs en uitleg mogen nog bijgewerkt worden.
+        if (edit.Type == QuestionType.Makelaar && edit.Id != 0 && await db.QuizItems.FindAsync(edit.Id) is { } round
+            && (await db.DailyQuestions.AnyAsync(q => q.QuizItemId == edit.Id) || await db.MatchQuestions.AnyAsync(q => q.QuizItemId == edit.Id))
+            && !QuestionEngine.MakelaarCast(round.Data).SequenceEqual(QuestionEngine.MakelaarCast(edit.Data)))
+            throw new QuizException("Deze ronde zit al in een reeks: de portefeuille en de antwoorden kunnen niet meer wijzigen. Maak een nieuwe ronde.");
+
         var key = unchanged ? existing!.Key : QuestionEngine.KeyFor(edit.Type, edit.Data);
         if (!unchanged && await db.QuizItems.AnyAsync(i => i.Type == edit.Type && i.Key == key && i.Id != edit.Id))
             throw new QuizException("Deze vraag bestaat al.");

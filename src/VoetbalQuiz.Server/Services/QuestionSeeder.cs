@@ -30,6 +30,10 @@ public class QuestionSeeder(QuizDbContext db, IWebHostEnvironment env, ILogger<Q
         // Krantenartikels die al gespeeld zijn: pogingen onthouden de gaten op hun plaats (zie QuestionEngine.KrantGaps).
         var playedArticles = (await db.Attempts.Where(a => a.DailyQuestion.Type == QuestionType.Krant && a.DailyQuestion.QuizItemId != null)
             .Select(a => a.DailyQuestion.QuizItemId!.Value).Distinct().ToListAsync()).ToHashSet();
+        // Makelaarsrondes die al in een reeks zitten: portefeuille en antwoorden liggen vast (zie QuestionEngine.MakelaarCast).
+        var playedRounds = (await db.DailyQuestions.Where(q => q.Type == QuestionType.Makelaar && q.QuizItemId != null)
+            .Select(q => q.QuizItemId!.Value).ToListAsync())
+            .Concat(await db.MatchQuestions.Where(q => q.QuizItemId != null).Select(q => q.QuizItemId!.Value).ToListAsync()).ToHashSet();
         int added = 0, updated = 0, kept = 0, skipped = 0, retired = 0;
         var seen = new HashSet<(QuestionType, string)>();
         var readTypes = new HashSet<QuestionType>();
@@ -83,6 +87,8 @@ public class QuestionSeeder(QuizDbContext db, IWebHostEnvironment env, ILogger<Q
                 // Een gespeeld artikel idem: nieuwe tekst mag, maar niet als de gaten wijzigen (dan blijft het oude staan).
                 if (playedArticles.Contains(item.Id) && !QuestionEngine.KrantGaps(item.Data).SequenceEqual(QuestionEngine.KrantGaps(data)))
                     logger.LogWarning("Artikel {Key} is al gespeeld: de nieuwe gaten worden niet overgenomen.", key);
+                else if (info.Type == QuestionType.Makelaar && playedRounds.Contains(item.Id) &&!QuestionEngine.MakelaarCast(item.Data).SequenceEqual(QuestionEngine.MakelaarCast(data)))
+                    logger.LogWarning("Makelaarsronde {Key} is al gespeeld: een nieuwe portefeuille of nieuwe antwoorden worden niet overgenomen.", key);
                 else if (!playedMaps.Contains(item.Id) || QuestionEngine.KaartAnswers(item.Data).SequenceEqual(QuestionEngine.KaartAnswers(data))) item.Data = data;
                 else logger.LogWarning("Kaart {Key} is al gespeeld: de nieuwe spelden worden niet overgenomen. Een gewijzigde kaart heeft een nieuwe sleutel nodig (land, competitie en seizoen), bv. een ander seizoen.", key);
                 item.Difficulty = Difficulty.Clamp(meta.Difficulty);
@@ -167,6 +173,14 @@ public class QuestionSeeder(QuizDbContext db, IWebHostEnvironment env, ILogger<Q
                     {
                         Rows = d.Rows.Select(r => r with { Answer = string.IsNullOrWhiteSpace(r.Answer) ? null : r.Answer.Trim() }).ToList(),
                         Names = d.Names.Select(n => new LijstNaam(n.Name?.Trim() ?? "", n.Aliases ?? [])).ToList(),
+                    }))
+                    : (null, ""),
+                // De Makelaar: namen getrimd, zodat een antwoord en een kaart in de portefeuille altijd bij elkaar passen.
+                QuestionType.Makelaar => e.Deserialize<MakelaarData>(Json) is { Portfolio: not null, Calls: not null } d
+                    ? (d.Title, QuestionEngine.Serialize(d with
+                    {
+                        Portfolio = d.Portfolio.Select(p => p?.Trim() ?? "").ToList(),
+                        Calls = d.Calls.Select(c => c with { Answer = c.Answer?.Trim() ?? "", Decoy = c.Decoy?.Trim(), Eisen = c.Eisen ?? [] }).ToList(),
                     }))
                     : (null, ""),
                 _ => (null, ""),

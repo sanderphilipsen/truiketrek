@@ -25,6 +25,7 @@ public static class QuestionDisplay
         QuestionType.Opstelling => $"{LineupFound(view)}/{view?.Lineup?.Count(s => s.IsBlank) ?? 0}",
         QuestionType.Krant or QuestionType.Lijst => $"{view?.Found ?? 0}/{view?.Total ?? 0}",
         QuestionType.Detective => (view?.Detective?.PointsNow ?? 0).ToString(),
+        QuestionType.Makelaar => (view?.Makelaar?.PointsNow ?? 0).ToString(),
         _ => "",
     };
 
@@ -46,6 +47,7 @@ public static class QuestionDisplay
         QuestionType.Opstelling or QuestionType.Lijst => "namen gevonden",
         QuestionType.Krant => "gaten ingevuld",
         QuestionType.Detective => "punten als je nu de dader aanwijst",
+        QuestionType.Makelaar => $"punten, +{QuestionRules.MakelaarDealPoints} per deal en commissie op het einde",
         QuestionType.Volgorde => "punten bij de juiste volgorde",
         QuestionType.Kaart => "juist geplaatst",
         QuestionType.Counter => $"spelers geraden (+{QuestionRules.CounterPointsPerPlayer} per speler)",

@@ -1,0 +1,147 @@
+@* De Makelaar tijdens het spelen: de deadline-klok, het telefoontje dat nu binnenkomt, de reactie op de vorige deal en de
+   portefeuille. Een tik kiest een speler, "Verkoop" sluit de deal (zo kost een mistik geen deal). *@
+
+@if (View?.Makelaar is { } m)
+{
+    <div class="makelaar">
+        <div class="makelaar-head">
+            <span class="makelaar-clock" aria-label="Klok van deadline day">@Clock</span>
+            <span class="makelaar-count">Telefoontje <b>@Math.Min(m.Call, m.Calls)</b>/@m.Calls</span>
+        </div>
+
+        @if (m.Club is { } club)
+        {
+            <div class="makelaar-call" @key="m.Call">
+                <div class="makelaar-caller"><Icon Name="handshake" /> <b>@club</b> belt</div>
+                <ul class="makelaar-eisen" aria-label="Wat @club zoekt">
+                    @foreach (var eis in m.Eisen)
+                    {
+                        <li>@eis</li>
+                    }
+                </ul>
+            </div>
+        }
+
+        <div class="makelaar-feedback" role="status" aria-live="polite">
+            @if (_scouted is not null && _scoutedAt == m.Deals.Count)
+            {
+                <div class="makelaar-fb scout" @key="_scouted">
+                    <Icon Name="binoculars" />
+                    <span>De scout: @_scouted past bij geen enkele club. Die valt weg.</span>
+                </div>
+            }
+            else if (m.Deals.LastOrDefault() is { } last)
+            {
+                <div class="makelaar-fb @(last.Right ? "ok" : "bad")" @key="m.Deals.Count">
+                    <Icon Name="@(last.Right ? "check-circle" : "x-circle")" />
+                    <span>@(last.Right ? $"Deal rond! {last.Sold} tekent bij {last.Club}." : $"Medische keuring mislukt: {last.Club} zocht {last.Answer}.")</span>
+                </div>
+            }
+            else if (!ReadOnly)
+            {
+                <span class="light-text">Tik een speler aan die aan alle eisen voldoet. Elke speler verkoop je maar één keer.</span>
+            }
+        </div>
+
+        <div class="makelaar-portfolio" role="group" aria-label="Jouw portefeuille">
+            @for (var i = 0; i < m.Portfolio.Count; i++)
+            {
+                var index = i;
+                var card = m.Portfolio[i];
+                var gone = card.Sold || card.Scouted;
+                <button class="makelaar-card @(gone ? "gone" : "") @(_picked == i ? "picked" : "")"
+                        @onclick="() => Pick(index)" disabled="@(ReadOnly || gone || Busy || m.Club is null)"
+                        aria-pressed="@((_picked == i).ToString().ToLower())" aria-label="@CardLabel(card)">
+                    <span class="suspect-initials" aria-hidden="true">@Initials(card.Name)</span>
+                    <span class="suspect-name">@card.Name</span>
+                    @if (card.Sold) { <span class="suspect-tag">verkocht</span> }
+                    else if (card.Scouted) { <span class="suspect-tag scout">scout: past nergens</span> }
+                </button>
+            }
+        </div>
+
+        @if (!ReadOnly && m.Club is { } buyer)
+        {
+            <div class="detective-dock makelaar-dock">
+                @if (_picked is { } p && p < m.Portfolio.Count)
+                {
+                    <button class="btn primary big" @onclick="SellAsync" disabled="@Busy">
+                        <Icon Name="handshake" /> Verkoop @m.Portfolio[p].Name aan @buyer
+                    </button>
+                }
+                else
+                {
+                    <p class="detective-confirm light-text">Kies een speler uit je portefeuille.</p>
+                }
+                @if (m.ScoutAvailable)
+                {
+                    <button class="btn makelaar-scout" @onclick="ScoutAsync" disabled="@Busy">
+                        <Icon Name="binoculars" /> Bel de scout <small>(één speler die nergens past valt weg, −@QuestionRules.MakelaarScoutCost)</small>
+                    </button>
+                }
+            </div>
+        }
+    </div>
+}
+
+@code {
+    [Parameter] public QuestionView? View { get; set; }
+    [Parameter] public bool Busy { get; set; }
+    [Parameter] public bool ReadOnly { get; set; }
+
+    /// <summary>Hoeveel tijd er nog is: de klok loopt van 23:58:30 naar middernacht.</summary>
+    [Parameter] public double SecondsLeft { get; set; } = QuestionRules.MakelaarSeconds;
+
+    /// <summary>Stuurt "/scout" of een deal "telefoontje:kaart"; null als het mislukte.</summary>
+    [Parameter, EditorRequired] public Func<string, Task<QuestionPlay.Feedback?>> Send { get; set; } = null!;
+
+    /// <summary>De gekozen kaart (getoonde index) voor het huidige telefoontje.</summary>
+    private int? _picked;
+
+    /// <summary>Voor welk telefoontje de keuze geldt: bij een nieuw telefoontje begint de keuze leeg.</summary>
+    private int _pickedFor;
+
+    private string Clock
+    {
+        get
+        {
+            var left = (int)Math.Ceiling(Math.Clamp(SecondsLeft, 0, QuestionRules.MakelaarSeconds));
+            return left == 0 ? "00:00:00" : (TimeSpan.FromDays(1) - TimeSpan.FromSeconds(left)).ToString(@"hh\:mm\:ss");
+        }
+    }
+
+    protected override void OnParametersSet()
+    {
+        if (View?.Makelaar is { } m && m.Call != _pickedFor) (_pickedFor, _picked) = (m.Call, null);
+        if (_picked is { } p && View?.Makelaar?.Portfolio.ElementAtOrDefault(p) is { Sold: true } or { Scouted: true }) _picked = null;
+    }
+
+    private static string CardLabel(MakelaarKaart c) => c.Name + (c.Sold ? ", verkocht" : c.Scouted ? ", weggevallen door de scout" : "");
+
+    /// <summary>"DM" voor Dries Mertens; tussenvoegsels (van, der, ...) tellen niet mee.</summary>
+    private static string Initials(string name)
+    {
+        var words = name.Split(' ', StringSplitOptions.RemoveEmptyEntries).Where(w => char.IsUpper(w[0])).ToList();
+        return words.Count == 0 ? "?" : $"{words[0][0]}{(words.Count > 1 ? words[^1][0] : "")}";
+    }
+
+    private void Pick(int i) => _picked = _picked == i ? null : i;
+
+    private async Task SellAsync()
+    {
+        if (_picked is not { } card || View?.Makelaar is not { } m || Busy) return;
+        if (await Send(QuestionRules.MakelaarGuess(m.Call, card)) is not null) _picked = null;
+    }
+
+    private async Task ScoutAsync()
+    {
+        if (Busy) return;
+        var feedback = await Send(QuestionRules.MakelaarScout);
+        if (feedback?.View?.Makelaar is { } m && m.Portfolio.FirstOrDefault(k => k.Scouted) is { } gone)
+            (_scouted, _scoutedAt) = (gone.Name, m.Deals.Count);
+    }
+
+    /// <summary>Wie de scout liet wegvallen; de melding blijft staan tot de volgende deal.</summary>
+    private string? _scouted;
+    private int _scoutedAt;
+}

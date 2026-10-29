@@ -1,6 +1,6 @@
 namespace VoetbalQuiz.Shared;
 
-public enum QuestionType { WieBenIk, Snelvuur, Carriere, NietBij, Jaar, Emoji, Opstelling, Wissel, Rugnummer, Mannetje, Kluts, Counter, Volgorde, Krant, Detective, Kaart, Lijst, Fiche }
+public enum QuestionType { WieBenIk, Snelvuur, Carriere, NietBij, Jaar, Emoji, Opstelling, Wissel, Rugnummer, Mannetje, Kluts, Counter, Volgorde, Krant, Detective, Kaart, Lijst, Fiche, Makelaar }
 
 /// <summary>
 /// Vaste eigenschappen per vraagtype. Een dag is altijd maximaal 1000 punten waard.
@@ -48,6 +48,10 @@ public static class QuestionTypes
         new(QuestionType.Fiche, "Spelersfiche", "identification-card",
             "Een fiche zonder naam: lengte, geboortejaar en positie staan meteen open, daarna klappen interlands, land en club één voor één open. Een foute naam opent het volgende veld.",
             10, 100, "fiche"),
+        new(QuestionType.Makelaar, "De Makelaar", "handshake",
+            $"Deadline day: {QuestionRules.MakelaarCalls} clubs bellen met hun eisen. Tik de speler uit je portefeuille die erin past; " +
+            $"elke speler verkoop je maar één keer. {QuestionRules.MakelaarDealPoints} punten per deal, plus commissie voor de tijd die overblijft.",
+            5, QuestionRules.MakelaarDealPoints * QuestionRules.MakelaarCalls + QuestionRules.MakelaarCommission, "makelaar"),
     ];
 
     public static QuestionTypeInfo Get(QuestionType type) => All.First(t => t.Type == type);
@@ -280,12 +284,12 @@ public static class QuestionRules
 
     /// <summary>
     /// Types met deelpunten: de vraag is zelden helemaal juist, maar wat je vindt, telt. Alle solo-types
-    /// (<see cref="QuestionTypeInfo.Alone"/>: De Zondag, Detectivedag, de kaart) plus opstelling en counter.
+    /// (<see cref="QuestionTypeInfo.Alone"/>: De Zondag, Detectivedag, de kaart) plus opstelling, counter en De Makelaar.
     /// Hun punten tellen mee voor de XP ("Juiste antwoorden") ook als de vraag niet volledig juist is, en de dag- en
     /// special-overzichten tonen een deelscore als "deels" in plaats van fout, en het dagklassement telt ze apart als deels juist.
     /// </summary>
     public static bool PartialScores(QuestionType type) =>
-        QuestionTypes.Get(type).Alone || type is QuestionType.Opstelling or QuestionType.Counter;
+        QuestionTypes.Get(type).Alone || type is QuestionType.Opstelling or QuestionType.Counter or QuestionType.Makelaar;
 
     /// <summary>Niet helemaal juist, maar wel punten bij een type met deelpunten (<see cref="PartialScores"/>): deels juist, geen fout.</summary>
     public static bool IsPartial(bool correct, int points, QuestionType type) => !correct && points > 0 && PartialScores(type);
@@ -367,6 +371,71 @@ public static class QuestionRules
 
     /// <summary>Detectivedag: deze "gok" roept de volgende getuige op; een getal is een beschuldiging (de verdachte).</summary>
     public const string DetectiveNextClue = "/getuige";
+
+    /// <summary>De Makelaar: één klok voor de hele ronde, van 23:58:30 tot middernacht.</summary>
+    public const double MakelaarSeconds = 90;
+
+    /// <summary>De Makelaar: zoveel spelers in de portefeuille en zoveel telefoontjes; de rest zijn lokkers.</summary>
+    public const int MakelaarPortfolio = 8, MakelaarCalls = 5;
+
+    /// <summary>
+    /// De Makelaar: zoveel punten per juiste deal, en hoogstens zoveel commissie: het deel van de klok dat nog over is
+    /// wanneer de laatste deal rond is, naar rato van de juiste deals. Wie niet alle telefoontjes afhandelt, krijgt geen commissie.
+    /// </summary>
+    public const int MakelaarDealPoints = 30, MakelaarCommission = 50;
+
+    /// <summary>De Makelaar: de scout bellen (één lokker valt weg) kan één keer per ronde en kost zoveel punten.</summary>
+    public const int MakelaarScoutCost = 20;
+
+    /// <summary>De Makelaar: deze "gok" belt de scout; een deal is "telefoontje:kaart" (zie <see cref="MakelaarGuess"/>).</summary>
+    public const string MakelaarScout = "/scout";
+
+    /// <summary>
+    /// De Makelaar: de deal voor telefoontje <paramref name="call"/> (1 = het eerste) met de getoonde kaart <paramref name="card"/>
+    /// (0 = de eerste). Een deal voor een ander telefoontje dan het huidige (een dubbele tik) doet niets.
+    /// </summary>
+    public static string MakelaarGuess(int call, int card) => $"{call}{KaartPinPrefix}{card}";
+
+    /// <summary>De Makelaar: de punten. Commissie enkel als alle telefoontjes afgehandeld zijn; de scout kost punten, nooit onder 0.</summary>
+    public static int MakelaarPoints(int right, bool allCalls, double secondsLeft, bool scout)
+    {
+        var commission = allCalls
+            ? (int)Math.Round(MakelaarCommission * (double)right / MakelaarCalls * Math.Clamp(secondsLeft / MakelaarSeconds, 0, 1))
+            : 0;
+        return Math.Max(0, right * MakelaarDealPoints + commission - (scout ? MakelaarScoutCost : 0));
+    }
+
+    /// <summary>
+    /// De Makelaar: de velden waarmee een eis controleerbaar wordt tegen de spelersfiche (<see cref="FicheData"/>).
+    /// positie: een van de posities ("Spits|Linksbuiten"), land: de nationaliteit, de rest een grens (inclusief).
+    /// </summary>
+    public static readonly string[] MakelaarVelden =
+        ["positie", "land", "minLengte", "maxLengte", "geborenVanaf", "geborenTot", "minInterlands", "maxInterlands"];
+
+    /// <summary>
+    /// De Makelaar: voldoet deze speler aan de eis? Null als de eis niet gestructureerd is (vrije tekst, bv. een carrière-eis)
+    /// of de waarde ongeldig is.
+    /// </summary>
+    public static bool? MakelaarFits(MakelaarEis eis, FicheData f)
+    {
+        if (string.IsNullOrWhiteSpace(eis.Veld) || string.IsNullOrWhiteSpace(eis.Waarde)) return null;
+        var waarde = eis.Waarde.Trim();
+        if (eis.Veld == "positie")
+            return waarde.Split('|', StringSplitOptions.TrimEntries | StringSplitOptions.RemoveEmptyEntries)
+                .Any(p => string.Equals(p, f.Position, StringComparison.OrdinalIgnoreCase));
+        if (eis.Veld == "land") return string.Equals(waarde, f.Country, StringComparison.OrdinalIgnoreCase);
+        if (!int.TryParse(waarde, out var n)) return null;
+        return eis.Veld switch
+        {
+            "minLengte" => f.Height >= n,
+            "maxLengte" => f.Height <= n,
+            "geborenVanaf" => f.BirthYear >= n,
+            "geborenTot" => f.BirthYear <= n,
+            "minInterlands" => f.Caps >= n,
+            "maxInterlands" => f.Caps <= n,
+            _ => null,
+        };
+    }
 
     /// <summary>Lijst: één klok voor de hele lijst.</summary>
     public const double LijstSeconds = 240;
@@ -687,6 +756,35 @@ public record DetectiveView(List<DetectiveCard> Suspects, List<string> Clues, in
 
 /// <summary>Detectivedag, het dossier achteraf: per verdachte de eerste verklaring (1..n) die hem uitsloot, en waarom.</summary>
 public record DetectiveVerdict(string Name, string Card, bool IsCulprit, bool Accused, int? Clue, string? Reason);
+
+/// <summary>
+/// De Makelaar: een eis van een club. Text staat op het scherm. Veld en Waarde (optioneel, zie
+/// <see cref="QuestionRules.MakelaarVelden"/>) maken de eis controleerbaar tegen de spelersfiches; zonder is het een vrije
+/// eis (bv. "speelde in de Serie A") die de redactie zelf nakijkt.
+/// </summary>
+public record MakelaarEis(string Text, string? Veld = null, string? Waarde = null);
+
+/// <summary>
+/// De Makelaar: een telefoontje. Answer: de enige speler uit de portefeuille die aan alle eisen voldoet. Decoy: de lokker
+/// die aan bijna alle eisen voldoet (die valt eerst weg als je de scout belt). Why: korte uitleg voor na afloop.
+/// </summary>
+public record MakelaarCall(string Club, List<MakelaarEis> Eisen, string Answer, string? Decoy = null, string? Why = null);
+
+/// <summary>De Makelaar: één ronde. Portfolio: de spelers (de server schudt ze); Calls in de volgorde waarin ze bellen.</summary>
+public record MakelaarData(string Title, List<string> Portfolio, List<MakelaarCall> Calls);
+
+/// <summary>De Makelaar: een kaart in de portefeuille. Sold: verkocht (juist of fout), Scouted: weggevallen door de scout.</summary>
+public record MakelaarKaart(string Name, bool Sold, bool Scouted);
+
+/// <summary>De Makelaar: een afgehandeld telefoontje. Answer: de juiste speler, enkel bij een foute deal.</summary>
+public record MakelaarDeal(string Club, string Sold, bool Right, string? Answer);
+
+/// <summary>
+/// De Makelaar tijdens het spelen: de portefeuille (in de getoonde volgorde), het huidige telefoontje (Call 1..Calls; Club
+/// null als alles afgehandeld is), de deals tot nu en of de scout nog kan. Nooit wie bij een open telefoontje past.
+/// </summary>
+public record MakelaarView(List<MakelaarKaart> Portfolio, string? Club, List<string> Eisen, int Call, int Calls,
+    List<MakelaarDeal> Deals, bool ScoutAvailable, int PointsNow);
 
 /// <summary>Een plaats in een opstelling zoals de speler hem ziet (Name null = nog in te vullen).</summary>
 public record LineupSlot(string Position, string? Name, bool IsBlank);

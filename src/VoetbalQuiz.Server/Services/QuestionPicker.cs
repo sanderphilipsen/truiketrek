@@ -103,8 +103,8 @@ public class QuestionPicker(QuizDbContext db, TimeProvider clock, ILogger<Questi
     /// </summary>
     public async Task<List<DailyQuestion>?> BuildOnlineAsync(List<QuestionType> types, int questions)
     {
-        var (pool, dailyItems) = await OnlinePoolAsync();
-        return await BuildMixAsync(types, null, pool, dailyItems, questions);
+        var (pool, dailyItems, dailyNames) = await OnlinePoolAsync();
+        return await BuildMixAsync(types, null, pool, dailyItems, questions, avoidNames: dailyNames);
     }
 
     /// <summary>
@@ -113,23 +113,27 @@ public class QuestionPicker(QuizDbContext db, TimeProvider clock, ILogger<Questi
     /// </summary>
     public async Task<DailyQuestion?> BuildReplacementAsync(QuestionType type, IEnumerable<int> usedPlayers, IEnumerable<int> usedItems)
     {
-        var (pool, dailyItems) = await OnlinePoolAsync();
+        var (pool, dailyItems, dailyNames) = await OnlinePoolAsync();
         // Geen terugval op spelers die al in het partijtje zaten: liever geen wissel dan een vraag die iedereen al zag.
         var used = usedPlayers.ToHashSet();
         var part = await BuildAsync(type, 1, null, QuestionTypes.Get(type).FromPlayers ? pool.Where(p => !used.Contains(p.Id)).ToList() : null,
-            used, [.. dailyItems, .. usedItems]);
+            used, [.. dailyItems, .. usedItems], avoidNames: dailyNames);
         return part?.FirstOrDefault();
     }
 
-    /// <summary>Spelers en vragen voor online: alles behalve wat in de daily van vandaag zit.</summary>
-    private async Task<(List<Player> Pool, HashSet<int> DailyItems)> OnlinePoolAsync()
+    /// <summary>
+    /// Spelers en vragen voor online: alles behalve wat in de daily van vandaag zit, plus de namen die een fiche of
+    /// makelaarsronde van de daily zou verklappen (<see cref="QuestionEngine.SpoilerNames"/>).
+    /// </summary>
+    private async Task<(List<Player> Pool, HashSet<int> DailyItems, HashSet<string> DailyNames)> OnlinePoolAsync()
     {
-        var daily = await db.DailyQuestions.Where(q => q.DailyChallenge.Date == Today).ToListAsync();
+        var daily = await db.DailyQuestions.Include(q => q.QuizItem).Where(q => q.DailyChallenge.Date == Today).ToListAsync();
         var dailyPlayers = daily.SelectMany(QuestionContent.PlayersOf).ToHashSet();
         var dailyItems = daily.Where(q => q.QuizItemId != null).Select(q => q.QuizItemId!.Value).ToHashSet();
+        var dailyNames = daily.Where(q => q.QuizItem is not null).SelectMany(q => QuestionEngine.SpoilerNames(q.Type, q.QuizItem!.Data)).ToHashSet();
         var fresh = Fresh;
         var pool = await db.Players.Where(p => p.Status != PlayerStatus.Rejected && (p.AsOf == null || p.AsOf >= fresh) && !dailyPlayers.Contains(p.Id)).ToListAsync();
-        return (pool, dailyItems);
+        return (pool, dailyItems, dailyNames);
     }
 
     // ---------- Selectie ----------
@@ -137,10 +141,12 @@ public class QuestionPicker(QuizDbContext db, TimeProvider clock, ILogger<Questi
     /// <summary>Stelt een reeks samen volgens <see cref="QuestionTypes.Mix"/>; null als een type te weinig vragen heeft.</summary>
     private async Task<List<DailyQuestion>?> BuildMixAsync(
         List<QuestionType> types, string? tag, List<Player>? playerPool = null, HashSet<int>? excludeItems = null, int? questions = null,
-        string? kaartCountry = null)
+        string? kaartCountry = null, HashSet<string>? avoidNames = null)
     {
         var all = new List<DailyQuestion>();
         var usedPlayers = new HashSet<int>();
+        // Namen die een fiche of makelaarsronde in deze reeks al toont: de volgende types vermijden ze (zie BuildAsync).
+        var usedNames = new HashSet<string>(avoidNames ?? []);
         var mix = questions is { } n ? QuestionTypes.Mix(types, n) : QuestionTypes.Mix(types);
         // Daily en specials volgen het moeilijkheidsplan, verdeeld over de types; online kiest willekeurig.
         var plan = questions is null
@@ -152,9 +158,10 @@ public class QuestionPicker(QuizDbContext db, TimeProvider clock, ILogger<Questi
         {
             var targets = plan is null ? null : Enumerable.Range(0, count).Select(_ => plan.Dequeue()).ToList();
             var part = await BuildAsync(type, count, tag, QuestionTypes.Get(type).FromPlayers ? playerPool : null, usedPlayers, excludeItems, targets,
-                kaartCountry, vrouwenLeft);
+                kaartCountry, vrouwenLeft, usedNames);
             if (part is null) return null;
             all.AddRange(part);
+            usedNames.UnionWith(part.Where(q => q.QuizItem is not null).SelectMany(q => QuestionEngine.SpoilerNames(q.Type, q.QuizItem!.Data)));
             vrouwenLeft -= part.Count(IsVrouwen);
         }
         // Afwisselen tussen de types in plaats van ze te groeperen. Daily en specials lopen op van makkelijk naar moeilijk
@@ -171,7 +178,8 @@ public class QuestionPicker(QuizDbContext db, TimeProvider clock, ILogger<Questi
     /// </summary>
     private async Task<List<DailyQuestion>?> BuildAsync(
         QuestionType type, int count, string? tag, List<Player>? playerPool = null, HashSet<int>? usedPlayers = null,
-        HashSet<int>? excludeItems = null, List<int>? targets = null, string? kaartCountry = null, int? vrouwenLeft = null)
+        HashSet<int>? excludeItems = null, List<int>? targets = null, string? kaartCountry = null, int? vrouwenLeft = null,
+        HashSet<string>? avoidNames = null)
     {
         if (QuestionTypes.Get(type).FromPlayers)
         {
@@ -203,7 +211,7 @@ public class QuestionPicker(QuizDbContext db, TimeProvider clock, ILogger<Questi
                 .Take(count).ToList();
         }
 
-        var items = await PickItemsAsync(type, count, tag, excludeItems, targets, vrouwenLeft);
+        var items = await PickItemsAsync(type, count, tag, excludeItems, targets, vrouwenLeft, avoidNames);
         return items.Count < count
             ? null
             : items.OrderBy(i => i.Difficulty).ThenBy(_ => Random.Shared.Next())
@@ -278,7 +286,7 @@ public class QuestionPicker(QuizDbContext db, TimeProvider clock, ILogger<Questi
     /// <paramref name="exclude"/> (online): deze vragen niet, en verder willekeurig, zodat de rotatie van de daily ongemoeid blijft.
     /// </summary>
     private async Task<List<QuizItem>> PickItemsAsync(QuestionType type, int count, string? tag, HashSet<int>? exclude = null,
-        List<int>? targets = null, int? vrouwenLeft = null)
+        List<int>? targets = null, int? vrouwenLeft = null, HashSet<string>? avoidNames = null)
     {
         var lastUsed = exclude is not null ? new Dictionary<int, DateOnly>() : await db.DailyQuestions
             .Where(q => q.QuizItemId != null)
@@ -296,6 +304,13 @@ public class QuestionPicker(QuizDbContext db, TimeProvider clock, ILogger<Questi
             .ThenBy(i => lastUsed.TryGetValue(i.Id, out var d) ? d : DateOnly.MinValue)
             .ThenBy(_ => Random.Shared.Next())
             .ToList();
+
+        // Een fiche of makelaarsronde over een speler die de reeks (of online: de daily) al toont, liever niet. Zijn er te
+        // weinig andere, dan toch: een reeks met een kleine verklapper is beter dan geen reeks.
+        if (avoidNames is { Count: > 0 }
+            && ordered.Where(i => !QuestionEngine.SpoilerNames(type, i.Data).Any(avoidNames.Contains)).ToList() is var clean
+            && clean.Count >= count)
+            ordered = clean;
 
         // Is het antwoord het onderwerp (zie QuestionRules.AnswerIsSubject), dan nooit twee keer dezelfde speler of club op één dag.
         string Subject(QuizItem i) =>
@@ -378,9 +393,9 @@ public class QuestionPicker(QuizDbContext db, TimeProvider clock, ILogger<Questi
 
     /// <summary>
     /// Een solo-type (<see cref="QuestionTypeInfo.Alone"/>: een artikel van De Zondag, een zaak, een kaart) enkel als het goedgekeurd is:
-    /// het is een hele dag, een fout weegt dan te zwaar.
+    /// het is een hele dag, een fout weegt dan te zwaar. Ook een makelaarsronde: die steunt op een gecontroleerde unieke toewijzing.
     /// </summary>
-    private static bool ApprovedOnly(QuestionType type) => QuestionTypes.Get(type).Alone;
+    private static bool ApprovedOnly(QuestionType type) => QuestionTypes.Get(type).Alone || type == QuestionType.Makelaar;
 
     /// <summary>
     /// Kiest per gewenste moeilijkheid uit <paramref name="targets"/> één kandidaat: eerst de laagste <paramref name="tier"/>

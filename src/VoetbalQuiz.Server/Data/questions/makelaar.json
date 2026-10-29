@@ -1,0 +1,1760 @@
+[
+  {
+    "title": "Deadline day bij de Rode Duivels",
+    "portfolio": [
+      "Jan Vertonghen",
+      "Eden Hazard",
+      "Marouane Fellaini",
+      "Axel Witsel",
+      "Dries Mertens",
+      "Thibaut Courtois",
+      "Toby Alderweireld",
+      "Jérémy Doku"
+    ],
+    "calls": [
+      {
+        "club": "Galatasaray",
+        "eisen": [
+          {
+            "text": "Een linksbuiten",
+            "veld": "positie",
+            "waarde": "Linksbuiten"
+          },
+          {
+            "text": "Hoogstens 1,74 m",
+            "veld": "maxLengte",
+            "waarde": "174"
+          },
+          {
+            "text": "Geboren vóór 1990",
+            "veld": "geborenTot",
+            "waarde": "1989"
+          }
+        ],
+        "answer": "Dries Mertens",
+        "decoy": "Jérémy Doku",
+        "why": "linksbuiten van 1,69 m, geboren in 1987"
+      },
+      {
+        "club": "Shandong Taishan",
+        "eisen": [
+          {
+            "text": "Een middenvelder",
+            "veld": "positie",
+            "waarde": "Middenvelder|Verdedigende middenvelder"
+          },
+          {
+            "text": "Minstens 1,90 m",
+            "veld": "minLengte",
+            "waarde": "190"
+          }
+        ],
+        "answer": "Marouane Fellaini",
+        "decoy": "Axel Witsel",
+        "why": "middenvelder van 1,94 m"
+      },
+      {
+        "club": "Real Madrid",
+        "eisen": [
+          {
+            "text": "Een doelman",
+            "veld": "positie",
+            "waarde": "Doelman"
+          },
+          {
+            "text": "Minstens 1,95 m",
+            "veld": "minLengte",
+            "waarde": "195"
+          }
+        ],
+        "answer": "Thibaut Courtois",
+        "why": "doelman van 2,01 m"
+      },
+      {
+        "club": "Royal Antwerp FC",
+        "eisen": [
+          {
+            "text": "Een centrale verdediger",
+            "veld": "positie",
+            "waarde": "Centrale verdediger"
+          },
+          {
+            "text": "Hoogstens 140 interlands",
+            "veld": "maxInterlands",
+            "waarde": "140"
+          }
+        ],
+        "answer": "Toby Alderweireld",
+        "decoy": "Jan Vertonghen",
+        "why": "centrale verdediger met 127 interlands (Vertonghen heeft er 157)"
+      },
+      {
+        "club": "Manchester City",
+        "eisen": [
+          {
+            "text": "Een linksbuiten",
+            "veld": "positie",
+            "waarde": "Linksbuiten"
+          },
+          {
+            "text": "Geboren in 2000 of later",
+            "veld": "geborenVanaf",
+            "waarde": "2000"
+          }
+        ],
+        "answer": "Jérémy Doku",
+        "decoy": "Eden Hazard",
+        "why": "linksbuiten, geboren in 2002"
+      }
+    ],
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dries_Mertens",
+      "https://en.wikipedia.org/wiki/Marouane_Fellaini",
+      "https://en.wikipedia.org/wiki/Thibaut_Courtois",
+      "https://en.wikipedia.org/wiki/Toby_Alderweireld",
+      "https://en.wikipedia.org/wiki/J%C3%A9r%C3%A9my_Doku"
+    ],
+    "tags": [
+      "rode-duivels",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "title": "Klassiekers op de transfermarkt",
+    "portfolio": [
+      "Enzo Scifo",
+      "Marc Wilmots",
+      "Jan Ceulemans",
+      "Franky Van der Elst",
+      "Eric Gerets",
+      "Georges Grün",
+      "Luc Nilis",
+      "Marc Degryse"
+    ],
+    "calls": [
+      {
+        "club": "Sporting Lokeren",
+        "eisen": [
+          {
+            "text": "Een spits",
+            "veld": "positie",
+            "waarde": "Spits"
+          },
+          {
+            "text": "Hoogstens 1,74 m",
+            "veld": "maxLengte",
+            "waarde": "174"
+          }
+        ],
+        "answer": "Marc Degryse",
+        "decoy": "Luc Nilis",
+        "why": "spits van 1,72 m"
+      },
+      {
+        "club": "Schalke 04",
+        "eisen": [
+          {
+            "text": "Een aanvallende middenvelder",
+            "veld": "positie",
+            "waarde": "Aanvallende middenvelder"
+          },
+          {
+            "text": "Geboren in 1968 of later",
+            "veld": "geborenVanaf",
+            "waarde": "1968"
+          }
+        ],
+        "answer": "Marc Wilmots",
+        "decoy": "Enzo Scifo",
+        "why": "aanvallende middenvelder, geboren in 1969"
+      },
+      {
+        "club": "KV Mechelen",
+        "eisen": [
+          {
+            "text": "Een middenvelder",
+            "veld": "positie",
+            "waarde": "Middenvelder|Verdedigende middenvelder"
+          },
+          {
+            "text": "Minstens 1,90 m",
+            "veld": "minLengte",
+            "waarde": "190"
+          }
+        ],
+        "answer": "Jan Ceulemans",
+        "decoy": "Franky Van der Elst",
+        "why": "middenvelder van 1,91 m"
+      },
+      {
+        "club": "PSV",
+        "eisen": [
+          {
+            "text": "Een verdediger",
+            "veld": "positie",
+            "waarde": "Centrale verdediger|Rechtsachter"
+          },
+          {
+            "text": "Minstens 80 interlands",
+            "veld": "minInterlands",
+            "waarde": "80"
+          }
+        ],
+        "answer": "Eric Gerets",
+        "decoy": "Georges Grün",
+        "why": "rechtsachter met 86 interlands (Grün heeft er 77)"
+      },
+      {
+        "club": "AJ Auxerre",
+        "eisen": [
+          {
+            "text": "Een aanvallende middenvelder",
+            "veld": "positie",
+            "waarde": "Aanvallende middenvelder"
+          },
+          {
+            "text": "Minstens 80 interlands",
+            "veld": "minInterlands",
+            "waarde": "80"
+          }
+        ],
+        "answer": "Enzo Scifo",
+        "why": "aanvallende middenvelder met 84 interlands"
+      }
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marc_Degryse",
+      "https://en.wikipedia.org/wiki/Marc_Wilmots",
+      "https://en.wikipedia.org/wiki/Jan_Ceulemans",
+      "https://en.wikipedia.org/wiki/Eric_Gerets",
+      "https://en.wikipedia.org/wiki/Enzo_Scifo"
+    ],
+    "tags": [
+      "rode-duivels",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "title": "Wereldsterren in de uitverkoop",
+    "portfolio": [
+      "Thierry Henry",
+      "Karim Benzema",
+      "Wayne Rooney",
+      "Zlatan Ibrahimović",
+      "Xavi Hernández",
+      "Andrés Iniesta",
+      "Iker Casillas",
+      "Gianluigi Buffon"
+    ],
+    "calls": [
+      {
+        "club": "Olympique Lyon",
+        "eisen": [
+          {
+            "text": "Een spits",
+            "veld": "positie",
+            "waarde": "Spits"
+          },
+          {
+            "text": "Uit Frankrijk",
+            "veld": "land",
+            "waarde": "Frankrijk"
+          },
+          {
+            "text": "Geboren in 1985 of later",
+            "veld": "geborenVanaf",
+            "waarde": "1985"
+          }
+        ],
+        "answer": "Karim Benzema",
+        "decoy": "Thierry Henry",
+        "why": "Franse spits, geboren in 1987"
+      },
+      {
+        "club": "FC Porto",
+        "eisen": [
+          {
+            "text": "Een doelman",
+            "veld": "positie",
+            "waarde": "Doelman"
+          },
+          {
+            "text": "Uit Spanje",
+            "veld": "land",
+            "waarde": "Spanje"
+          }
+        ],
+        "answer": "Iker Casillas",
+        "decoy": "Gianluigi Buffon",
+        "why": "Spaanse doelman"
+      },
+      {
+        "club": "Al Sadd",
+        "eisen": [
+          {
+            "text": "Een middenvelder",
+            "veld": "positie",
+            "waarde": "Middenvelder"
+          },
+          {
+            "text": "Geboren vóór 1983",
+            "veld": "geborenTot",
+            "waarde": "1982"
+          }
+        ],
+        "answer": "Xavi Hernández",
+        "decoy": "Andrés Iniesta",
+        "why": "middenvelder, geboren in 1980 (Iniesta in 1984)"
+      },
+      {
+        "club": "AC Milan",
+        "eisen": [
+          {
+            "text": "Een spits",
+            "veld": "positie",
+            "waarde": "Spits"
+          },
+          {
+            "text": "Minstens 1,90 m",
+            "veld": "minLengte",
+            "waarde": "190"
+          }
+        ],
+        "answer": "Zlatan Ibrahimović",
+        "decoy": "Thierry Henry",
+        "why": "spits van 1,95 m"
+      },
+      {
+        "club": "DC United",
+        "eisen": [
+          {
+            "text": "Een spits",
+            "veld": "positie",
+            "waarde": "Spits"
+          },
+          {
+            "text": "Hoogstens 1,80 m",
+            "veld": "maxLengte",
+            "waarde": "180"
+          }
+        ],
+        "answer": "Wayne Rooney",
+        "decoy": "Thierry Henry",
+        "why": "spits van 1,76 m"
+      }
+    ],
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Karim_Benzema",
+      "https://en.wikipedia.org/wiki/Iker_Casillas",
+      "https://en.wikipedia.org/wiki/Xavi",
+      "https://en.wikipedia.org/wiki/Zlatan_Ibrahimovi%C4%87",
+      "https://en.wikipedia.org/wiki/Wayne_Rooney"
+    ],
+    "tags": [],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "title": "Deadline day in de Premier League",
+    "portfolio": [
+      "Didier Drogba",
+      "Michael Owen",
+      "Emile Heskey",
+      "Patrick Vieira",
+      "Michael Essien",
+      "Mohamed Salah",
+      "Nwankwo Kanu",
+      "Gareth Barry"
+    ],
+    "calls": [
+      {
+        "club": "Newcastle United",
+        "eisen": [
+          {
+            "text": "Een spits",
+            "veld": "positie",
+            "waarde": "Spits"
+          },
+          {
+            "text": "Uit Engeland",
+            "veld": "land",
+            "waarde": "Engeland"
+          },
+          {
+            "text": "Hoogstens 1,80 m",
+            "veld": "maxLengte",
+            "waarde": "180"
+          }
+        ],
+        "answer": "Michael Owen",
+        "decoy": "Emile Heskey",
+        "why": "Engelse spits van 1,73 m"
+      },
+      {
+        "club": "Arsenal",
+        "eisen": [
+          {
+            "text": "Een middenvelder",
+            "veld": "positie",
+            "waarde": "Middenvelder"
+          },
+          {
+            "text": "Minstens 1,90 m",
+            "veld": "minLengte",
+            "waarde": "190"
+          }
+        ],
+        "answer": "Patrick Vieira",
+        "decoy": "Michael Essien",
+        "why": "middenvelder van 1,92 m"
+      },
+      {
+        "club": "Liverpool",
+        "eisen": [
+          {
+            "text": "Een rechtsbuiten",
+            "veld": "positie",
+            "waarde": "Rechtsbuiten"
+          },
+          {
+            "text": "Geboren in 1990 of later",
+            "veld": "geborenVanaf",
+            "waarde": "1990"
+          }
+        ],
+        "answer": "Mohamed Salah",
+        "why": "rechtsbuiten, geboren in 1992"
+      },
+      {
+        "club": "Portsmouth",
+        "eisen": [
+          {
+            "text": "Een spits",
+            "veld": "positie",
+            "waarde": "Spits"
+          },
+          {
+            "text": "Minstens 1,95 m",
+            "veld": "minLengte",
+            "waarde": "195"
+          }
+        ],
+        "answer": "Nwankwo Kanu",
+        "decoy": "Didier Drogba",
+        "why": "spits van 1,97 m"
+      },
+      {
+        "club": "Chelsea",
+        "eisen": [
+          {
+            "text": "Een spits",
+            "veld": "positie",
+            "waarde": "Spits"
+          },
+          {
+            "text": "Minstens 100 interlands",
+            "veld": "minInterlands",
+            "waarde": "100"
+          }
+        ],
+        "answer": "Didier Drogba",
+        "decoy": "Emile Heskey",
+        "why": "spits met 105 interlands"
+      }
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Michael_Owen",
+      "https://en.wikipedia.org/wiki/Patrick_Vieira",
+      "https://en.wikipedia.org/wiki/Mohamed_Salah",
+      "https://en.wikipedia.org/wiki/Kanu_(footballer)",
+      "https://en.wikipedia.org/wiki/Didier_Drogba"
+    ],
+    "tags": [],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "title": "Telefoon uit de Jupiler Pro League",
+    "portfolio": [
+      "Hans Vanaken",
+      "Brandon Mechele",
+      "Mbark Boussoufa",
+      "Dieumerci Mbokani",
+      "Milan Jovanović",
+      "Aleksandar Mitrović",
+      "Jelle Van Damme",
+      "Timmy Simons"
+    ],
+    "calls": [
+      {
+        "club": "KAA Gent",
+        "eisen": [
+          {
+            "text": "Een aanvallende middenvelder",
+            "veld": "positie",
+            "waarde": "Aanvallende middenvelder"
+          },
+          {
+            "text": "Hoogstens 1,75 m",
+            "veld": "maxLengte",
+            "waarde": "175"
+          }
+        ],
+        "answer": "Mbark Boussoufa",
+        "decoy": "Hans Vanaken",
+        "why": "aanvallende middenvelder van 1,67 m"
+      },
+      {
+        "club": "Fulham",
+        "eisen": [
+          {
+            "text": "Een spits",
+            "veld": "positie",
+            "waarde": "Spits"
+          },
+          {
+            "text": "Uit Servië",
+            "veld": "land",
+            "waarde": "Servië"
+          }
+        ],
+        "answer": "Aleksandar Mitrović",
+        "decoy": "Milan Jovanović",
+        "why": "Servische spits"
+      },
+      {
+        "club": "Club Brugge",
+        "eisen": [
+          {
+            "text": "Een centrale verdediger",
+            "veld": "positie",
+            "waarde": "Centrale verdediger"
+          },
+          {
+            "text": "Geboren in 1990 of later",
+            "veld": "geborenVanaf",
+            "waarde": "1990"
+          }
+        ],
+        "answer": "Brandon Mechele",
+        "decoy": "Jelle Van Damme",
+        "why": "centrale verdediger, geboren in 1993"
+      },
+      {
+        "club": "KRC Genk",
+        "eisen": [
+          {
+            "text": "Een aanvallende middenvelder",
+            "veld": "positie",
+            "waarde": "Aanvallende middenvelder"
+          },
+          {
+            "text": "Minstens 1,90 m",
+            "veld": "minLengte",
+            "waarde": "190"
+          }
+        ],
+        "answer": "Hans Vanaken",
+        "why": "aanvallende middenvelder van 1,95 m"
+      },
+      {
+        "club": "1. FC Nürnberg",
+        "eisen": [
+          {
+            "text": "Een verdedigende middenvelder",
+            "veld": "positie",
+            "waarde": "Verdedigende middenvelder"
+          },
+          {
+            "text": "Minstens 90 interlands",
+            "veld": "minInterlands",
+            "waarde": "90"
+          }
+        ],
+        "answer": "Timmy Simons",
+        "why": "verdedigende middenvelder met 94 interlands"
+      }
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mbark_Boussoufa",
+      "https://en.wikipedia.org/wiki/Aleksandar_Mitrovi%C4%87",
+      "https://en.wikipedia.org/wiki/Brandon_Mechele",
+      "https://en.wikipedia.org/wiki/Hans_Vanaken",
+      "https://en.wikipedia.org/wiki/Timmy_Simons"
+    ],
+    "tags": [
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "title": "Oranje en de Eredivisie",
+    "portfolio": [
+      "Arjen Robben",
+      "Robin van Persie",
+      "Dennis Bergkamp",
+      "Edgar Davids",
+      "Paul Bosvelt",
+      "Ruud Vormer",
+      "Luis Suárez",
+      "Nwankwo Kanu"
+    ],
+    "calls": [
+      {
+        "club": "Feyenoord",
+        "eisen": [
+          {
+            "text": "Een verdedigende middenvelder",
+            "veld": "positie",
+            "waarde": "Verdedigende middenvelder"
+          },
+          {
+            "text": "Hoogstens 30 interlands",
+            "veld": "maxInterlands",
+            "waarde": "30"
+          }
+        ],
+        "answer": "Paul Bosvelt",
+        "decoy": "Edgar Davids",
+        "why": "verdedigende middenvelder, 24 interlands (Edgar Davids: 74 interlands)"
+      },
+      {
+        "club": "FC Barcelona",
+        "eisen": [
+          {
+            "text": "Een spits",
+            "veld": "positie",
+            "waarde": "Spits"
+          },
+          {
+            "text": "Uit Uruguay",
+            "veld": "land",
+            "waarde": "Uruguay"
+          }
+        ],
+        "answer": "Luis Suárez",
+        "decoy": "Nwankwo Kanu",
+        "why": "spits, uit Uruguay (Nwankwo Kanu: uit Nigeria)"
+      },
+      {
+        "club": "Arsenal",
+        "eisen": [
+          {
+            "text": "Een spits",
+            "veld": "positie",
+            "waarde": "Spits"
+          },
+          {
+            "text": "Geboren vóór 1970",
+            "veld": "geborenTot",
+            "waarde": "1969"
+          }
+        ],
+        "answer": "Dennis Bergkamp",
+        "decoy": "Robin van Persie",
+        "why": "spits, geboren in 1969 (Robin van Persie: geboren in 1983)"
+      },
+      {
+        "club": "Juventus",
+        "eisen": [
+          {
+            "text": "Een verdedigende middenvelder",
+            "veld": "positie",
+            "waarde": "Verdedigende middenvelder"
+          },
+          {
+            "text": "Hoogstens 1,70 m",
+            "veld": "maxLengte",
+            "waarde": "170"
+          }
+        ],
+        "answer": "Edgar Davids",
+        "decoy": "Paul Bosvelt",
+        "why": "verdedigende middenvelder, 1,69 m (Paul Bosvelt: 1,83 m)"
+      },
+      {
+        "club": "Portsmouth",
+        "eisen": [
+          {
+            "text": "Een spits",
+            "veld": "positie",
+            "waarde": "Spits"
+          },
+          {
+            "text": "Minstens 1,95 m",
+            "veld": "minLengte",
+            "waarde": "195"
+          }
+        ],
+        "answer": "Nwankwo Kanu",
+        "decoy": "Robin van Persie",
+        "why": "spits, 1,97 m (Robin van Persie: 1,86 m)"
+      }
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paul_Bosvelt",
+      "https://en.wikipedia.org/wiki/Luis_Su%C3%A1rez_(Uruguayan_footballer)",
+      "https://en.wikipedia.org/wiki/Dennis_Bergkamp",
+      "https://en.wikipedia.org/wiki/Edgar_Davids",
+      "https://en.wikipedia.org/wiki/Nwankwo_Kanu"
+    ],
+    "tags": [],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "title": "Les Bleus en de Ligue 1",
+    "portfolio": [
+      "Zinédine Zidane",
+      "Thierry Henry",
+      "Karim Benzema",
+      "Patrick Vieira",
+      "Robert Pirès",
+      "Christian Karembeu",
+      "Eden Hazard",
+      "Thorgan Hazard"
+    ],
+    "calls": [
+      {
+        "club": "Real Madrid",
+        "eisen": [
+          {
+            "text": "Een aanvallende middenvelder",
+            "veld": "positie",
+            "waarde": "Aanvallende middenvelder"
+          },
+          {
+            "text": "Geboren vóór 1975",
+            "veld": "geborenTot",
+            "waarde": "1974"
+          }
+        ],
+        "answer": "Zinédine Zidane",
+        "why": "aanvallende middenvelder, geboren in 1972"
+      },
+      {
+        "club": "Chelsea",
+        "eisen": [
+          {
+            "text": "Een vleugelspeler",
+            "veld": "positie",
+            "waarde": "Linksbuiten|Rechtsbuiten"
+          },
+          {
+            "text": "Minstens 100 interlands",
+            "veld": "minInterlands",
+            "waarde": "100"
+          }
+        ],
+        "answer": "Eden Hazard",
+        "decoy": "Thorgan Hazard",
+        "why": "linksbuiten, 126 interlands (Thorgan Hazard: 47 interlands)"
+      },
+      {
+        "club": "Arsenal",
+        "eisen": [
+          {
+            "text": "Een spits",
+            "veld": "positie",
+            "waarde": "Spits"
+          },
+          {
+            "text": "Geboren vóór 1980",
+            "veld": "geborenTot",
+            "waarde": "1979"
+          }
+        ],
+        "answer": "Thierry Henry",
+        "decoy": "Karim Benzema",
+        "why": "spits, geboren in 1977 (Karim Benzema: geboren in 1987)"
+      },
+      {
+        "club": "Inter",
+        "eisen": [
+          {
+            "text": "Een middenvelder",
+            "veld": "positie",
+            "waarde": "Middenvelder|Verdedigende middenvelder|Aanvallende middenvelder"
+          },
+          {
+            "text": "Minstens 1,90 m",
+            "veld": "minLengte",
+            "waarde": "190"
+          }
+        ],
+        "answer": "Patrick Vieira",
+        "decoy": "Christian Karembeu",
+        "why": "middenvelder, 1,92 m (Christian Karembeu: 1,78 m)"
+      },
+      {
+        "club": "Borussia Dortmund",
+        "eisen": [
+          {
+            "text": "Een vleugelspeler",
+            "veld": "positie",
+            "waarde": "Linksbuiten|Rechtsbuiten"
+          },
+          {
+            "text": "Hoogstens 50 interlands",
+            "veld": "maxInterlands",
+            "waarde": "50"
+          }
+        ],
+        "answer": "Thorgan Hazard",
+        "decoy": "Robert Pirès",
+        "why": "linksbuiten, 47 interlands (Robert Pirès: 79 interlands)"
+      }
+    ],
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zin%C3%A9dine_Zidane",
+      "https://en.wikipedia.org/wiki/Eden_Hazard",
+      "https://en.wikipedia.org/wiki/Thierry_Henry",
+      "https://en.wikipedia.org/wiki/Patrick_Vieira",
+      "https://en.wikipedia.org/wiki/Thorgan_Hazard"
+    ],
+    "tags": [],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "title": "Telefoon uit Spanje",
+    "portfolio": [
+      "Xavi Hernández",
+      "Andrés Iniesta",
+      "Iker Casillas",
+      "Carles Puyol",
+      "Gaizka Mendieta",
+      "Fernando Morientes",
+      "Toni Kroos",
+      "Luka Modrić"
+    ],
+    "calls": [
+      {
+        "club": "Lazio",
+        "eisen": [
+          {
+            "text": "Een middenvelder",
+            "veld": "positie",
+            "waarde": "Middenvelder|Verdedigende middenvelder|Aanvallende middenvelder"
+          },
+          {
+            "text": "Geboren vóór 1975",
+            "veld": "geborenTot",
+            "waarde": "1974"
+          }
+        ],
+        "answer": "Gaizka Mendieta",
+        "decoy": "Andrés Iniesta",
+        "why": "middenvelder, geboren in 1974 (Andrés Iniesta: geboren in 1984)"
+      },
+      {
+        "club": "Real Madrid",
+        "eisen": [
+          {
+            "text": "Een middenvelder",
+            "veld": "positie",
+            "waarde": "Middenvelder|Verdedigende middenvelder|Aanvallende middenvelder"
+          },
+          {
+            "text": "Uit Kroatië",
+            "veld": "land",
+            "waarde": "Kroatië"
+          }
+        ],
+        "answer": "Luka Modrić",
+        "decoy": "Toni Kroos",
+        "why": "middenvelder, uit Kroatië (Toni Kroos: uit Duitsland)"
+      },
+      {
+        "club": "FC Porto",
+        "eisen": [
+          {
+            "text": "Een doelman",
+            "veld": "positie",
+            "waarde": "Doelman"
+          },
+          {
+            "text": "Minstens 150 interlands",
+            "veld": "minInterlands",
+            "waarde": "150"
+          }
+        ],
+        "answer": "Iker Casillas",
+        "why": "doelman, 167 interlands"
+      },
+      {
+        "club": "Al Sadd",
+        "eisen": [
+          {
+            "text": "Een middenvelder",
+            "veld": "positie",
+            "waarde": "Middenvelder|Verdedigende middenvelder|Aanvallende middenvelder"
+          },
+          {
+            "text": "Hoogstens 1,70 m",
+            "veld": "maxLengte",
+            "waarde": "170"
+          }
+        ],
+        "answer": "Xavi Hernández",
+        "decoy": "Andrés Iniesta",
+        "why": "middenvelder, 1,70 m (Andrés Iniesta: 1,71 m)"
+      },
+      {
+        "club": "Bayern München",
+        "eisen": [
+          {
+            "text": "Een middenvelder",
+            "veld": "positie",
+            "waarde": "Middenvelder|Verdedigende middenvelder|Aanvallende middenvelder"
+          },
+          {
+            "text": "Geboren in 1990 of later",
+            "veld": "geborenVanaf",
+            "waarde": "1990"
+          }
+        ],
+        "answer": "Toni Kroos",
+        "decoy": "Andrés Iniesta",
+        "why": "middenvelder, geboren in 1990 (Andrés Iniesta: geboren in 1984)"
+      }
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gaizka_Mendieta",
+      "https://en.wikipedia.org/wiki/Luka_Modri%C4%87",
+      "https://en.wikipedia.org/wiki/Iker_Casillas",
+      "https://en.wikipedia.org/wiki/Xavi_(footballer,_born_1980)",
+      "https://en.wikipedia.org/wiki/Toni_Kroos"
+    ],
+    "tags": [],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "title": "Calcio op deadline day",
+    "portfolio": [
+      "Gianluigi Buffon",
+      "Gennaro Gattuso",
+      "Christian Vieri",
+      "Zlatan Ibrahimović",
+      "Dries Mertens",
+      "Kevin De Bruyne",
+      "Georges Grün",
+      "Enzo Scifo"
+    ],
+    "calls": [
+      {
+        "club": "Napoli",
+        "eisen": [
+          {
+            "text": "Een aanvallende middenvelder",
+            "veld": "positie",
+            "waarde": "Aanvallende middenvelder"
+          },
+          {
+            "text": "Geboren in 1985 of later",
+            "veld": "geborenVanaf",
+            "waarde": "1985"
+          }
+        ],
+        "answer": "Kevin De Bruyne",
+        "decoy": "Enzo Scifo",
+        "why": "aanvallende middenvelder, geboren in 1991 (Enzo Scifo: geboren in 1966)"
+      },
+      {
+        "club": "Galatasaray",
+        "eisen": [
+          {
+            "text": "Een vleugelspeler",
+            "veld": "positie",
+            "waarde": "Linksbuiten|Rechtsbuiten"
+          },
+          {
+            "text": "Hoogstens 1,70 m",
+            "veld": "maxLengte",
+            "waarde": "170"
+          }
+        ],
+        "answer": "Dries Mertens",
+        "why": "linksbuiten, 1,69 m"
+      },
+      {
+        "club": "Inter",
+        "eisen": [
+          {
+            "text": "Een spits",
+            "veld": "positie",
+            "waarde": "Spits"
+          },
+          {
+            "text": "Hoogstens 50 interlands",
+            "veld": "maxInterlands",
+            "waarde": "50"
+          }
+        ],
+        "answer": "Christian Vieri",
+        "decoy": "Zlatan Ibrahimović",
+        "why": "spits, 49 interlands (Zlatan Ibrahimović: 122 interlands)"
+      },
+      {
+        "club": "Parma",
+        "eisen": [
+          {
+            "text": "Een doelman",
+            "veld": "positie",
+            "waarde": "Doelman"
+          },
+          {
+            "text": "Minstens 1,90 m",
+            "veld": "minLengte",
+            "waarde": "190"
+          }
+        ],
+        "answer": "Gianluigi Buffon",
+        "why": "doelman, 1,92 m"
+      },
+      {
+        "club": "Torino",
+        "eisen": [
+          {
+            "text": "Een middenvelder",
+            "veld": "positie",
+            "waarde": "Middenvelder|Verdedigende middenvelder|Aanvallende middenvelder"
+          },
+          {
+            "text": "Geboren vóór 1970",
+            "veld": "geborenTot",
+            "waarde": "1969"
+          }
+        ],
+        "answer": "Enzo Scifo",
+        "decoy": "Gennaro Gattuso",
+        "why": "aanvallende middenvelder, geboren in 1966 (Gennaro Gattuso: geboren in 1978)"
+      }
+    ],
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kevin_De_Bruyne",
+      "https://en.wikipedia.org/wiki/Dries_Mertens",
+      "https://en.wikipedia.org/wiki/Christian_Vieri",
+      "https://en.wikipedia.org/wiki/Gianluigi_Buffon",
+      "https://en.wikipedia.org/wiki/Enzo_Scifo"
+    ],
+    "tags": [],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "title": "Bundesliga-mercato",
+    "portfolio": [
+      "Toni Kroos",
+      "Michael Ballack",
+      "Christoph Metzelder",
+      "Daniel Van Buyten",
+      "Marc Wilmots",
+      "Kevin De Bruyne",
+      "Arjen Robben",
+      "Axel Witsel"
+    ],
+    "calls": [
+      {
+        "club": "Schalke 04",
+        "eisen": [
+          {
+            "text": "Een aanvallende middenvelder",
+            "veld": "positie",
+            "waarde": "Aanvallende middenvelder"
+          },
+          {
+            "text": "Geboren vóór 1970",
+            "veld": "geborenTot",
+            "waarde": "1969"
+          }
+        ],
+        "answer": "Marc Wilmots",
+        "decoy": "Kevin De Bruyne",
+        "why": "aanvallende middenvelder, geboren in 1969 (Kevin De Bruyne: geboren in 1991)"
+      },
+      {
+        "club": "Bayern München",
+        "eisen": [
+          {
+            "text": "Een centrale verdediger",
+            "veld": "positie",
+            "waarde": "Centrale verdediger"
+          },
+          {
+            "text": "Minstens 1,95 m",
+            "veld": "minLengte",
+            "waarde": "195"
+          }
+        ],
+        "answer": "Daniel Van Buyten",
+        "decoy": "Christoph Metzelder",
+        "why": "centrale verdediger, 1,97 m (Christoph Metzelder: 1,93 m)"
+      },
+      {
+        "club": "Borussia Dortmund",
+        "eisen": [
+          {
+            "text": "Een verdedigende middenvelder",
+            "veld": "positie",
+            "waarde": "Verdedigende middenvelder"
+          },
+          {
+            "text": "Geboren vóór 1990",
+            "veld": "geborenTot",
+            "waarde": "1989"
+          }
+        ],
+        "answer": "Axel Witsel",
+        "why": "verdedigende middenvelder, geboren in 1989"
+      },
+      {
+        "club": "Chelsea",
+        "eisen": [
+          {
+            "text": "Een middenvelder",
+            "veld": "positie",
+            "waarde": "Middenvelder|Verdedigende middenvelder|Aanvallende middenvelder"
+          },
+          {
+            "text": "Minstens 1,88 m",
+            "veld": "minLengte",
+            "waarde": "188"
+          }
+        ],
+        "answer": "Michael Ballack",
+        "decoy": "Toni Kroos",
+        "why": "middenvelder, 1,89 m (Toni Kroos: 1,83 m)"
+      },
+      {
+        "club": "VfL Wolfsburg",
+        "eisen": [
+          {
+            "text": "Een aanvallende middenvelder",
+            "veld": "positie",
+            "waarde": "Aanvallende middenvelder"
+          },
+          {
+            "text": "Geboren in 1985 of later",
+            "veld": "geborenVanaf",
+            "waarde": "1985"
+          }
+        ],
+        "answer": "Kevin De Bruyne",
+        "decoy": "Marc Wilmots",
+        "why": "aanvallende middenvelder, geboren in 1991 (Marc Wilmots: geboren in 1969)"
+      }
+    ],
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marc_Wilmots",
+      "https://en.wikipedia.org/wiki/Daniel_Van_Buyten",
+      "https://en.wikipedia.org/wiki/Axel_Witsel",
+      "https://en.wikipedia.org/wiki/Michael_Ballack",
+      "https://en.wikipedia.org/wiki/Kevin_De_Bruyne"
+    ],
+    "tags": [],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "title": "Wereldvoetbal aan de lijn",
+    "portfolio": [
+      "Luis Suárez",
+      "Diego Forlán",
+      "Juan Román Riquelme",
+      "Alexis Sánchez",
+      "Deco",
+      "Jay-Jay Okocha",
+      "Michael Essien",
+      "Mohamed Salah"
+    ],
+    "calls": [
+      {
+        "club": "Villarreal",
+        "eisen": [
+          {
+            "text": "Een aanvallende middenvelder",
+            "veld": "positie",
+            "waarde": "Aanvallende middenvelder"
+          },
+          {
+            "text": "Uit Argentinië",
+            "veld": "land",
+            "waarde": "Argentinië"
+          }
+        ],
+        "answer": "Juan Román Riquelme",
+        "decoy": "Deco",
+        "why": "aanvallende middenvelder, uit Argentinië (Deco: uit Portugal)"
+      },
+      {
+        "club": "Liverpool",
+        "eisen": [
+          {
+            "text": "Een vleugelspeler",
+            "veld": "positie",
+            "waarde": "Linksbuiten|Rechtsbuiten"
+          },
+          {
+            "text": "Geboren in 1990 of later",
+            "veld": "geborenVanaf",
+            "waarde": "1990"
+          }
+        ],
+        "answer": "Mohamed Salah",
+        "decoy": "Alexis Sánchez",
+        "why": "rechtsbuiten, geboren in 1992 (Alexis Sánchez: geboren in 1988)"
+      },
+      {
+        "club": "Atlético Madrid",
+        "eisen": [
+          {
+            "text": "Een spits",
+            "veld": "positie",
+            "waarde": "Spits"
+          },
+          {
+            "text": "Geboren vóór 1980",
+            "veld": "geborenTot",
+            "waarde": "1979"
+          }
+        ],
+        "answer": "Diego Forlán",
+        "decoy": "Luis Suárez",
+        "why": "spits, geboren in 1979 (Luis Suárez: geboren in 1987)"
+      },
+      {
+        "club": "Chelsea",
+        "eisen": [
+          {
+            "text": "Een middenvelder",
+            "veld": "positie",
+            "waarde": "Middenvelder|Verdedigende middenvelder|Aanvallende middenvelder"
+          },
+          {
+            "text": "Uit Ghana",
+            "veld": "land",
+            "waarde": "Ghana"
+          }
+        ],
+        "answer": "Michael Essien",
+        "decoy": "Jay-Jay Okocha",
+        "why": "middenvelder, uit Ghana (Jay-Jay Okocha: uit Nigeria)"
+      },
+      {
+        "club": "Bolton Wanderers",
+        "eisen": [
+          {
+            "text": "Een aanvallende middenvelder",
+            "veld": "positie",
+            "waarde": "Aanvallende middenvelder"
+          },
+          {
+            "text": "Geboren vóór 1975",
+            "veld": "geborenTot",
+            "waarde": "1974"
+          }
+        ],
+        "answer": "Jay-Jay Okocha",
+        "decoy": "Deco",
+        "why": "aanvallende middenvelder, geboren in 1973 (Deco: geboren in 1977)"
+      }
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Juan_Rom%C3%A1n_Riquelme",
+      "https://en.wikipedia.org/wiki/Mohamed_Salah",
+      "https://en.wikipedia.org/wiki/Diego_Forl%C3%A1n",
+      "https://en.wikipedia.org/wiki/Michael_Essien",
+      "https://en.wikipedia.org/wiki/Jay-Jay_Okocha"
+    ],
+    "tags": [],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "title": "Uit de kleedkamer van Club Brugge",
+    "portfolio": [
+      "Jan Ceulemans",
+      "Franky Van der Elst",
+      "Hans Vanaken",
+      "Brandon Mechele",
+      "Timmy Simons",
+      "Gert Verheyen",
+      "Marc Degryse",
+      "Lorenzo Staelens"
+    ],
+    "calls": [
+      {
+        "club": "RSC Anderlecht",
+        "eisen": [
+          {
+            "text": "Een spits",
+            "veld": "positie",
+            "waarde": "Spits"
+          },
+          {
+            "text": "Hoogstens 1,75 m",
+            "veld": "maxLengte",
+            "waarde": "175"
+          }
+        ],
+        "answer": "Marc Degryse",
+        "decoy": "Gert Verheyen",
+        "why": "spits, 1,72 m (Gert Verheyen: 1,88 m)"
+      },
+      {
+        "club": "KAA Gent",
+        "eisen": [
+          {
+            "text": "Een centrale verdediger",
+            "veld": "positie",
+            "waarde": "Centrale verdediger"
+          },
+          {
+            "text": "Minstens 1,90 m",
+            "veld": "minLengte",
+            "waarde": "190"
+          }
+        ],
+        "answer": "Brandon Mechele",
+        "why": "centrale verdediger, 1,90 m"
+      },
+      {
+        "club": "PSV",
+        "eisen": [
+          {
+            "text": "Een verdedigende middenvelder",
+            "veld": "positie",
+            "waarde": "Verdedigende middenvelder"
+          },
+          {
+            "text": "Geboren in 1975 of later",
+            "veld": "geborenVanaf",
+            "waarde": "1975"
+          }
+        ],
+        "answer": "Timmy Simons",
+        "decoy": "Lorenzo Staelens",
+        "why": "verdedigende middenvelder, geboren in 1976 (Lorenzo Staelens: geboren in 1964)"
+      },
+      {
+        "club": "KRC Genk",
+        "eisen": [
+          {
+            "text": "Een aanvallende middenvelder",
+            "veld": "positie",
+            "waarde": "Aanvallende middenvelder"
+          },
+          {
+            "text": "Minstens 1,95 m",
+            "veld": "minLengte",
+            "waarde": "195"
+          }
+        ],
+        "answer": "Hans Vanaken",
+        "why": "aanvallende middenvelder, 1,95 m"
+      },
+      {
+        "club": "KV Mechelen",
+        "eisen": [
+          {
+            "text": "Een verdedigende middenvelder",
+            "veld": "positie",
+            "waarde": "Verdedigende middenvelder"
+          },
+          {
+            "text": "Hoogstens 80 interlands",
+            "veld": "maxInterlands",
+            "waarde": "80"
+          }
+        ],
+        "answer": "Lorenzo Staelens",
+        "decoy": "Franky Van der Elst",
+        "why": "verdedigende middenvelder, 70 interlands (Franky Van der Elst: 86 interlands)"
+      }
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marc_Degryse",
+      "https://en.wikipedia.org/wiki/Brandon_Mechele",
+      "https://en.wikipedia.org/wiki/Timmy_Simons",
+      "https://en.wikipedia.org/wiki/Hans_Vanaken",
+      "https://en.wikipedia.org/wiki/Lorenzo_Staelens"
+    ],
+    "tags": [
+      "club-brugge",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "title": "Uit de kleedkamer van Anderlecht",
+    "portfolio": [
+      "Jan Vertonghen",
+      "Vincent Kompany",
+      "Enzo Scifo",
+      "Luc Nilis",
+      "Milan Jovanović",
+      "Dieumerci Mbokani",
+      "Glen De Boeck",
+      "Mbark Boussoufa"
+    ],
+    "calls": [
+      {
+        "club": "Ajax",
+        "eisen": [
+          {
+            "text": "Een centrale verdediger",
+            "veld": "positie",
+            "waarde": "Centrale verdediger"
+          },
+          {
+            "text": "Minstens 150 interlands",
+            "veld": "minInterlands",
+            "waarde": "150"
+          }
+        ],
+        "answer": "Jan Vertonghen",
+        "decoy": "Vincent Kompany",
+        "why": "centrale verdediger, 157 interlands (Vincent Kompany: 89 interlands)"
+      },
+      {
+        "club": "PSV",
+        "eisen": [
+          {
+            "text": "Een spits",
+            "veld": "positie",
+            "waarde": "Spits"
+          },
+          {
+            "text": "Geboren vóór 1970",
+            "veld": "geborenTot",
+            "waarde": "1969"
+          }
+        ],
+        "answer": "Luc Nilis",
+        "decoy": "Dieumerci Mbokani",
+        "why": "spits, geboren in 1967 (Dieumerci Mbokani: geboren in 1985)"
+      },
+      {
+        "club": "Manchester City",
+        "eisen": [
+          {
+            "text": "Een centrale verdediger",
+            "veld": "positie",
+            "waarde": "Centrale verdediger"
+          },
+          {
+            "text": "Minstens 1,90 m",
+            "veld": "minLengte",
+            "waarde": "190"
+          }
+        ],
+        "answer": "Vincent Kompany",
+        "decoy": "Glen De Boeck",
+        "why": "centrale verdediger, 1,92 m (Glen De Boeck: 1,89 m)"
+      },
+      {
+        "club": "KAA Gent",
+        "eisen": [
+          {
+            "text": "Een aanvallende middenvelder",
+            "veld": "positie",
+            "waarde": "Aanvallende middenvelder"
+          },
+          {
+            "text": "Hoogstens 1,70 m",
+            "veld": "maxLengte",
+            "waarde": "170"
+          }
+        ],
+        "answer": "Mbark Boussoufa",
+        "decoy": "Enzo Scifo",
+        "why": "aanvallende middenvelder, 1,67 m (Enzo Scifo: 1,78 m)"
+      },
+      {
+        "club": "Standard Luik",
+        "eisen": [
+          {
+            "text": "Een spits",
+            "veld": "positie",
+            "waarde": "Spits"
+          },
+          {
+            "text": "Geboren in 1980 of later",
+            "veld": "geborenVanaf",
+            "waarde": "1980"
+          }
+        ],
+        "answer": "Dieumerci Mbokani",
+        "decoy": "Luc Nilis",
+        "why": "spits, geboren in 1985 (Luc Nilis: geboren in 1967)"
+      }
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jan_Vertonghen",
+      "https://en.wikipedia.org/wiki/Luc_Nilis",
+      "https://en.wikipedia.org/wiki/Vincent_Kompany",
+      "https://en.wikipedia.org/wiki/Mbark_Boussoufa",
+      "https://en.wikipedia.org/wiki/Dieumerci_Mbokani"
+    ],
+    "tags": [
+      "anderlecht",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "title": "De Rode Duivels van 2002",
+    "portfolio": [
+      "Marc Wilmots",
+      "Bart Goor",
+      "Timmy Simons",
+      "Daniel Van Buyten",
+      "Émile Mpenza",
+      "Wesley Sonck",
+      "Éric Deflandre",
+      "Gert Verheyen"
+    ],
+    "calls": [
+      {
+        "club": "Ajax",
+        "eisen": [
+          {
+            "text": "Een spits",
+            "veld": "positie",
+            "waarde": "Spits"
+          },
+          {
+            "text": "Hoogstens 1,75 m",
+            "veld": "maxLengte",
+            "waarde": "175"
+          }
+        ],
+        "answer": "Wesley Sonck",
+        "decoy": "Émile Mpenza",
+        "why": "spits, 1,74 m (Émile Mpenza: 1,77 m)"
+      },
+      {
+        "club": "Olympique Lyon",
+        "eisen": [
+          {
+            "text": "Een verdediger",
+            "veld": "positie",
+            "waarde": "Centrale verdediger|Rechtsachter"
+          },
+          {
+            "text": "Hoogstens 1,85 m",
+            "veld": "maxLengte",
+            "waarde": "185"
+          }
+        ],
+        "answer": "Éric Deflandre",
+        "decoy": "Daniel Van Buyten",
+        "why": "rechtsachter, 1,81 m (Daniel Van Buyten: 1,97 m)"
+      },
+      {
+        "club": "Bayern München",
+        "eisen": [
+          {
+            "text": "Een centrale verdediger",
+            "veld": "positie",
+            "waarde": "Centrale verdediger"
+          },
+          {
+            "text": "Minstens 1,95 m",
+            "veld": "minLengte",
+            "waarde": "195"
+          }
+        ],
+        "answer": "Daniel Van Buyten",
+        "why": "centrale verdediger, 1,97 m"
+      },
+      {
+        "club": "Club Brugge",
+        "eisen": [
+          {
+            "text": "Een spits",
+            "veld": "positie",
+            "waarde": "Spits"
+          },
+          {
+            "text": "Minstens 1,88 m",
+            "veld": "minLengte",
+            "waarde": "188"
+          }
+        ],
+        "answer": "Gert Verheyen",
+        "decoy": "Émile Mpenza",
+        "why": "spits, 1,88 m (Émile Mpenza: 1,77 m)"
+      },
+      {
+        "club": "Schalke 04",
+        "eisen": [
+          {
+            "text": "Een aanvallende middenvelder",
+            "veld": "positie",
+            "waarde": "Aanvallende middenvelder"
+          },
+          {
+            "text": "Geboren vóór 1970",
+            "veld": "geborenTot",
+            "waarde": "1969"
+          }
+        ],
+        "answer": "Marc Wilmots",
+        "why": "aanvallende middenvelder, geboren in 1969"
+      }
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wesley_Sonck",
+      "https://en.wikipedia.org/wiki/%C3%89ric_Deflandre",
+      "https://en.wikipedia.org/wiki/Daniel_Van_Buyten",
+      "https://en.wikipedia.org/wiki/Gert_Verheyen",
+      "https://en.wikipedia.org/wiki/Marc_Wilmots"
+    ],
+    "tags": [
+      "rode-duivels",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "title": "Premier League, jaren 2000",
+    "portfolio": [
+      "Wayne Rooney",
+      "Michael Owen",
+      "Emile Heskey",
+      "Gareth Barry",
+      "Dennis Bergkamp",
+      "Robert Pirès",
+      "Michael Essien",
+      "Robin van Persie"
+    ],
+    "calls": [
+      {
+        "club": "Real Madrid",
+        "eisen": [
+          {
+            "text": "Een spits",
+            "veld": "positie",
+            "waarde": "Spits"
+          },
+          {
+            "text": "Hoogstens 1,75 m",
+            "veld": "maxLengte",
+            "waarde": "175"
+          }
+        ],
+        "answer": "Michael Owen",
+        "decoy": "Wayne Rooney",
+        "why": "spits, 1,73 m (Wayne Rooney: 1,76 m)"
+      },
+      {
+        "club": "Manchester United",
+        "eisen": [
+          {
+            "text": "Een spits",
+            "veld": "positie",
+            "waarde": "Spits"
+          },
+          {
+            "text": "Minstens 120 interlands",
+            "veld": "minInterlands",
+            "waarde": "120"
+          }
+        ],
+        "answer": "Wayne Rooney",
+        "decoy": "Robin van Persie",
+        "why": "spits, 120 interlands (Robin van Persie: 102 interlands)"
+      },
+      {
+        "club": "Chelsea",
+        "eisen": [
+          {
+            "text": "Een middenvelder",
+            "veld": "positie",
+            "waarde": "Middenvelder|Verdedigende middenvelder|Aanvallende middenvelder"
+          },
+          {
+            "text": "Uit Ghana",
+            "veld": "land",
+            "waarde": "Ghana"
+          }
+        ],
+        "answer": "Michael Essien",
+        "decoy": "Gareth Barry",
+        "why": "middenvelder, uit Ghana (Gareth Barry: uit Engeland)"
+      },
+      {
+        "club": "Arsenal",
+        "eisen": [
+          {
+            "text": "Een spits",
+            "veld": "positie",
+            "waarde": "Spits"
+          },
+          {
+            "text": "Geboren vóór 1970",
+            "veld": "geborenTot",
+            "waarde": "1969"
+          }
+        ],
+        "answer": "Dennis Bergkamp",
+        "decoy": "Robin van Persie",
+        "why": "spits, geboren in 1969 (Robin van Persie: geboren in 1983)"
+      },
+      {
+        "club": "Aston Villa",
+        "eisen": [
+          {
+            "text": "Een spits",
+            "veld": "positie",
+            "waarde": "Spits"
+          },
+          {
+            "text": "Minstens 1,88 m",
+            "veld": "minLengte",
+            "waarde": "188"
+          }
+        ],
+        "answer": "Emile Heskey",
+        "decoy": "Robin van Persie",
+        "why": "spits, 1,88 m (Robin van Persie: 1,86 m)"
+      }
+    ],
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Michael_Owen",
+      "https://en.wikipedia.org/wiki/Wayne_Rooney",
+      "https://en.wikipedia.org/wiki/Michael_Essien",
+      "https://en.wikipedia.org/wiki/Dennis_Bergkamp",
+      "https://en.wikipedia.org/wiki/Emile_Heskey"
+    ],
+    "tags": [],
+    "checkedAt": "2026-10-29"
+  }
+]

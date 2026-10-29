@@ -135,7 +135,9 @@ public record QuestionView(
     // Lijst: de rijen (Found/Total: gevonden namen en het aantal namen).
     List<LijstSlot>? Rows = null,
     // Spelersfiche: alle velden, de nog dichte zonder waarde (Note: de peildatum van de interlands).
-    List<FicheVeld>? Fiche = null);
+    List<FicheVeld>? Fiche = null,
+    // De Makelaar: portefeuille, huidig telefoontje en de deals tot nu (Prompt is de titel van de ronde).
+    MakelaarView? Makelaar = null);
 
 /// <summary>
 /// Kaart: een speld zoals de speler ze ziet. Choices = hoeveel keuzelijsten (deel 1: één per club die er speelt; deel 2: één).

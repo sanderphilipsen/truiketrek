@@ -11,9 +11,15 @@
     case QuestionType.Kluts:
     case QuestionType.Counter:
     case QuestionType.Volgorde:
+    case QuestionType.Makelaar:
         @if (Type == QuestionType.Mannetje && View?.Avatar is { } avatar)
         {
             <div class="mannetje"><Avatar Id="@avatar" Size="140" /></div>
+        }
+        @if (Type == QuestionType.Makelaar)
+        {
+            <p class="prompt">@View?.Prompt</p>
+            @if (Result.TimedOut) { <p class="center light-text">Middernacht: de transferperiode is dicht.</p> }
         }
         @if (Type == QuestionType.Volgorde)
         {
@@ -144,6 +150,7 @@
         QuestionType.Volgorde => r.Correct ? "Helemaal juist!" : r.Points > 0 ? "Bijna!" : "Helemaal omgekeerd",
         QuestionType.Kaart => r.Correct ? "Foutloze kaart!" : r.PlayerName,
         QuestionType.Lijst => r.Correct ? "De hele lijst!" : r.PlayerName,
+        QuestionType.Makelaar => r.Correct ? "Supermakelaar: alle deals rond!" : r.PlayerName,
         _ => r.PlayerName,
     };
 }

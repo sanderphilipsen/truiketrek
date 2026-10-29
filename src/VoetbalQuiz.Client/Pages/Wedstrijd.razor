@@ -243,7 +243,7 @@ else
             {
                 <div class="actions">
                     <button class="linkish" @onclick="GiveUpAsync" disabled="@_busy">
-                        @(_state.Type == QuestionType.Opstelling ? "Ik ben klaar" : _state.Type == QuestionType.Counter ? "Ik stop" : "Ik pas")
+                        @(_state.Type == QuestionType.Opstelling ? "Ik ben klaar" : _state.Type is QuestionType.Counter or QuestionType.Makelaar ? "Ik stop" : "Ik pas")
                     </button>
                 </div>
             }
@@ -662,6 +662,7 @@ else
         QuestionType.Opstelling => "Bekijk de volledige opstelling",
         QuestionType.Volgorde => "Bekijk de juiste volgorde",
         QuestionType.Fiche => "Bekijk het volledige fiche",
+        QuestionType.Makelaar => "Bekijk alle deals",
         _ => "Bekijk alle tips",
     };
 
