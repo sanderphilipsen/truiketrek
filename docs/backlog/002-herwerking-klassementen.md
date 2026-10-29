@@ -29,7 +29,7 @@ Wat er buiten valt en dat blijft:
 
 - **Special:** elke special houdt haar eigen klassement op de specialpagina (beker + badge Specialist). Niet als tab, want ze is er maar af en toe; haar punten tellen in de maand.
 - **Home-tegel** met je dagplaats en de **Gouden Bal** op Stats blijven; ze zijn geen klassement maar een verwijzing ernaar.
-- **Geen** week, seizoen, all-time, per vraagtype of per thema.
+- **Geen** week, seizoen, per vraagtype of per thema. (All-time kwam er op 2026-10-29 toch bij als vierde tab, zie [041](041-all-time-klassement.md).)
 
 ### Online uit de maand
 

@@ -10,7 +10,7 @@ Een mobiele quiz-app (Blazor WebAssembly PWA) om met vrienden te spelen. Elke da
 - Voornaam + achternaam of enkel de achternaam is altijd juist ("Onana", "Lukaku", "Hazard" voor Eden én Thorgan).
 - Tikfouten, hoofdletters en accenten maken niet uit ("aguero", "De Bruine" en "KDB" worden aanvaard). Ook wat **fonetisch juist** is telt: "kurtwa" (Courtois), "lukakoe", "kastanje" (Castagne), "mbape". Dat geldt voor elk vraagtype waar je een naam typt ([AnswerMatcher.cs](src/VoetbalQuiz.Server/Services/AnswerMatcher.cs)).
 - Iedereen krijgt dezelfde 10 vragen per dag. Elke vraag kan je maar één keer spelen: herladen zet de klok niet terug. Je speelt de vragen in volgorde.
-- Er is een klassement per dag en per maand, en een online ratingklassement.
+- Er is een klassement per dag en per maand, een online ratingklassement en (vanaf 1 november 2026) een all-time klassement.
 - **Dagwinnaar:** na middernacht wordt de winnaar van de dag vastgelegd. Bij gelijke stand wint wie meer juist had, dan wie minder fout gokte, dan wie het eerst klaar was. De dagwinnaar krijgt **+50 punten** in het maandklassement (`DailyWinnerBonus`).
 - **Statistieken:** je eigen cijfers, een eregalerij met records (meeste dagzeges, hoogste dagscore, eeuwige tweede, snelste vinger, scherpschutter, …), alle Gouden Ballen en de moeilijkste spelers.
 
@@ -71,7 +71,7 @@ Elke dag is maximaal 1000 punten waard. De vragen voor de nieuwe types staan in 
 
 ### Klassementen
 
-Eén klassementscherm met drie tabbladen, en meer komt er niet bij (zie [docs/backlog/002](docs/backlog/002-herwerking-klassementen.md)):
+Eén klassementscherm met vier tabbladen (zie [docs/backlog/002](docs/backlog/002-herwerking-klassementen.md) en [041](docs/backlog/041-all-time-klassement.md)). Dag en maand zijn de klassementen waar het om draait; all-time is een eregalerij:
 
 - **Vandaag:** enkel de daily van vandaag.
 - **Maand:** daily en specials samen. Maandpunten = daily-scores + special-scores + podiumbonussen. Je kan bladeren naar vorige maanden.
@@ -80,6 +80,7 @@ Eén klassementscherm met drie tabbladen, en meer komt er niet bij (zie [docs/ba
   - **Online telt niet meer mee** sinds oktober 2026 (`MonthRules.OnlineCountsUntil`). Oudere maanden houden hun oude telling (100 per wedstrijd + 100 per tegenstander die je achter je liet, 20 beste wedstrijden), zodat een afgelopen stand niet verschuift.
   - **Als de stand op tv:** de top 3 staat in een groene prijzenzone, en vanaf 10 spelers staan de onderste 3 in een rode degradatiezone (enkel een prikkel, zonder gevolg). In de lopende maand staat bij elke rij een pijltje tegenover de stand op het einde van gisteren (▲ gestegen, ▼ gezakt, – gelijk, • nieuw); een afgelopen maand is definitief en toont geen pijltjes. Jouw rij heeft een gele rand en het label "jij", en blijft boven- of onderaan in beeld plakken tot je ernaartoe scrolt.
 - **Online:** de Elo-rating van de online wedstrijden, los van de maand (`/api/leaderboard/online`).
+- **All-time** (pas zichtbaar vanaf 1 november 2026): de eindtotalen van alle afgesloten maanden vanaf oktober 2026 samen (`MonthRules.AllTimeFrom`, `/api/leaderboard/alltime`). De lopende maand telt pas mee als ze voorbij is, zodat de stand enkel op de 1e verandert. Onder de naam staan het aantal maanden, de bekers (top 3 van een maand) en de Gouden Ballen. Er zijn geen zones, geen pijltjes en geen beloning.
 
 Specials houden hun eigen klassement op de specialpagina; hun punten tellen mee in de maand.
 

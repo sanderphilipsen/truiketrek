@@ -195,5 +195,61 @@ public sealed class MonthRankingTests : IDisposable
         Assert.All(october.Entries, e => Assert.Null(e.PreviousRank));
     }
 
+    // ---------- All-time: de afgesloten maanden samen ----------
+
+    [Fact]
+    public void All_time_opens_after_the_first_month_and_counts_only_finished_months()
+    {
+        Assert.False(MonthRules.AllTimeOpen(new DateOnly(2026, 10, 31)));
+        Assert.True(MonthRules.AllTimeOpen(new DateOnly(2026, 11, 1)));
+        Assert.Empty(MonthRules.AllTimeMonths(new DateOnly(2026, 10, 31)));
+        Assert.Equal([(2026, 10)], MonthRules.AllTimeMonths(new DateOnly(2026, 11, 1)));
+        Assert.Equal([(2026, 10), (2026, 11), (2026, 12)], MonthRules.AllTimeMonths(new DateOnly(2027, 1, 15)));
+    }
+
+    [Fact]
+    public async Task All_time_is_empty_during_the_first_month()
+    {
+        var a = User("a");
+        await PlayAllAsync(a, correct: true);
+        Assert.Empty((await _ranking.GetAllTimeAsync(a)).Entries);
+    }
+
+    [Fact]
+    public async Task All_time_sums_the_finished_months_and_counts_trophies()
+    {
+        var a = User("a"); var b = User("b");
+        // Oktober: allebei alles juist; a eerst klaar en dus eerste van de maand, b tweede.
+        await PlayAllAsync(a, correct: true);
+        await PlayAllAsync(b, correct: true);
+        _clock.Advance(TimeSpan.FromDays(20)); // 6 november
+        // November: enkel b speelt. De lopende maand telt nog niet mee.
+        await PlayAllAsync(b, correct: true);
+
+        var october = (await _ranking.ComputeAsync(2026, 10)).ToDictionary(e => e.UserName, e => e.Total);
+        var entries = (await _ranking.GetAllTimeAsync(a)).Entries.ToDictionary(e => e.UserName);
+        Assert.Equal((1, october[a], 1, 1, 1), (entries["a"].Rank, entries["a"].Total, entries["a"].Months, entries["a"].Trophies, entries["a"].GoldenBalls));
+        Assert.Equal((2, october[b], 1, 1, 0), (entries["b"].Rank, entries["b"].Total, entries["b"].Months, entries["b"].Trophies, entries["b"].GoldenBalls));
+        Assert.True(entries["a"].IsMe);
+
+        _clock.Advance(TimeSpan.FromDays(30)); // 6 december: nu telt november ook
+        var november = (await _ranking.ComputeAsync(2026, 11)).ToDictionary(e => e.UserName, e => e.Total);
+        entries = (await _ranking.GetAllTimeAsync(a)).Entries.ToDictionary(e => e.UserName);
+        Assert.Equal(october[b] + november[b], entries["b"].Total);
+        Assert.Equal((2, 2, 1), (entries["b"].Months, entries["b"].Trophies, entries["b"].GoldenBalls));
+        Assert.Equal(1, entries["a"].Months);
+    }
+
+    [Fact]
+    public async Task All_time_skips_september_with_the_old_counting()
+    {
+        using var t = September();
+        var a = t.User("a");
+        await t.PlayAllAsync(a, correct: true);
+        t._clock.Advance(TimeSpan.FromDays(50)); // 6 november: september en oktober zijn afgesloten
+
+        Assert.Empty((await t._ranking.GetAllTimeAsync(a)).Entries);
+    }
+
     public void Dispose() => _t.Dispose();
 }

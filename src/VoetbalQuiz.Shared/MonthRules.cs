@@ -66,6 +66,25 @@ public static class MonthRules
         return players >= DropZoneMinPlayers && rank > players - DropZone ? RankZone.Drop : RankZone.None;
     }
 
+    /// <summary>
+    /// Het all-time klassement telt de eindstanden van de afgesloten maanden op, vanaf deze maand: september 2026 had nog
+    /// de oude telling met online, zo staat iedereen met dezelfde regels in de stand.
+    /// </summary>
+    public static readonly DateOnly AllTimeFrom = OnlineCountsUntil;
+
+    /// <summary>All-time bestaat pas als de eerste maand afgesloten is (vanaf 1 november 2026).</summary>
+    public static bool AllTimeOpen(DateOnly today) => today >= AllTimeFrom.AddMonths(1);
+
+    /// <summary>De maanden die in all-time tellen: vanaf <see cref="AllTimeFrom"/> tot en met vorige maand. De lopende maand telt niet.</summary>
+    public static IEnumerable<(int Year, int Month)> AllTimeMonths(DateOnly today)
+    {
+        var thisMonth = new DateOnly(today.Year, today.Month, 1);
+        for (var m = AllTimeFrom; m < thisMonth; m = m.AddMonths(1)) yield return (m.Year, m.Month);
+    }
+
+    public const string AllTimeExplanation =
+        "All-time = je maandpunten van alle afgesloten maanden samen, vanaf oktober 2026. De lopende maand telt mee zodra ze voorbij is.";
+
     public static string Explanation(int year, int month) =>
         (OnlineCounts(year, month)
             ? $"Maandpunten = je daily-scores + je special-scores + online-punten + podiumbonussen. " +
@@ -98,3 +117,13 @@ public record MonthEntry(
 /// Het maandklassement. <paramref name="ShowMovement"/>: toon stijgen en dalen tegenover gisteren (enkel in de lopende maand).
 /// </summary>
 public record MonthRanking(string Title, int Year, int Month, string Explanation, List<MonthEntry> Entries, bool ShowMovement = false);
+
+/// <summary>
+/// Eén rij in het all-time klassement: de som van je maandtotalen, in hoeveel maanden je punten had,
+/// hoe vaak je in de top 3 van een maand eindigde (een beker) en hoe vaak bovenaan (de Gouden Bal).
+/// </summary>
+public record AllTimeEntry(int Rank, string UserName, string? AvatarId, int Level, bool IsMe,
+    int Total, int Months, int Trophies, int GoldenBalls);
+
+/// <summary>Het all-time klassement over de afgesloten maanden (zie <see cref="MonthRules.AllTimeMonths"/>).</summary>
+public record AllTimeRanking(string Explanation, List<AllTimeEntry> Entries);

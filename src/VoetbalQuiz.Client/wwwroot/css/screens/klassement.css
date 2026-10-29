@@ -68,3 +68,6 @@
 .board-legend .zone-drop::before { background: var(--fail); }
 
 .board li .avatar, .record .avatar { margin-left: -4px; }
+
+/* Vier tabs op een gsm: iets krapper, zodat "All-time" nog naast de andere past. */
+.board-tabs button { padding: 10px 4px; font-size: .9rem; }
