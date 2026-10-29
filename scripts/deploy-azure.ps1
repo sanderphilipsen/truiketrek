@@ -25,7 +25,9 @@ Remove-Item $work -Recurse -Force -ErrorAction SilentlyContinue
 
 # Een eigen versie per publicatie: zo ziet het script verderop dat de nieuwe versie draait en niet nog de vorige.
 $deployId = Get-Date -Format "yyyyMMdd.HHmmss"
-dotnet publish (Join-Path $root "src/VoetbalQuiz.Server") -c Release -o $out -p:InformationalVersion=$deployId
+# Enkel voor linux-x64 (de App Service draait op Linux): anders gaan de native bibliotheken van SkiaSharp (Close-up) voor
+# elk platform mee, ruim 450 MB in plaats van een paar.
+dotnet publish (Join-Path $root "src/VoetbalQuiz.Server") -c Release -r linux-x64 --self-contained false -o $out -p:InformationalVersion=$deployId
 
 # De app verstuurt de releasenota bij het opstarten, één keer per versie (zie Program.cs).
 if ($ReleaseNote) {
