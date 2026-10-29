@@ -140,34 +140,49 @@ public sealed class NewRoundTests : IDisposable
 
         var start = await _quiz.StartAsync(_me, 1);
         var fields = start.View!.Fiche!;
-        Assert.Equal(QuestionRules.FicheSteps, fields.Count);
+        Assert.Equal(QuestionRules.FicheFields, fields.Count);
+        // Lengte, geboortejaar en positie staan meteen samen open.
         Assert.Equal("1,89 m", fields[0].Value);
-        Assert.All(fields.Skip(1), f => Assert.Null(f.Value));
+        Assert.Equal("1987", fields[1].Value);
+        Assert.Equal("Centrale verdediger", fields[2].Value);
+        Assert.All(fields.Skip(3), f => Assert.Null(f.Value));
         Assert.Null(start.View.Note); // de peildatum verraadt "nog actief": pas bij het veld met de interlands
+        Assert.Equal("Club", fields[5].Label); // "huidige" zou dat ook verraden
 
         var wrong = await _quiz.GuessAsync(_me, 1, "Iemand Anders");
         Assert.Equal(2, wrong.View!.Step);
-        Assert.Equal("1987", wrong.View.Fiche![1].Value);
-        Assert.Null(wrong.View.Fiche[2].Value);
+        Assert.Equal("157 caps · 10 goals", wrong.View.Fiche![3].Value);
+        Assert.Null(wrong.View.Fiche[4].Value);
+        Assert.Equal("Interlands en club: stand op 1/10/2026", wrong.View.Note);
 
         var done = await _quiz.GuessAsync(_me, 1, data.Answer);
         Assert.Equal(90, done.Result!.Points);
-        Assert.Contains($"Club: {data.Club}", done.Result.AllHints);
+        Assert.Contains($"Huidige club: {data.Club}", done.Result.AllHints);
     }
 
     [Fact]
-    public async Task Fiche_gives_at_least_50_with_every_field_open()
+    public void Fiche_club_is_current_with_a_peildatum_and_last_without()
+    {
+        var actief = new FicheData("Actief", [], 189, 1987, "Centrale verdediger", 157, 10, "België", "Club A", new DateOnly(2026, 10, 1));
+        Assert.Equal(new FicheVeld("Huidige club", "Club A"), QuestionEngine.FicheVelden(actief)[^1]);
+        Assert.Equal(new FicheVeld("Laatste club", "Club A"), QuestionEngine.FicheVelden(actief with { AsOf = null })[^1]);
+        Assert.Equal(new FicheVeld("Club", null), QuestionEngine.FicheVelden(actief, QuestionRules.FicheFields - 1)[^1]);
+    }
+
+    [Fact]
+    public async Task Fiche_gives_at_least_70_with_every_field_open()
     {
         await PlanTodayAsync(QuestionType.Fiche);
         var data = QuestionEngine.Parse<FicheData>((await FirstQuestionAsync()).QuizItem!.Data);
 
         await _quiz.StartAsync(_me, 1);
-        for (var i = 0; i < QuestionRules.FicheSteps; i++) NextStep(QuestionType.Fiche);
+        // De klok rekent per veld, ook voor de drie die samen openstaan.
+        for (var i = 0; i < QuestionRules.FicheFields; i++) NextStep(QuestionType.Fiche);
         var state = await _quiz.GetStateAsync(_me, 1);
         Assert.All(state.View!.Fiche!, f => Assert.NotNull(f.Value));
 
         var done = await _quiz.GuessAsync(_me, 1, data.Answer);
-        Assert.Equal(50, done.Result!.Points);
+        Assert.Equal(70, done.Result!.Points);
     }
 
     [Fact]
@@ -177,8 +192,13 @@ public sealed class NewRoundTests : IDisposable
         var data = QuestionEngine.Parse<FicheData>((await FirstQuestionAsync()).QuizItem!.Data);
 
         await _quiz.StartAsync(_me, 1);
+        // De eerste stap (drie velden) duurt drie keer zo lang als de andere.
         NextStep(QuestionType.Fiche);
         NextStep(QuestionType.Fiche);
+        Assert.Equal(1, (await _quiz.GetStateAsync(_me, 1)).View!.Step);
+        NextStep(QuestionType.Fiche);
+        NextStep(QuestionType.Fiche);
+        Assert.Equal(3, (await _quiz.GetStateAsync(_me, 1)).View!.Step);
         var wrong = await _quiz.GuessAsync(_me, 1, "Iemand Anders");
         Assert.Equal(4, wrong.View!.Step);
         Assert.Equal("Interlands en club: stand op 1/10/2026", wrong.View.Note);
@@ -193,7 +213,7 @@ public sealed class NewRoundTests : IDisposable
         await PlanTodayAsync(QuestionType.Fiche);
         await _quiz.StartAsync(_me, 1);
 
-        // Vijf foute namen openen de velden 2 tot 6; de vraag loopt nog.
+        // Drie foute namen openen de velden 4 tot 6; de vraag loopt nog.
         QuestionState state = null!;
         for (var i = 1; i < QuestionRules.FicheSteps; i++) state = await _quiz.GuessAsync(_me, 1, $"Fout {i}");
         Assert.Equal(QuestionStatus.InProgress, state.Status);
@@ -210,7 +230,7 @@ public sealed class NewRoundTests : IDisposable
     {
         await PlanTodayAsync(QuestionType.Fiche);
         await _quiz.StartAsync(_me, 1);
-        for (var i = 0; i < QuestionRules.FicheSteps; i++) NextStep(QuestionType.Fiche);
+        for (var i = 0; i < QuestionRules.FicheFields; i++) NextStep(QuestionType.Fiche);
 
         var state = await _quiz.GuessAsync(_me, 1, "Fout");
         Assert.Equal(QuestionStatus.Answered, state.Status);

@@ -59,7 +59,9 @@ public static class QuestionDisplay
     public static bool MoreHintsDue(QuestionType type, QuestionView? view, int visibleHints, double elapsed, double timeLimit) => type switch
     {
         QuestionType.WieBenIk => GameRules.VisibleHints(elapsed) > visibleHints,
-        _ when QuestionRules.Reveals(type) || type == QuestionType.Fiche =>
+        QuestionType.Fiche =>
+            QuestionRules.FicheClockStep(elapsed) > (view?.Step ?? 1) && elapsed < timeLimit - QuestionRules.ExtraSeconds(type),
+        _ when QuestionRules.Reveals(type) =>
             QuestionRules.RevealStep(elapsed, view?.Steps ?? 1, QuestionRules.StepSeconds(type)) > (view?.Step ?? 1)
             && elapsed < timeLimit - QuestionRules.ExtraSeconds(type),
         _ => false,

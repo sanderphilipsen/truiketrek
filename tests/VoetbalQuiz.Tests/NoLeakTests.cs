@@ -133,7 +133,7 @@ public sealed class NoLeakTests : IDisposable
             if (view.Pins?.Any(p => p.Answer is not null) == true) yield return $"{where}: een speld toont zijn antwoord";
             if (view.Article?.SelectMany(p => p).Any(p => p.Answer is not null) == true) yield return $"{where}: een gat toont zijn antwoord";
             if (view.Rows?.Any(r => r.Mine is not null) == true) yield return $"{where}: een rij toont wie ze vond";
-            if (view.Fiche?.Skip(view.Step).Any(v => v.Value is not null) == true) yield return $"{where}: een dicht veld van het fiche toont zijn waarde";
+            if (view.Fiche?.Skip(QuestionRules.FicheOpenFields(view.Step)).Any(v => v.Value is not null) == true) yield return $"{where}: een dicht veld van het fiche toont zijn waarde";
         }
     }
 

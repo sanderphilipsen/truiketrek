@@ -46,7 +46,7 @@ public static class QuestionTypes
             $"Je hebt {(int)QuestionRules.LijstSeconds} seconden.",
             1, QuestionTypes.DayMaxPoints, "lijst", Alone: true),
         new(QuestionType.Fiche, "Spelersfiche", "identification-card",
-            "Een fiche zonder naam: lengte, geboortejaar, positie, interlands, land en club klappen één voor één open. Een foute naam opent het volgende veld.",
+            "Een fiche zonder naam: lengte, geboortejaar en positie staan meteen open, daarna klappen interlands, land en club één voor één open. Een foute naam opent het volgende veld.",
             10, 100, "fiche"),
     ];
 
@@ -467,32 +467,46 @@ public static class QuestionRules
     public static int CarrierePoints(double elapsed, int clubs, int wrongGuesses) =>
         RevealPointsAt(elapsed, clubs, wrongGuesses, CarriereClubSeconds);
 
-    /// <summary>
-    /// Spelersfiche: zoveel velden klappen open (lengte, geboortejaar, positie, interlands, land, club).
-    /// Elke <see cref="CarriereClubSeconds"/> seconden een veld erbij, en elke foute naam opent er ook een.
-    /// </summary>
-    public const int FicheSteps = 6;
+    /// <summary>Spelersfiche: zoveel velden heeft een fiche (lengte, geboortejaar, positie, interlands, land, club).</summary>
+    public const int FicheFields = 6;
+
+    /// <summary>Spelersfiche: zoveel velden staan meteen samen open (lengte, geboortejaar, positie), goed voor 100 punten.</summary>
+    public const int FicheOpenAtStart = 3;
 
     /// <summary>
-    /// Spelersfiche: het veld dat nu openstaat (1..<see cref="FicheSteps"/>): de velden die de klok opende, plus één per
-    /// foute naam.
+    /// Spelersfiche: zoveel stappen; de eerste opent <see cref="FicheOpenAtStart"/> velden, elke volgende één.
+    /// De klok rekent <see cref="CarriereClubSeconds"/> seconden per veld (de eerste stap duurt dus drie keer zo lang),
+    /// en elke foute naam opent ook een stap.
+    /// </summary>
+    public const int FicheSteps = FicheFields - FicheOpenAtStart + 1;
+
+    /// <summary>Spelersfiche: zoveel velden staan open bij deze stap.</summary>
+    public static int FicheOpenFields(int step) => step + FicheOpenAtStart - 1;
+
+    /// <summary>
+    /// Spelersfiche: de stap waar de vraag nu staat (1..<see cref="FicheSteps"/>): de stappen die de klok opende, plus één
+    /// per foute naam.
     /// </summary>
     public static int FicheStep(double elapsed, int wrongGuesses) =>
-        Math.Clamp(RevealStep(elapsed, FicheSteps, CarriereClubSeconds) + wrongGuesses, 1, FicheSteps);
+        Math.Clamp(FicheClockStep(elapsed) + wrongGuesses, 1, FicheSteps);
 
-    public static double FicheLimit => RevealLimit(FicheSteps, CarriereClubSeconds, CarriereExtraSeconds);
+    /// <summary>Spelersfiche: de stap die de klok alleen al opende (zonder foute namen).</summary>
+    public static int FicheClockStep(double elapsed) =>
+        Math.Max(1, RevealStep(elapsed, FicheFields, CarriereClubSeconds) - (FicheOpenAtStart - 1));
+
+    public static double FicheLimit => RevealLimit(FicheFields, CarriereClubSeconds, CarriereExtraSeconds);
 
     /// <summary>Spelersfiche: een foute naam terwijl alle velden al open stonden, beëindigt de vraag (0 punten).</summary>
     public static bool FicheEndsOnWrong(double elapsed, int wrongGuesses) => FicheStep(elapsed, wrongGuesses) >= FicheSteps;
 
-    /// <summary>Spelersfiche: het veld met de interlands (1 = het eerste); pas dan mag de peildatum zichtbaar zijn.</summary>
-    public const int FicheCapsStep = 4;
+    /// <summary>Spelersfiche: de stap die de interlands (veld 4) opent; pas dan mag de peildatum zichtbaar zijn.</summary>
+    public const int FicheCapsStep = 4 - FicheOpenAtStart + 1;
 
     /// <summary>Spelersfiche: de grenzen die het admin-paneel en de server controleren.</summary>
     public const int FicheMinHeight = 150, FicheMaxHeight = 215, FicheMinBirthYear = 1900, FicheMaxBirthYear = MaxYear - 15;
 
     /// <summary>
-    /// Spelersfiche: 100 bij het eerste veld, 10 minder per veld, dus minstens 50 als je het weet. Een foute naam kost geen
+    /// Spelersfiche: 100 met de eerste drie velden, 10 minder per veld erna, dus minstens 70 als je het weet. Een foute naam kost geen
     /// strafpunten: die opent al het volgende veld.
     /// </summary>
     public static int FichePoints(double elapsed, int wrongGuesses) =>

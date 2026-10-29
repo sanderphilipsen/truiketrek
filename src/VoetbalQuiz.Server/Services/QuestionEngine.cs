@@ -201,12 +201,11 @@ public static class QuestionEngine
             }
             case QuestionType.Fiche:
             {
-                // De dichte velden gaan mee zonder waarde: de speler ziet wat er nog komt, nooit wat erin staat.
                 var d = Data<FicheData>(q);
                 var step = QuestionRules.FicheStep(elapsed, a.WrongGuesses);
                 return ([], new QuestionView("Van wie is dit fiche?", Step: step, Steps: QuestionRules.FicheSteps,
                     // De peildatum zegt "nog actief": pas tonen als de interlands open staan.
-                    Note: step >= QuestionRules.FicheCapsStep ? FicheAsOf(d) : null, Fiche: FicheVelden(d).Select((v, i) => i < step ? v : v with { Value = null }).ToList()));
+                    Note: step >= QuestionRules.FicheCapsStep ? FicheAsOf(d) : null, Fiche: FicheVelden(d, QuestionRules.FicheOpenFields(step))));
             }
             default:
                 return ([], new QuestionView());
@@ -246,15 +245,23 @@ public static class QuestionEngine
     private static List<string> RugnummerFacts(RugnummerData d) =>
         [$"🧭 {d.Position}", $"🌍 {d.Country}", $"🏟️ {d.Club}", $"💬 {d.Extra}"];
 
-    /// <summary>Spelersfiche: de velden in de volgorde waarin ze openklappen (van vaag naar verraderlijk).</summary>
-    public static List<FicheVeld> FicheVelden(FicheData d) =>
+    /// <summary>
+    /// Spelersfiche: de velden in de volgorde waarin ze openklappen (van vaag naar verraderlijk); enkel de eerste
+    /// <paramref name="open"/> hebben een waarde. De dichte velden gaan mee zonder waarde: de speler ziet wat er nog komt,
+    /// nooit wat erin staat. De club heet pas "huidige" (met peildatum, dus nog actief) of "laatste" (gestopt) als ze
+    /// openstaat: dicht zou dat label al verraden wat de peildatum pas bij de interlands mag zeggen.
+    /// </summary>
+    public static List<FicheVeld> FicheVelden(FicheData d, int open = QuestionRules.FicheFields) =>
     [
-        new("Lengte", $"{(d.Height / 100.0).ToString("0.00", System.Globalization.CultureInfo.GetCultureInfo("nl-BE"))} m"),
-        new("Geboren", d.BirthYear.ToString()),
-        new("Positie", d.Position),
-        new("Interlands", d.Caps == 0 ? "geen" : $"{d.Caps} {(d.Caps == 1 ? "cap" : "caps")} · {d.Goals} {(d.Goals == 1 ? "goal" : "goals")}"),
-        new("Nationaliteit", d.Country),
-        new("Club", d.Club),
+        .. new FicheVeld[]
+        {
+            new("Lengte", $"{(d.Height / 100.0).ToString("0.00", System.Globalization.CultureInfo.GetCultureInfo("nl-BE"))} m"),
+            new("Geboren", d.BirthYear.ToString()),
+            new("Positie", d.Position),
+            new("Interlands", d.Caps == 0 ? "geen" : $"{d.Caps} {(d.Caps == 1 ? "cap" : "caps")} · {d.Goals} {(d.Goals == 1 ? "goal" : "goals")}"),
+            new("Nationaliteit", d.Country),
+            new(d.AsOf is null ? "Laatste club" : "Huidige club", d.Club),
+        }.Select((v, i) => i < open ? v : new FicheVeld(i == QuestionRules.FicheFields - 1 ? "Club" : v.Label, null)),
     ];
 
     /// <summary>
