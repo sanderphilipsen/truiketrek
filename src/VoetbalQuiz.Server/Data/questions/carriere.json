@@ -8360,5 +8360,2430 @@
     "tags": ["vrouwen", "verenigd-koninkrijk"],
     "asOf": "2026-10-26",
     "checkedAt": "2026-10-26"
+  },
+  {
+    "answer": "Hans Vanaken",
+    "aliases": [
+      "Vanaken"
+    ],
+    "clubs": [
+      "Lommel United (2010–2013)",
+      "Lokeren (2013–2015)",
+      "Club Brugge (2015–)"
+    ],
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hans_Vanaken"
+    ],
+    "tags": [
+      "rode-duivels",
+      "club-brugge"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Nico Claesen",
+    "aliases": [
+      "Claesen"
+    ],
+    "clubs": [
+      "Patro Eisden (1977–1978)",
+      "Seraing (1978–1984)",
+      "VfB Stuttgart (1984–1985)",
+      "Standard Luik (1985–1986)",
+      "Tottenham Hotspur (1986–1988)",
+      "Antwerp (1988–1992)",
+      "Germinal Ekeren (1992–1993, huur)",
+      "Antwerp (1993–1994)",
+      "Oostende (1994–1996)",
+      "Sint-Niklaas (1996–1998)",
+      "Beringen (1998–2000)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nico_Claesen"
+    ],
+    "tags": [
+      "rode-duivels",
+      "wk",
+      "standard"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Georges Grün",
+    "aliases": [
+      "Grün",
+      "Grun",
+      "Georges Grun"
+    ],
+    "clubs": [
+      "Anderlecht (1982–1990)",
+      "Parma (1990–1994)",
+      "Anderlecht (1994–1996)",
+      "Reggiana (1996–1997)"
+    ],
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Georges_Gr%C3%BCn"
+    ],
+    "tags": [
+      "rode-duivels",
+      "anderlecht",
+      "italie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Eliaquim Mangala",
+    "aliases": [
+      "Mangala"
+    ],
+    "clubs": [
+      "Standard Luik (2008–2011)",
+      "Porto (2011–2014)",
+      "Manchester City (2014–2019)",
+      "Valencia (2016–2017, huur)",
+      "Everton (2018, huur)",
+      "Valencia (2019–2021)",
+      "Saint-Étienne (2022)",
+      "Estoril (2023–2025)",
+      "Oriente Petrolero (2026–)"
+    ],
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eliaquim_Mangala",
+      "https://www.abola.pt/noticias/antigo-jogador-de-fc-porto-man-city-e-estoril-ruma-a-bolivia-2026012722592051448"
+    ],
+    "tags": [
+      "standard",
+      "frankrijk"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Carl Hoefkens",
+    "aliases": [
+      "Hoefkens"
+    ],
+    "clubs": [
+      "Lierse (1996–2001)",
+      "Lommel (2001–2003)",
+      "Westerlo (2003)",
+      "Germinal Beerschot (2003–2005)",
+      "Stoke City (2005–2007)",
+      "West Bromwich Albion (2007–2009)",
+      "Club Brugge (2009–2013)",
+      "Lierse (2013–2014)",
+      "Oostende (2014–2015)",
+      "Manchester 62 (2015–2016)"
+    ],
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Carl_Hoefkens"
+    ],
+    "tags": [
+      "rode-duivels",
+      "club-brugge"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Julien Duranville",
+    "aliases": [
+      "Duranville"
+    ],
+    "clubs": [
+      "Anderlecht (2022–2023)",
+      "Borussia Dortmund (2023–2026)",
+      "Basel (2026, huur)",
+      "Lyon (2026–)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Julien_Duranville"
+    ],
+    "tags": [
+      "rode-duivels",
+      "anderlecht"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Thomas Foket",
+    "aliases": [
+      "Foket"
+    ],
+    "clubs": [
+      "Gent (2012–2018)",
+      "Oostende (2013–2014, huur)",
+      "Reims (2018–2024)",
+      "Anderlecht (2024–)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Foket"
+    ],
+    "tags": [
+      "rode-duivels",
+      "anderlecht"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Dieumerci Mbokani",
+    "aliases": [
+      "Mbokani"
+    ],
+    "clubs": [
+      "TP Mazembe (2005–2007)",
+      "Anderlecht (2006–2007, huur)",
+      "Standard Luik (2007–2010)",
+      "Monaco (2010–2011)",
+      "Wolfsburg (2011, huur)",
+      "Anderlecht (2011–2013)",
+      "Dinamo Kiev (2013–2018)",
+      "Norwich City (2015–2016, huur)",
+      "Hull City (2016–2017, huur)",
+      "Antwerp (2018–2021)",
+      "Kuwait SC (2021–2022)",
+      "Beveren (2022–2023)",
+      "Noah (2023–2024)"
+    ],
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dieumerci_Mbokani"
+    ],
+    "tags": [
+      "standard",
+      "anderlecht"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Ruslan Malinovskyi",
+    "aliases": [
+      "Malinovskyi",
+      "Malinovskiy",
+      "Malinovsky"
+    ],
+    "clubs": [
+      "Sjachtar Donetsk (2011–2017)",
+      "Sevastopol (2012–2013, huur)",
+      "Zorja Loehansk (2014–2015, huur)",
+      "Genk (2015–2019)",
+      "Atalanta (2019–2023)",
+      "Marseille (2023–2024)",
+      "Genoa (2023–2024, huur)",
+      "Genoa (2024–2026)",
+      "Trabzonspor (2026–)"
+    ],
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ruslan_Malinovskyi",
+      "https://www.aspor.com.tr/trabzonspor/2026/07/05/trabzonsporun-yeni-transferleri-ruslan-malinovskyi-ve-noah-saviolo-sehre-geldi/amp"
+    ],
+    "tags": [],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Cheikhou Kouyaté",
+    "aliases": [
+      "Kouyate",
+      "Kouyaté"
+    ],
+    "clubs": [
+      "RWDM (2007–2008)",
+      "Anderlecht (2008–2014)",
+      "Kortrijk (2008–2009, huur)",
+      "West Ham United (2014–2018)",
+      "Crystal Palace (2018–2022)",
+      "Nottingham Forest (2022–2024)",
+      "Amedspor (2025–2026)"
+    ],
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cheikhou_Kouyat%C3%A9",
+      "https://africasoccer.com/turkish-outfit-amedspor-part-ways-with-senegal-midfielder-cheikhou-kouyate"
+    ],
+    "tags": [
+      "anderlecht"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Matías Suárez",
+    "aliases": [
+      "Matias Suarez",
+      "Matías Suárez"
+    ],
+    "clubs": [
+      "Belgrano (2005–2008)",
+      "Anderlecht (2008–2016)",
+      "Belgrano (2016–2019)",
+      "River Plate (2019–2024)",
+      "Belgrano (2024)",
+      "Unión Española (2025)",
+      "Güemes (2025)"
+    ],
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mat%C3%ADas_Su%C3%A1rez"
+    ],
+    "tags": [
+      "anderlecht"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Théo Bongonda",
+    "aliases": [
+      "Bongonda",
+      "Theo Bongonda"
+    ],
+    "clubs": [
+      "Zulte Waregem (2013–2015)",
+      "Celta Vigo (2015–2018)",
+      "Trabzonspor (2017–2018, huur)",
+      "Zulte Waregem (2018–2019)",
+      "Genk (2019–2022)",
+      "Cádiz (2022–2023)",
+      "Spartak Moskou (2023–2026)",
+      "Al Faisaly (2026–)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Th%C3%A9o_Bongonda",
+      "https://africasoccer.com/theo-bongonda-begins-new-chapter-in-saudi-arabia-with-al-faisaly-fc/"
+    ],
+    "tags": [],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Junya Ito",
+    "aliases": [
+      "Ito"
+    ],
+    "clubs": [
+      "Ventforet Kofu (2015)",
+      "Kashiwa Reysol (2016–2020)",
+      "Genk (2019–2022)",
+      "Reims (2022–2025)",
+      "Genk (2025–)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Junya_Ito"
+    ],
+    "tags": [],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Joseph Paintsil",
+    "aliases": [
+      "Paintsil"
+    ],
+    "clubs": [
+      "Tema Youth (2016–2017)",
+      "Ferencváros (2017–2018, huur)",
+      "Genk (2018–2024)",
+      "Ankaragücü (2020–2021, huur)",
+      "LA Galaxy (2024–)"
+    ],
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joseph_Paintsil"
+    ],
+    "tags": [],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Frank Acheampong",
+    "aliases": [
+      "Acheampong"
+    ],
+    "clubs": [
+      "Buriram United (2011–2013)",
+      "Anderlecht (2013–2017)",
+      "Tianjin TEDA (2017–2020)",
+      "Shenzhen (2021–2023)",
+      "Henan (2024–2025)",
+      "Dalian Yingbo (2026–)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Acheampong"
+    ],
+    "tags": [
+      "anderlecht"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Noa Lang",
+    "aliases": [
+      "Lang"
+    ],
+    "clubs": [
+      "Ajax (2019–2021)",
+      "Twente (2019–2020, huur)",
+      "Club Brugge (2020–2023)",
+      "PSV (2023–2025)",
+      "Napoli (2025–)",
+      "Galatasaray (2026, huur)"
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "reviewNote": "Galatasaray lichtte de aankoopoptie niet; huidige club (Napoli of elders) op 29/10/2026 niet bevestigd. Laatste regel aanpassen en dan goedkeuren.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Noa_Lang"
+    ],
+    "tags": [
+      "club-brugge",
+      "oranje",
+      "turkije"
+    ],
+    "asOf": "2026-10-29"
+  },
+  {
+    "answer": "Krépin Diatta",
+    "aliases": [
+      "Diatta",
+      "Krepin Diatta"
+    ],
+    "clubs": [
+      "Sarpsborg 08 (2017–2018)",
+      "Club Brugge (2018–2021)",
+      "Monaco (2021–2026)",
+      "Watford (2026–)"
+    ],
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kr%C3%A9pin_Diatta"
+    ],
+    "tags": [
+      "club-brugge"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Raphael Onyedika",
+    "aliases": [
+      "Onyedika"
+    ],
+    "clubs": [
+      "Midtjylland (2020–2022)",
+      "Fredericia (2020–2021, huur)",
+      "Club Brugge (2022–2026)",
+      "Eintracht Frankfurt (2026–)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Raphael_Onyedika"
+    ],
+    "tags": [
+      "club-brugge"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Andreas Skov Olsen",
+    "aliases": [
+      "Skov Olsen",
+      "Olsen"
+    ],
+    "clubs": [
+      "Nordsjælland (2017–2019)",
+      "Bologna (2019–2022)",
+      "Club Brugge (2022–2025)",
+      "Wolfsburg (2025–)",
+      "Rangers (2026, huur)",
+      "Başakşehir (2026–, huur)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andreas_Skov_Olsen"
+    ],
+    "tags": [
+      "club-brugge"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Tajon Buchanan",
+    "aliases": [
+      "Buchanan"
+    ],
+    "clubs": [
+      "New England Revolution (2019–2021)",
+      "Club Brugge (2021–2024)",
+      "Inter (2024–2025)",
+      "Villarreal (2025–)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tajon_Buchanan"
+    ],
+    "tags": [
+      "club-brugge"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Wesley Moraes",
+    "aliases": [
+      "Wesley"
+    ],
+    "clubs": [
+      "Itabuna (2014)",
+      "Trenčín (2015–2016)",
+      "Club Brugge (2016–2019)",
+      "Aston Villa (2019–2023)",
+      "Club Brugge (2021–2022, huur)",
+      "Internacional (2022, huur)",
+      "Levante (2022–2023, huur)",
+      "Stoke City (2023–2024)",
+      "Fatih Karagümrük (2024–2025)",
+      "Shenzhen Peng City (2025–)"
+    ],
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wesley_Moraes"
+    ],
+    "tags": [
+      "club-brugge"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Emmanuel Dennis",
+    "aliases": [
+      "Dennis"
+    ],
+    "clubs": [
+      "Zorja Loehansk (2016–2017)",
+      "Club Brugge (2017–2021)",
+      "1. FC Köln (2021, huur)",
+      "Watford (2021–2022)",
+      "Nottingham Forest (2022–2025)",
+      "Başakşehir (2023–2024, huur)",
+      "Watford (2024, huur)",
+      "Blackburn Rovers (2025, huur)",
+      "Brøndby (2026–)"
+    ],
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Emmanuel_Dennis"
+    ],
+    "tags": [
+      "club-brugge"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Ishak Belfodil",
+    "aliases": [
+      "Belfodil"
+    ],
+    "clubs": [
+      "Lyon (2009–2012)",
+      "Bologna (2012, huur)",
+      "Parma (2012–2013)",
+      "Inter (2013–2014)",
+      "Livorno (2014, huur)",
+      "Parma (2014–2015)",
+      "Baniyas (2015–2016)",
+      "Standard Luik (2016–2018)",
+      "Werder Bremen (2017–2018, huur)",
+      "Hoffenheim (2018–2021)",
+      "Hertha BSC (2021–2022)",
+      "Al-Gharafa (2022–2023)",
+      "Sabah (2023–2024)",
+      "IMT (2025)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ishak_Belfodil"
+    ],
+    "tags": [
+      "standard"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Mehdi Carcela",
+    "aliases": [
+      "Carcela",
+      "Mehdi Carcela-Gonzalez"
+    ],
+    "clubs": [
+      "Standard Luik (2008–2011)",
+      "Anzji Machatsjkala (2011–2013)",
+      "Standard Luik (2013–2015)",
+      "Benfica (2015–2016)",
+      "Granada (2016–2018)",
+      "Olympiakos (2017–2018, huur)",
+      "Standard Luik (2018–2022)"
+    ],
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mehdi_Carcela"
+    ],
+    "tags": [
+      "standard"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Zinho Vanheusden",
+    "aliases": [
+      "Vanheusden"
+    ],
+    "clubs": [
+      "Standard Luik (2018–2021)",
+      "Inter (2021–2025)",
+      "Genoa (2021–2022, huur)",
+      "AZ (2022–2023, huur)",
+      "Standard Luik (2023–2024, huur)",
+      "Mechelen (2024–2025, huur)",
+      "Marbella (2025)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zinho_Vanheusden"
+    ],
+    "tags": [
+      "standard"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Nicolas Raskin",
+    "aliases": [
+      "Raskin"
+    ],
+    "clubs": [
+      "Gent (2018–2019)",
+      "Standard Luik (2019–2023)",
+      "Rangers (2023–)"
+    ],
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nicolas_Raskin"
+    ],
+    "tags": [
+      "rode-duivels",
+      "standard"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Cyriel Dessers",
+    "aliases": [
+      "Dessers"
+    ],
+    "clubs": [
+      "OH Leuven (2014)",
+      "Lokeren (2014–2016)",
+      "NAC Breda (2016–2017)",
+      "FC Utrecht (2017–2019)",
+      "Heracles Almelo (2019–2020)",
+      "Genk (2020–2022)",
+      "Feyenoord (2021–2022, huur)",
+      "Cremonese (2022–2023)",
+      "Rangers (2023–2025)",
+      "Panathinaikos (2025–)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cyriel_Dessers"
+    ],
+    "tags": [],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Jhon Lucumí",
+    "aliases": [
+      "Lucumi",
+      "Lucumí"
+    ],
+    "clubs": [
+      "Deportivo Cali (2015–2018)",
+      "Genk (2018–2022)",
+      "Bologna (2022–2026)",
+      "Juventus (2026–)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jhon_Lucum%C3%AD"
+    ],
+    "tags": [],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Gift Orban",
+    "aliases": [
+      "Orban"
+    ],
+    "clubs": [
+      "Stabæk (2022–2023)",
+      "Gent (2023–2024)",
+      "Lyon (2024–2025)",
+      "Hoffenheim (2025–)",
+      "Hellas Verona (2025–2026, huur)",
+      "Amedspor (2026–, huur)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gift_Orban",
+      "https://africasoccer.com/gift-orban-moves-to-amedspor-on-season-long-loan-as-turkish-top-flight-debut-beckons/"
+    ],
+    "tags": [],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Tarik Tissoudali",
+    "aliases": [
+      "Tissoudali"
+    ],
+    "clubs": [
+      "Telstar (2014–2016)",
+      "Le Havre (2016–2018)",
+      "Cambuur (2017, huur)",
+      "VVV-Venlo (2017–2018, huur)",
+      "De Graafschap (2018, huur)",
+      "Beerschot (2018–2021)",
+      "Gent (2021–2024)",
+      "PAOK (2024–2025)",
+      "Khor Fakkan (2025–)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tarik_Tissoudali"
+    ],
+    "tags": [],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Giorgi Chakvetadze",
+    "aliases": [
+      "Chakvetadze",
+      "Tsjakvetadze"
+    ],
+    "clubs": [
+      "Dinamo Tbilisi (2016–2017)",
+      "Gent (2017–2023)",
+      "Hamburger SV (2022, huur)",
+      "Slovan Bratislava (2022–2023, huur)",
+      "Watford (2023–2026)",
+      "Udinese (2026–)"
+    ],
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Giorgi_Chakvetadze",
+      "https://www.tuttosport.com/news/notizia-ultima-ora/2026/07/06-149724259/udinese_il_primo_acquisto_e_chakvetadze"
+    ],
+    "tags": [],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Teddy Teuma",
+    "aliases": [
+      "Teuma"
+    ],
+    "clubs": [
+      "Hyères (2011–2015)",
+      "Boulogne (2015–2017)",
+      "Red Star (2017–2019)",
+      "Union Saint-Gilloise (2019–2023)",
+      "Reims (2023–2026)",
+      "Standard Luik (2026)",
+      "Sliema Wanderers (2026–)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Teddy_Teuma",
+      "https://www.maltafootball.com/2026/01/16/teddy-teuma-joins-standard-de-liege/"
+    ],
+    "tags": [],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Viktor Fischer",
+    "aliases": [
+      "Fischer"
+    ],
+    "clubs": [
+      "Ajax (2012–2016)",
+      "Middlesbrough (2016–2017)",
+      "Mainz 05 (2017–2018)",
+      "FC Kopenhagen (2018–2021)",
+      "Antwerp (2021–2023)",
+      "AIK (2023, huur)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Viktor_Fischer"
+    ],
+    "tags": [],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Hannu Tihinen",
+    "aliases": [
+      "Tihinen"
+    ],
+    "clubs": [
+      "KePS (1993–1996)",
+      "HJK Helsinki (1997–1999)",
+      "Viking (2000–2002)",
+      "West Ham United (2001, huur)",
+      "Anderlecht (2002–2006)",
+      "FC Zürich (2006–2010)"
+    ],
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hannu_Tihinen"
+    ],
+    "tags": [
+      "anderlecht"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Aster Vranckx",
+    "aliases": [
+      "Vranckx"
+    ],
+    "clubs": [
+      "Mechelen (2019–2021)",
+      "VfL Wolfsburg (2021–)",
+      "AC Milan (2022–2023, huur)",
+      "Sassuolo (2025–2026, huur)"
+    ],
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aster_Vranckx"
+    ],
+    "tags": [
+      "rode-duivels"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Koni De Winter",
+    "aliases": [
+      "De Winter",
+      "Koni de Winter"
+    ],
+    "clubs": [
+      "Juventus (2021–2024)",
+      "Empoli (2022–2023, huur)",
+      "Genoa (2023–2025)",
+      "AC Milan (2025–)"
+    ],
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Koni_De_Winter"
+    ],
+    "tags": [
+      "rode-duivels"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Eric Van Meir",
+    "aliases": [
+      "Van Meir",
+      "Vanmeir"
+    ],
+    "clubs": [
+      "Berchem (1985–1991)",
+      "Charleroi (1991–1996)",
+      "Lierse (1996–2001)",
+      "Standard Luik (2001–2003)"
+    ],
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eric_Van_Meir"
+    ],
+    "tags": [
+      "rode-duivels",
+      "standard"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Glen De Boeck",
+    "aliases": [
+      "De Boeck",
+      "Deboeck"
+    ],
+    "clubs": [
+      "Boom (1990–1992)",
+      "Mechelen (1992–1995)",
+      "Anderlecht (1995–2005)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glen_De_Boeck"
+    ],
+    "tags": [
+      "rode-duivels",
+      "anderlecht"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Michel Preud'homme",
+    "aliases": [
+      "Preud'homme",
+      "Preudhomme",
+      "Preud homme"
+    ],
+    "clubs": [
+      "Standard Luik (1977–1986)",
+      "Mechelen (1986–1994)",
+      "Benfica (1994–1999)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Michel_Preud%27homme"
+    ],
+    "tags": [
+      "rode-duivels",
+      "standard",
+      "wk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Sofiane Hanni",
+    "aliases": [
+      "Hanni"
+    ],
+    "clubs": [
+      "Nantes (2009–2011)",
+      "Kayseri Erciyesspor (2011–2013)",
+      "Ankaraspor (2013–2014)",
+      "Mechelen (2014–2016)",
+      "Anderlecht (2016–2018)",
+      "Spartak Moskou (2018–2019)",
+      "Al-Gharafa (2019–2022)",
+      "Al-Ahli (2022–2023)",
+      "Al-Khor (2023–2026)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sofiane_Hanni"
+    ],
+    "tags": [
+      "anderlecht",
+      "turkije"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Percy Tau",
+    "aliases": [
+      "Tau"
+    ],
+    "clubs": [
+      "Mamelodi Sundowns (2013–2018)",
+      "Witbank Spurs (2015–2016, huur)",
+      "Brighton & Hove Albion (2018–2021)",
+      "Union Saint-Gilloise (2018–2019, huur)",
+      "Club Brugge (2019–2020, huur)",
+      "Anderlecht (2020–2021, huur)",
+      "Al Ahly (2021–2025)",
+      "Qatar SC (2025)",
+      "Nam Dinh (2025–2026)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Percy_Tau",
+      "https://africasoccer.com/?p=641263"
+    ],
+    "tags": [
+      "club-brugge",
+      "anderlecht"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Jérémy Perbet",
+    "aliases": [
+      "Perbet",
+      "Jeremy Perbet"
+    ],
+    "clubs": [
+      "Clermont (2003–2005)",
+      "Moulins (2005–2006)",
+      "Strasbourg (2006–2008)",
+      "Charleroi (2007, huur)",
+      "Angers (2007–2008, huur)",
+      "Tubize (2008–2010)",
+      "Lokeren (2010–2011)",
+      "Mons (2011–2013)",
+      "Villarreal (2013–2014)",
+      "İstanbul Başakşehir (2014–2016)",
+      "Charleroi (2015–2016, huur)",
+      "Gent (2016–2017)",
+      "Club Brugge (2017–2018)",
+      "Kortrijk (2017–2018, huur)",
+      "Charleroi (2018–2020)",
+      "OH Leuven (2019–2021)",
+      "RFC Luik (2021–2023)"
+    ],
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/J%C3%A9r%C3%A9my_Perbet"
+    ],
+    "tags": [],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Michael Frey",
+    "aliases": [
+      "Frey"
+    ],
+    "clubs": [
+      "Young Boys (2012–2014)",
+      "Lille (2014–2016)",
+      "Luzern (2016, huur)",
+      "Young Boys (2016–2017)",
+      "FC Zürich (2017–2018)",
+      "Fenerbahçe (2018–2021)",
+      "Nürnberg (2019–2020, huur)",
+      "Beveren (2020–2021, huur)",
+      "Royal Antwerp (2021–2024)",
+      "Schalke 04 (2023, huur)",
+      "Queens Park Rangers (2024–2026)",
+      "Grasshopper (2026)",
+      "Royal Antwerp (2026–)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Michael_Frey_(footballer)",
+      "https://www.voetbalkrant.com/nieuws/2026-07-30/done-deal-antwerp-heeft-zijn-goalgetter-beet"
+    ],
+    "tags": [
+      "turkije"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Hugo Siquet",
+    "aliases": [
+      "Siquet"
+    ],
+    "clubs": [
+      "Standard Luik (2020–2022)",
+      "SC Freiburg (2022–2024)",
+      "Cercle Brugge (2023–2024, huur)",
+      "Club Brugge (2024–)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hugo_Siquet"
+    ],
+    "tags": [
+      "club-brugge",
+      "standard"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Gaëtan Englebert",
+    "aliases": [
+      "Englebert",
+      "Gaetan Englebert"
+    ],
+    "clubs": [
+      "FC Luik (1996–1997)",
+      "Sint-Truiden (1997–1999)",
+      "Club Brugge (1999–2008)",
+      "Tours (2008–2010)",
+      "Metz (2010–2011)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ga%C3%ABtan_Englebert"
+    ],
+    "tags": [
+      "club-brugge",
+      "rode-duivels"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Marc Hendrikx",
+    "aliases": [
+      "Hendrikx"
+    ],
+    "clubs": [
+      "Lommel (1992–1996)",
+      "Genk (1996–2001)",
+      "Anderlecht (2001–2004)",
+      "Lokeren (2004–2005)",
+      "Germinal Beerschot (2005–2006)",
+      "Sint-Truiden (2006–2009)",
+      "Eupen (2009–2011)",
+      "Tessenderlo (2011–2013)"
+    ],
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marc_Hendrikx",
+      "https://nl.wikipedia.org/wiki/Marc_Hendrikx"
+    ],
+    "tags": [
+      "rode-duivels",
+      "anderlecht"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Ivan Santini",
+    "aliases": [
+      "Santini"
+    ],
+    "clubs": [
+      "Inter Zaprešić (2006–2007)",
+      "Ingolstadt (2009)",
+      "Zadar (2009–2013)",
+      "Freiburg (2012–2013, huur)",
+      "Kortrijk (2013–2015)",
+      "Standard Luik (2015–2016)",
+      "Caen (2016–2018)",
+      "Anderlecht (2018–2019)",
+      "Jiangsu Suning (2019–2020)",
+      "Osijek (2021)",
+      "Al-Fateh (2021–2022)",
+      "FC Zürich (2022–2024)",
+      "Šibenik (2024–2025)",
+      "Zadar (2025–)"
+    ],
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ivan_Santini"
+    ],
+    "tags": [
+      "standard",
+      "anderlecht"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Jan Polák",
+    "aliases": [
+      "Polak",
+      "Jan Polak"
+    ],
+    "clubs": [
+      "Zbrojovka Brno (1998–2002)",
+      "Slovan Liberec (2003–2005)",
+      "1. FC Nürnberg (2005–2007)",
+      "Anderlecht (2007–2011)",
+      "VfL Wolfsburg (2011–2014)",
+      "1. FC Nürnberg (2014–2016)",
+      "Zbrojovka Brno (2016–2018)",
+      "Prostějov (2018–2020)"
+    ],
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jan_Polak"
+    ],
+    "tags": [
+      "anderlecht"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Kasper Dolberg",
+    "aliases": [
+      "Dolberg"
+    ],
+    "clubs": [
+      "Silkeborg (2014–2015)",
+      "Ajax (2015–2019)",
+      "Nice (2019–2023)",
+      "Sevilla (2022, huur)",
+      "Hoffenheim (2023, huur)",
+      "Anderlecht (2023–2025)",
+      "Ajax (2025–)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kasper_Dolberg"
+    ],
+    "tags": [
+      "anderlecht"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Jude Bellingham",
+    "aliases": [
+      "Bellingham"
+    ],
+    "clubs": [
+      "Birmingham City (2019–2020)",
+      "Borussia Dortmund (2020–2023)",
+      "Real Madrid (2023–)"
+    ],
+    "difficulty": 1,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jude_Bellingham"
+    ],
+    "tags": [
+      "champions-league"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Andrés Iniesta",
+    "aliases": [
+      "Iniesta"
+    ],
+    "clubs": [
+      "Barcelona (2002–2018)",
+      "Vissel Kobe (2018–2023)",
+      "Emirates Club (2023–2024)"
+    ],
+    "difficulty": 1,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andr%C3%A9s_Iniesta"
+    ],
+    "tags": [
+      "spanje",
+      "wk",
+      "champions-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Sergio Ramos",
+    "aliases": [
+      "Ramos"
+    ],
+    "clubs": [
+      "Sevilla (2004–2005)",
+      "Real Madrid (2005–2021)",
+      "Paris Saint-Germain (2021–2023)",
+      "Sevilla (2023–2024)",
+      "Monterrey (2025)"
+    ],
+    "difficulty": 1,
+    "status": "approved",
+    "reviewNote": "Clubloos sinds eind 2025: bij een nieuwe club de lijst aanvullen.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sergio_Ramos",
+      "https://www.football-espana.net/2025/02/03/sergio-ramos-signs-deal-with-new-club"
+    ],
+    "tags": [
+      "spanje",
+      "wk",
+      "champions-league"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Gerard Piqué",
+    "aliases": [
+      "Piqué",
+      "Pique"
+    ],
+    "clubs": [
+      "Manchester United (2004–2008)",
+      "Real Zaragoza (2006–2007, huur)",
+      "Barcelona (2008–2022)"
+    ],
+    "difficulty": 1,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gerard_Piqu%C3%A9"
+    ],
+    "tags": [
+      "spanje",
+      "wk",
+      "champions-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Toni Kroos",
+    "aliases": [
+      "Kroos"
+    ],
+    "clubs": [
+      "Bayern München (2007–2014)",
+      "Bayer Leverkusen (2009–2010, huur)",
+      "Real Madrid (2014–2024)"
+    ],
+    "difficulty": 1,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Toni_Kroos"
+    ],
+    "tags": [
+      "duitsland",
+      "wk",
+      "champions-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Éric Cantona",
+    "aliases": [
+      "Cantona",
+      "Eric Cantona"
+    ],
+    "clubs": [
+      "Auxerre (1983–1988)",
+      "Martigues (1985–1986, huur)",
+      "Olympique Marseille (1988–1991)",
+      "Bordeaux (1989, huur)",
+      "Montpellier (1989–1990, huur)",
+      "Nîmes (1991–1992)",
+      "Leeds United (1992)",
+      "Manchester United (1992–1997)"
+    ],
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eric_Cantona",
+      "https://fr.wikipedia.org/wiki/%C3%89ric_Cantona"
+    ],
+    "tags": [
+      "frankrijk",
+      "legende"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Raúl",
+    "aliases": [
+      "Raul",
+      "Raúl González"
+    ],
+    "clubs": [
+      "Real Madrid (1994–2010)",
+      "Schalke 04 (2010–2012)",
+      "Al Sadd (2012–2014)",
+      "New York Cosmos (2015)"
+    ],
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ra%C3%BAl_(footballer)"
+    ],
+    "tags": [
+      "spanje",
+      "champions-league",
+      "legende"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Bruno Fernandes",
+    "aliases": [
+      "Fernandes"
+    ],
+    "clubs": [
+      "Novara (2012–2013)",
+      "Udinese (2013–2016)",
+      "Sampdoria (2016–2017, huur)",
+      "Sporting CP (2017–2020)",
+      "Manchester United (2020–)"
+    ],
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bruno_Fernandes"
+    ],
+    "tags": [
+      "portugal"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Julián Álvarez",
+    "aliases": [
+      "Alvarez",
+      "Álvarez",
+      "Julian Alvarez"
+    ],
+    "clubs": [
+      "River Plate (2018–2022)",
+      "Manchester City (2022–2024)",
+      "Atlético Madrid (2024–)"
+    ],
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Juli%C3%A1n_%C3%81lvarez"
+    ],
+    "tags": [
+      "wk",
+      "champions-league"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Rodri",
+    "aliases": [
+      "Rodrigo Hernández"
+    ],
+    "clubs": [
+      "Villarreal (2015–2018)",
+      "Atlético Madrid (2018–2019)",
+      "Manchester City (2019–2026)",
+      "Barcelona (2026–)"
+    ],
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rodri_(footballer,_born_1996)",
+      "https://www.itv.com/news/granada/2026-08-17/manchester-city-agree-to-sell-rodri-to-barcelona-for-654m"
+    ],
+    "tags": [
+      "spanje",
+      "ballon-dor"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Pep Guardiola",
+    "aliases": [
+      "Guardiola",
+      "Pep"
+    ],
+    "clubs": [
+      "Barcelona (1990–2001)",
+      "Brescia (2001–2002)",
+      "AS Roma (2002–2003)",
+      "Brescia (2003)",
+      "Al-Ahli (2003–2005)",
+      "Dorados de Sinaloa (2005–2006)"
+    ],
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pep_Guardiola"
+    ],
+    "tags": [
+      "spanje",
+      "champions-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Alexander Isak",
+    "aliases": [
+      "Isak"
+    ],
+    "clubs": [
+      "AIK (2016–2017)",
+      "Borussia Dortmund (2017–2019)",
+      "Willem II (2019, huur)",
+      "Real Sociedad (2019–2022)",
+      "Newcastle United (2022–2025)",
+      "Liverpool (2025–)"
+    ],
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alexander_Isak"
+    ],
+    "tags": [],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Bastian Schweinsteiger",
+    "aliases": [
+      "Schweinsteiger",
+      "Schweini"
+    ],
+    "clubs": [
+      "Bayern München (2002–2015)",
+      "Manchester United (2015–2017)",
+      "Chicago Fire (2017–2019)"
+    ],
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bastian_Schweinsteiger"
+    ],
+    "tags": [
+      "duitsland",
+      "wk",
+      "champions-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Ashley Cole",
+    "aliases": [
+      "Cole"
+    ],
+    "clubs": [
+      "Arsenal (1999–2006)",
+      "Crystal Palace (2000, huur)",
+      "Chelsea (2006–2014)",
+      "AS Roma (2014–2016)",
+      "LA Galaxy (2016–2018)",
+      "Derby County (2019)"
+    ],
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ashley_Cole"
+    ],
+    "tags": [
+      "champions-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Dennis Bergkamp",
+    "aliases": [
+      "Bergkamp"
+    ],
+    "clubs": [
+      "Ajax (1986–1993)",
+      "Inter (1993–1995)",
+      "Arsenal (1995–2006)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dennis_Bergkamp"
+    ],
+    "tags": [
+      "oranje",
+      "legende",
+      "wk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Didier Deschamps",
+    "aliases": [
+      "Deschamps"
+    ],
+    "clubs": [
+      "Nantes (1985–1989)",
+      "Olympique Marseille (1989–1994)",
+      "Bordeaux (1990–1991, huur)",
+      "Juventus (1994–1999)",
+      "Chelsea (1999–2000)",
+      "Valencia (2000–2001)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Didier_Deschamps"
+    ],
+    "tags": [
+      "frankrijk",
+      "wk",
+      "champions-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Nicolas Anelka",
+    "aliases": [
+      "Anelka"
+    ],
+    "clubs": [
+      "Paris Saint-Germain (1996–1997)",
+      "Arsenal (1997–1999)",
+      "Real Madrid (1999–2000)",
+      "Paris Saint-Germain (2000–2002)",
+      "Liverpool (2001–2002, huur)",
+      "Manchester City (2002–2005)",
+      "Fenerbahçe (2005–2006)",
+      "Bolton Wanderers (2006–2008)",
+      "Chelsea (2008–2012)",
+      "Shanghai Shenhua (2012–2013)",
+      "Juventus (2013, huur)",
+      "West Bromwich Albion (2013–2014)",
+      "Mumbai City (2014–2015)"
+    ],
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nicolas_Anelka"
+    ],
+    "tags": [
+      "frankrijk",
+      "turkije"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Robinho",
+    "aliases": [],
+    "clubs": [
+      "Santos (2002–2005)",
+      "Real Madrid (2005–2008)",
+      "Manchester City (2008–2010)",
+      "Santos (2010, huur)",
+      "AC Milan (2010–2015)",
+      "Santos (2014–2015, huur)",
+      "Guangzhou Evergrande (2015–2016)",
+      "Atlético Mineiro (2016–2017)",
+      "Sivasspor (2018–2019)",
+      "İstanbul Başakşehir (2019–2020)"
+    ],
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robinho"
+    ],
+    "tags": [
+      "wk",
+      "turkije"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Hugo Lloris",
+    "aliases": [
+      "Lloris"
+    ],
+    "clubs": [
+      "OGC Nice (2005–2008)",
+      "Olympique Lyon (2008–2012)",
+      "Tottenham Hotspur (2012–2024)",
+      "Los Angeles FC (2024–)"
+    ],
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hugo_Lloris"
+    ],
+    "tags": [
+      "frankrijk",
+      "wk"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "David Silva",
+    "aliases": [
+      "Silva"
+    ],
+    "clubs": [
+      "Valencia (2004–2010)",
+      "Eibar (2004–2005, huur)",
+      "Celta Vigo (2005–2006, huur)",
+      "Manchester City (2010–2020)",
+      "Real Sociedad (2020–2023)",
+      "Supreme Sha Tin (2026–)"
+    ],
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Silva",
+      "https://www.scmp.com/sport/football/article/3370063/manchester-city-legend-david-silva-comes-out-retirement-hong-kong-stint"
+    ],
+    "tags": [
+      "spanje",
+      "wk"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Alisson",
+    "aliases": [
+      "Alisson Becker"
+    ],
+    "clubs": [
+      "Internacional (2013–2016)",
+      "AS Roma (2016–2018)",
+      "Liverpool (2018–)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alisson_Becker"
+    ],
+    "tags": [
+      "champions-league"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Kai Havertz",
+    "aliases": [
+      "Havertz"
+    ],
+    "clubs": [
+      "Bayer Leverkusen (2016–2020)",
+      "Chelsea (2020–2023)",
+      "Arsenal (2023–)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kai_Havertz"
+    ],
+    "tags": [
+      "duitsland",
+      "champions-league"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Patrice Evra",
+    "aliases": [
+      "Evra"
+    ],
+    "clubs": [
+      "Marsala (1998–1999)",
+      "Monza (1999–2000)",
+      "OGC Nice (2000–2002)",
+      "AS Monaco (2002–2006)",
+      "Manchester United (2006–2014)",
+      "Juventus (2014–2017)",
+      "Olympique Marseille (2017)",
+      "West Ham United (2018)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Patrice_Evra"
+    ],
+    "tags": [
+      "frankrijk",
+      "champions-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Christian Pulisic",
+    "aliases": [
+      "Pulisic"
+    ],
+    "clubs": [
+      "Borussia Dortmund (2016–2019)",
+      "Chelsea (2019–2023)",
+      "AC Milan (2023–)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Christian_Pulisic"
+    ],
+    "tags": [
+      "italie"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Martin Ødegaard",
+    "aliases": [
+      "Odegaard",
+      "Ødegaard"
+    ],
+    "clubs": [
+      "Strømsgodset (2014–2015)",
+      "Real Madrid (2015–2021)",
+      "Heerenveen (2017–2018, huur)",
+      "Vitesse (2018–2019, huur)",
+      "Real Sociedad (2019–2020, huur)",
+      "Arsenal (2021–)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Martin_%C3%98degaard"
+    ],
+    "tags": [],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Rio Ferdinand",
+    "aliases": [
+      "Ferdinand"
+    ],
+    "clubs": [
+      "West Ham United (1995–2000)",
+      "Bournemouth (1996–1997, huur)",
+      "Leeds United (2000–2002)",
+      "Manchester United (2002–2014)",
+      "Queens Park Rangers (2014–2015)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rio_Ferdinand"
+    ],
+    "tags": [
+      "champions-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Alessandro Nesta",
+    "aliases": [
+      "Nesta"
+    ],
+    "clubs": [
+      "Lazio (1993–2002)",
+      "AC Milan (2002–2012)",
+      "Montreal Impact (2012–2014)",
+      "Chennaiyin (2014)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alessandro_Nesta"
+    ],
+    "tags": [
+      "italie",
+      "wk",
+      "champions-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "David Trezeguet",
+    "aliases": [
+      "Trezeguet"
+    ],
+    "clubs": [
+      "Platense (1994–1995)",
+      "AS Monaco (1995–2000)",
+      "Juventus (2000–2010)",
+      "Hércules (2010–2011)",
+      "Baniyas (2011)",
+      "River Plate (2012–2013)",
+      "Newell's Old Boys (2013–2014)",
+      "Pune City (2014)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Trezeguet"
+    ],
+    "tags": [
+      "frankrijk",
+      "wk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Lilian Thuram",
+    "aliases": [
+      "Thuram"
+    ],
+    "clubs": [
+      "AS Monaco (1991–1996)",
+      "Parma (1996–2001)",
+      "Juventus (2001–2006)",
+      "Barcelona (2006–2008)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lilian_Thuram"
+    ],
+    "tags": [
+      "frankrijk",
+      "wk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Claude Makélélé",
+    "aliases": [
+      "Makelele",
+      "Makélélé"
+    ],
+    "clubs": [
+      "Nantes (1992–1997)",
+      "Olympique Marseille (1997–1998)",
+      "Celta Vigo (1998–2000)",
+      "Real Madrid (2000–2003)",
+      "Chelsea (2003–2008)",
+      "Paris Saint-Germain (2008–2011)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Claude_Mak%C3%A9l%C3%A9l%C3%A9"
+    ],
+    "tags": [
+      "frankrijk",
+      "wk",
+      "champions-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Paul Gascoigne",
+    "aliases": [
+      "Gascoigne",
+      "Gazza"
+    ],
+    "clubs": [
+      "Newcastle United (1985–1988)",
+      "Tottenham Hotspur (1988–1992)",
+      "Lazio (1992–1995)",
+      "Rangers (1995–1998)",
+      "Middlesbrough (1998–2000)",
+      "Everton (2000–2002)",
+      "Burnley (2002)",
+      "Gansu Tianma (2003)",
+      "Boston United (2004)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paul_Gascoigne"
+    ],
+    "tags": [
+      "legende",
+      "wk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "İlkay Gündoğan",
+    "aliases": [
+      "Gundogan",
+      "Gündoğan",
+      "Ilkay Gundogan"
+    ],
+    "clubs": [
+      "Nürnberg (2009–2011)",
+      "Borussia Dortmund (2011–2016)",
+      "Manchester City (2016–2023)",
+      "Barcelona (2023–2024)",
+      "Manchester City (2024–2025)",
+      "Galatasaray (2025–)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/%C4%B0lkay_G%C3%BCndo%C4%9Fan"
+    ],
+    "tags": [
+      "duitsland",
+      "turkije"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Hakan Çalhanoğlu",
+    "aliases": [
+      "Calhanoglu",
+      "Çalhanoğlu"
+    ],
+    "clubs": [
+      "Karlsruher SC (2011–2013)",
+      "Hamburger SV (2013–2014)",
+      "Bayer Leverkusen (2014–2017)",
+      "AC Milan (2017–2021)",
+      "Inter (2021–)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hakan_%C3%87alhano%C4%9Flu"
+    ],
+    "tags": [
+      "turkije",
+      "italie"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Robert Pires",
+    "aliases": [
+      "Pires"
+    ],
+    "clubs": [
+      "Reims (1991–1992)",
+      "Metz (1992–1998)",
+      "Olympique Marseille (1998–2000)",
+      "Arsenal (2000–2006)",
+      "Villarreal (2006–2010)",
+      "Aston Villa (2010–2011)",
+      "FC Goa (2014)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Pires"
+    ],
+    "tags": [
+      "frankrijk",
+      "wk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Antonio Cassano",
+    "aliases": [
+      "Cassano"
+    ],
+    "clubs": [
+      "Bari (1999–2001)",
+      "AS Roma (2001–2006)",
+      "Real Madrid (2006–2008)",
+      "Sampdoria (2007–2008, huur)",
+      "Sampdoria (2008–2011)",
+      "AC Milan (2011–2012)",
+      "Inter (2012–2013)",
+      "Parma (2013–2015)",
+      "Sampdoria (2015–2017)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Antonio_Cassano"
+    ],
+    "tags": [
+      "italie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Frenkie de Jong",
+    "aliases": [
+      "De Jong"
+    ],
+    "clubs": [
+      "Willem II (2015)",
+      "Ajax (2015–2019)",
+      "Barcelona (2019–)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frenkie_de_Jong"
+    ],
+    "tags": [
+      "oranje",
+      "champions-league"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Alan Shearer",
+    "aliases": [
+      "Shearer"
+    ],
+    "clubs": [
+      "Southampton (1988–1992)",
+      "Blackburn Rovers (1992–1996)",
+      "Newcastle United (1996–2006)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alan_Shearer"
+    ],
+    "tags": [
+      "legende"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Javier Zanetti",
+    "aliases": [
+      "Zanetti"
+    ],
+    "clubs": [
+      "Talleres (1992–1993)",
+      "Banfield (1993–1995)",
+      "Inter (1995–2014)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Javier_Zanetti"
+    ],
+    "tags": [
+      "italie",
+      "champions-league",
+      "legende"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Marco Reus",
+    "aliases": [
+      "Reus"
+    ],
+    "clubs": [
+      "Rot Weiss Ahlen (2007–2009)",
+      "Borussia Mönchengladbach (2009–2012)",
+      "Borussia Dortmund (2012–2024)",
+      "LA Galaxy (2024–)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marco_Reus",
+      "https://www.lagalaxy.com/news/la-galaxy-extend-midfielder-marco-reus-through-december-2027"
+    ],
+    "tags": [
+      "duitsland"
+    ],
+    "asOf": "2026-10-29",
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Laurent Blanc",
+    "aliases": [
+      "Blanc"
+    ],
+    "clubs": [
+      "Montpellier (1983–1991)",
+      "Napoli (1991–1992)",
+      "Nîmes (1992–1993)",
+      "Saint-Étienne (1993–1995)",
+      "Auxerre (1995–1996)",
+      "Barcelona (1996–1997)",
+      "Olympique Marseille (1997–1999)",
+      "Inter (1999–2001)",
+      "Manchester United (2001–2003)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Laurent_Blanc"
+    ],
+    "tags": [
+      "frankrijk",
+      "wk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Bixente Lizarazu",
+    "aliases": [
+      "Lizarazu"
+    ],
+    "clubs": [
+      "Bordeaux (1988–1996)",
+      "Athletic Bilbao (1996–1997)",
+      "Bayern München (1997–2004)",
+      "Olympique Marseille (2004)",
+      "Bayern München (2005–2006)"
+    ],
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bixente_Lizarazu"
+    ],
+    "tags": [
+      "frankrijk",
+      "wk",
+      "champions-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Gianluca Zambrotta",
+    "aliases": [
+      "Zambrotta"
+    ],
+    "clubs": [
+      "Como (1994–1997)",
+      "Bari (1997–1999)",
+      "Juventus (1999–2006)",
+      "Barcelona (2006–2008)",
+      "AC Milan (2008–2012)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gianluca_Zambrotta",
+      "https://nl.wikipedia.org/wiki/Gianluca_Zambrotta"
+    ],
+    "tags": [
+      "italie",
+      "wk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Tomáš Rosický",
+    "aliases": [
+      "Rosicky",
+      "Rosický"
+    ],
+    "clubs": [
+      "Sparta Praag (1998–2001)",
+      "Borussia Dortmund (2001–2006)",
+      "Arsenal (2006–2016)",
+      "Sparta Praag (2016–2017)"
+    ],
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom%C3%A1%C5%A1_Rosick%C3%BD"
+    ],
+    "tags": [],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Per Mertesacker",
+    "aliases": [
+      "Mertesacker"
+    ],
+    "clubs": [
+      "Hannover 96 (2003–2006)",
+      "Werder Bremen (2006–2011)",
+      "Arsenal (2011–2018)"
+    ],
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Per_Mertesacker"
+    ],
+    "tags": [
+      "duitsland",
+      "wk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Dejan Stanković",
+    "aliases": [
+      "Stankovic",
+      "Stanković"
+    ],
+    "clubs": [
+      "Rode Ster Belgrado (1995–1998)",
+      "Lazio (1998–2004)",
+      "Inter (2004–2013)"
+    ],
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dejan_Stankovi%C4%87"
+    ],
+    "tags": [
+      "italie",
+      "champions-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Marek Hamšík",
+    "aliases": [
+      "Hamsik",
+      "Hamšík"
+    ],
+    "clubs": [
+      "Slovan Bratislava (2004)",
+      "Brescia (2004–2007)",
+      "Napoli (2007–2019)",
+      "Dalian Pro (2019–2021)",
+      "IFK Göteborg (2021)",
+      "Trabzonspor (2021–2023)"
+    ],
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marek_Ham%C5%A1%C3%ADk"
+    ],
+    "tags": [
+      "italie",
+      "turkije"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Mark Viduka",
+    "aliases": [
+      "Viduka"
+    ],
+    "clubs": [
+      "Melbourne Knights (1993–1995)",
+      "Dinamo Zagreb (1995–1998)",
+      "Celtic (1998–2000)",
+      "Leeds United (2000–2004)",
+      "Middlesbrough (2004–2007)",
+      "Newcastle United (2007–2009)"
+    ],
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mark_Viduka"
+    ],
+    "tags": [],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Fernando Hierro",
+    "aliases": [
+      "Hierro"
+    ],
+    "clubs": [
+      "Real Valladolid (1987–1989)",
+      "Real Madrid (1989–2003)",
+      "Al-Rayyan (2003–2004)",
+      "Bolton Wanderers (2004–2005)"
+    ],
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fernando_Hierro"
+    ],
+    "tags": [
+      "spanje",
+      "champions-league",
+      "legende"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Predrag Mijatović",
+    "aliases": [
+      "Mijatovic",
+      "Mijatović"
+    ],
+    "clubs": [
+      "Budućnost Titograd (1987–1989)",
+      "Partizan (1989–1993)",
+      "Valencia (1993–1996)",
+      "Real Madrid (1996–1999)",
+      "Fiorentina (1999–2002)",
+      "Levante (2002–2003)"
+    ],
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Predrag_Mijatovi%C4%87",
+      "https://nl.wikipedia.org/wiki/Predrag_Mijatovi%C4%87"
+    ],
+    "tags": [
+      "champions-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Fernando Redondo",
+    "aliases": [
+      "Redondo"
+    ],
+    "clubs": [
+      "Argentinos Juniors (1985–1990)",
+      "Tenerife (1990–1994)",
+      "Real Madrid (1994–2000)",
+      "AC Milan (2000–2004)"
+    ],
+    "difficulty": 5,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fernando_Redondo"
+    ],
+    "tags": [
+      "champions-league"
+    ],
+    "checkedAt": "2026-10-29"
   }
 ]
