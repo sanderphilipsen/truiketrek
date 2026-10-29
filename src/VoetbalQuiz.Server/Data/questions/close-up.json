@@ -1,0 +1,4936 @@
+[
+  {
+    "answer": "Erling Haaland",
+    "aliases": [
+      "Haaland"
+    ],
+    "kind": "speler",
+    "photo": "8n9cqd0u5tgr",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Erling_Haaland_France_v_Norway_26_June_26-008.jpg",
+    "difficulty": 1,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Erling_Haaland_France_v_Norway_26_June_26-008.jpg"
+    ],
+    "tags": [
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Mohamed Salah",
+    "aliases": [
+      "Salah",
+      "Mo Salah"
+    ],
+    "kind": "speler",
+    "photo": "0t9utx482rzw",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mohamed_Salah_Argentina_v_Egypt_7_July_2026-152.jpg",
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Mohamed_Salah_Argentina_v_Egypt_7_July_2026-152.jpg"
+    ],
+    "tags": [
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Lamine Yamal",
+    "aliases": [
+      "Yamal"
+    ],
+    "kind": "speler",
+    "photo": "vr342i5dc0ov",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lamine_Yamal_France_v_Spain_7.24.26-057.jpg",
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Lamine_Yamal_France_v_Spain_7.24.26-057.jpg"
+    ],
+    "tags": [
+      "spanje"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Jude Bellingham",
+    "aliases": [
+      "Bellingham"
+    ],
+    "kind": "speler",
+    "photo": "fs14mvkudg1d",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jude_Bellingham_England_v_Ghana_23_June_2026-061_(cropped).jpg",
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Jude_Bellingham_England_v_Ghana_23_June_2026-061_(cropped).jpg"
+    ],
+    "tags": [],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Pedri",
+    "aliases": [
+      "Pedri González",
+      "Pedri Gonzalez"
+    ],
+    "kind": "speler",
+    "photo": "t6aov10ab9t5",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pedri_Argentina_v_Spain_19_July_2026-164.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Pedri_Argentina_v_Spain_19_July_2026-164.jpg"
+    ],
+    "tags": [
+      "spanje"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Rodri",
+    "aliases": [
+      "Rodrigo Hernández",
+      "Rodrigo Hernandez"
+    ],
+    "kind": "speler",
+    "photo": "4tpidgqcww1z",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rodri_Argentina_v_Spain_19_July_2026-163.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Rodri_Argentina_v_Spain_19_July_2026-163.jpg"
+    ],
+    "tags": [
+      "spanje",
+      "ballon-dor"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Lionel Messi",
+    "aliases": [
+      "Messi",
+      "Leo Messi"
+    ],
+    "kind": "speler",
+    "photo": "41flvw0bjou7",
+    "author": "Andy Witchger",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lionel_Messi_2025.jpg",
+    "difficulty": 1,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Lionel_Messi_2025.jpg"
+    ],
+    "tags": [
+      "wk",
+      "ballon-dor",
+      "messi"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Cristiano Ronaldo",
+    "aliases": [
+      "Ronaldo",
+      "CR7",
+      "Cristiano"
+    ],
+    "kind": "speler",
+    "photo": "kej34h0t7rf9",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_(cropped).jpg",
+    "difficulty": 1,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_(cropped).jpg"
+    ],
+    "tags": [
+      "portugal",
+      "ballon-dor"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Neymar",
+    "aliases": [
+      "Neymar Jr",
+      "Neymar Junior"
+    ],
+    "kind": "speler",
+    "photo": "mxoosbr2p3jl",
+    "author": "Granada",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Neymar_850_1705.jpg",
+    "difficulty": 1,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Neymar_850_1705.jpg"
+    ],
+    "tags": [],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Francesco Totti",
+    "aliases": [
+      "Totti"
+    ],
+    "kind": "speler",
+    "photo": "hgmbtma5suyw",
+    "author": "Warrenfish",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Francesco_Totti_Chelsea_vs_AS-Roma_10AUG2013.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Francesco_Totti_Chelsea_vs_AS-Roma_10AUG2013.jpg"
+    ],
+    "tags": [
+      "italie",
+      "wk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Steven Gerrard",
+    "aliases": [
+      "Gerrard"
+    ],
+    "kind": "speler",
+    "photo": "49cidmevgtxm",
+    "author": "Eddie Janssens from Brussels, Belgium",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Steven_Gerrard,_2014.jpg",
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Steven_Gerrard,_2014.jpg"
+    ],
+    "tags": [
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Luis Suárez",
+    "aliases": [
+      "Suárez",
+      "Suarez",
+      "Luis Suarez"
+    ],
+    "kind": "speler",
+    "photo": "9c2l7r695yd3",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Luis_Su%C3%A1rez_NE_Revolution_Inter_Miami_7.9.25-025.jpg",
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Luis_Su%C3%A1rez_NE_Revolution_Inter_Miami_7.9.25-025.jpg"
+    ],
+    "tags": [],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Wesley Sneijder",
+    "aliases": [
+      "Sneijder"
+    ],
+    "kind": "speler",
+    "photo": "n9wztr1goaex",
+    "author": "Ultraslansi",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wesley_Sneijder%2714a.JPG",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Wesley_Sneijder%2714a.JPG"
+    ],
+    "tags": [
+      "wk",
+      "champions-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Sergio Agüero",
+    "aliases": [
+      "Agüero",
+      "Aguero",
+      "Kun Agüero",
+      "Kun Aguero",
+      "Sergio Aguero"
+    ],
+    "kind": "speler",
+    "photo": "pb0aspvwhg8x",
+    "author": "Tom Andrew / Puma SE",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sergio_Ag%C3%BCero_2012-08-09_001.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Sergio_Ag%C3%BCero_2012-08-09_001.jpg"
+    ],
+    "tags": [
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Karim Benzema",
+    "aliases": [
+      "Benzema"
+    ],
+    "kind": "speler",
+    "photo": "z5pelmuteemb",
+    "author": "Real Madrid",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Karim_Benzema_in_2020.jpg",
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Karim_Benzema_in_2020.jpg"
+    ],
+    "tags": [
+      "frankrijk",
+      "ballon-dor"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Sergio Ramos",
+    "aliases": [
+      "Ramos"
+    ],
+    "kind": "speler",
+    "photo": "y0v2975g1r3c",
+    "author": "Ruben Ortega",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sergio_Ramos_entrenando_(cropped).jpg",
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Sergio_Ramos_entrenando_(cropped).jpg"
+    ],
+    "tags": [
+      "spanje",
+      "wk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Mesut Özil",
+    "aliases": [
+      "Özil",
+      "Ozil",
+      "Mesut Ozil"
+    ],
+    "kind": "speler",
+    "photo": "d9fanhko8g7a",
+    "author": "Ronnie Macdonald from Chelmsford, United Kingdom",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mesut_%C3%96zil_(9881761465).jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Mesut_%C3%96zil_(9881761465).jpg"
+    ],
+    "tags": [
+      "duitsland",
+      "wk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Antoine Griezmann",
+    "aliases": [
+      "Griezmann",
+      "Grizi"
+    ],
+    "kind": "speler",
+    "photo": "1e8mi56ff2m8",
+    "author": "Biser Todorov",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Antoine_Griezmann_in_2017.jpg",
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Antoine_Griezmann_in_2017.jpg"
+    ],
+    "tags": [
+      "frankrijk",
+      "wk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Manuel Neuer",
+    "aliases": [
+      "Neuer"
+    ],
+    "kind": "speler",
+    "photo": "53ca7noa43ho",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Manuel_Neuer_Ecuador_v_Germany_25_June_2026-025.jpg",
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Manuel_Neuer_Ecuador_v_Germany_25_June_2026-025.jpg"
+    ],
+    "tags": [
+      "duitsland",
+      "wk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Bukayo Saka",
+    "aliases": [
+      "Saka"
+    ],
+    "kind": "speler",
+    "photo": "9cf5bsy2snwp",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bukayo_Saka_England_v_Ghana_23_June_2026-057_(cropped).jpg",
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Bukayo_Saka_England_v_Ghana_23_June_2026-057_(cropped).jpg"
+    ],
+    "tags": [
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Ousmane Dembélé",
+    "aliases": [
+      "Dembélé",
+      "Dembele",
+      "Ousmane Dembele"
+    ],
+    "kind": "speler",
+    "photo": "wixekjyesamk",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ousmane_Dembele_France_v_Spain_7.24.26-063.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Ousmane_Dembele_France_v_Spain_7.24.26-063.jpg"
+    ],
+    "tags": [
+      "frankrijk",
+      "ballon-dor"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Lautaro Martínez",
+    "aliases": [
+      "Lautaro",
+      "Martínez",
+      "Martinez",
+      "Lautaro Martinez"
+    ],
+    "kind": "speler",
+    "photo": "47onttx05z41",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lautaro_Martinez_Argentina_v_Egypt_7_July_2026-040.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Lautaro_Martinez_Argentina_v_Egypt_7_July_2026-040.jpg"
+    ],
+    "tags": [
+      "wk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Jamal Musiala",
+    "aliases": [
+      "Musiala"
+    ],
+    "kind": "speler",
+    "photo": "4p3spnhl6aka",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jamal_Musiala_Ecuador_v_Germany_25_June_2026-174.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Jamal_Musiala_Ecuador_v_Germany_25_June_2026-174.jpg"
+    ],
+    "tags": [
+      "duitsland"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Marcus Rashford",
+    "aliases": [
+      "Rashford"
+    ],
+    "kind": "speler",
+    "photo": "cl6myjui8dlv",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Marcus_Rashford_England_v_Ghana_23_June_2026-036.jpg",
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Marcus_Rashford_England_v_Ghana_23_June_2026-036.jpg"
+    ],
+    "tags": [],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Declan Rice",
+    "aliases": [
+      "Rice"
+    ],
+    "kind": "speler",
+    "photo": "xz96clgmsa97",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Declan_Rice_England_v_Ghana_23_June_2026-068.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Declan_Rice_England_v_Ghana_23_June_2026-068.jpg"
+    ],
+    "tags": [
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Johan Cruijff",
+    "aliases": [
+      "Cruijff",
+      "Cruyff",
+      "Johan Cruyff"
+    ],
+    "kind": "speler",
+    "photo": "k8nnbe7y4vrz",
+    "author": "Rob Mieremet / Anefo",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Johan_Cruijff_(1974).jpg",
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Johan_Cruijff_(1974).jpg"
+    ],
+    "tags": [
+      "legende"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Diego Maradona",
+    "aliases": [
+      "Maradona",
+      "Diego Armando Maradona"
+    ],
+    "kind": "speler",
+    "photo": "eialxezwd2hf",
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Maradona-Mundial_86_con_la_copa.JPG",
+    "difficulty": 1,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Maradona-Mundial_86_con_la_copa.JPG"
+    ],
+    "tags": [
+      "legende",
+      "wk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Franz Beckenbauer",
+    "aliases": [
+      "Beckenbauer",
+      "Der Kaiser"
+    ],
+    "kind": "speler",
+    "photo": "q7y87jc0e8js",
+    "author": "Sven Mandel",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Franz_Beckenbauer_-_2019102190253_2019-04-12_Radio_Regenbogen_Award_2019_-_Sven_-_1D_X_MK_II_-_0369_-_AK8I9538.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Franz_Beckenbauer_-_2019102190253_2019-04-12_Radio_Regenbogen_Award_2019_-_Sven_-_1D_X_MK_II_-_0369_-_AK8I9538.jpg"
+    ],
+    "tags": [
+      "legende",
+      "duitsland",
+      "wk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Ruud Gullit",
+    "aliases": [
+      "Gullit"
+    ],
+    "kind": "speler",
+    "photo": "2o04orqnca99",
+    "author": "Rob C. Croes, Nationaal Archief, Den Haag, Rijksfotoarchief: Fotocollectie Algemeen Nederlands Fotopersbureau (ANEFO), 1945-1989 - negatiefstroken zwart/wit, nummer toegang 2.24.01.05, bestanddeelnummer 934-2143",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ruud_Gullit_1988.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Ruud_Gullit_1988.jpg"
+    ],
+    "tags": [
+      "legende"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Dennis Bergkamp",
+    "aliases": [
+      "Bergkamp"
+    ],
+    "kind": "speler",
+    "photo": "v0abphwc3e3c",
+    "author": "Rob Croes for Anefo",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dennis_Bergkamp_1989,_Bestanddeelnr_934-4782.jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Dennis_Bergkamp_1989,_Bestanddeelnr_934-4782.jpg"
+    ],
+    "tags": [
+      "legende"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Zico",
+    "aliases": [
+      "Arthur Antunes Coimbra"
+    ],
+    "kind": "speler",
+    "photo": "4qb20oq1eoos",
+    "author": "Doha Stadium Plus Qatar",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Zico_2012_3.jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Zico_2012_3.jpg"
+    ],
+    "tags": [
+      "legende",
+      "wk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Lothar Matthäus",
+    "aliases": [
+      "Matthäus",
+      "Matthaus",
+      "Matthaeus",
+      "Lothar Matthaus"
+    ],
+    "kind": "speler",
+    "photo": "t4mtbj6stwxj",
+    "author": "Udo Grimberg",
+    "license": "CC BY-SA 3.0 de",
+    "source": "https://commons.wikimedia.org/wiki/File:6423_Lothar_Matth%C3%A4us.JPG",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:6423_Lothar_Matth%C3%A4us.JPG"
+    ],
+    "tags": [
+      "legende",
+      "duitsland",
+      "wk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Ronald Koeman",
+    "aliases": [
+      "Koeman"
+    ],
+    "kind": "speler",
+    "photo": "y1wu3lfek5n3",
+    "author": "Rob Croes for Anefo",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ronald_Koeman_(1983).jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Ronald_Koeman_(1983).jpg"
+    ],
+    "tags": [
+      "legende"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Eusébio",
+    "aliases": [
+      "Eusebio"
+    ],
+    "kind": "speler",
+    "photo": "lmtmg93xd122",
+    "author": "W. Punt for Anefo",
+    "license": "CC BY-SA 3.0 nl",
+    "source": "https://commons.wikimedia.org/wiki/File:Eus%C3%A9bio_1972.jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Eus%C3%A9bio_1972.jpg"
+    ],
+    "tags": [
+      "legende",
+      "portugal",
+      "wk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Alexia Putellas",
+    "aliases": [
+      "Putellas"
+    ],
+    "kind": "speler",
+    "photo": "iyra4g3ahgvt",
+    "author": "MichaelEmilio",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Brann_-_Bar%C3%A7a_Femen%C3%AD_CG3A5851_(cropped).jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Brann_-_Bar%C3%A7a_Femen%C3%AD_CG3A5851_(cropped).jpg"
+    ],
+    "tags": [
+      "vrouwen",
+      "spanje"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Megan Rapinoe",
+    "aliases": [
+      "Rapinoe"
+    ],
+    "kind": "speler",
+    "photo": "6bwdrcreuuuq",
+    "author": "Jamie Smed",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Megan_Rapinoe_(May_2019).jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Megan_Rapinoe_(May_2019).jpg"
+    ],
+    "tags": [
+      "vrouwen",
+      "wk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Julián Álvarez",
+    "aliases": [
+      "Álvarez",
+      "Alvarez",
+      "Julian Alvarez",
+      "La Araña"
+    ],
+    "kind": "speler",
+    "photo": "0mkhd6989gpl",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Julian_Alvarez_Argentina_v_Egypt_7_July_2026-056.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Julian_Alvarez_Argentina_v_Egypt_7_July_2026-056.jpg"
+    ],
+    "tags": [
+      "wk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Florian Wirtz",
+    "aliases": [
+      "Wirtz"
+    ],
+    "kind": "speler",
+    "photo": "7snu2zx1nol5",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Florian_Wirtz_Ecuador_v_Germany_25_June_2026-006.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Florian_Wirtz_Ecuador_v_Germany_25_June_2026-006.jpg"
+    ],
+    "tags": [
+      "duitsland"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Bruno Fernandes",
+    "aliases": [
+      "Fernandes",
+      "Bruno"
+    ],
+    "kind": "speler",
+    "photo": "4cv9hd4zofw7",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bruno_Fernandes_Croatia_v_Portugal_2_July_2026-081.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Bruno_Fernandes_Croatia_v_Portugal_2_July_2026-081.jpg"
+    ],
+    "tags": [
+      "portugal",
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Alexis Mac Allister",
+    "aliases": [
+      "Mac Allister",
+      "MacAllister",
+      "Alexis MacAllister"
+    ],
+    "kind": "speler",
+    "photo": "78glbgdl2d7j",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Alexis_Mac_Allister_Argentina_v_Egypt_7_July_2026-052.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Alexis_Mac_Allister_Argentina_v_Egypt_7_July_2026-052.jpg"
+    ],
+    "tags": [
+      "wk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Martin Ødegaard",
+    "aliases": [
+      "Ødegaard",
+      "Odegaard",
+      "Martin Odegaard"
+    ],
+    "kind": "speler",
+    "photo": "c9hz19k1h5hr",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Martin_Odegaard_France_v_Norway_26_June_26-014.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Martin_Odegaard_France_v_Norway_26_June_26-014.jpg"
+    ],
+    "tags": [
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Rúben Dias",
+    "aliases": [
+      "Dias",
+      "Ruben Dias"
+    ],
+    "kind": "speler",
+    "photo": "ykmdr5cthjus",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ruben_Dias_Croatia_v_Portugal_2_July_2026-228.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Ruben_Dias_Croatia_v_Portugal_2_July_2026-228.jpg"
+    ],
+    "tags": [
+      "portugal",
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Bernardo Silva",
+    "aliases": [
+      "Silva",
+      "Bernardo"
+    ],
+    "kind": "speler",
+    "photo": "7xt6xjn3j1h8",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bernardo_Silva_Croatia_v_Portugal_2_July_2026-239.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Bernardo_Silva_Croatia_v_Portugal_2_July_2026-239.jpg"
+    ],
+    "tags": [
+      "portugal",
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Enzo Fernández",
+    "aliases": [
+      "Fernández",
+      "Fernandez",
+      "Enzo Fernandez",
+      "Enzo"
+    ],
+    "kind": "speler",
+    "photo": "ffdniaftzw61",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Enzo_Fernandez_Argentina_v_Egypt_7_July_2026-058.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Enzo_Fernandez_Argentina_v_Egypt_7_July_2026-058.jpg"
+    ],
+    "tags": [
+      "wk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Kai Havertz",
+    "aliases": [
+      "Havertz"
+    ],
+    "kind": "speler",
+    "photo": "burlzhs87yls",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kai_Havertz_Ecuador_v_Germany_25_June_2026-054.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Kai_Havertz_Ecuador_v_Germany_25_June_2026-054.jpg"
+    ],
+    "tags": [
+      "duitsland"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Joško Gvardiol",
+    "aliases": [
+      "Gvardiol",
+      "Josko Gvardiol"
+    ],
+    "kind": "speler",
+    "photo": "e4zsq6i314rh",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Josko_Gvardiol_Croatia_v_Portugal_2_July_2026-262.jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Josko_Gvardiol_Croatia_v_Portugal_2_July_2026-262.jpg"
+    ],
+    "tags": [
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Kevin De Bruyne",
+    "aliases": [
+      "De Bruyne",
+      "KDB"
+    ],
+    "kind": "speler",
+    "photo": "nm3dfvsfkevr",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-29.jpg",
+    "difficulty": 1,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-29.jpg"
+    ],
+    "tags": [
+      "rode-duivels",
+      "de-bruyne",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Eden Hazard",
+    "aliases": [
+      "Hazard"
+    ],
+    "kind": "speler",
+    "photo": "3q0h5d2m4kq7",
+    "author": "@cfcunofficial (Chelsea Debs) London",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Eden_Hazard_2017.jpg",
+    "difficulty": 1,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Eden_Hazard_2017.jpg"
+    ],
+    "tags": [
+      "rode-duivels",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Romelu Lukaku",
+    "aliases": [
+      "Lukaku"
+    ],
+    "kind": "speler",
+    "photo": "sdxr32serql5",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Romelu_Lukaku_Belgium_v_USA_6_July_2026-213.jpg",
+    "difficulty": 1,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Romelu_Lukaku_Belgium_v_USA_6_July_2026-213.jpg"
+    ],
+    "tags": [
+      "rode-duivels",
+      "lukaku",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Thibaut Courtois",
+    "aliases": [
+      "Courtois"
+    ],
+    "kind": "speler",
+    "photo": "e3pxlq38iroz",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Thibaut_Courtois_Belgium_v_USA_6_July_2026-076.jpg",
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Thibaut_Courtois_Belgium_v_USA_6_July_2026-076.jpg"
+    ],
+    "tags": [
+      "rode-duivels",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Axel Witsel",
+    "aliases": [
+      "Witsel"
+    ],
+    "kind": "speler",
+    "photo": "vyszoihcrj8m",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Axel_Witsel_Belgium_v_USA_6_July_2026-011.jpg",
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Axel_Witsel_Belgium_v_USA_6_July_2026-011.jpg"
+    ],
+    "tags": [
+      "rode-duivels",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Marouane Fellaini",
+    "aliases": [
+      "Fellaini"
+    ],
+    "kind": "speler",
+    "photo": "tbid6un54xfi",
+    "author": "Original:  Ardfern\nDerivative work:  Danyele",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Man_Utd_v_Everton,_August_2016_(15)_-_Marouane_Fellaini_(edited).jpg",
+    "difficulty": 1,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Man_Utd_v_Everton,_August_2016_(15)_-_Marouane_Fellaini_(edited).jpg"
+    ],
+    "tags": [
+      "rode-duivels",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Youri Tielemans",
+    "aliases": [
+      "Tielemans"
+    ],
+    "kind": "speler",
+    "photo": "yxs2004noqo9",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Youri_Tielemans_USMNT_v_Belgium_Mar_28_2026-20.jpg",
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Youri_Tielemans_USMNT_v_Belgium_Mar_28_2026-20.jpg"
+    ],
+    "tags": [
+      "rode-duivels",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Jérémy Doku",
+    "aliases": [
+      "Doku",
+      "Jeremy Doku"
+    ],
+    "kind": "speler",
+    "photo": "xaw9vimfejkb",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:J%C3%A9r%C3%A9my_Doku_USMNT_v_Belgium_Mar_28_2026-27.jpg",
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:J%C3%A9r%C3%A9my_Doku_USMNT_v_Belgium_Mar_28_2026-27.jpg"
+    ],
+    "tags": [
+      "rode-duivels",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Leandro Trossard",
+    "aliases": [
+      "Trossard"
+    ],
+    "kind": "speler",
+    "photo": "i507mtz7vhmx",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Leandro_Trossard_Belgium_v_USA_6_July_2026-258.jpg",
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Leandro_Trossard_Belgium_v_USA_6_July_2026-258.jpg"
+    ],
+    "tags": [
+      "rode-duivels",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Leander Dendoncker",
+    "aliases": [
+      "Dendoncker"
+    ],
+    "kind": "speler",
+    "photo": "sv8ze8l42gds",
+    "author": "Sidney.Cortez",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Leander_Dendoncker_RSC_Anderlecht_2025.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Leander_Dendoncker_RSC_Anderlecht_2025.jpg"
+    ],
+    "tags": [
+      "rode-duivels",
+      "anderlecht",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Loïs Openda",
+    "aliases": [
+      "Openda",
+      "Lois Openda"
+    ],
+    "kind": "speler",
+    "photo": "nnh5ff7i2j7o",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lo%C3%AFs_Openda_USMNT_v_Belgium_Mar_28_2026-19.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Lo%C3%AFs_Openda_USMNT_v_Belgium_Mar_28_2026-19.jpg"
+    ],
+    "tags": [
+      "rode-duivels",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Amadou Onana",
+    "aliases": [
+      "Onana"
+    ],
+    "kind": "speler",
+    "photo": "7wt8ada5ms4e",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Amadou_Onana_USMNT_v_Belgium_Mar_28_2026-77.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Amadou_Onana_USMNT_v_Belgium_Mar_28_2026-77.jpg"
+    ],
+    "tags": [
+      "rode-duivels",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Charles De Ketelaere",
+    "aliases": [
+      "De Ketelaere",
+      "CDK"
+    ],
+    "kind": "speler",
+    "photo": "xkl6io5tv7tr",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Charles_De_Ketelaere_USMNT_v_Belgium_Mar_28_2026-15.jpg",
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Charles_De_Ketelaere_USMNT_v_Belgium_Mar_28_2026-15.jpg"
+    ],
+    "tags": [
+      "rode-duivels",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Thomas Meunier",
+    "aliases": [
+      "Meunier"
+    ],
+    "kind": "speler",
+    "photo": "26zs4dzlnvbz",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Thomas_Meunier_USMNT_v_Belgium_Mar_28_2026-16.jpg",
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Thomas_Meunier_USMNT_v_Belgium_Mar_28_2026-16.jpg"
+    ],
+    "tags": [
+      "rode-duivels",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Thorgan Hazard",
+    "aliases": [
+      "Hazard",
+      "T. Hazard"
+    ],
+    "kind": "speler",
+    "photo": "p9tv8gcqzth4",
+    "author": "Sidney.Cortez",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Thorgan_Hazard_RSC_Anderlecht_2025.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Thorgan_Hazard_RSC_Anderlecht_2025.jpg"
+    ],
+    "tags": [
+      "rode-duivels",
+      "familie",
+      "anderlecht",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Timothy Castagne",
+    "aliases": [
+      "Castagne"
+    ],
+    "kind": "speler",
+    "photo": "qrhmgeoe9msk",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Timothy_Castagne_USMNT_v_Belgium_Mar_28_2026-17.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Timothy_Castagne_USMNT_v_Belgium_Mar_28_2026-17.jpg"
+    ],
+    "tags": [
+      "rode-duivels",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Dodi Lukébakio",
+    "aliases": [
+      "Lukebakio",
+      "Lukébakio"
+    ],
+    "kind": "speler",
+    "photo": "ar5eqc98wjyn",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dodi_Lukebakio_Belgium_v_USA_6_July_2026-028.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Dodi_Lukebakio_Belgium_v_USA_6_July_2026-028.jpg"
+    ],
+    "tags": [
+      "rode-duivels",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Zeno Debast",
+    "aliases": [
+      "Debast"
+    ],
+    "kind": "speler",
+    "photo": "v0yk73os6zzn",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Zeno_Debast_USMNT_v_Belgium_Mar_28_2026-80.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Zeno_Debast_USMNT_v_Belgium_Mar_28_2026-80.jpg"
+    ],
+    "tags": [
+      "rode-duivels",
+      "anderlecht",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Arthur Theate",
+    "aliases": [
+      "Theate"
+    ],
+    "kind": "speler",
+    "photo": "d3et8fksnv1b",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Arthur_Theate_USMNT_v_Belgium_Mar_28_2026-22.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Arthur_Theate_USMNT_v_Belgium_Mar_28_2026-22.jpg"
+    ],
+    "tags": [
+      "rode-duivels",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Alexis Saelemaekers",
+    "aliases": [
+      "Saelemaekers"
+    ],
+    "kind": "speler",
+    "photo": "25nqlf0ht97l",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Alexis_Saelemaekers_USMNT_v_Belgium_Mar_28_2026-13.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Alexis_Saelemaekers_USMNT_v_Belgium_Mar_28_2026-13.jpg"
+    ],
+    "tags": [
+      "rode-duivels",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Hans Vanaken",
+    "aliases": [
+      "Vanaken"
+    ],
+    "kind": "speler",
+    "photo": "ngtu8ln9gg13",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hans_Vanaken_Belgium_v_USA_6_July_2026-035.jpg",
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Hans_Vanaken_Belgium_v_USA_6_July_2026-035.jpg"
+    ],
+    "tags": [
+      "rode-duivels",
+      "club-brugge",
+      "jupiler-pro-league",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Senne Lammens",
+    "aliases": [
+      "Lammens"
+    ],
+    "kind": "speler",
+    "photo": "1xoartk3rv02",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Senne_Lammens_USMNT_v_Belgium_Mar_28_2026-25.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Senne_Lammens_USMNT_v_Belgium_Mar_28_2026-25.jpg"
+    ],
+    "tags": [
+      "rode-duivels",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Matz Sels",
+    "aliases": [
+      "Sels"
+    ],
+    "kind": "speler",
+    "photo": "cengywyvbmnd",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Matz_Sels_USMNT_v_Belgium_Mar_28_2026-12_(cropped).jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Matz_Sels_USMNT_v_Belgium_Mar_28_2026-12_(cropped).jpg"
+    ],
+    "tags": [
+      "rode-duivels",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Brandon Mechele",
+    "aliases": [
+      "Mechele"
+    ],
+    "kind": "speler",
+    "photo": "8dxcuamh6vzu",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Brandon_Mechele_Belgium_v_USA_6_July_2026-003.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Brandon_Mechele_Belgium_v_USA_6_July_2026-003.jpg"
+    ],
+    "tags": [
+      "rode-duivels",
+      "club-brugge",
+      "jupiler-pro-league",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Dennis Praet",
+    "aliases": [
+      "Praet"
+    ],
+    "kind": "speler",
+    "photo": "6mkmw03vd0gf",
+    "author": "Paul Van Welden",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dennis-praet-1397140878.jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Dennis-praet-1397140878.jpg"
+    ],
+    "tags": [
+      "rode-duivels",
+      "anderlecht",
+      "jupiler-pro-league",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Milan Jovanović",
+    "aliases": [
+      "Jovanovic",
+      "Jovanović"
+    ],
+    "kind": "speler",
+    "photo": "7y3o0gsdmeru",
+    "author": "Steindy (talk) 21:45, 30 July 2009 (UTC)",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Milan_Jovanovi%C4%87_-_SK_Rapid_Wien_(2).jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Milan_Jovanovi%C4%87_-_SK_Rapid_Wien_(2).jpg"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "standard",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Jelle Van Damme",
+    "aliases": [
+      "Van Damme"
+    ],
+    "kind": "speler",
+    "photo": "d23ma4ybv8b1",
+    "author": "bobo_300",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jelle_Van_Damme_2014.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Jelle_Van_Damme_2014.jpg"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "standard",
+      "rode-duivels",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Vadis Odjidja-Ofoe",
+    "aliases": [
+      "Odjidja",
+      "Odjidja-Ofoe",
+      "Vadis"
+    ],
+    "kind": "speler",
+    "photo": "blwvseuwdqj8",
+    "author": "Mooi is de wereld",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vadis_Odjidja-Ofoe_(17_juli_2012).JPG",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Vadis_Odjidja-Ofoe_(17_juli_2012).JPG"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Thomas Foket",
+    "aliases": [
+      "Foket"
+    ],
+    "kind": "speler",
+    "photo": "0u7nym1i4dhe",
+    "author": "Sidney.Cortez",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Thomas_Foket_RSC_Anderlecht_2025.jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Thomas_Foket_RSC_Anderlecht_2025.jpg"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "anderlecht",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Yari Verschaeren",
+    "aliases": [
+      "Verschaeren"
+    ],
+    "kind": "speler",
+    "photo": "wdaqoty571t0",
+    "author": "anderlecht-online.be",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Yari_Verschaeren_-_RSCA_(2024)_(cropped).jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Yari_Verschaeren_-_RSCA_(2024)_(cropped).jpg"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "anderlecht",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Anouar Ait El Hadj",
+    "aliases": [
+      "Ait El Hadj",
+      "Ait El Hadj Anouar"
+    ],
+    "kind": "speler",
+    "photo": "fijzsawhxxq8",
+    "author": "Sidney.Cortez",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Anouar_Ait_El_Hadj_RUSG_2026.jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Anouar_Ait_El_Hadj_RUSG_2026.jpg"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Tolu Arokodare",
+    "aliases": [
+      "Arokodare"
+    ],
+    "kind": "speler",
+    "photo": "imaeo36h77ab",
+    "author": "Mtjonenfa",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tolu_Arokodare_2026.jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Tolu_Arokodare_2026.jpg"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Olivier Deschacht",
+    "aliases": [
+      "Deschacht"
+    ],
+    "kind": "speler",
+    "photo": "0vij1d82i5un",
+    "author": "Paulblank",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Olivier-Deschacht-cropped.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Olivier-Deschacht-cropped.jpg"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "anderlecht",
+      "rode-duivels",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Marcin Wasilewski",
+    "aliases": [
+      "Wasilewski"
+    ],
+    "kind": "speler",
+    "photo": "7kyzvzyafjvl",
+    "author": "Filip Daneels",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Marcin-wasilewski-1311799603.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Marcin-wasilewski-1311799603.jpg"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "anderlecht",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Timmy Simons",
+    "aliases": [
+      "Simons"
+    ],
+    "kind": "speler",
+    "photo": "clhf336514xk",
+    "author": "Dr. Koto",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Timmy_Simmons_2011.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Timmy_Simmons_2011.jpg"
+    ],
+    "tags": [
+      "rode-duivels",
+      "club-brugge",
+      "legende",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Wesley Sonck",
+    "aliases": [
+      "Sonck"
+    ],
+    "kind": "speler",
+    "photo": "6dtakwl4tnha",
+    "author": "Dirk Annemans",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wesley_Sonck_door_Dirk_Annemans.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Wesley_Sonck_door_Dirk_Annemans.jpg"
+    ],
+    "tags": [
+      "rode-duivels",
+      "legende",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Daniel Van Buyten",
+    "aliases": [
+      "Van Buyten"
+    ],
+    "kind": "speler",
+    "photo": "mcgej70pq7uc",
+    "author": "Harald Bischoff",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Daniel_Van_Buyten_2673.jpg",
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Daniel_Van_Buyten_2673.jpg"
+    ],
+    "tags": [
+      "rode-duivels",
+      "legende",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Tomasz Radzinski",
+    "aliases": [
+      "Radzinski"
+    ],
+    "kind": "speler",
+    "photo": "1rvoa02x3uct",
+    "author": "Canadian Soccer Association",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tomasz_Radzinski_2004.jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Tomasz_Radzinski_2004.jpg"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "anderlecht",
+      "legende",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Gert Verheyen",
+    "aliases": [
+      "Verheyen"
+    ],
+    "kind": "speler",
+    "photo": "tazzfx7wzpxt",
+    "author": "Sven Debeck",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gert_verheyen-1487883921.jpeg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Gert_verheyen-1487883921.jpeg"
+    ],
+    "tags": [
+      "rode-duivels",
+      "club-brugge",
+      "legende",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Bart Goor",
+    "aliases": [
+      "Goor"
+    ],
+    "kind": "speler",
+    "photo": "xbuzjgp1a7kr",
+    "author": "Haggis MacHaggis",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bart_Goor.jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Bart_Goor.jpg"
+    ],
+    "tags": [
+      "rode-duivels",
+      "anderlecht",
+      "legende",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Pär Zetterberg",
+    "aliases": [
+      "Zetterberg",
+      "Par Zetterberg"
+    ],
+    "kind": "speler",
+    "photo": "omq316n3lv57",
+    "author": "Haggis MacHaggis",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Par_Zetterberg.jpg",
+    "difficulty": 5,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Par_Zetterberg.jpg"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "anderlecht",
+      "legende",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Jan Ceulemans",
+    "aliases": [
+      "Ceulemans"
+    ],
+    "kind": "speler",
+    "photo": "ip69lbs34jo8",
+    "author": "Hans van Dijk for Anefo \n\nNationaal Archief, Den Haag, Rijksfotoarchief\nFotocollectie Algemeen Nederlands Fotopersbureau (ANEFO), 1945-1989 - negatiefstroken zwart/wit, nummer toegang 2.24.01.05, bestanddeelnummer 931-1525",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jan_Ceulemans.jpg",
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Jan_Ceulemans.jpg"
+    ],
+    "tags": [
+      "rode-duivels",
+      "legende",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Jean-Marie Pfaff",
+    "aliases": [
+      "Pfaff"
+    ],
+    "kind": "speler",
+    "photo": "8lrtznza9h0z",
+    "author": "9EkieraM1",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2016-02-01_Jean_Marie_Pfaff.jpg",
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:2016-02-01_Jean_Marie_Pfaff.jpg"
+    ],
+    "tags": [
+      "rode-duivels",
+      "pfaff",
+      "legende",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Eric Gerets",
+    "aliases": [
+      "Gerets",
+      "Eric Gerets"
+    ],
+    "kind": "speler",
+    "photo": "0t9eku4i5vos",
+    "author": "Doha Stadium Plus Qatar",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Eric_Gerets_2012_1.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Eric_Gerets_2012_1.jpg"
+    ],
+    "tags": [
+      "rode-duivels",
+      "standard",
+      "legende",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Luc Nilis",
+    "aliases": [
+      "Nilis"
+    ],
+    "kind": "speler",
+    "photo": "jj08psh6xuty",
+    "author": "Paul Hermans",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Luc_Nilis_23_juni_2023.jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Luc_Nilis_23_juni_2023.jpg"
+    ],
+    "tags": [
+      "rode-duivels",
+      "anderlecht",
+      "legende",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Marc Wilmots",
+    "aliases": [
+      "Wilmots"
+    ],
+    "kind": "speler",
+    "photo": "kznlpyrmnjdi",
+    "author": "Delval Loïc",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Marc_Wilmots.JPG",
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Marc_Wilmots.JPG"
+    ],
+    "tags": [
+      "rode-duivels",
+      "legende",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Erwin Vandenbergh",
+    "aliases": [
+      "Vandenbergh"
+    ],
+    "kind": "speler",
+    "photo": "f5gowni5oceg",
+    "author": "Hans van Dijk for Anefo",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Training_Belgisch_nationale_voetbalelftal_in_Mechelen_voor_de_wedstrijd_woensdag,_Bestanddeelnr_931-1524.jpg",
+    "difficulty": 5,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Training_Belgisch_nationale_voetbalelftal_in_Mechelen_voor_de_wedstrijd_woensdag,_Bestanddeelnr_931-1524.jpg"
+    ],
+    "tags": [
+      "rode-duivels",
+      "legende",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Camp Nou",
+    "aliases": [
+      "Nou Camp",
+      "Estadi Camp Nou",
+      "Spotify Camp Nou"
+    ],
+    "kind": "stadion",
+    "photo": "4mhj8oolhpfa",
+    "author": "Netol",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Camp_nou_before_F.C._Barcelona_-_Real_Madrid_league_match_of_2012.JPG",
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Camp_nou_before_F.C._Barcelona_-_Real_Madrid_league_match_of_2012.JPG"
+    ],
+    "tags": [
+      "spanje",
+      "la-liga"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Santiago Bernabéu",
+    "aliases": [
+      "Bernabéu",
+      "Bernabeu",
+      "Estadio Santiago Bernabéu",
+      "Estadio Bernabéu"
+    ],
+    "kind": "stadion",
+    "photo": "za77225wbqdm",
+    "author": "Roberto",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Estadio_Santiago_Bernab%C3%A9u_(2014).JPG",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Estadio_Santiago_Bernab%C3%A9u_(2014).JPG"
+    ],
+    "tags": [
+      "spanje",
+      "la-liga"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Old Trafford",
+    "aliases": [
+      "Theatre of Dreams"
+    ],
+    "kind": "stadion",
+    "photo": "n6fj26uimzge",
+    "author": "Joris van Rooden",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Old_Trafford,_view_from_Stretford_End_1.jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Old_Trafford,_view_from_Stretford_End_1.jpg"
+    ],
+    "tags": [
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "San Siro",
+    "aliases": [
+      "Giuseppe Meazza",
+      "Stadio Giuseppe Meazza",
+      "Stadio Meazza",
+      "Meazza"
+    ],
+    "kind": "stadion",
+    "photo": "tt8l56ga006m",
+    "author": "Andrzej Otrębski",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Milano_stadion_San_Siro.jpg",
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Milano_stadion_San_Siro.jpg"
+    ],
+    "tags": [
+      "italie",
+      "serie-a"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Wembley",
+    "aliases": [
+      "Wembley Stadium",
+      "Wembley Stadion"
+    ],
+    "kind": "stadion",
+    "photo": "awtzcg7j75d9",
+    "author": "Steve Daniels",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wembley_Stadium_without_the_fans_-_geograph.org.uk_-_6547728.jpg",
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Wembley_Stadium_without_the_fans_-_geograph.org.uk_-_6547728.jpg"
+    ],
+    "tags": [],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Signal Iduna Park",
+    "aliases": [
+      "Westfalenstadion",
+      "Signal-Iduna-Park",
+      "Signal Iduna"
+    ],
+    "kind": "stadion",
+    "photo": "9zt2d68a4wpz",
+    "author": "Arne Müseler / www.arne-mueseler.com",
+    "license": "CC BY-SA 3.0 de",
+    "source": "https://commons.wikimedia.org/wiki/File:Signal_iduna_park_stadium_dortmund_4.jpg",
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Signal_iduna_park_stadium_dortmund_4.jpg"
+    ],
+    "tags": [
+      "duitsland",
+      "bundesliga"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Allianz Arena",
+    "aliases": [
+      "Allianz"
+    ],
+    "kind": "stadion",
+    "photo": "1gxloxijgvat",
+    "author": "MrT HK",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Allianz_Arena_(Bayern_Munich).jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Allianz_Arena_(Bayern_Munich).jpg"
+    ],
+    "tags": [
+      "duitsland",
+      "bundesliga"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Johan Cruijff ArenA",
+    "aliases": [
+      "Amsterdam ArenA",
+      "Amsterdam Arena",
+      "Johan Cruyff Arena",
+      "Johan Cruijff Arena",
+      "ArenA"
+    ],
+    "kind": "stadion",
+    "photo": "h7fak0wyoklk",
+    "author": "Alf van Beem",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Arena,_Ajax_stadion,_Amsterdam.JPG",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Arena,_Ajax_stadion,_Amsterdam.JPG"
+    ],
+    "tags": [],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "De Kuip",
+    "aliases": [
+      "Stadion Feijenoord",
+      "Stadion Feyenoord",
+      "Kuip"
+    ],
+    "kind": "stadion",
+    "photo": "n9udplc1nkbh",
+    "author": "StevenL",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:De_Kuip_-_Rotterdam_-_2009_-_panoramio.jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:De_Kuip_-_Rotterdam_-_2009_-_panoramio.jpg"
+    ],
+    "tags": [],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Stamford Bridge",
+    "aliases": [
+      "The Bridge"
+    ],
+    "kind": "stadion",
+    "photo": "zmdp8x7pmvuq",
+    "author": "Richard Humphrey",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Inside_Stamford_Bridge_Stadium_-_Chelsea_v_Peterborough_-_geograph.org.uk_-_5253336.jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Inside_Stamford_Bridge_Stadium_-_Chelsea_v_Peterborough_-_geograph.org.uk_-_5253336.jpg"
+    ],
+    "tags": [
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Emirates Stadium",
+    "aliases": [
+      "Emirates",
+      "Ashburton Grove"
+    ],
+    "kind": "stadion",
+    "photo": "nxnh8livyjrz",
+    "author": "Wonker from London, United Kingdom",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Emirates_Stadium_2009.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Emirates_Stadium_2009.jpg"
+    ],
+    "tags": [
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Etihad Stadium",
+    "aliases": [
+      "Etihad",
+      "City of Manchester Stadium",
+      "Eastlands"
+    ],
+    "kind": "stadion",
+    "photo": "d98w2hpc3p24",
+    "author": "Ank kumar",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Etihad_Stadium,_Manchester_City_Football_Club_(Ank_Kumar,_Infosys)_12.jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Etihad_Stadium,_Manchester_City_Football_Club_(Ank_Kumar,_Infosys)_12.jpg"
+    ],
+    "tags": [
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Estádio da Luz",
+    "aliases": [
+      "Estadio da Luz",
+      "Luz",
+      "Stadium of Light Lissabon"
+    ],
+    "kind": "stadion",
+    "photo": "s91puxpkz9gk",
+    "author": "Alvesgaspar",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Estadio_Benfica_April_2013-1.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Estadio_Benfica_April_2013-1.jpg"
+    ],
+    "tags": [
+      "portugal"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Estádio do Dragão",
+    "aliases": [
+      "Estadio do Dragao",
+      "Dragão",
+      "Dragao"
+    ],
+    "kind": "stadion",
+    "photo": "y10q4sbi1odu",
+    "author": "Alberto Brandolini",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_do_Drag%C3%A3o_(29746602635).jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_do_Drag%C3%A3o_(29746602635).jpg"
+    ],
+    "tags": [
+      "portugal"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Jan Breydelstadion",
+    "aliases": [
+      "Jan Breydel",
+      "Jan Breydel Stadion",
+      "Jan Breydelstadium"
+    ],
+    "kind": "stadion",
+    "photo": "cewa8czid69w",
+    "author": "Chivista",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jan_Breydelstadion.JPG",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Jan_Breydelstadion.JPG"
+    ],
+    "tags": [
+      "belgie",
+      "jupiler-pro-league",
+      "club-brugge"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Lotto Park",
+    "aliases": [
+      "Constant Vanden Stockstadion",
+      "Constant Vanden Stock",
+      "Stade Constant Vanden Stock",
+      "Vanden Stock"
+    ],
+    "kind": "stadion",
+    "photo": "mc0o5sqvokx5",
+    "author": "KSKB1935",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Constant_Vanden_Stockstadion_2018.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Constant_Vanden_Stockstadion_2018.jpg"
+    ],
+    "tags": [
+      "belgie",
+      "jupiler-pro-league",
+      "anderlecht"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Sclessin",
+    "aliases": [
+      "Maurice Dufrasne",
+      "Maurice Dufrasnestadion",
+      "Stade Maurice Dufrasne",
+      "Stade de Sclessin"
+    ],
+    "kind": "stadion",
+    "photo": "p1eisfqoah91",
+    "author": "Bel Adone at French Wikipedia",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Standard_liege01.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Standard_liege01.jpg"
+    ],
+    "tags": [
+      "belgie",
+      "jupiler-pro-league",
+      "standard"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Koning Boudewijnstadion",
+    "aliases": [
+      "Boudewijnstadion",
+      "King Baudouin Stadium",
+      "Stade Roi Baudouin",
+      "Heizel",
+      "Heizelstadion",
+      "Heysel"
+    ],
+    "kind": "stadion",
+    "photo": "cokddjtdbe36",
+    "author": "Joni-Fuego",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Stade_Roi_Baudouin.JPG",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Stade_Roi_Baudouin.JPG"
+    ],
+    "tags": [
+      "belgie",
+      "rode-duivels"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Guldensporenstadion",
+    "aliases": [
+      "Guldensporen",
+      "Guldensporen Stadion",
+      "Guldensporenstadion Kortrijk"
+    ],
+    "kind": "stadion",
+    "photo": "ygla6hwdbisl",
+    "author": "KSKB1935",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Guldensporenstadion.jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Guldensporenstadion.jpg"
+    ],
+    "tags": [
+      "belgie",
+      "jupiler-pro-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Tajon Buchanan",
+    "aliases": [
+      "Buchanan"
+    ],
+    "kind": "speler",
+    "photo": "q1mnrc7ebzpq",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tajon_Buchanan_Canada_v_Qatar_18_June_2026-094.jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Tajon_Buchanan_Canada_v_Qatar_18_June_2026-094.jpg"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "club-brugge",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Sacha Kljestan",
+    "aliases": [
+      "Kljestan"
+    ],
+    "kind": "speler",
+    "photo": "zspj9rbc3tl1",
+    "author": "Steindy (talk) 21:39, 22 November 2013 (UTC)",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Austria_vs._USA_2013-11-19_(121).jpg",
+    "difficulty": 5,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Austria_vs._USA_2013-11-19_(121).jpg"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "anderlecht",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Jonathan David",
+    "aliases": [
+      "David"
+    ],
+    "kind": "speler",
+    "photo": "yv7bcg865wx4",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jonathan_David_Canada_v_Qatar_18_June_2026-242.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Jonathan_David_Canada_v_Qatar_18_June_2026-242.jpg"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "ligue-1",
+      "serie-a",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Michael Ngadeu-Ngadjui",
+    "aliases": [
+      "Ngadeu",
+      "Ngadeu-Ngadjui",
+      "Michael Ngadeu",
+      "Ngadjui"
+    ],
+    "kind": "speler",
+    "photo": "hw8ai27t6ico",
+    "author": "Franco237",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Michael_Ngadeu_Ngadjui.jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Michael_Ngadeu_Ngadjui.jpg"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Gerardo Arteaga",
+    "aliases": [
+      "Arteaga"
+    ],
+    "kind": "speler",
+    "photo": "ogemt5mss6r6",
+    "author": "Selección Nacional de México",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gerardo_Arteaga.png",
+    "difficulty": 5,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Gerardo_Arteaga.png"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Kasper Dolberg",
+    "aliases": [
+      "Dolberg"
+    ],
+    "kind": "speler",
+    "photo": "kg5nrszy0lo4",
+    "author": "anderlecht-online.be",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kasper_Dolberg_-_RSCA_(2024).jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Kasper_Dolberg_-_RSCA_(2024).jpg"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "anderlecht",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Zanka",
+    "aliases": [
+      "Mathias Jørgensen",
+      "Mathias Zanka Jørgensen",
+      "Zanka Jørgensen"
+    ],
+    "kind": "speler",
+    "photo": "bfo33i05ds4j",
+    "author": "anderlecht-online.be",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Zanka_-_RSCA_(2024).jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Zanka_-_RSCA_(2024).jpg"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "anderlecht",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Majeed Ashimeru",
+    "aliases": [
+      "Ashimeru"
+    ],
+    "kind": "speler",
+    "photo": "ow2594ulc47y",
+    "author": "anderlecht-online.be",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Majeed_Ashimeru_-_RSCA_(2024).jpg",
+    "difficulty": 5,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Majeed_Ashimeru_-_RSCA_(2024).jpg"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "anderlecht",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Mats Rits",
+    "aliases": [
+      "Rits"
+    ],
+    "kind": "speler",
+    "photo": "yarqgeurnk6v",
+    "author": "anderlecht-online.be",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mats_Rits_-_RSCA_(2025).jpg",
+    "difficulty": 5,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Mats_Rits_-_RSCA_(2025).jpg"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "anderlecht",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Théo Leoni",
+    "aliases": [
+      "Leoni",
+      "Theo Leoni"
+    ],
+    "kind": "speler",
+    "photo": "5boc4lofrmso",
+    "author": "anderlecht-online.be",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Th%C3%A9o_Leoni_-_RSCA_(2024).jpg",
+    "difficulty": 5,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Th%C3%A9o_Leoni_-_RSCA_(2024).jpg"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "anderlecht",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Odilon Kossounou",
+    "aliases": [
+      "Kossounou"
+    ],
+    "kind": "speler",
+    "photo": "zzbor1t5dvsl",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Odilon_Kossounou_Cote_D%27Ivoire_v_Ecuador_14_June_2026-57.jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Odilon_Kossounou_Cote_D%27Ivoire_v_Ecuador_14_June_2026-57.jpg"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "club-brugge",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Fabián Ruiz",
+    "aliases": [
+      "Ruiz",
+      "Fabian Ruiz"
+    ],
+    "kind": "speler",
+    "photo": "2oz0b4wfovce",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fabian_Ruiz_Argentina_v_Spain_19_July_2026-315_(cropped).jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Fabian_Ruiz_Argentina_v_Spain_19_July_2026-315_(cropped).jpg"
+    ],
+    "tags": [
+      "spanje",
+      "ligue-1",
+      "la-liga"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Mikel Merino",
+    "aliases": [
+      "Merino"
+    ],
+    "kind": "speler",
+    "photo": "3gutmbgq1vvi",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mikel_Merino_France_v_Spain_7.24.26-241_(cropped).jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Mikel_Merino_France_v_Spain_7.24.26-241_(cropped).jpg"
+    ],
+    "tags": [
+      "spanje",
+      "premier-league",
+      "la-liga"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Dani Olmo",
+    "aliases": [
+      "Olmo"
+    ],
+    "kind": "speler",
+    "photo": "v0eiby3c34ev",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dani_Olmo_France_v_Spain_7.24.26-176_(cropped).jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Dani_Olmo_France_v_Spain_7.24.26-176_(cropped).jpg"
+    ],
+    "tags": [
+      "spanje",
+      "la-liga",
+      "bundesliga"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Álex Grimaldo",
+    "aliases": [
+      "Grimaldo",
+      "Alex Grimaldo"
+    ],
+    "kind": "speler",
+    "photo": "e1hx05bo1kyn",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Alex_Grimaldo_Argentina_v_Spain_19_July_2026-314.jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Alex_Grimaldo_Argentina_v_Spain_19_July_2026-314.jpg"
+    ],
+    "tags": [
+      "spanje",
+      "bundesliga",
+      "portugal"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Marc Cucurella",
+    "aliases": [
+      "Cucurella"
+    ],
+    "kind": "speler",
+    "photo": "7qcgwt7yepfo",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Marc_Cucurella_Argentina_v_Spain_19_July_2026-064_(cropped).jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Marc_Cucurella_Argentina_v_Spain_19_July_2026-064_(cropped).jpg"
+    ],
+    "tags": [
+      "spanje",
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Manu Koné",
+    "aliases": [
+      "Koné",
+      "Kone",
+      "Manu Kone"
+    ],
+    "kind": "speler",
+    "photo": "nff79dzjudnr",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Manu_Kone_France_v_Norway_26_June_26-066_(cropped).jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Manu_Kone_France_v_Norway_26_June_26-066_(cropped).jpg"
+    ],
+    "tags": [
+      "frankrijk",
+      "serie-a"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Michael Olise",
+    "aliases": [
+      "Olise"
+    ],
+    "kind": "speler",
+    "photo": "4akulv3mvgjk",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Michael_Olise_France_v_Senegal_16_June_2026-307_(cropped).jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Michael_Olise_France_v_Senegal_16_June_2026-307_(cropped).jpg"
+    ],
+    "tags": [
+      "frankrijk",
+      "bundesliga",
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Dayot Upamecano",
+    "aliases": [
+      "Upamecano"
+    ],
+    "kind": "speler",
+    "photo": "u0pu4o5zcfd8",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dayot_Upamecano_France_v_Senegal_16_June_2026-402_(cropped).jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Dayot_Upamecano_France_v_Senegal_16_June_2026-402_(cropped).jpg"
+    ],
+    "tags": [
+      "frankrijk",
+      "bundesliga"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Ibrahima Konaté",
+    "aliases": [
+      "Konaté",
+      "Konate",
+      "Ibrahima Konate"
+    ],
+    "kind": "speler",
+    "photo": "s9kv1stv8ay9",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ibrahima_Konate_France_v_Senegal_16_June_2026-516_(cropped).jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Ibrahima_Konate_France_v_Senegal_16_June_2026-516_(cropped).jpg"
+    ],
+    "tags": [
+      "frankrijk",
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Jonathan Tah",
+    "aliases": [
+      "Tah"
+    ],
+    "kind": "speler",
+    "photo": "jmxqfl8uau0u",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jonathan_Tah_Ecuador_v_Germany_25_June_2026-116.jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Jonathan_Tah_Ecuador_v_Germany_25_June_2026-116.jpg"
+    ],
+    "tags": [
+      "duitsland",
+      "bundesliga"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Ezri Konsa",
+    "aliases": [
+      "Konsa"
+    ],
+    "kind": "speler",
+    "photo": "6pe242uzd94c",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ezri_Konsa_England_v_Panama_27_June_26-259_(cropped).jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Ezri_Konsa_England_v_Panama_27_June_26-259_(cropped).jpg"
+    ],
+    "tags": [
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Marc Guéhi",
+    "aliases": [
+      "Guéhi",
+      "Guehi",
+      "Marc Guehi"
+    ],
+    "kind": "speler",
+    "photo": "zqd20xubxncz",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Marc_Guehi_England_v_Panama_27_June_26-182.jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Marc_Guehi_England_v_Panama_27_June_26-182.jpg"
+    ],
+    "tags": [
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Ollie Watkins",
+    "aliases": [
+      "Watkins",
+      "Oliver Watkins"
+    ],
+    "kind": "speler",
+    "photo": "q0tv8iced77c",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ollie_Watkins_England_v_Ghana_23_June_2026-035.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Ollie_Watkins_England_v_Ghana_23_June_2026-035.jpg"
+    ],
+    "tags": [
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "João Neves",
+    "aliases": [
+      "Neves",
+      "Joao Neves"
+    ],
+    "kind": "speler",
+    "photo": "ttubf1daov30",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Joao_Neves_Croatia_v_Portugal_2_July_2026-102.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Joao_Neves_Croatia_v_Portugal_2_July_2026-102.jpg"
+    ],
+    "tags": [
+      "portugal",
+      "ligue-1"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Gonçalo Ramos",
+    "aliases": [
+      "Ramos",
+      "Goncalo Ramos"
+    ],
+    "kind": "speler",
+    "photo": "rus1l1re531a",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gon%C3%A7alo_Ramos_USMNT_v_Portugal_Mar_31_2026-32_(cropped).jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Gon%C3%A7alo_Ramos_USMNT_v_Portugal_Mar_31_2026-32_(cropped).jpg"
+    ],
+    "tags": [
+      "portugal"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Vitinha",
+    "aliases": [
+      "Vítor Machado Ferreira",
+      "Vitor Ferreira"
+    ],
+    "kind": "speler",
+    "photo": "yui5eh348gxp",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vitinha_USMNT_v_Portugal_Mar_31_2026-50_(cropped).jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Vitinha_USMNT_v_Portugal_Mar_31_2026-50_(cropped).jpg"
+    ],
+    "tags": [
+      "portugal",
+      "ligue-1"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Martín Zubimendi",
+    "aliases": [
+      "Zubimendi",
+      "Martin Zubimendi"
+    ],
+    "kind": "speler",
+    "photo": "8okk67g9rhdt",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Martin_Zubimendi_Argentina_v_Spain_19_July_2026-012.jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Martin_Zubimendi_Argentina_v_Spain_19_July_2026-012.jpg"
+    ],
+    "tags": [
+      "spanje",
+      "premier-league",
+      "la-liga"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Alessandro Bastoni",
+    "aliases": [
+      "Bastoni"
+    ],
+    "kind": "speler",
+    "photo": "w8iuydmdnxvi",
+    "author": "MichaelEmilio",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Norway_Italy_-_June_2025_A_36_(cropped).jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Norway_Italy_-_June_2025_A_36_(cropped).jpg"
+    ],
+    "tags": [
+      "italie",
+      "serie-a"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Sandro Tonali",
+    "aliases": [
+      "Tonali"
+    ],
+    "kind": "speler",
+    "photo": "y7eldqh2lm42",
+    "author": "MichaelEmilio",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Norway_Italy_-_June_2025_B_03.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Norway_Italy_-_June_2025_B_03.jpg"
+    ],
+    "tags": [
+      "italie",
+      "serie-a",
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Carl Hoefkens",
+    "aliases": [
+      "Hoefkens"
+    ],
+    "kind": "speler",
+    "photo": "hqu2xux7ffh2",
+    "author": "Mooi is de wereld",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Carl_Hoefkens_(17_juli_2012).JPG",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Carl_Hoefkens_(17_juli_2012).JPG"
+    ],
+    "tags": [
+      "belgie",
+      "club-brugge",
+      "jupiler-pro-league",
+      "rode-duivels"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Mohammed Tchité",
+    "aliases": [
+      "Tchité",
+      "Tchite",
+      "Mémé Tchité",
+      "Meme Tchite",
+      "Mohammed Tchite"
+    ],
+    "kind": "speler",
+    "photo": "xp25tbin6bg5",
+    "author": "Mooi is de wereld",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mohammed_Tchit%C3%A9_(17_juli_2012).JPG",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Mohammed_Tchit%C3%A9_(17_juli_2012).JPG"
+    ],
+    "tags": [
+      "belgie",
+      "club-brugge",
+      "jupiler-pro-league",
+      "anderlecht",
+      "standard"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Bart Buysse",
+    "aliases": [
+      "Buysse"
+    ],
+    "kind": "speler",
+    "photo": "66w2ibcysmra",
+    "author": "Mooi is de wereld",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bart_Buysse_(17_juli_2012).JPG",
+    "difficulty": 5,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Bart_Buysse_(17_juli_2012).JPG"
+    ],
+    "tags": [
+      "belgie",
+      "club-brugge",
+      "jupiler-pro-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Björn Vleminckx",
+    "aliases": [
+      "Vleminckx",
+      "Bjorn Vleminckx"
+    ],
+    "kind": "speler",
+    "photo": "ox87s73r9yxg",
+    "author": "Mooi is de wereld",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bj%C3%B6rn_Vleminckx_(17_juli_2012).JPG",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Bj%C3%B6rn_Vleminckx_(17_juli_2012).JPG"
+    ],
+    "tags": [
+      "belgie",
+      "club-brugge",
+      "jupiler-pro-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Sébastien Pocognoli",
+    "aliases": [
+      "Pocognoli",
+      "Sebastien Pocognoli"
+    ],
+    "kind": "speler",
+    "photo": "olyj7ka87f3h",
+    "author": "Northside",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pocognoli,_S%C3%A9bastien_H96_13-14_(2).JPG",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Pocognoli,_S%C3%A9bastien_H96_13-14_(2).JPG"
+    ],
+    "tags": [
+      "belgie",
+      "standard",
+      "rode-duivels",
+      "jupiler-pro-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Ryan Donk",
+    "aliases": [
+      "Donk"
+    ],
+    "kind": "speler",
+    "photo": "5hx5ofz3yhcj",
+    "author": "Mooi is de wereld",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ryan_Donk_(17_juli_2012).JPG",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Ryan_Donk_(17_juli_2012).JPG"
+    ],
+    "tags": [
+      "belgie",
+      "club-brugge",
+      "jupiler-pro-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Joseph Akpala",
+    "aliases": [
+      "Akpala"
+    ],
+    "kind": "speler",
+    "photo": "upx514iorax9",
+    "author": "Mooi is de wereld",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Joseph_Akpala_(17_juli_2012).JPG",
+    "difficulty": 5,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Joseph_Akpala_(17_juli_2012).JPG"
+    ],
+    "tags": [
+      "belgie",
+      "club-brugge",
+      "jupiler-pro-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Kyle Walker",
+    "aliases": [
+      "Walker"
+    ],
+    "kind": "speler",
+    "photo": "f1ywx8o01k7j",
+    "author": "Oleg Bkhambri (Voltmetro)",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kyle_Walker_2018-07-11_1.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Kyle_Walker_2018-07-11_1.jpg"
+    ],
+    "tags": [
+      "premier-league",
+      "verenigd-koninkrijk",
+      "champions-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "John Stones",
+    "aliases": [
+      "Stones"
+    ],
+    "kind": "speler",
+    "photo": "35fx2dstz906",
+    "author": "Chensiyuan",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:1_john_stones_2015.jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:1_john_stones_2015.jpg"
+    ],
+    "tags": [
+      "premier-league",
+      "verenigd-koninkrijk",
+      "champions-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Mats Hummels",
+    "aliases": [
+      "Hummels"
+    ],
+    "kind": "speler",
+    "photo": "qq8e0b9yp24v",
+    "author": "Tim Reckmann from Hamm, Deutschland",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mats_Hummels_(14879507911).jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Mats_Hummels_(14879507911).jpg"
+    ],
+    "tags": [
+      "bundesliga",
+      "duitsland"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Marco Verratti",
+    "aliases": [
+      "Verratti"
+    ],
+    "kind": "speler",
+    "photo": "xkbw4sjyfie5",
+    "author": "Sandro Halank, Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Verratti-2019-07-17_SG_Dynamo_Dresden_vs._Paris_Saint-Germain_by_Sandro_Halank%E2%80%93126.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Verratti-2019-07-17_SG_Dynamo_Dresden_vs._Paris_Saint-Germain_by_Sandro_Halank%E2%80%93126.jpg"
+    ],
+    "tags": [
+      "ligue-1",
+      "italie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Thiago Silva",
+    "aliases": [
+      "Silva"
+    ],
+    "kind": "speler",
+    "photo": "6ig6r7vrfs2u",
+    "author": "Granada",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Thiago_Silva_850_1582.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Thiago_Silva_850_1582.jpg"
+    ],
+    "tags": [
+      "ligue-1",
+      "premier-league",
+      "champions-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Klaas-Jan Huntelaar",
+    "aliases": [
+      "Huntelaar",
+      "Hunter"
+    ],
+    "kind": "speler",
+    "photo": "86gjv9tcw1s6",
+    "author": "xtranews.de",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Klaas-Jan_Huntelaar_2011.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Klaas-Jan_Huntelaar_2011.jpg"
+    ],
+    "tags": [
+      "oranje",
+      "bundesliga"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Jasper Cillessen",
+    "aliases": [
+      "Cillessen"
+    ],
+    "kind": "speler",
+    "photo": "a1snzijk0cz8",
+    "author": "Rob Koppers",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jasper_Cillessen.jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Jasper_Cillessen.jpg"
+    ],
+    "tags": [
+      "oranje",
+      "la-liga"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Roberto Firmino",
+    "aliases": [
+      "Firmino",
+      "Bobby Firmino"
+    ],
+    "kind": "speler",
+    "photo": "irhz1ejs5ffr",
+    "author": "Granada",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Roberto_Firmino_850_1557.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Roberto_Firmino_850_1557.jpg"
+    ],
+    "tags": [
+      "premier-league",
+      "champions-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Petr Čech",
+    "aliases": [
+      "Cech",
+      "Čech",
+      "Petr Cech"
+    ],
+    "kind": "speler",
+    "photo": "k0t14awjmzvi",
+    "author": "Warrenfish",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Petr_%C4%8Cech_Chelsea_2013.jpg",
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Petr_%C4%8Cech_Chelsea_2013.jpg"
+    ],
+    "tags": [
+      "premier-league",
+      "champions-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Marco Reus",
+    "aliases": [
+      "Reus"
+    ],
+    "kind": "speler",
+    "photo": "v08ezcauekeh",
+    "author": "Tim Reckmann",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Marco_Reus_2014.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Marco_Reus_2014.jpg"
+    ],
+    "tags": [
+      "bundesliga",
+      "duitsland"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Marek Hamšík",
+    "aliases": [
+      "Hamsik",
+      "Hamšík",
+      "Marek Hamsik"
+    ],
+    "kind": "speler",
+    "photo": "65tlw0lg4mlp",
+    "author": "Steindy (talk) 10:00, 26 July 2009 (UTC)",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Marek_Ham%C5%A1%C3%ADk_-_SSC_Neapel_(1).jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Marek_Ham%C5%A1%C3%ADk_-_SSC_Neapel_(1).jpg"
+    ],
+    "tags": [
+      "serie-a"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Timo Werner",
+    "aliases": [
+      "Werner"
+    ],
+    "kind": "speler",
+    "photo": "7e79t2gpkv4l",
+    "author": "Granada",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20180602_FIFA_Friendly_Match_Austria_vs._Germany_Timo_Werner_850_0621.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:20180602_FIFA_Friendly_Match_Austria_vs._Germany_Timo_Werner_850_0621.jpg"
+    ],
+    "tags": [
+      "bundesliga",
+      "premier-league",
+      "duitsland"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Mario Götze",
+    "aliases": [
+      "Gotze",
+      "Götze",
+      "Goetze",
+      "Mario Goetze"
+    ],
+    "kind": "speler",
+    "photo": "58jp4ybtfauc",
+    "author": "Rufus46",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mario_Goetze_Training_FC_Bayern_M%C3%BCnchen-2.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Mario_Goetze_Training_FC_Bayern_M%C3%BCnchen-2.jpg"
+    ],
+    "tags": [
+      "bundesliga",
+      "duitsland",
+      "wk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Santi Cazorla",
+    "aliases": [
+      "Cazorla",
+      "Santiago Cazorla"
+    ],
+    "kind": "speler",
+    "photo": "skd1820frrbl",
+    "author": "Ronnie Macdonald",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Santi_Cazorla,_2012-08-18.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Santi_Cazorla,_2012-08-18.jpg"
+    ],
+    "tags": [
+      "premier-league",
+      "la-liga",
+      "spanje"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Steven Berghuis",
+    "aliases": [
+      "Berghuis"
+    ],
+    "kind": "speler",
+    "photo": "8r3l46ojz0no",
+    "author": "Carlo Bruil Fotografie",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:GAE_-_Ajax_-_52788476320_(Steven_Berghuis).jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:GAE_-_Ajax_-_52788476320_(Steven_Berghuis).jpg"
+    ],
+    "tags": [
+      "oranje"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Nicolás Otamendi",
+    "aliases": [
+      "Otamendi",
+      "Nicolas Otamendi"
+    ],
+    "kind": "speler",
+    "photo": "wkojg52gt7cm",
+    "author": "Carla Cortés",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nicol%C3%A1s_Otamendi_2015.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Nicol%C3%A1s_Otamendi_2015.jpg"
+    ],
+    "tags": [
+      "portugal",
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Sergio Busquets",
+    "aliases": [
+      "Busquets"
+    ],
+    "kind": "speler",
+    "photo": "7h4keep5m5xh",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sergio_Busquets_NE_Revolution_Inter_Miami_7.9.25-028.jpg",
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Sergio_Busquets_NE_Revolution_Inter_Miami_7.9.25-028.jpg"
+    ],
+    "tags": [
+      "la-liga",
+      "spanje",
+      "champions-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Gary Cahill",
+    "aliases": [
+      "Cahill"
+    ],
+    "kind": "speler",
+    "photo": "0dhy9pchx5lq",
+    "author": "@cfcunofficial (Chelsea Debs) London",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gary_Cahill_20170315.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Gary_Cahill_20170315.jpg"
+    ],
+    "tags": [
+      "premier-league",
+      "verenigd-koninkrijk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Antonio Nusa",
+    "aliases": [
+      "Nusa"
+    ],
+    "kind": "speler",
+    "photo": "zmtakg40p47o",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Antonio_Nusa_France_v_Norway_26_June_26-009.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Antonio_Nusa_France_v_Norway_26_June_26-009.jpg"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "club-brugge"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Mike Penders",
+    "aliases": [
+      "Penders"
+    ],
+    "kind": "speler",
+    "photo": "ey9rc9dkkg92",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mike_Penders_Belgium_v_USA_6_July_2026-155.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Mike_Penders_Belgium_v_USA_6_July_2026-155.jpg"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "rode-duivels"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Łukasz Teodorczyk",
+    "aliases": [
+      "Teodorczyk",
+      "Lukasz Teodorczyk"
+    ],
+    "kind": "speler",
+    "photo": "yr1ejh8iqgk7",
+    "author": "Zbigniew Luchciński  / ksppolonia.pl",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%C5%81ukasz_Teodorczyk.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:%C5%81ukasz_Teodorczyk.jpg"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "anderlecht"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Arthur Vermeeren",
+    "aliases": [
+      "Vermeeren"
+    ],
+    "kind": "speler",
+    "photo": "2sqyt0lb4ru8",
+    "author": "Tom Van de Velde",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Arthur_vermeeren-1691915252.png",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Arthur_vermeeren-1691915252.png"
+    ],
+    "tags": [
+      "jupiler-pro-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Bilal El Khannouss",
+    "aliases": [
+      "El Khannouss",
+      "Khannouss"
+    ],
+    "kind": "speler",
+    "photo": "5hheon7ncvmy",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bilal_El_Khannouss_France_v_Morocco_9_July_2026-006.jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Bilal_El_Khannouss_France_v_Morocco_9_July_2026-006.jpg"
+    ],
+    "tags": [
+      "jupiler-pro-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Deniz Undav",
+    "aliases": [
+      "Undav"
+    ],
+    "kind": "speler",
+    "photo": "cmkqvd4kxs47",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Deniz_Undav_Ecuador_v_Germany_25_June_2026-156.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Deniz_Undav_Ecuador_v_Germany_25_June_2026-156.jpg"
+    ],
+    "tags": [
+      "jupiler-pro-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Simon Adingra",
+    "aliases": [
+      "Adingra"
+    ],
+    "kind": "speler",
+    "photo": "zz8wad07u3wx",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Simon_Adingra_Cote_D%27Ivoire_v_Ecuador_14_June_2026-25.jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Simon_Adingra_Cote_D%27Ivoire_v_Ecuador_14_June_2026-25.jpg"
+    ],
+    "tags": [
+      "jupiler-pro-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Kristian Thorstvedt",
+    "aliases": [
+      "Thorstvedt"
+    ],
+    "kind": "speler",
+    "photo": "s7nk895s4bov",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kristian_Thorstvedt_France_v_Norway_26_June_26-015.jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Kristian_Thorstvedt_France_v_Norway_26_June_26-015.jpg"
+    ],
+    "tags": [
+      "jupiler-pro-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Josh Cullen",
+    "aliases": [
+      "Cullen"
+    ],
+    "kind": "speler",
+    "photo": "0ndfn7bht2f8",
+    "author": "anderlecht-online.be",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Josh_Cullen_-_RSCA_(2022).jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Josh_Cullen_-_RSCA_(2022).jpg"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "anderlecht"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Nilson Angulo",
+    "aliases": [
+      "Angulo"
+    ],
+    "kind": "speler",
+    "photo": "gw1d994ogpw7",
+    "author": "Sidney.Cortez",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nilson_Angulo_RSC_Anderlecht_2025.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Nilson_Angulo_RSC_Anderlecht_2025.jpg"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "anderlecht"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Ludwig Augustinsson",
+    "aliases": [
+      "Augustinsson"
+    ],
+    "kind": "speler",
+    "photo": "kc2ixkgv0ytu",
+    "author": "Sidney.Cortez",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ludwig_Augustinsson_RSC_Anderlecht_2025.jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Ludwig_Augustinsson_RSC_Anderlecht_2025.jpg"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "anderlecht"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Marco Kana",
+    "aliases": [
+      "Kana"
+    ],
+    "kind": "speler",
+    "photo": "dgmhniu4issd",
+    "author": "Sidney.Cortez",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Marco_Kana_RSC_Anderlecht_2025.jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Marco_Kana_RSC_Anderlecht_2025.jpg"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "anderlecht"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Luis Vázquez",
+    "aliases": [
+      "Vazquez",
+      "Luis Vazquez"
+    ],
+    "kind": "speler",
+    "photo": "w600op0qhntm",
+    "author": "Sidney.Cortez",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Luis_V%C3%A1zquez_RSC_Anderlecht_2025.jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Luis_V%C3%A1zquez_RSC_Anderlecht_2025.jpg"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "anderlecht"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Siebe Van Der Heyden",
+    "aliases": [
+      "Van Der Heyden",
+      "Vanderheyden"
+    ],
+    "kind": "speler",
+    "photo": "88sevmu1i3l4",
+    "author": "Sidney.Cortez",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Siebe_Van_Der_Heyden_USG_2023.jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Siebe_Van_Der_Heyden_USG_2023.jpg"
+    ],
+    "tags": [
+      "jupiler-pro-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Alexander Sørloth",
+    "aliases": [
+      "Sørloth",
+      "Sorloth",
+      "Alexander Sorloth"
+    ],
+    "kind": "speler",
+    "photo": "22bpiexco5gw",
+    "author": "Jarle Vines",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Alexander_S%C3%B8rloth.JPG",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Alexander_S%C3%B8rloth.JPG"
+    ],
+    "tags": [
+      "jupiler-pro-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Thomas Kaminski",
+    "aliases": [
+      "Kaminski"
+    ],
+    "kind": "speler",
+    "photo": "h0cotbo42hq7",
+    "author": "Timmy96",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Thomas_Kaminski_23082025_(3).jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Thomas_Kaminski_23082025_(3).jpg"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "anderlecht"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Martin Hongla",
+    "aliases": [
+      "Hongla"
+    ],
+    "kind": "speler",
+    "photo": "qabh3j1glf6r",
+    "author": "Franco237",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Martin_Hongla2022.jpg",
+    "difficulty": 5,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Martin_Hongla2022.jpg"
+    ],
+    "tags": [
+      "jupiler-pro-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Lyle Foster",
+    "aliases": [
+      "Foster"
+    ],
+    "kind": "speler",
+    "photo": "on3orzjzknh5",
+    "author": "Timmy96",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lyle_Foster_29112025_(4).jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Lyle_Foster_29112025_(4).jpg"
+    ],
+    "tags": [
+      "jupiler-pro-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Théo Bongonda",
+    "aliases": [
+      "Bongonda",
+      "Theo Bongonda"
+    ],
+    "kind": "speler",
+    "photo": "hqw34n4w3azv",
+    "author": "Harpagornis",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Th%C3%A9o_Bongonda_-_Celta_de_Vigo_-_WMES_01.jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Th%C3%A9o_Bongonda_-_Celta_de_Vigo_-_WMES_01.jpg"
+    ],
+    "tags": [
+      "jupiler-pro-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Ali Gholizadeh",
+    "aliases": [
+      "Gholizadeh"
+    ],
+    "kind": "speler",
+    "photo": "drx8tvwzlw04",
+    "author": "Klapi",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ali_Gholizadeh_Lech_Pozna%C5%84_2023_prezentacja.jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Ali_Gholizadeh_Lech_Pozna%C5%84_2023_prezentacja.jpg"
+    ],
+    "tags": [
+      "jupiler-pro-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Hugo Cuypers",
+    "aliases": [
+      "Cuypers"
+    ],
+    "kind": "speler",
+    "photo": "coirsypxxwx1",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hugo_Cuypers_Philadelphia_Chicago_10.26.25-008.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Hugo_Cuypers_Philadelphia_Chicago_10.26.25-008.jpg"
+    ],
+    "tags": [
+      "jupiler-pro-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Aiden O'Neill",
+    "aliases": [
+      "O'Neill",
+      "ONeill",
+      "Aiden ONeill"
+    ],
+    "kind": "speler",
+    "photo": "p7wk1oelx0qz",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aiden_O%27Neill_NYCFC_Miami_24_Sep_2025-046.jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Aiden_O%27Neill_NYCFC_Miami_24_Sep_2025-046.jpg"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "standard"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Guillermo Ochoa",
+    "aliases": [
+      "Ochoa",
+      "Memo Ochoa",
+      "Francisco Guillermo Ochoa"
+    ],
+    "kind": "speler",
+    "photo": "i9macy18t4qk",
+    "author": "Victor Araiza",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Francisco_Guillermo_Ochoa1.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Francisco_Guillermo_Ochoa1.jpg"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "standard"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Kamiel Van De Perre",
+    "aliases": [
+      "Van De Perre",
+      "Vandeperre"
+    ],
+    "kind": "speler",
+    "photo": "5dlblz3pyyvh",
+    "author": "Sidney.Cortez",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kamiel_Van_De_Perre_Union_2025.jpg",
+    "difficulty": 5,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Kamiel_Van_De_Perre_Union_2025.jpg"
+    ],
+    "tags": [
+      "jupiler-pro-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Jan Koller",
+    "aliases": [
+      "Koller"
+    ],
+    "kind": "speler",
+    "photo": "xtii81cdmw8j",
+    "author": "David Sedlecký",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jan_Koller_2022.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Jan_Koller_2022.jpg"
+    ],
+    "tags": [
+      "anderlecht"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Mbo Mpenza",
+    "aliases": [
+      "Mbo",
+      "Mpenza"
+    ],
+    "kind": "speler",
+    "photo": "riopnmgqmuja",
+    "author": "Lukasz Kobus - EC",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mbo_Mpenza,_in_the_foreground_P045624-870567_(cropped).jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Mbo_Mpenza,_in_the_foreground_P045624-870567_(cropped).jpg"
+    ],
+    "tags": [
+      "rode-duivels",
+      "anderlecht",
+      "standard",
+      "familie",
+      "wk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Karel Geraerts",
+    "aliases": [
+      "Geraerts"
+    ],
+    "kind": "speler",
+    "photo": "7shcgt8n9693",
+    "author": "Gérald Garitan",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Foire_de_Chalons_foot_Reims_1585937.jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Foire_de_Chalons_foot_Reims_1585937.jpg"
+    ],
+    "tags": [
+      "rode-duivels",
+      "club-brugge",
+      "standard"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Nicolas Lombaerts",
+    "aliases": [
+      "Lombaerts"
+    ],
+    "kind": "speler",
+    "photo": "g8jpomfey258",
+    "author": "Кирилл Венедиктов",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:ZL16_(3).jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:ZL16_(3).jpg"
+    ],
+    "tags": [
+      "rode-duivels"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Bob Peeters",
+    "aliases": [
+      "Bob"
+    ],
+    "kind": "speler",
+    "photo": "cstluggum29w",
+    "author": "Hans Reefman",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bob_peeters-1691349873.JPG",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Bob_peeters-1691349873.JPG"
+    ],
+    "tags": [
+      "rode-duivels"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Jacky Peeters",
+    "aliases": [
+      "Jacky"
+    ],
+    "kind": "speler",
+    "photo": "hokbxibc9jwi",
+    "author": "Shantha Bloemen",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jacky_Peeters.jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Jacky_Peeters.jpg"
+    ],
+    "tags": [
+      "rode-duivels"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Geert De Vlieger",
+    "aliases": [
+      "De Vlieger",
+      "Devlieger"
+    ],
+    "kind": "speler",
+    "photo": "lnqtwd8y0292",
+    "author": "Haggis MacHaggis",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Geert_De_Vlieger-1997.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Geert_De_Vlieger-1997.jpg"
+    ],
+    "tags": [
+      "rode-duivels",
+      "anderlecht",
+      "club-brugge",
+      "wk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Franky Van der Elst",
+    "aliases": [
+      "Van der Elst",
+      "Vanderelst",
+      "Franky",
+      "Frank Van der Elst"
+    ],
+    "kind": "speler",
+    "photo": "4ybs5ta3zovb",
+    "author": "Sjepolleke02",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Franky_Van_der_Elst_Lommel_United.JPG",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Franky_Van_der_Elst_Lommel_United.JPG"
+    ],
+    "tags": [
+      "rode-duivels",
+      "club-brugge",
+      "wk",
+      "legende"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Thomas Buffel",
+    "aliases": [
+      "Buffel"
+    ],
+    "kind": "speler",
+    "photo": "7dwhyculu57m",
+    "author": "Delval Loïc",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Thomas_Buffel.JPG",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Thomas_Buffel.JPG"
+    ],
+    "tags": [
+      "rode-duivels"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Carlos Bacca",
+    "aliases": [
+      "Bacca"
+    ],
+    "kind": "speler",
+    "photo": "0t8bvs29bfn6",
+    "author": "Voltmetro",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_125.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_125.jpg"
+    ],
+    "tags": [
+      "club-brugge",
+      "wk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Ivan Perišić",
+    "aliases": [
+      "Perišić",
+      "Perisic",
+      "Ivan Perisic"
+    ],
+    "kind": "speler",
+    "photo": "mby9e344juke",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Ivan_Perisic_Croatia_v_Portugal_2_July_2026-033.jpg"
+    ],
+    "tags": [
+      "club-brugge",
+      "wk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Eiji Kawashima",
+    "aliases": [
+      "Kawashima"
+    ],
+    "kind": "speler",
+    "photo": "wpzvyw2epjav",
+    "author": "norio nakayama",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Eiji_Kawashima_press_conference.jpg",
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Eiji_Kawashima_press_conference.jpg"
+    ],
+    "tags": [
+      "standard",
+      "wk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Bryan Ruiz",
+    "aliases": [
+      "Ruiz"
+    ],
+    "kind": "speler",
+    "photo": "9ryqeoo4ycxi",
+    "author": "Victor Araiza",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bryan_Ruiz_Gonz%C3%A1lez_2015.jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Bryan_Ruiz_Gonz%C3%A1lez_2015.jpg"
+    ],
+    "tags": [],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Daniel Zítka",
+    "aliases": [
+      "Zítka",
+      "Zitka",
+      "Daniel Zitka"
+    ],
+    "kind": "speler",
+    "photo": "rxuhktshvyln",
+    "author": "David Sedlecký",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Daniel_Z%C3%ADtka_2017.jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Daniel_Z%C3%ADtka_2017.jpg"
+    ],
+    "tags": [
+      "anderlecht"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Christian Wilhelmsson",
+    "aliases": [
+      "Wilhelmsson"
+    ],
+    "kind": "speler",
+    "photo": "l1w20z34d5z5",
+    "author": "Mohan",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Christian_wilhelmsson.jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Christian_wilhelmsson.jpg"
+    ],
+    "tags": [
+      "anderlecht",
+      "wk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Ole Martin Årst",
+    "aliases": [
+      "Årst",
+      "Arst",
+      "Ole Martin Arst"
+    ],
+    "kind": "speler",
+    "photo": "uo10d0ob7pc2",
+    "author": "Haggis MacHaggis",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ole_Martin_Arst-1997.jpg",
+    "difficulty": 5,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Ole_Martin_Arst-1997.jpg"
+    ],
+    "tags": [
+      "anderlecht",
+      "standard"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Pieter Huistra",
+    "aliases": [
+      "Huistra"
+    ],
+    "kind": "speler",
+    "photo": "rdag0dx9g9on",
+    "author": "Pete88888",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pieter_huistra.jpg",
+    "difficulty": 5,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Pieter_huistra.jpg"
+    ],
+    "tags": [
+      "oranje"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Stanley Menzo",
+    "aliases": [
+      "Menzo"
+    ],
+    "kind": "speler",
+    "photo": "x2c4sob07opi",
+    "author": "Rob Croes / Anefo",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Stanley_Menzo,_Bestanddeelnr_934-4786.jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Stanley_Menzo,_Bestanddeelnr_934-4786.jpg"
+    ],
+    "tags": [
+      "oranje"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Bojan Jorgačević",
+    "aliases": [
+      "Jorgačević",
+      "Jorgacevic",
+      "Bojan Jorgacevic"
+    ],
+    "kind": "speler",
+    "photo": "uapr6t7cf3wg",
+    "author": "Mooi is de wereld",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bojan_Jorga%C4%8Devi%C4%87_(17_juli_2012).JPG",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Bojan_Jorga%C4%8Devi%C4%87_(17_juli_2012).JPG"
+    ],
+    "tags": [
+      "club-brugge"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Fredrik Stenman",
+    "aliases": [
+      "Stenman"
+    ],
+    "kind": "speler",
+    "photo": "msocfs45nbwt",
+    "author": "Mooi is de wereld",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fredrik_Stenman_(17_juli_2012).JPG",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Fredrik_Stenman_(17_juli_2012).JPG"
+    ],
+    "tags": [
+      "club-brugge"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Marcos Camozzato",
+    "aliases": [
+      "Camozzato"
+    ],
+    "kind": "speler",
+    "photo": "w9g9ld5z713n",
+    "author": "Mooi is de wereld",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Marcos_Camozzato_(17_juli_2012).JPG",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Marcos_Camozzato_(17_juli_2012).JPG"
+    ],
+    "tags": [
+      "club-brugge",
+      "standard"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Vladan Kujović",
+    "aliases": [
+      "Kujović",
+      "Kujovic",
+      "Vladan Kujovic"
+    ],
+    "kind": "speler",
+    "photo": "j0406rqjdfha",
+    "author": "Mooi is de wereld",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vladan_Kujovi%C4%87_(17_juli_2012).JPG",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Vladan_Kujovi%C4%87_(17_juli_2012).JPG"
+    ],
+    "tags": [
+      "club-brugge"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Jordi Figueras",
+    "aliases": [
+      "Figueras"
+    ],
+    "kind": "speler",
+    "photo": "l77b6rn4xlxc",
+    "author": "Mooi is de wereld",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jordi_Figueras_(17_juli_2012).JPG",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Jordi_Figueras_(17_juli_2012).JPG"
+    ],
+    "tags": [
+      "club-brugge"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Carli Lloyd",
+    "aliases": [
+      "Lloyd"
+    ],
+    "kind": "speler",
+    "photo": "d796wcb4sj7l",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Carli_Lloyd_Paley_Center_Fox_Sports_Soccer-16.jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Carli_Lloyd_Paley_Center_Fox_Sports_Soccer-16.jpg"
+    ],
+    "tags": [
+      "vrouwen",
+      "wk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Hope Solo",
+    "aliases": [
+      "Solo"
+    ],
+    "kind": "speler",
+    "photo": "jfelt2gkloo3",
+    "author": "Erik Drost",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:USWNT_vs._Japan_Hope_Solo_(26884679173).jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:USWNT_vs._Japan_Hope_Solo_(26884679173).jpg"
+    ],
+    "tags": [
+      "vrouwen",
+      "wk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Lieke Martens",
+    "aliases": [
+      "Martens"
+    ],
+    "kind": "speler",
+    "photo": "21u77aqfssha",
+    "author": "Thomas Rodenbücher",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lieke_Martens_2012_(cropped).jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Lieke_Martens_2012_(cropped).jpg"
+    ],
+    "tags": [
+      "vrouwen",
+      "oranje"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Alexandra Popp",
+    "aliases": [
+      "Popp",
+      "Alex Popp"
+    ],
+    "kind": "speler",
+    "photo": "9h6vd42sfi4b",
+    "author": "Steffen Prößdorf",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2023_Alexandra_Popp_(cropped).jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:2023_Alexandra_Popp_(cropped).jpg"
+    ],
+    "tags": [
+      "vrouwen",
+      "duitsland"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Caroline Graham Hansen",
+    "aliases": [
+      "Graham Hansen",
+      "Hansen",
+      "Caroline Hansen"
+    ],
+    "kind": "speler",
+    "photo": "fkd2tnle0k3o",
+    "author": "MichaelEmilio",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Brann_-_Bar%C3%A7a_Femen%C3%AD_CG3A5733_(cropped).jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Brann_-_Bar%C3%A7a_Femen%C3%AD_CG3A5733_(cropped).jpg"
+    ],
+    "tags": [
+      "vrouwen",
+      "spanje"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Alessia Russo",
+    "aliases": [
+      "Russo"
+    ],
+    "kind": "speler",
+    "photo": "jhvrsf8g7lnx",
+    "author": "James Boyes",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Alessia_Russo_2023.jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Alessia_Russo_2023.jpg"
+    ],
+    "tags": [
+      "vrouwen",
+      "verenigd-koninkrijk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Leah Williamson",
+    "aliases": [
+      "Williamson"
+    ],
+    "kind": "speler",
+    "photo": "2i3kc75syw0b",
+    "author": "Ryanasman1",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Leah_Williamson_(cropped).jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Leah_Williamson_(cropped).jpg"
+    ],
+    "tags": [
+      "vrouwen",
+      "verenigd-koninkrijk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Lena Oberdorf",
+    "aliases": [
+      "Oberdorf"
+    ],
+    "kind": "speler",
+    "photo": "uztdqhj3y9p2",
+    "author": "Steffen Prößdorf",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2023-07-03_Fussball,_Frauen,_Deutsche_Nationalmannschaft,_Media_Day_1DX_6658_by_Stepro-2.jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:2023-07-03_Fussball,_Frauen,_Deutsche_Nationalmannschaft,_Media_Day_1DX_6658_by_Stepro-2.jpg"
+    ],
+    "tags": [
+      "vrouwen",
+      "duitsland"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Giulia Gwinn",
+    "aliases": [
+      "Gwinn"
+    ],
+    "kind": "speler",
+    "photo": "fx94l3gz1wf9",
+    "author": "Steffen Prößdorf",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2022-06-24_Fussball,_Frauen,_L%C3%A4nderspiel,_Deutschland_-_Schweiz_1DX_0701_by_Stepro.jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:2022-06-24_Fussball,_Frauen,_L%C3%A4nderspiel,_Deutschland_-_Schweiz_1DX_0701_by_Stepro.jpg"
+    ],
+    "tags": [
+      "vrouwen",
+      "duitsland"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Georgia Stanway",
+    "aliases": [
+      "Stanway"
+    ],
+    "kind": "speler",
+    "photo": "771vxcf4m9va",
+    "author": "MichaelEmilio",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Valerenga-Bayern_WUCL_21-11-2024_13_(cropped).jpg",
+    "difficulty": 5,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Valerenga-Bayern_WUCL_21-11-2024_13_(cropped).jpg"
+    ],
+    "tags": [
+      "vrouwen",
+      "verenigd-koninkrijk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Lindsey Horan",
+    "aliases": [
+      "Horan",
+      "Heaps",
+      "Lindsey Heaps"
+    ],
+    "kind": "speler",
+    "photo": "fujvqw0317yy",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lindsey_Heaps_USWNT_vs_Italy_Nov_28_2025-047_(cropped).jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Lindsey_Heaps_USWNT_vs_Italy_Nov_28_2025-047_(cropped).jpg"
+    ],
+    "tags": [
+      "vrouwen"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Rose Lavelle",
+    "aliases": [
+      "Lavelle"
+    ],
+    "kind": "speler",
+    "photo": "8kgbgvsluxvm",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rose_Lavelle_during_Gotham_Angel_City_Sep_7_25-174_(cropped).jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Rose_Lavelle_during_Gotham_Angel_City_Sep_7_25-174_(cropped).jpg"
+    ],
+    "tags": [
+      "vrouwen"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "answer": "Alisha Lehmann",
+    "aliases": [
+      "Lehmann"
+    ],
+    "kind": "speler",
+    "photo": "dkuwa5wzee6t",
+    "author": "Ayrton Hernei",
+    "license": "CC BY 2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Lewes_FC_Women_0_West_Ham_Utd_Women_5_pre_season_12_08_2018-614_(29081676397)_(cropped).jpg",
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Lewes_FC_Women_0_West_Ham_Utd_Women_5_pre_season_12_08_2018-614_(29081676397)_(cropped).jpg"
+    ],
+    "tags": [
+      "vrouwen"
+    ],
+    "checkedAt": "2026-10-29"
+  }
+]

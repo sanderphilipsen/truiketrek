@@ -42,6 +42,7 @@ public static class QuestionEngine
         QuestionType.Lijst => Data<LijstData>(q).Question,
         QuestionType.Fiche => Data<FicheData>(q).Answer,
         QuestionType.Makelaar => Data<MakelaarData>(q).Title,
+        QuestionType.CloseUp => Data<CloseUpData>(q).Answer,
         _ => "",
     };
 
@@ -56,6 +57,8 @@ public static class QuestionEngine
         QuestionType.Opstelling => QuestionRules.OpstellingSeconds,
         QuestionType.Wissel or QuestionType.Rugnummer or QuestionType.Mannetje or QuestionType.Kluts =>
             QuestionRules.RevealLimit(QuestionRules.RevealSteps),
+        QuestionType.CloseUp => QuestionRules.RevealLimit(QuestionRules.RevealSteps, QuestionRules.CloseUpStepSeconds,
+            QuestionRules.ExtraSeconds(QuestionType.CloseUp)),
         QuestionType.Counter => QuestionRules.CounterSeconds,
         QuestionType.Volgorde => QuestionRules.VolgordeSeconds,
         QuestionType.Krant => QuestionRules.KrantSeconds,
@@ -126,6 +129,14 @@ public static class QuestionEngine
                 var step = Step(elapsed);
                 return (d.Clues.Take(Math.Max(0, step - 3)).ToList(),
                     new QuestionView("Wie is dit mannetje?", Step: step, Steps: QuestionRules.RevealSteps, Avatar: MannetjeAvatar(d.Avatar, step)));
+            }
+            case QuestionType.CloseUp:
+            {
+                // Enkel het adres van de stap die de klok vrijgaf; fotograaf en bron (vaak met de naam) pas na afloop.
+                var d = Data<CloseUpData>(q);
+                var step = QuestionRules.RevealStep(elapsed, QuestionRules.RevealSteps, QuestionRules.CloseUpStepSeconds);
+                return ([], new QuestionView(CloseUpPrompt(q, d), Step: step, Steps: QuestionRules.RevealSteps,
+                    Photo: CloseUpPhotos.Url(d.Photo, step)));
             }
             case QuestionType.Kluts:
             {
@@ -246,6 +257,15 @@ public static class QuestionEngine
         }).ToList();
 
     private static int Step(double elapsed) => QuestionRules.RevealStep(elapsed, QuestionRules.RevealSteps);
+
+    /// <summary>Close-up: staat een woord van 4+ letters uit het antwoord of een alias in de foto-id (die in het adres staat)?</summary>
+    public static bool CloseUpIdNamesAnswer(CloseUpData d) =>
+        d.Aliases.Prepend(d.Answer)
+            .SelectMany(a => AnswerMatcher.Normalize(a).Split(' ', StringSplitOptions.RemoveEmptyEntries))
+            .Any(word => word.Length >= 4 && (d.Photo ?? "").Contains(word, StringComparison.OrdinalIgnoreCase));
+
+    private static string CloseUpPrompt(IQuizQuestion q, CloseUpData d) =>
+        d.Kind == QuestionRules.CloseUpStadion ? "Welk stadion is dit?" : $"Welke {Speler(q)} is dit?";
 
     private static List<string> WisselFacts(WisselData d) =>
         [$"📅 {d.When}", $"💶 {d.Fee}", $"🛫 Van: {d.From}", $"🛬 Naar: {d.To}", $"💬 {d.Extra}"];
@@ -550,6 +570,8 @@ public static class QuestionEngine
             {
                 QuestionType.Fiche => [AnswerMatcher.Normalize(Parse<FicheData>(data).Answer)],
                 QuestionType.Makelaar => Parse<MakelaarData>(data).Portfolio.Select(AnswerMatcher.Normalize).ToList(),
+                // Close-up: dezelfde speler kan met een andere foto terugkomen; die mag online niet naast de daily staan.
+                QuestionType.CloseUp => [AnswerMatcher.Normalize(Parse<CloseUpData>(data).Answer)],
                 _ => [],
             };
         }
@@ -671,6 +693,14 @@ public static class QuestionEngine
             {
                 var d = Data<MannetjeData>(q);
                 return Typed(guess, d.Answer, d.Aliases, elapsed, a);
+            }
+
+            case QuestionType.CloseUp:
+            {
+                var d = Data<CloseUpData>(q);
+                return AnswerMatcher.IsMatch(guess, d.Answer, d.Aliases)
+                    ? new(true, true, QuestionRules.CloseUpPointsAt(elapsed, a.WrongGuesses), false)
+                    : new(false, false, 0, true);
             }
 
             case QuestionType.Kluts:
@@ -937,6 +967,7 @@ public static class QuestionEngine
                 ? baseResult with { AllHints = [$"🔢 Rugnummer {r.Number}", .. RugnummerFacts(r)] }
                 : baseResult,
             QuestionType.Mannetje => baseResult with { AllHints = Data<MannetjeData>(q).Clues },
+            QuestionType.CloseUp => Data<CloseUpData>(q) is var c ? baseResult with { Credit = new PhotoCredit(c.Author, c.License, c.Source) } : baseResult,
             // De peildatum staat op het fiche zelf (Note van het volledig open fiche), niet nog eens als uitleg.
             QuestionType.Fiche => baseResult with { AllHints = FicheVelden(Data<FicheData>(q)).Select(v => $"{v.Label}: {v.Value}").ToList() },
             QuestionType.Kluts => baseResult with { AllHints = q.Player!.Hints },
@@ -1051,6 +1082,7 @@ public static class QuestionEngine
         QuestionType.Wissel => Parse<WisselData>(data) is var d ? ($"{d.From} → {d.To} ({d.When})", d.Answer) : ("", ""),
         QuestionType.Rugnummer => Parse<RugnummerData>(data) is var d ? ($"#{d.Number} – {d.Club}", d.Answer) : ("", ""),
         QuestionType.Mannetje => Parse<MannetjeData>(data) is var d ? (string.Join(" · ", d.Clues), d.Answer) : ("", ""),
+        QuestionType.CloseUp => Parse<CloseUpData>(data) is var d ? ($"{d.Kind} · foto {d.Photo}", d.Answer) : ("", ""),
         QuestionType.Fiche => Parse<FicheData>(data) is var d ? ($"{d.Position} · {d.Country} · {d.Club}", d.Answer) : ("", ""),
         QuestionType.Volgorde => Parse<VolgordeData>(data) is var d ? (d.Question, string.Join(" → ", d.Items.Select(i => i.Label))) : ("", ""),
         QuestionType.Krant => Parse<KrantData>(data) is var d ? (d.Headline, $"{KrantText.Parse(d.Text).Gaps.Count} gaten") : ("", ""),
@@ -1070,6 +1102,8 @@ public static class QuestionEngine
     {
         QuestionType.Emoji => Parse<EmojiData>(data) is var d ? $"{d.Emojis}|{d.Answer}" : "",
         QuestionType.Carriere or QuestionType.Mannetje or QuestionType.Fiche => Describe(type, data).Answer,
+        // Close-up: één foto per vraag; dezelfde speler mag met een andere foto terugkomen.
+        QuestionType.CloseUp => Parse<CloseUpData>(data).Photo,
         QuestionType.Volgorde => Describe(type, data) is var v ? $"{v.Label}|{v.Answer}" : "",
         // Eén kaart per land, competitie en seizoen ("BE|Jupiler Pro League|2026-27"). Een kaart die al in een reeks zit,
         // verandert niet meer van spelden of clubs (zie AdminService.SaveQuizItemAsync en QuestionSeeder): een gewijzigde kaart
@@ -1122,6 +1156,16 @@ public static class QuestionEngine
                         .Concat(Check(d.Number is >= 1 and <= 99, "Het rugnummer moet tussen 1 en 99 liggen."))
                         .Concat(Check(new[] { d.Position, d.Country, d.Club, d.Extra }.All(x => !string.IsNullOrWhiteSpace(x)),
                             "Vul positie, land, club en de extra tip in.")).ToList()
+                    : [],
+                QuestionType.CloseUp => Parse<CloseUpData>(data) is var d
+                    ? Check(!string.IsNullOrWhiteSpace(d.Answer), "Vul het antwoord in.")
+                        .Concat(Check(d.Kind is QuestionRules.CloseUpSpeler or QuestionRules.CloseUpStadion, "Kies speler of stadion."))
+                        .Concat(Check(CloseUpPhotos.IsValidId(d.Photo), "Koppel een foto (een id van 12 kleine letters en cijfers)."))
+                        .Concat(Check(!CloseUpIdNamesAnswer(d), "De foto-id bevat (een deel van) het antwoord: gebruik een willekeurige id."))
+                        .Concat(Check(new[] { d.Author, d.License, d.Source }.All(x => !string.IsNullOrWhiteSpace(x)),
+                            "Vul fotograaf, licentie en bron (de Commons-pagina) in."))
+                        .Concat(Check(QuestionRules.CloseUpLicenseOk(d.License),
+                            "Enkel CC0, publiek domein, CC BY of CC BY-SA: geen NC of ND (vervagen is een bewerking).")).ToList()
                     : [],
                 QuestionType.Mannetje => Parse<MannetjeData>(data) is var d
                     ? Check(!string.IsNullOrWhiteSpace(d.Answer), "Vul de speler in.")

@@ -126,6 +126,12 @@
       "runtimeExecutable": "pwsh",
       "runtimeArgs": ["-NoProfile", "-Command", "$env:ASPNETCORE_ENVIRONMENT='Development'; $env:ASPNETCORE_URLS='http://localhost:5218'; $env:Admins__0='proefvrouwen'; $env:ConnectionStrings__Quiz=((Get-Content src/VoetbalQuiz.Server/appsettings.Development.json | ConvertFrom-Json).ConnectionStrings.Quiz -replace 'Database=voetbalquiz;','Database=voetbalquiz_vrouwen;'); dotnet run --project src/VoetbalQuiz.Server -c Vrouwen --no-launch-profile"],
       "port": 5218
+    },
+    {
+      "name": "voetbalquiz-closeup",
+      "runtimeExecutable": "pwsh",
+      "runtimeArgs": ["-NoProfile", "-Command", "$env:ASPNETCORE_ENVIRONMENT='Development'; $env:ASPNETCORE_URLS='http://localhost:5220'; $env:Admins__0='proefcloseup'; $env:ConnectionStrings__Quiz=((Get-Content src/VoetbalQuiz.Server/appsettings.Development.json | ConvertFrom-Json).ConnectionStrings.Quiz -replace 'Database=voetbalquiz;','Database=voetbalquiz_closeup;'); dotnet run --project src/VoetbalQuiz.Server -c CloseUp --no-launch-profile"],
+      "port": 5220
     }
   ]
 }

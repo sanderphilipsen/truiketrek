@@ -91,6 +91,14 @@ public class ApiClient(HttpClient http)
     }
     public Task<QuizItemEdit> GetQuizItemAsync(int id) => GetAsync<QuizItemEdit>($"api/admin/questions/{id}");
     public async Task<int> SaveQuizItemAsync(QuizItemEdit edit) => (await PostAsync<CreatedId>("api/admin/questions", edit)).Id;
+    /// <summary>Close-up: de vijf stappen van een foto, van wazig naar scherp, of null als de foto niet bestaat.</summary>
+    public async Task<CloseUpPreview?> GetCloseUpPreviewAsync(string photo)
+    {
+        var response = await http.GetAsync($"api/admin/photos/{Uri.EscapeDataString(photo)}/steps");
+        if (response.StatusCode == HttpStatusCode.NotFound) return null;
+        response.EnsureSuccessStatusCode();
+        return await response.Content.ReadFromJsonAsync<CloseUpPreview>();
+    }
 
     public Task<ResetPasswordResult> ResetUserPasswordAsync(string userName) =>
         PostAsync<ResetPasswordResult>("api/admin/users/reset-password", new ResetPasswordRequest(userName));

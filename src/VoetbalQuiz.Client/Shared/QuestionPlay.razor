@@ -184,6 +184,14 @@
             <div class="mannetje step-@View.Step"><Avatar Id="@avatar" Size="160" /></div>
             <p class="center light-text">@View.Prompt</p>
         }
+        else if (Type == QuestionType.CloseUp && View?.Photo is { } photo)
+        {
+            @* De server geeft per stap een nieuwe uitsnede; de vorige blijft staan tot de nieuwe geladen is. *@
+            <div class="closeup step-@View.Step">
+                <img src="@photo" alt="Uitsnede @View.Step van @View.Steps" draggable="false" />
+            </div>
+            <p class="center light-text">@View.Prompt</p>
+        }
         else if (Type == QuestionType.Kluts)
         {
             <div class="kluts">
@@ -301,6 +309,7 @@
         QuestionType.Wissel => "Wie maakte de transfer?",
         QuestionType.Rugnummer => "Wie droeg dit shirt?",
         QuestionType.Mannetje => "Wie is dit mannetje?",
+        QuestionType.CloseUp => View?.Prompt?.StartsWith("Welk stadion") == true ? "Welk stadion is dit?" : "Wie is dit?",
         QuestionType.Kluts => "Ontwar de naam…",
         QuestionType.Fiche => "Van wie is dit fiche?",
         QuestionType.Counter => "Typ snel een naam…",

@@ -145,6 +145,9 @@ public class QuestionSeeder(QuizDbContext db, IWebHostEnvironment env, ILogger<Q
                     ? (QuestionEngine.KeyFor(type, QuestionEngine.Serialize(d)), QuestionEngine.Serialize(d with { Aliases = d.Aliases ?? [] })) : (null, ""),
                 QuestionType.Mannetje => e.Deserialize<MannetjeData>(Json) is { } d
                     ? (d.Answer, QuestionEngine.Serialize(d with { Aliases = d.Aliases ?? [], Clues = d.Clues ?? [] })) : (null, ""),
+                QuestionType.CloseUp => e.Deserialize<CloseUpData>(Json) is { Photo: not null } d
+                    ? (d.Photo, QuestionEngine.Serialize(d with { Aliases = d.Aliases ?? [], Kind = d.Kind?.Trim().ToLowerInvariant() ?? QuestionRules.CloseUpSpeler }))
+                    : (null, ""),
                 QuestionType.Fiche => e.Deserialize<FicheData>(Json) is { } d
                     ? (d.Answer, QuestionEngine.Serialize(d with { Aliases = d.Aliases ?? [] })) : (null, ""),
                 QuestionType.Volgorde => e.Deserialize<VolgordeData>(Json) is { Items: not null } d

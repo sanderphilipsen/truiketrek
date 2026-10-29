@@ -27,6 +27,17 @@ public static class QuizEndpoints
         specials.MapPost("/{id:int}/questions/{number:int}/guess", (int id, int number, AnswerRequest req, ClaimsPrincipal user, QuizService quiz) => quiz.GuessAsync(user.UserId(), number, req.Guess, id));
         specials.MapPost("/{id:int}/questions/{number:int}/giveup", (int id, int number, ClaimsPrincipal user, QuizService quiz) => quiz.GiveUpAsync(user.UserId(), number, id));
 
+        // Close-up: de foto bij één stap. Enkel met een geldige handtekening, die de server pas geeft als de klok die stap vrijgaf.
+        app.MapGet("/api/photos/{photo}/{step:int}/{signature}",
+            (string photo, int step, string signature, HttpContext http, CloseUpPhotos photos) =>
+            {
+                if (!CloseUpPhotos.Verify(photo, step, signature)) return Results.NotFound();
+                var bytes = photos.Render(photo, step);
+                if (bytes is null) return Results.NotFound();
+                http.Response.Headers.CacheControl = "private, max-age=86400, immutable";
+                return Results.File(bytes, "image/webp");
+            }).RequireAuthorization();
+
         var board = app.MapGroup("/api/leaderboard").RequireAuthorization();
 
         board.MapGet("/today", (ClaimsPrincipal user, ResultsService results) => results.GetDailyLeaderboardAsync(user.UserId()));

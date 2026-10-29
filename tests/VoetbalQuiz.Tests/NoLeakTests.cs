@@ -40,6 +40,9 @@ public sealed class NoLeakTests : IDisposable
         QuestionType.Rugnummer => [Data<RugnummerData>(q).Answer],
         QuestionType.Mannetje => [Data<MannetjeData>(q).Answer],
         QuestionType.Fiche => Data<FicheData>(q) is var f ? [f.Answer, .. f.Aliases] : [],
+        // Fotograaf en Commons-pagina (met de naam in de bestandsnaam) komen pas na afloop. Dat een latere stap niet
+        // vroeger vrijkomt, test CloseUpTests.
+        QuestionType.CloseUp => Data<CloseUpData>(q) is var c ? [c.Answer, .. c.Aliases.Where(a => a.Length >= 4), c.Author, c.Source] : [],
         QuestionType.Opstelling => q.Blanks.Select(i => Data<OpstellingData>(q).Players[i].Name),
         // Een waarde die de opdracht zelf al noemt ("sinds 2004") verraadt niet welk kaartje erbij hoort.
         QuestionType.Volgorde => Data<VolgordeData>(q) is var v ? v.Items.Select(i => i.Value).Where(x => !Contains(v.Question, x)) : [],

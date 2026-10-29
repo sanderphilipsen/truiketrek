@@ -11,6 +11,8 @@ public static class QuestionDisplay
     public static string PointsNow(QuestionType type, QuestionView? view, double elapsed, int wrongGuesses, double timeLimit) => type switch
     {
         QuestionType.WieBenIk => GameRules.PointsAt(elapsed, wrongGuesses).ToString(),
+        // Close-up: 5 minder per stap (de stappen gaan sneller).
+        QuestionType.CloseUp => QuestionRules.CloseUpPoints(Math.Max(1, view?.Step ?? 1), wrongGuesses).ToString(),
         // Carrièrepad, wissel, rugnummer, mannetje en kluts: 100 bij de eerste stap, 10 minder per extra stap, minimum 50.
         _ when QuestionRules.Reveals(type) => QuestionRules.RevealPoints(Math.Max(1, view?.Step ?? 1), wrongGuesses).ToString(),
         // Spelersfiche: hetzelfde, maar een foute naam kost niets (die opent al een veld).

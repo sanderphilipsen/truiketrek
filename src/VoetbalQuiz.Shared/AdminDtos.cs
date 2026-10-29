@@ -331,6 +331,9 @@ public record QuizItemEdit(
     // Peildatum van tijdgevoelige inhoud (QuestionRules.MaxAgeDays); null = tijdloos. Bij een spelersfiche die van het fiche.
     DateOnly? AsOf = null);
 
+/// <summary>Close-up: de afmetingen van een foto en de adressen van zijn stappen (1 = het wazigst).</summary>
+public record CloseUpPreview(int Width, int Height, List<string> Steps);
+
 /// <summary>
 /// Een weekdag: één type, of een mix als Mix twee of meer types bevat. KaartCountry: bij een kaartdag het land van de kaart
 /// (ISO-code, zie <see cref="KaartProjection.Landen"/>); null = willekeurig.

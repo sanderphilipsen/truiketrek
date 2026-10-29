@@ -104,6 +104,7 @@ builder.Services.AddSingleton<IPushSender, WebPushSender>();
 builder.Services.AddScoped<PushService>();
 builder.Services.AddHostedService<DailyReminderService>();
 builder.Services.AddMemoryCache();
+builder.Services.AddSingleton<CloseUpPhotos>();
 builder.Services.AddSignalR();
 builder.Services.AddScoped<PlayerSeeder>();
 builder.Services.AddScoped<QuestionSeeder>();

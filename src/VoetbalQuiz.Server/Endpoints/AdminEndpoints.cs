@@ -15,6 +15,13 @@ public static class AdminEndpoints
         admin.MapGet("/dashboard", (AdminService svc, TimeProvider clock) => svc.DashboardAsync(QuizClock.Today(clock)));
         admin.MapGet("/users", (AdminService svc, IConfiguration config) => svc.UsersAsync(CurrentUser.AdminNames(config)));
 
+        // Close-up: de adressen van alle stappen van een foto, voor het voorbeeld in de editor (enkel voor de admin).
+        admin.MapGet("/photos/{photo}/steps", (string photo, CloseUpPhotos photos) =>
+            photos.Size(photo) is { } size
+                ? Results.Ok(new CloseUpPreview(size.Width, size.Height,
+                    Enumerable.Range(1, QuestionRules.RevealSteps).Select(s => CloseUpPhotos.Url(photo, s)).ToList()))
+                : Results.NotFound());
+
         // Spelers
         admin.MapGet("/players/counts", (AdminService svc) => svc.CountsAsync());
         admin.MapGet("/players", (PlayerStatus? status, string? search, string? tag, AdminService svc) => svc.ListAsync(status, search, tag));

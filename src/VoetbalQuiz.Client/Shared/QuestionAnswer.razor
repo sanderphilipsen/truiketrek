@@ -8,6 +8,7 @@
     case QuestionType.Wissel:
     case QuestionType.Rugnummer:
     case QuestionType.Mannetje:
+    case QuestionType.CloseUp:
     case QuestionType.Kluts:
     case QuestionType.Counter:
     case QuestionType.Volgorde:
@@ -15,6 +16,19 @@
         @if (Type == QuestionType.Mannetje && View?.Avatar is { } avatar)
         {
             <div class="mannetje"><Avatar Id="@avatar" Size="140" /></div>
+        }
+        @if (Type == QuestionType.CloseUp && View?.Photo is { } photo)
+        {
+            <figure class="closeup-full">
+                <img src="@photo" alt="@Result.PlayerName" />
+                @if (Result.Credit is { } credit)
+                {
+                    <figcaption>
+                        Foto: @credit.Author · @credit.License ·
+                        <a href="@credit.Source" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>
+                    </figcaption>
+                }
+            </figure>
         }
         @if (Type == QuestionType.Makelaar)
         {

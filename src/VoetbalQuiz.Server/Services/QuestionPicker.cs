@@ -394,8 +394,10 @@ public class QuestionPicker(QuizDbContext db, TimeProvider clock, ILogger<Questi
     /// <summary>
     /// Een solo-type (<see cref="QuestionTypeInfo.Alone"/>: een artikel van De Zondag, een zaak, een kaart) enkel als het goedgekeurd is:
     /// het is een hele dag, een fout weegt dan te zwaar. Ook een makelaarsronde: die steunt op een gecontroleerde unieke toewijzing.
+    /// En een close-up: de licentie en de foto zelf moeten nagekeken zijn voor hij publiek in beeld komt.
     /// </summary>
-    private static bool ApprovedOnly(QuestionType type) => QuestionTypes.Get(type).Alone || type == QuestionType.Makelaar;
+    private static bool ApprovedOnly(QuestionType type) =>
+        QuestionTypes.Get(type).Alone || type is QuestionType.Makelaar or QuestionType.CloseUp;
 
     /// <summary>
     /// Kiest per gewenste moeilijkheid uit <paramref name="targets"/> één kandidaat: eerst de laagste <paramref name="tier"/>

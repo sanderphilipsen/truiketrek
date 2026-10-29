@@ -1,6 +1,6 @@
 namespace VoetbalQuiz.Shared;
 
-public enum QuestionType { WieBenIk, Snelvuur, Carriere, NietBij, Jaar, Emoji, Opstelling, Wissel, Rugnummer, Mannetje, Kluts, Counter, Volgorde, Krant, Detective, Kaart, Lijst, Fiche, Makelaar }
+public enum QuestionType { WieBenIk, Snelvuur, Carriere, NietBij, Jaar, Emoji, Opstelling, Wissel, Rugnummer, Mannetje, Kluts, Counter, Volgorde, Krant, Detective, Kaart, Lijst, Fiche, Makelaar, CloseUp }
 
 /// <summary>
 /// Vaste eigenschappen per vraagtype. Een dag is altijd maximaal 1000 punten waard.
@@ -52,6 +52,8 @@ public static class QuestionTypes
             $"Deadline day: {QuestionRules.MakelaarCalls} clubs bellen met hun eisen. Tik de speler uit je portefeuille die erin past; " +
             $"elke speler verkoop je maar één keer. {QuestionRules.MakelaarDealPoints} punten per deal, plus commissie voor de tijd die overblijft.",
             QuestionRules.MakelaarPerDay, QuestionRules.MakelaarDealPoints * QuestionRules.MakelaarCalls + QuestionRules.MakelaarCommission, "makelaar"),
+        new(QuestionType.CloseUp, "Close-up", "magnifying-glass",
+            "Een wazige foto die om de paar seconden scherper wordt. Herken jij de speler of het stadion?", 10, 100, "close-up"),
     ];
 
     public static QuestionTypeInfo Get(QuestionType type) => All.First(t => t.Type == type);
@@ -499,22 +501,72 @@ public static class QuestionRules
     /// </summary>
     public static bool AnswerIsSubject(QuestionType type) =>
         type is QuestionType.Emoji or QuestionType.Carriere or QuestionType.Wissel or QuestionType.Rugnummer or QuestionType.Mannetje
-            or QuestionType.Fiche;
+            or QuestionType.Fiche or QuestionType.CloseUp;
 
     /// <summary>Juist antwoord: 100 bij een bliksemsnel antwoord, 50 op de valreep.</summary>
     public static int SpeedPoints(double elapsed, double limit) =>
         (int)Math.Round(50 + 50 * Math.Clamp(1 - Math.Max(0, elapsed - GameRules.LatencyGraceSeconds) / limit, 0, 1));
 
     /// <summary>
-    /// Types die stap voor stap onthullen (carrièrepad, wissel, rugnummer, mannetje, kluts):
+    /// Types die stap voor stap onthullen (carrièrepad, wissel, rugnummer, mannetje, kluts, close-up):
     /// elke <see cref="StepSeconds"/> seconden een stap erbij, daarna nog even tijd (<see cref="ExtraSeconds"/>).
     /// </summary>
     public static bool Reveals(QuestionType type) =>
-        type is QuestionType.Carriere or QuestionType.Wissel or QuestionType.Rugnummer or QuestionType.Mannetje or QuestionType.Kluts;
+        type is QuestionType.Carriere or QuestionType.Wissel or QuestionType.Rugnummer or QuestionType.Mannetje or QuestionType.Kluts
+            or QuestionType.CloseUp;
+
+    /// <summary>
+    /// Close-up: hoe wazig elke stap is, als sigma van de vervaging in verhouding tot de lange kant van de foto (0 = scherp).
+    /// Stap 1 toont enkel kleuren en vormen, de laatste stap de scherpe foto. In verhouding, zodat een stap even wazig is
+    /// bij een staande en een liggende foto en bij elke grootte.
+    /// </summary>
+    public static readonly IReadOnlyList<double> CloseUpBlurs = [0.035, 0.022, 0.013, 0.006, 0];
+
+    /// <summary>Close-up: de sigma van de vervaging bij stap <paramref name="step"/> voor een foto met deze lange kant (in pixels).</summary>
+    public static double CloseUpBlur(int step, int longSide) =>
+        CloseUpBlurs[Math.Clamp(step, 1, CloseUpBlurs.Count) - 1] * longSide;
+
+    /// <summary>Close-up: de soorten foto's, met de vraag die erbij hoort.</summary>
+    public const string CloseUpSpeler = "speler", CloseUpStadion = "stadion";
+
+    /// <summary>Close-up: een foto is minstens zo breed of hoog (in pixels, aan de lange kant).</summary>
+    public const int CloseUpMinSize = 1000;
+
+    /// <summary>
+    /// Close-up: mag deze licentie? CC0, publiek domein, CC BY en CC BY-SA wel; niet-commercieel (NC) en geen bewerkingen
+    /// (ND) niet, want vervagen en verkleinen zijn bewerkingen.
+    /// </summary>
+    public static bool CloseUpLicenseOk(string? license)
+    {
+        var l = (license ?? "").Trim().ToUpperInvariant();
+        var parts = l.Split([' ', '-', '/'], StringSplitOptions.RemoveEmptyEntries);
+        if (parts.Contains("NC") || parts.Contains("ND")) return false;
+        return l.StartsWith("CC0") || l.StartsWith("PUBLIC DOMAIN") || l.StartsWith("PD") || l.StartsWith("CC BY");
+    }
+
+    /// <summary>Close-up: elke zoveel seconden wordt de foto een stap scherper (sneller dan de andere onthullende types).</summary>
+    public const double CloseUpStepSeconds = 5;
+
+    /// <summary>
+    /// Close-up: zoveel punten minder per stap. De stappen gaan sneller dan bij de andere onthullende types, dus de punten
+    /// zakken trager: 100 bij de wazigste foto, 80 bij de scherpe.
+    /// </summary>
+    public const int CloseUpPointsPerStep = 5;
+
+    /// <summary>Close-up: de punten bij deze stap, min strafpunten voor foute namen.</summary>
+    public static int CloseUpPoints(int step, int wrongGuesses) =>
+        Math.Max(0, 100 - (Math.Clamp(step, 1, RevealSteps) - 1) * CloseUpPointsPerStep - wrongGuesses * GameRules.WrongGuessPenalty);
+
+    public static int CloseUpPointsAt(double elapsed, int wrongGuesses) =>
+        CloseUpPoints(RevealStep(Math.Max(0, elapsed - GameRules.LatencyGraceSeconds), RevealSteps, CloseUpStepSeconds), wrongGuesses);
 
     /// <summary>Om de hoeveel seconden een onthullend type (ook de spelersfiche) een stap bijgeeft.</summary>
-    public static double StepSeconds(QuestionType type) =>
-        type is QuestionType.Carriere or QuestionType.Fiche ? CarriereClubSeconds : RevealStepSeconds;
+    public static double StepSeconds(QuestionType type) => type switch
+    {
+        QuestionType.Carriere or QuestionType.Fiche => CarriereClubSeconds,
+        QuestionType.CloseUp => CloseUpStepSeconds,
+        _ => RevealStepSeconds,
+    };
 
     /// <summary>Hoe lang je na de laatste stap van een onthullend type nog kan antwoorden.</summary>
     public static double ExtraSeconds(QuestionType type) =>
@@ -696,6 +748,16 @@ public record FicheVeld(string Label, string? Value);
 
 /// <summary>Een getekend mannetje: Avatar is een avatar-id (bv. "debruyne") of een zelfgemaakte code ("c1:…").</summary>
 public record MannetjeData(string Answer, List<string> Aliases, string Avatar, List<string> Clues);
+
+/// <summary>
+/// Close-up: een foto van Wikimedia Commons. Kind: <see cref="QuestionRules.CloseUpSpeler"/> of
+/// <see cref="QuestionRules.CloseUpStadion"/>. Photo: de willekeurige id van het bestand in Data/photos (nooit een naam).
+/// Author, License en Source (de Commons-pagina) staan pas na afloop in beeld: ze bevatten vaak de naam.
+/// </summary>
+public record CloseUpData(string Answer, List<string> Aliases, string Kind, string Photo, string Author, string License, string Source);
+
+/// <summary>Close-up: de vermelding bij de foto, na afloop.</summary>
+public record PhotoCredit(string Author, string License, string Source);
 
 /// <summary>Op volgorde: een kaartje. Value (bv. "€ 115 mln" of "1986") wordt pas na afloop getoond.</summary>
 public record VolgordeItem(string Label, string Value);

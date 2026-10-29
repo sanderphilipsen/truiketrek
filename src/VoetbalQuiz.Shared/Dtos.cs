@@ -137,7 +137,9 @@ public record QuestionView(
     // Spelersfiche: alle velden, de nog dichte zonder waarde (Note: de peildatum van de interlands).
     List<FicheVeld>? Fiche = null,
     // De Makelaar: portefeuille, huidig telefoontje en de deals tot nu (Prompt is de titel van de ronde).
-    MakelaarView? Makelaar = null);
+    MakelaarView? Makelaar = null,
+    // Close-up: het adres van de uitsnede van deze stap (ondertekend, zodat een latere stap niet te raden valt).
+    string? Photo = null);
 
 /// <summary>
 /// Kaart: een speld zoals de speler ze ziet. Choices = hoeveel keuzelijsten (deel 1: één per club die er speelt; deel 2: één).
@@ -182,7 +184,9 @@ public record AnswerResult(
     // De vraag liep af omdat de tijd om was (niet omdat de speler paste of antwoordde).
     bool TimedOut = false,
     // De vraag liep af op een foute gok (spelersfiche: fout met alle velden open, of de pogingen waren op), niet omdat de speler paste.
-    bool EndedOnWrong = false);
+    bool EndedOnWrong = false,
+    // Close-up: fotograaf, licentie en Commons-pagina van de foto.
+    PhotoCredit? Credit = null);
 
 // Leaderboard
 public record LeaderboardEntry(

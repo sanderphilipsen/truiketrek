@@ -107,6 +107,21 @@
 .mannetje.step-1 svg { filter: grayscale(1) brightness(.6) contrast(1.6); }
 .mannetje.step-2 svg { filter: blur(5px); }
 
+/* Close-up: elke stap is een nieuwe uitsnede met dezelfde verhouding, maar een andere pixelgrootte. Het vak is daarom altijd
+   even groot (de volle breedte, niet hoger dan ruim de helft van het scherm, zodat het invoerveld zichtbaar blijft) en de
+   foto past erin: stap 1 wordt uitvergroot en het beeld springt niet. */
+.closeup, .closeup-full { display: flex; justify-content: center; margin: 6px 0 10px; }
+.closeup img, .closeup-full img {
+    display: block; width: 100%; height: auto; max-height: 52vh; object-fit: contain;
+    border-radius: var(--radius); user-select: none; -webkit-user-drag: none;
+}
+.closeup img { animation: pop .35s; }
+.closeup-full { flex-direction: column; align-items: center; gap: 6px; }
+.closeup-full img { max-height: 40vh; }
+.closeup-full figcaption { font-size: .72rem; color: var(--muted); text-align: center; overflow-wrap: anywhere; }
+.closeup-full figcaption a { color: inherit; }
+@media (prefers-reduced-motion: reduce) { .closeup img { animation: none; } }
+
 .kluts { display: flex; flex-direction: column; align-items: center; gap: 8px; margin: 10px 0; }
 .kluts-word { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; }
 .kluts .tile {
