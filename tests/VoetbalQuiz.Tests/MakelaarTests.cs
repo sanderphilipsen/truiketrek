@@ -19,7 +19,7 @@ public sealed class MakelaarTests : IDisposable
         _db = _t.Db;
         for (var i = 1; i <= 15; i++)
             _db.Players.Add(new Player { Name = $"Speler {i}", Status = PlayerStatus.Approved, Hints = [.. Enumerable.Range(1, 5).Select(h => $"Tip {h}")] });
-        for (var i = 0; i < QuestionTypes.Get(QuestionType.Makelaar).PerDay; i++)
+        for (var i = 0; i < 5; i++) // meer rondes dan een dag nodig heeft (QuestionRules.MakelaarPerDay)
             _db.QuizItems.Add(new QuizItem { Type = QuestionType.Makelaar, Key = $"Ronde {i}", Data = QuestionEngine.Serialize(Round($"Ronde {i}")), Status = PlayerStatus.Approved });
         var user = new AppUser { UserName = "makelaar" };
         _db.Users.Add(user);
@@ -46,15 +46,15 @@ public sealed class MakelaarTests : IDisposable
         _t.Quiz.GuessAsync(_me, 1, QuestionRules.MakelaarGuess(s.View!.Makelaar!.Call, Card(s, name)));
 
     [Fact]
-    public void A_full_round_is_worth_two_regular_questions() =>
-        Assert.Equal(200, QuestionTypes.Get(QuestionType.Makelaar).MaxPoints);
+    public void Three_rounds_fill_a_day() =>
+        Assert.Equal(new Dictionary<QuestionType, int> { [QuestionType.Makelaar] = 3 }, QuestionTypes.Mix([QuestionType.Makelaar]));
 
     [Theory]
-    [InlineData(5, true, 90, false, 200)] // alles juist, bliksemsnel
-    [InlineData(5, true, 45, false, 175)] // halve klok over: halve commissie
-    [InlineData(3, true, 90, false, 120)] // 3 × 30 + 50 × 3/5
-    [InlineData(3, false, 90, false, 90)] // niet alles afgehandeld: geen commissie
-    [InlineData(5, true, 0, true, 130)]   // scout kost 20
+    [InlineData(5, true, 90, false, 333)] // alles juist, bliksemsnel
+    [InlineData(5, true, 60, false, 322)] // twee derde van de klok over: 22 commissie
+    [InlineData(3, true, 90, false, 200)] // 3 × 60 + 33 × 3/5
+    [InlineData(3, false, 90, false, 180)] // niet alles afgehandeld: geen commissie
+    [InlineData(5, true, 0, true, 260)]   // scout kost 40
     [InlineData(0, false, 0, true, 0)]    // nooit onder 0
     public void Points_are_deals_plus_commission_minus_the_scout(int right, bool all, double left, bool scout, int points) =>
         Assert.Equal(points, QuestionRules.MakelaarPoints(right, all, left, scout));
@@ -79,8 +79,8 @@ public sealed class MakelaarTests : IDisposable
     }
 
     [Fact]
-    public void In_a_mix_a_round_counts_as_two_questions() =>
-        Assert.Equal(new Dictionary<QuestionType, int> { [QuestionType.WieBenIk] = 4, [QuestionType.Makelaar] = 3 },
+    public void In_a_mix_a_round_counts_as_three_questions() =>
+        Assert.Equal(new Dictionary<QuestionType, int> { [QuestionType.WieBenIk] = 3, [QuestionType.Makelaar] = 2 },
             QuestionTypes.Mix([QuestionType.WieBenIk, QuestionType.Makelaar]));
 
     [Fact]
@@ -102,7 +102,7 @@ public sealed class MakelaarTests : IDisposable
     [Fact]
     public async Task A_round_does_not_share_players_with_a_fiche_in_the_same_daily()
     {
-        // Vier fiches over Makelaar A..D; drie rondes met een eigen portefeuille, twee met Makelaar A..H.
+        // Vier fiches over Makelaar A..D; drie rondes met een eigen portefeuille, twee met Makelaar A..H; de mix vraagt er twee.
         foreach (var (item, i) in _db.QuizItems.Where(i => i.Type == QuestionType.Makelaar).OrderBy(i => i.Id).ToList().Select((x, i) => (x, i)))
             if (i < 3) item.Data = QuestionEngine.Serialize(Round(item.Key) with
             {
@@ -116,7 +116,7 @@ public sealed class MakelaarTests : IDisposable
         await _t.Admin.SaveScheduleAsync([new ScheduleDay(DayOfWeek.Saturday, QuestionType.Fiche, [QuestionType.Fiche, QuestionType.Makelaar])]);
 
         var rounds = (await _t.Quiz.GetOrCreateChallengeAsync(_t.Quiz.Today)).Questions.Where(q => q.Type == QuestionType.Makelaar).ToList();
-        Assert.Equal(3, rounds.Count);
+        Assert.Equal(2, rounds.Count);
         Assert.All(rounds, q => Assert.StartsWith("Schoon", QuestionEngine.Parse<MakelaarData>(q.QuizItem!.Data).Portfolio[0]));
     }
 
@@ -131,10 +131,10 @@ public sealed class MakelaarTests : IDisposable
         }
         Assert.Equal(4 * QuestionRules.MakelaarDealPoints, s.View!.Makelaar!.PointsNow);
 
-        _t.Clock.Advance(TimeSpan.FromSeconds(GameRules.LatencyGraceSeconds + 45));
+        _t.Clock.Advance(TimeSpan.FromSeconds(GameRules.LatencyGraceSeconds + 60));
         var done = await SellAsync(s, "Makelaar E");
         Assert.True(done.Result!.Correct);
-        Assert.Equal(175, done.Result.Points);
+        Assert.Equal(311, done.Result.Points); // 5 × 60 + een derde van 33 commissie
         Assert.All(done.Result.AllHints, h => Assert.StartsWith("✅", h));
         Assert.Contains("Uitleg A", done.Result.AllHints[0]);
     }
@@ -157,7 +157,7 @@ public sealed class MakelaarTests : IDisposable
 
         foreach (var c in "ACDE") s = await SellAsync(s, $"Makelaar {c}");
         Assert.False(s.Result!.Correct);
-        Assert.Equal(120, s.Result.Points); // 3 deals × 30 + 50 × 3/5 commissie
+        Assert.Equal(200, s.Result.Points); // 3 deals × 60 + 33 × 3/5 commissie
         Assert.Equal(["❌", "❌", "✅", "✅", "✅"], s.Result.AllHints.Select(h => h[..1]));
     }
 

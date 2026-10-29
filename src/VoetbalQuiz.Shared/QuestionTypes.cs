@@ -51,7 +51,7 @@ public static class QuestionTypes
         new(QuestionType.Makelaar, "De Makelaar", "handshake",
             $"Deadline day: {QuestionRules.MakelaarCalls} clubs bellen met hun eisen. Tik de speler uit je portefeuille die erin past; " +
             $"elke speler verkoop je maar één keer. {QuestionRules.MakelaarDealPoints} punten per deal, plus commissie voor de tijd die overblijft.",
-            5, QuestionRules.MakelaarDealPoints * QuestionRules.MakelaarCalls + QuestionRules.MakelaarCommission, "makelaar"),
+            QuestionRules.MakelaarPerDay, QuestionRules.MakelaarDealPoints * QuestionRules.MakelaarCalls + QuestionRules.MakelaarCommission, "makelaar"),
     ];
 
     public static QuestionTypeInfo Get(QuestionType type) => All.First(t => t.Type == type);
@@ -96,7 +96,8 @@ public static class QuestionTypes
 
     /// <summary>
     /// Hoeveel vragen van elk type een mix krijgt: om beurten één vraag per type, zolang de dag onder
-    /// 1000 punten en 10 vragen blijft. Een opstelling (200 punten) telt dus voor twee gewone vragen.
+    /// 1000 punten en 10 vragen blijft, en nooit meer vragen van een type dan zijn <see cref="QuestionTypeInfo.PerDay"/>.
+    /// Een opstelling (200 punten) telt dus voor twee gewone vragen.
     /// Een solo-type vult de dag alleen: het valt weg zodra er een ander type bij is (<see cref="Playable"/>).
     /// </summary>
     public static Dictionary<QuestionType, int> Mix(IEnumerable<QuestionType> types)
@@ -110,7 +111,7 @@ public static class QuestionTypes
             foreach (var t in list)
             {
                 var max = Get(t).MaxPoints;
-                if (count >= GameRules.QuestionsPerDay || points + max > DayMaxPoints) continue;
+                if (count >= GameRules.QuestionsPerDay || points + max > DayMaxPoints || mix[t] >= Get(t).PerDay) continue;
                 mix[t]++;
                 points += max;
                 count++;
@@ -378,14 +379,18 @@ public static class QuestionRules
     /// <summary>De Makelaar: zoveel spelers in de portefeuille en zoveel telefoontjes; de rest zijn lokkers.</summary>
     public const int MakelaarPortfolio = 8, MakelaarCalls = 5;
 
+    /// <summary>De Makelaar: een dag met enkel dit type heeft zoveel rondes (meer wordt te lang).</summary>
+    public const int MakelaarPerDay = 3;
+
     /// <summary>
     /// De Makelaar: zoveel punten per juiste deal, en hoogstens zoveel commissie: het deel van de klok dat nog over is
     /// wanneer de laatste deal rond is, naar rato van de juiste deals. Wie niet alle telefoontjes afhandelt, krijgt geen commissie.
+    /// Een ronde is zo 333 punten waard: drie rondes vullen een dag (999).
     /// </summary>
-    public const int MakelaarDealPoints = 30, MakelaarCommission = 50;
+    public const int MakelaarDealPoints = 60, MakelaarCommission = 33;
 
     /// <summary>De Makelaar: de scout bellen (één lokker valt weg) kan één keer per ronde en kost zoveel punten.</summary>
-    public const int MakelaarScoutCost = 20;
+    public const int MakelaarScoutCost = 40;
 
     /// <summary>De Makelaar: deze "gok" belt de scout; een deal is "telefoontje:kaart" (zie <see cref="MakelaarGuess"/>).</summary>
     public const string MakelaarScout = "/scout";

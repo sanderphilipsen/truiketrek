@@ -68,8 +68,8 @@ Volg de skill `nieuw-vraagtype`:
 ## Notities
 
 - Het idee komt uit een tweede brainstorm, samen met Bluf, Wat weet Vlaanderen? en Geheugenverlies (nog niet in de backlog).
-- 2026-10-29 gebouwd (nog niet gecommit). Getallen: 30 per deal, commissie tot 50, scout −20, 90 s, max. 200 (telt als twee vragen in een mix), 5 per dag.
+- 2026-10-29 gebouwd (`744445d`). Getallen eerst 30 per deal, commissie tot 50, scout −20, 5 rondes per dag. Daarna: 3 rondes per dag is genoeg, 5 te lang; een ronde is nu 333 waard (60 per deal, commissie tot 33, scout −40), zodat een Makelaar-dag 999 punten is zoals andere dagen.
 - Bij het bouwen beslist: een lokker mag het antwoord van een **later** telefoontje zijn (wie hem te vroeg verkoopt, mist hem later); de scout laat zo iemand nooit wegvallen. Een makelaarsronde speelt enkel als ze goedgekeurd is.
 - De eerste 5 rondes gebruiken enkel eisen met een veld van de spelersfiche, zodat `MakelaarTests` ze volledig controleert. Een Makelaar-ronde en een spelersfiche over dezelfde speler komen liefst niet in dezelfde reeks (of online naast de daily): `QuestionEngine.SpoilerNames`.
-- 2026-10-29: 10 rondes erbij (samen 15), gebouwd uit de spelersfiches met een script dat per telefoontje nagaat dat precies één speler past: Eredivisie, Ligue 1, Spanje, Serie A, Bundesliga, wereldvoetbal, Club Brugge, Anderlecht, Rode Duivels 2002, Premier League. Genoeg voor drie volle Makelaar-dagen; voor een vaste plaats in de weekplanning zijn er later nog meer nodig.
+- 2026-10-29: 10 rondes erbij (samen 15), gebouwd uit de spelersfiches met een script dat per telefoontje nagaat dat precies één speler past: Eredivisie, Ligue 1, Spanje, Serie A, Bundesliga, wereldvoetbal, Club Brugge, Anderlecht, Rode Duivels 2002, Premier League. Genoeg voor vijf volle Makelaar-dagen; voor een vaste plaats in de weekplanning zijn er later nog meer nodig.
 - Nog open: een online partijtje met De Makelaar testen met twee spelers.
