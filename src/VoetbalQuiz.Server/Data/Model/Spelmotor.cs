@@ -15,6 +15,9 @@ public interface IQuizQuestion
     Player? Player { get; }
     QuizItem? QuizItem { get; }
     List<int> Blanks { get; }
+
+    /// <summary>Het Gat: de keuzes van de hulplijn (de juiste club en de lokkers), voor iedereen dezelfde; leeg bij de andere types.</summary>
+    List<string> Choices { get; }
     List<Player> CounterPlayers { get; }
 
     /// <summary>Kaart: welk deel van de kaartdag (<see cref="QuestionRules.KaartClubsPart"/> of <see cref="QuestionRules.KaartStadiumsPart"/>); 0 bij de andere types.</summary>

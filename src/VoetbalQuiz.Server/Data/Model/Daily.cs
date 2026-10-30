@@ -36,8 +36,11 @@ public class DailyQuestion : IQuizQuestion
     public int? QuizItemId { get; set; }
     public QuizItem? QuizItem { get; set; }
 
-    /// <summary>Opstelling: welke plaatsen (0–10) ingevuld moeten worden. Voor iedereen dezelfde.</summary>
+    /// <summary>Opstelling: welke plaatsen (0–10) ingevuld moeten worden. Het Gat: welke club ontbreekt (één index). Voor iedereen dezelfde.</summary>
     public List<int> Blanks { get; set; } = [];
+
+    /// <summary>Het Gat: de keuzes van de hulplijn, in de getoonde volgorde. Voor iedereen dezelfde.</summary>
+    public List<string> Choices { get; set; } = [];
 
     /// <summary>Counter: de spelers (ids), in de volgorde waarin ze verschijnen.</summary>
     public List<int> CounterPlayerIds { get; set; } = [];

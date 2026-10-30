@@ -1,0 +1,41 @@
+@* Het Gat: de carrière als metrolijn, van boven naar beneden. Een huurbeurt hangt als zijtak naast de lijn, het gat is
+   een leeg station met een vraagteken. Tijdens het spelen (QuestionPlay) en na afloop (QuestionAnswer, dan met de club). *@
+
+@if (Gat is { } gat)
+{
+    <div class="gat" role="group" aria-label="Carrière van @gat.Player">
+        <div class="gat-head">
+            <span class="gat-icon" aria-hidden="true"><Icon Name="path" /></span>
+            <b>@gat.Player</b>
+        </div>
+        <ol class="gat-line">
+            @foreach (var (s, i) in gat.Stations.Select((s, i) => (s, i)))
+            {
+                <li class="gat-stop @(s.Loan ? "loan" : "") @(s.IsGap ? "gap" : "") @(s.IsGap && Reveal ? (Correct ? "gat-right" : "gat-wrong") : "")" @key="i">
+                    <span class="gat-dot" aria-hidden="true">@(s.IsGap && s.Club is null ? "?" : "")</span>
+                    <span class="gat-club">
+                        @if (s.Club is null)
+                        {
+                            <span class="sr-only">Ontbrekende club</span><span aria-hidden="true">? ? ?</span>
+                        }
+                        else
+                        {
+                            @s.Club
+                        }
+                        @if (s.Loan) { <small class="gat-loan">huur</small> }
+                    </span>
+                    <span class="gat-years">@s.Years</span>
+                </li>
+            }
+        </ol>
+    </div>
+}
+
+@code {
+    [Parameter] public GatView? Gat { get; set; }
+
+    /// <summary>Na afloop: het gat is ingevuld en kleurt groen (juist) of rood (fout).</summary>
+    [Parameter] public bool Reveal { get; set; }
+
+    [Parameter] public bool Correct { get; set; }
+}

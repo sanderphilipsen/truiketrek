@@ -139,7 +139,9 @@ public record QuestionView(
     // De Makelaar: portefeuille, huidig telefoontje en de deals tot nu (Prompt is de titel van de ronde).
     MakelaarView? Makelaar = null,
     // Close-up: het adres van de uitsnede van deze stap (ondertekend, zodat een latere stap niet te raden valt).
-    string? Photo = null);
+    string? Photo = null,
+    // Het Gat: de carrière met het gat en (na de hulplijn) de keuzes.
+    GatView? Gat = null);
 
 /// <summary>
 /// Kaart: een speld zoals de speler ze ziet. Choices = hoeveel keuzelijsten (deel 1: één per club die er speelt; deel 2: één).
@@ -186,7 +188,9 @@ public record AnswerResult(
     // De vraag liep af op een foute gok (spelersfiche: fout met alle velden open, of de pogingen waren op), niet omdat de speler paste.
     bool EndedOnWrong = false,
     // Close-up: fotograaf, licentie en Commons-pagina van de foto.
-    PhotoCredit? Credit = null);
+    PhotoCredit? Credit = null,
+    // Het Gat: de volledige carrière, met de club van het gat ingevuld.
+    GatView? Gat = null);
 
 // Leaderboard
 public record LeaderboardEntry(

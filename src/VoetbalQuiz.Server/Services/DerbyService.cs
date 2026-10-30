@@ -189,6 +189,7 @@ public class DerbyService(QuizDbContext db, TimeProvider clock, QuestionPicker p
         question.QuizItem = fresh.QuizItemId is { } itemId ? await db.QuizItems.FindAsync(itemId) : null;
         question.QuizItemId = fresh.QuizItemId;
         question.Blanks = fresh.Blanks;
+        question.Choices = fresh.Choices;
         question.CounterPlayerIds = fresh.CounterPlayerIds;
         question.CounterPlayers = [];
         await db.LoadCounterPlayersAsync([question]);

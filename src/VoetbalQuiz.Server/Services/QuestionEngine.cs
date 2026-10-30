@@ -43,6 +43,7 @@ public static class QuestionEngine
         QuestionType.Fiche => Data<FicheData>(q).Answer,
         QuestionType.Makelaar => Data<MakelaarData>(q).Title,
         QuestionType.CloseUp => Data<CloseUpData>(q).Answer,
+        QuestionType.Gat => GatAnswer(q),
         _ => "",
     };
 
@@ -67,6 +68,7 @@ public static class QuestionEngine
         QuestionType.Lijst => QuestionRules.LijstSeconds,
         QuestionType.Fiche => QuestionRules.FicheLimit,
         QuestionType.Makelaar => QuestionRules.MakelaarSeconds,
+        QuestionType.Gat => QuestionRules.GatSeconds,
         _ => GameRules.TimeLimitSeconds,
     };
 
@@ -227,6 +229,10 @@ public static class QuestionEngine
                 return ([], new QuestionView(d.Title, MaxPoints: QuestionTypes.Get(QuestionType.Makelaar).MaxPoints,
                     Makelaar: MakelaarViewOf(q, d, a, elapsed)));
             }
+            case QuestionType.Gat:
+                // Het gat zonder club; de keuzes pas als de speler de hulplijn vroeg (Choice staat dan op 1).
+                return ([], new QuestionView("Welke club ontbreekt?",
+                    Gat: HetGat.View(Data<CarriereData>(q), GatIndex(q), GatChoicesAsked(a) ? q.Choices : null, reveal: false)));
             default:
                 return ([], new QuestionView());
         }
@@ -572,11 +578,23 @@ public static class QuestionEngine
                 QuestionType.Makelaar => Parse<MakelaarData>(data).Portfolio.Select(AnswerMatcher.Normalize).ToList(),
                 // Close-up: dezelfde speler kan met een andere foto terugkomen; die mag online niet naast de daily staan.
                 QuestionType.CloseUp => [AnswerMatcher.Normalize(Parse<CloseUpData>(data).Answer)],
+                // Het Gat en het carrièrepad tonen hetzelfde pad: wie het ene speelde, kent het gat of de speler van het andere.
+                QuestionType.Gat or QuestionType.Carriere => [AnswerMatcher.Normalize(Parse<CarriereData>(data).Answer)],
                 _ => [],
             };
         }
         catch (JsonException) { return []; }
     }
+
+    /// <summary>Het Gat: welke club van het pad ontbreekt (gekozen door de picker, zie <see cref="HetGat.PickGap"/>).</summary>
+    private static int GatIndex(IQuizQuestion q) => q.Blanks.FirstOrDefault(1);
+
+    /// <summary>Het Gat: de club die in het gat hoort, zonder jaren.</summary>
+    private static string GatAnswer(IQuizQuestion q) =>
+        HetGat.Parse(Data<CarriereData>(q).Clubs.ElementAtOrDefault(GatIndex(q)) ?? "").Club;
+
+    /// <summary>Het Gat: vroeg de speler de keuzes? Dat staat in Choice (1 = ja).</summary>
+    private static bool GatChoicesAsked(AttemptState a) => a.Choice == 1;
 
     /// <summary>De Makelaar: de plaats in Portfolio van een naam, of -1.</summary>
     private static int MakelaarIndex(MakelaarData d, string? name) =>
@@ -705,6 +723,22 @@ public static class QuestionEngine
 
             case QuestionType.Kluts:
                 return Typed(guess, q.Player!.Name, q.Player.Answers, elapsed, a);
+
+            case QuestionType.Gat:
+            {
+                // "/keuzes" toont de keuzes (één keer, halve punten). Daarna is een foute club meteen het einde: anders tik
+                // je gewoon alle vier aan.
+                var choices = GatChoicesAsked(a);
+                if (guess == QuestionRules.GatAskChoices)
+                {
+                    if (choices || q.Choices.Count == 0) return new(false, false, 0, false, Ignored: true);
+                    a.Choice = 1;
+                    return new(false, false, 0, false);
+                }
+                return HetGat.IsMatch(guess, GatAnswer(q))
+                    ? new(true, true, QuestionRules.GatPoints(elapsed, a.WrongGuesses, choices), false)
+                    : new(choices, false, 0, true);
+            }
 
             case QuestionType.Fiche:
             {
@@ -911,6 +945,7 @@ public static class QuestionEngine
     {
         public Player? Player => null;
         public List<int> Blanks { get; } = [];
+        public List<string> Choices { get; } = [];
         public List<Player> CounterPlayers { get; } = [];
         public int Part => 0;
     }
@@ -951,6 +986,11 @@ public static class QuestionEngine
         {
             QuestionType.WieBenIk => baseResult with { AllHints = q.Player!.Hints },
             QuestionType.Carriere => baseResult with { AllHints = Data<CarriereData>(q).Clubs },
+            QuestionType.Gat => baseResult with
+            {
+                Gat = HetGat.View(Data<CarriereData>(q), GatIndex(q), GatChoicesAsked(a) ? q.Choices : null, reveal: true),
+                Explanation = GatChoicesAsked(a) ? "Met de keuzes: de helft van de punten." : null,
+            },
             QuestionType.Snelvuur => baseResult with { CorrectIndex = Data<SnelvuurData>(q).Correct, MyChoice = a.Choice },
             QuestionType.NietBij => Data<NietBijData>(q) is var n
                 ? baseResult with { CorrectIndex = n.Odd, MyChoice = a.Choice, Explanation = n.Explanation }

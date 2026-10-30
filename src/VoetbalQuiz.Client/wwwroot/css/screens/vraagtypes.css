@@ -215,3 +215,63 @@
 .fiche-row.newest dd { animation: pop .35s; }
 .fiche-note { display: block; margin-top: 6px; color: var(--muted); font-size: .8rem; }
 @media (prefers-reduced-motion: reduce) { .fiche-row.newest dd { animation: none; } }
+
+/* ---------- Het Gat: de carrière als metrolijn; een huurbeurt is een zijtak, het gat een leeg station ---------- */
+.gat {
+    background: var(--tile-bg); border: 1px solid var(--sb-line); border-radius: var(--radius);
+    padding: 12px 14px; margin: 6px 0 12px;
+}
+.gat-head { display: flex; align-items: center; gap: 10px; padding-bottom: 10px; border-bottom: 1px solid var(--divider); }
+.gat-icon {
+    width: 36px; height: 36px; flex: none; display: grid; place-items: center; border-radius: 10px;
+    background: var(--surface-soft); color: var(--muted); font-size: 1.2rem;
+}
+.gat-line { list-style: none; margin: 8px 0 0; padding: 0; }
+.gat-stop {
+    --dot: 14px;
+    position: relative; display: grid; grid-template-columns: var(--dot) 1fr auto; align-items: center; column-gap: 12px;
+    min-height: 40px; padding: 4px 0;
+}
+/* De lijn loopt door het midden van de bolletjes, van het eerste tot het laatste station. */
+.gat-stop::before {
+    content: ""; position: absolute; left: calc(var(--dot) / 2 - 2px); top: 0; bottom: 0; width: 4px;
+    background: var(--control-border);
+}
+.gat-stop:first-child::before { top: 50%; }
+.gat-stop:last-child::before { bottom: 50%; }
+.gat-dot {
+    position: relative; z-index: 1; width: var(--dot); height: var(--dot); border-radius: 50%;
+    background: var(--card); border: 3px solid var(--control-border);
+}
+.gat-club { font-weight: 700; min-width: 0; overflow-wrap: anywhere; }
+.gat-years { color: var(--sb-digit); font-family: var(--digits); font-size: .85rem; white-space: nowrap; }
+.gat-loan {
+    margin-left: 6px; padding: 1px 6px; border-radius: 6px; font-size: .7rem; font-weight: 700;
+    background: var(--surface-soft); color: var(--muted); vertical-align: 1px;
+}
+
+/* Huurbeurt: een zijspoor rechts van de lijn, met een stippellijntje naar het bolletje. */
+.gat-stop.loan { grid-template-columns: var(--dot) 1fr auto; padding-left: 0; }
+.gat-stop.loan .gat-dot { transform: translateX(26px) scale(.8); border-style: dashed; }
+.gat-stop.loan .gat-club { padding-left: 26px; color: var(--muted); font-weight: 600; }
+.gat-stop.loan .gat-dot::before {
+    content: ""; position: absolute; right: 100%; top: 50%; width: 18px; border-top: 2px dashed var(--control-border);
+}
+
+/* Het gat: een groter, leeg station in het geel. */
+.gat-stop.gap { min-height: 48px; }
+/* Groter dan de andere bolletjes, maar met hetzelfde midden: de lijn loopt recht door. */
+.gat-stop.gap .gat-dot {
+    width: 22px; height: 22px; margin-left: -4px;
+    display: grid; place-items: center; background: var(--warn-bg); border-color: var(--accent);
+    color: var(--accent-text); font-weight: 800; font-size: .8rem; line-height: 1;
+}
+.gat-stop.gap .gat-club {
+    padding: 6px 10px; border: 2px dashed var(--accent); border-radius: 8px; color: var(--accent-text); letter-spacing: .1em;
+}
+.gat-stop.gap.gat-right .gat-dot { background: var(--success-bg); border-color: var(--ok); }
+.gat-stop.gap.gat-right .gat-club { border-style: solid; border-color: var(--ok); color: var(--ok-text); letter-spacing: 0; }
+.gat-stop.gap.gat-wrong .gat-dot { background: var(--error-bg); border-color: var(--fail); }
+.gat-stop.gap.gat-wrong .gat-club { border-style: solid; border-color: var(--fail); color: var(--fail-text); letter-spacing: 0; }
+.gat-stop.gap.gat-right .gat-club, .gat-stop.gap.gat-wrong .gat-club { animation: pop .35s; }
+@media (prefers-reduced-motion: reduce) { .gat-stop.gap .gat-club { animation: none; } }

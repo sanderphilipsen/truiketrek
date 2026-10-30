@@ -105,7 +105,7 @@
                     // Zoals de server: een counter vraagt 25 spelers per vraag, de twee delen van een kaartdag delen één kaart.
                     var perWeek = QuestionTypes.ItemsFor(s.Type, Weekly().GetValueOrDefault(s.Type));
                     var weeks = perWeek == 0 ? (int?)null : s.NeverUsed / perWeek;
-                    <a class="stock-row" href="@(QuestionTypes.Get(s.Type).FromPlayers ? "admin/spelers" : $"admin/vragen?type={s.Type}")">
+                    <a class="stock-row" href="@(QuestionTypes.Get(s.Type).FromPlayers ? "admin/spelers" : $"admin/vragen?type={QuestionTypes.Bank(s.Type)}")">
                         <span class="stock-name"><Icon Name="@info.Icon" /> @info.Name</span>
                         <span><b>@s.Approved</b> goedgekeurd@(s.Review > 0 ? $" · {s.Review} te keuren" : "")</span>
                         <span>@s.NeverUsed nog nooit gebruikt@(perWeek > 0 ? $" · {perWeek}/week" : "")</span>

@@ -457,7 +457,7 @@
             if (Id == 0)
             {
                 var type = System.Web.HttpUtility.ParseQueryString(Nav.ToAbsoluteUri(Nav.Uri).Query)["type"];
-                _type = Enum.TryParse<QuestionType>(type, out var t) && !QuestionTypes.Get(t).FromPlayers ? t : QuestionType.Snelvuur;
+                _type = Enum.TryParse<QuestionType>(type, out var t) && !QuestionTypes.Get(t).FromPlayers ? QuestionTypes.Bank(t) : QuestionType.Snelvuur;
                 _original = null;
             }
             else

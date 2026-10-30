@@ -191,9 +191,9 @@ public class AdminService(QuizDbContext db, QuestionPicker picker, TimeProvider 
             var (approved, review, neverUsed) = info.FromPlayers
                 ? (players.Count(p => p.Status == PlayerStatus.Approved), players.Count(p => p.Status == PlayerStatus.Review),
                    players.Count(p => p.Status == PlayerStatus.Approved && !usedPlayers.Contains(p.Id)))
-                : (items.Count(i => i.Type == info.Type && i.Status == PlayerStatus.Approved),
-                   items.Count(i => i.Type == info.Type && i.Status == PlayerStatus.Review),
-                   items.Count(i => i.Type == info.Type && i.Status == PlayerStatus.Approved && !usedItems.Contains(i.Id)));
+                : (items.Count(i => i.Type == QuestionTypes.Bank(info.Type) && i.Status == PlayerStatus.Approved),
+                   items.Count(i => i.Type == QuestionTypes.Bank(info.Type) && i.Status == PlayerStatus.Review),
+                   items.Count(i => i.Type == QuestionTypes.Bank(info.Type) && i.Status == PlayerStatus.Approved && !usedItems.Contains(i.Id)));
             var perWeek = QuestionTypes.ItemsFor(info.Type, weekly.GetValueOrDefault(info.Type));
             return new TypeStock(info.Type, approved, review, neverUsed, perWeek == 0 ? 0 : neverUsed / perWeek, perWeek);
         }).ToList();

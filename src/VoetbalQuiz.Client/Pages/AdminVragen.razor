@@ -8,7 +8,7 @@
 
 <AdminGuard>
     <div class="type-tabs">
-        @foreach (var t in QuestionTypes.All.Where(t => !t.FromPlayers))
+        @foreach (var t in QuestionTypes.All.Where(t => !t.FromPlayers && QuestionTypes.Bank(t.Type) == t.Type))
         {
             var type = t.Type;
             <button class="@(_type == type ? "on" : "")" @onclick="() => TypeAsync(type)"><Icon Name="@t.Icon" /> @t.Name</button>
@@ -85,7 +85,7 @@
     {
         if (Auth.User?.IsAdmin != true) return;
         var query = System.Web.HttpUtility.ParseQueryString(Nav.ToAbsoluteUri(Nav.Uri).Query);
-        if (Enum.TryParse<QuestionType>(query["type"], out var t) && !QuestionTypes.Get(t).FromPlayers) _type = t;
+        if (Enum.TryParse<QuestionType>(query["type"], out var t) && !QuestionTypes.Get(t).FromPlayers) _type = QuestionTypes.Bank(t);
         await LoadAsync();
     }
 

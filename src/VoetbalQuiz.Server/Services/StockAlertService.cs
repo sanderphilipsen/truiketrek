@@ -40,7 +40,7 @@ public class StockAlertService(QuizDbContext db, QuestionPicker picker, Notifica
         IEnumerable<Use> UsesOf(int challenge, QuestionType type, int? playerId, int? itemId, IEnumerable<int> counterPlayers)
         {
             if (!QuestionTypes.Get(type).FromPlayers)
-                return itemId is { } item ? [new Use(challenge, type, item)] : [];
+                return itemId is { } item ? [new Use(challenge, QuestionTypes.Bank(type), item)] : [];
             IEnumerable<int> ids = type == QuestionType.Counter ? counterPlayers : playerId is { } p ? [p] : [];
             return ids.Select(id => new Use(challenge, null, id));
         }
@@ -106,7 +106,7 @@ public class StockAlertService(QuizDbContext db, QuestionPicker picker, Notifica
         {
             var shortages = planned
                 .Select(m => (Type: m.Key, Needed: m.Key == QuestionType.Counter ? m.Value * QuestionRules.CounterPlayers : m.Value,
-                    Available: QuestionTypes.Get(m.Key).FromPlayers ? players.Count : items.Count(i => i.Type == m.Key)))
+                    Available: QuestionTypes.Get(m.Key).FromPlayers ? players.Count : items.Count(i => i.Type == QuestionTypes.Bank(m.Key))))
                 .Where(x => x.Available < x.Needed)
                 .Select(x => $"{QuestionTypes.Get(x.Type).Name} ({x.Available} beschikbaar, {x.Needed} nodig)")
                 .ToList();

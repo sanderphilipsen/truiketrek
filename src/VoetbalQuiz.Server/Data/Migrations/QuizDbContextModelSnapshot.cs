@@ -425,6 +425,10 @@ namespace VoetbalQuiz.Server.Data.Migrations
                         .IsRequired()
                         .HasColumnType("integer[]");
 
+                    b.PrimitiveCollection<List<string>>("Choices")
+                        .IsRequired()
+                        .HasColumnType("text[]");
+
                     b.PrimitiveCollection<List<int>>("CounterPlayerIds")
                         .IsRequired()
                         .HasColumnType("integer[]");
@@ -812,6 +816,10 @@ namespace VoetbalQuiz.Server.Data.Migrations
                     b.PrimitiveCollection<List<int>>("Blanks")
                         .IsRequired()
                         .HasColumnType("integer[]");
+
+                    b.PrimitiveCollection<List<string>>("Choices")
+                        .IsRequired()
+                        .HasColumnType("text[]");
 
                     b.PrimitiveCollection<List<int>>("CounterPlayerIds")
                         .IsRequired()

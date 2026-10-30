@@ -34,6 +34,8 @@ public sealed class NoLeakTests : IDisposable
         QuestionType.Snelvuur => [],
         QuestionType.NietBij => [Data<NietBijData>(q).Explanation],
         QuestionType.Carriere => [Data<CarriereData>(q).Answer],
+        // Het Gat: de naam van de speler staat op het scherm, de club van het gat niet.
+        QuestionType.Gat => [HetGat.Parse(Data<CarriereData>(q).Clubs[q.Blanks[0]]).Club],
         QuestionType.Jaar => [Data<JaarData>(q).Year.ToString()],
         QuestionType.Emoji => [Data<EmojiData>(q).Answer, Data<EmojiData>(q).Explanation],
         QuestionType.Wissel => [Data<WisselData>(q).Answer],
@@ -109,9 +111,14 @@ public sealed class NoLeakTests : IDisposable
             yield break;
         }
 
-        foreach (var item in items.Where(i => i.Type == info.Type))
+        foreach (var item in items.Where(i => i.Type == QuestionTypes.Bank(info.Type)))
         {
-            if (info.Type == QuestionType.Kaart)
+            if (info.Type == QuestionType.Gat)
+            {
+                var gaps = HetGat.Gaps(QuestionEngine.Parse<CarriereData>(item.Data));
+                if (gaps.Count > 0) yield return new Question(item.Id, info.Type, QuizItem: item, Blanks: [gaps[item.Id % gaps.Count]]);
+            }
+            else if (info.Type == QuestionType.Kaart)
             {
                 yield return new Question(item.Id, info.Type, QuizItem: item, Part: QuestionRules.KaartClubsPart);
                 yield return new Question(item.Id + 100_000, info.Type, QuizItem: item, Part: QuestionRules.KaartStadiumsPart);
@@ -157,6 +164,7 @@ public sealed class NoLeakTests : IDisposable
     {
         public int Number => 1;
         List<int> IQuizQuestion.Blanks => Blanks ?? [];
+        List<string> IQuizQuestion.Choices => [];
         List<Player> IQuizQuestion.CounterPlayers => CounterPlayers ?? [];
     }
 

@@ -211,6 +211,10 @@
         {
             <FicheKaart Velden="View?.Fiche ?? []" Note="@View?.Note" />
         }
+        else if (Type == QuestionType.Gat)
+        {
+            <GatLijn Gat="View?.Gat" />
+        }
         else if (Type == QuestionType.Counter)
         {
             <div class="counter-card">
@@ -219,7 +223,17 @@
             </div>
         }
 
-        @if (!ReadOnly)
+        @if (!ReadOnly && Type == QuestionType.Gat && View?.Gat?.Choices is { } gatChoices)
+        {
+            @* Na de hulplijn: tikken in plaats van typen. Een foute club is meteen het einde. *@
+            <div class="choices">
+                @foreach (var club in gatChoices)
+                {
+                    <button class="choice" @onclick="() => SendAsync(club)" disabled="@Busy">@club</button>
+                }
+            </div>
+        }
+        else if (!ReadOnly)
         {
             <form class="answer" @onsubmit="TypeAsync">
                 <input @ref="_input" @bind="_guess" @bind:event="oninput"
@@ -231,6 +245,12 @@
             @if (Type == QuestionType.Counter)
             {
                 <button class="btn skip" @onclick="SkipAsync" disabled="@Busy">Doorspelen ⏭</button>
+            }
+            @if (Type == QuestionType.Gat)
+            {
+                <button class="btn skip" @onclick="() => SendAsync(QuestionRules.GatAskChoices)" disabled="@Busy">
+                    Toon @QuestionRules.GatChoices keuzes (½ punten)
+                </button>
             }
 
             @* Altijd aanwezig, zodat schermlezers elke nieuwe reactie ("Naast! … is fout") voorlezen. *@
@@ -312,6 +332,7 @@
         QuestionType.CloseUp => View?.Prompt?.StartsWith("Welk stadion") == true ? "Welk stadion is dit?" : "Wie is dit?",
         QuestionType.Kluts => "Ontwar de naam…",
         QuestionType.Fiche => "Van wie is dit fiche?",
+        QuestionType.Gat => "Welke club ontbreekt?",
         QuestionType.Counter => "Typ snel een naam…",
         _ => "Wie ben ik?",
     };

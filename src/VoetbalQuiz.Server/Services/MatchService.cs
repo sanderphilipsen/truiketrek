@@ -165,6 +165,7 @@ public class MatchService(
                 PlayerId = q.PlayerId,
                 QuizItemId = q.QuizItemId,
                 Blanks = q.Blanks,
+                Choices = q.Choices,
                 CounterPlayerIds = q.CounterPlayerIds,
             });
 

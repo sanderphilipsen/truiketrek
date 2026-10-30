@@ -86,7 +86,7 @@ public class QuestionPicker(QuizDbContext db, TimeProvider clock, ILogger<Questi
             var approvedOnly = ApprovedOnly(type);
             var available = fromPlayers
                 ? (await SpecialPoolAsync(special)).Count
-                : await db.QuizItems.CountAsync(i => i.Type == type && i.Status != PlayerStatus.Rejected && (i.AsOf == null || i.AsOf >= Fresh)
+                : await db.QuizItems.CountAsync(i => i.Type == QuestionTypes.Bank(type) && i.Status != PlayerStatus.Rejected && (i.AsOf == null || i.AsOf >= Fresh)
                     && (!approvedOnly || i.Status == PlayerStatus.Approved));
             if (available < needed)
                 problems.Add($"{QuestionTypes.Get(type).Name}: {available} {(fromPlayers ? "spelers" : "vragen")} beschikbaar, {needed} nodig.");
@@ -212,17 +212,37 @@ public class QuestionPicker(QuizDbContext db, TimeProvider clock, ILogger<Questi
         }
 
         var items = await PickItemsAsync(type, count, tag, excludeItems, targets, vrouwenLeft, avoidNames);
-        return items.Count < count
-            ? null
-            : items.OrderBy(i => i.Difficulty).ThenBy(_ => Random.Shared.Next())
-                .Select(i => new DailyQuestion
-                {
-                    Type = type,
-                    QuizItemId = i.Id,
-                    QuizItem = i,
-                    Blanks = type == QuestionType.Opstelling ? QuestionEngine.PickBlanks(i) : [],
-                })
-                .ToList();
+        if (items.Count < count) return null;
+        var questions = items.OrderBy(i => i.Difficulty).ThenBy(_ => Random.Shared.Next())
+            .Select(i => new DailyQuestion
+            {
+                Type = type,
+                QuizItemId = i.Id,
+                QuizItem = i,
+                Blanks = type == QuestionType.Opstelling ? QuestionEngine.PickBlanks(i) : [],
+            })
+            .ToList();
+        if (type == QuestionType.Gat) await PlaceGatsAsync(questions);
+        return questions;
+    }
+
+    /// <summary>
+    /// Het Gat: kiest per vraag het gat en de keuzes voor de hulplijn, met alle carrièrepaden als achtergrond (welke
+    /// clubs bekend zijn, welke clubs naast elkaar voorkomen). Eén keer bij het samenstellen: zo krijgt iedereen hetzelfde.
+    /// </summary>
+    private async Task PlaceGatsAsync(List<DailyQuestion> questions)
+    {
+        var paths = (await db.QuizItems.Where(i => i.Type == QuestionType.Carriere && i.Status != PlayerStatus.Rejected)
+                .Select(i => i.Data).ToListAsync())
+            .Select(QuestionEngine.Parse<CarriereData>).ToList();
+        var counts = HetGat.ClubCounts(paths);
+        foreach (var q in questions)
+        {
+            var d = QuestionEngine.Parse<CarriereData>(q.QuizItem!.Data);
+            var gap = HetGat.PickGap(d, counts, Random.Shared);
+            q.Blanks = [gap];
+            q.Choices = HetGat.PickChoices(d, gap, paths, Random.Shared);
+        }
     }
 
     /// <summary>
@@ -296,9 +316,12 @@ public class QuestionPicker(QuizDbContext db, TimeProvider clock, ILogger<Questi
 
         var approvedOnly = ApprovedOnly(type);
         var fresh = Fresh;
-        var ordered = (await db.QuizItems.Where(i => i.Type == type && i.Status != PlayerStatus.Rejected && (i.AsOf == null || i.AsOf >= fresh)
+        var bank = QuestionTypes.Bank(type);
+        var ordered = (await db.QuizItems.Where(i => i.Type == bank && i.Status != PlayerStatus.Rejected && (i.AsOf == null || i.AsOf >= fresh)
                 && (!approvedOnly || i.Status == PlayerStatus.Approved)).ToListAsync())
             .Where(i => exclude?.Contains(i.Id) != true)
+            // Het Gat: enkel paden met een plaats die als gat kan (zie HetGat.Gaps).
+            .Where(i => type != QuestionType.Gat || HetGat.Gaps(QuestionEngine.Parse<CarriereData>(i.Data)).Count > 0)
             .OrderBy(i => PlayerTags.Any(i.Tags, tag) ? 0 : 1)
             .ThenBy(i => i.Status == PlayerStatus.Approved ? 0 : 1)
             .ThenBy(i => lastUsed.TryGetValue(i.Id, out var d) ? d : DateOnly.MinValue)

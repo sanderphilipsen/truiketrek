@@ -1,6 +1,6 @@
 namespace VoetbalQuiz.Shared;
 
-public enum QuestionType { WieBenIk, Snelvuur, Carriere, NietBij, Jaar, Emoji, Opstelling, Wissel, Rugnummer, Mannetje, Kluts, Counter, Volgorde, Krant, Detective, Kaart, Lijst, Fiche, Makelaar, CloseUp }
+public enum QuestionType { WieBenIk, Snelvuur, Carriere, NietBij, Jaar, Emoji, Opstelling, Wissel, Rugnummer, Mannetje, Kluts, Counter, Volgorde, Krant, Detective, Kaart, Lijst, Fiche, Makelaar, CloseUp, Gat }
 
 /// <summary>
 /// Vaste eigenschappen per vraagtype. Een dag is altijd maximaal 1000 punten waard.
@@ -54,9 +54,19 @@ public static class QuestionTypes
             QuestionRules.MakelaarPerDay, QuestionRules.MakelaarDealPoints * QuestionRules.MakelaarCalls + QuestionRules.MakelaarCommission, "makelaar"),
         new(QuestionType.CloseUp, "Close-up", "magnifying-glass",
             "Een wazige foto die om de paar seconden scherper wordt. Herken jij de speler of het stadion?", 10, 100, "close-up"),
+        new(QuestionType.Gat, "Het Gat", "crosshair",
+            $"Een carrière met één gat. Typ de club die ontbreekt, of vraag {QuestionRules.GatChoices} keuzes voor de helft van de punten. " +
+            $"Je hebt {(int)QuestionRules.GatSeconds} seconden.",
+            10, 100, ""),
     ];
 
     public static QuestionTypeInfo Get(QuestionType type) => All.First(t => t.Type == type);
+
+    /// <summary>
+    /// Uit welke vragenbank een type zijn vragen haalt: meestal zijn eigen, maar Het Gat speelt de carrièrepaden
+    /// (<see cref="CarriereData"/>) en heeft daarom geen eigen bestand.
+    /// </summary>
+    public static QuestionType Bank(QuestionType type) => type == QuestionType.Gat ? QuestionType.Carriere : type;
 
     /// <summary>
     /// Hoeveel spelers of vragen uit de bank <paramref name="questions"/> vragen van dit type nodig hebben: een counter
@@ -375,6 +385,31 @@ public static class QuestionRules
     /// <summary>Detectivedag: deze "gok" roept de volgende getuige op; een getal is een beschuldiging (de verdachte).</summary>
     public const string DetectiveNextClue = "/getuige";
 
+    /// <summary>Het Gat: één klok per vraag.</summary>
+    public const double GatSeconds = 30;
+
+    /// <summary>Het Gat: de hulplijn toont zoveel clubs (de juiste en de rest lokkers).</summary>
+    public const int GatChoices = 4;
+
+    /// <summary>Het Gat: deze "gok" vraagt de keuzes. Daarna is een foute keuze meteen het einde van de vraag.</summary>
+    public const string GatAskChoices = "/keuzes";
+
+    /// <summary>Het Gat: een pad heeft minstens zoveel clubs, anders is er geen gat dat niet aan de rand ligt.</summary>
+    public const int GatMinClubs = 4;
+
+    /// <summary>
+    /// Het Gat: een club die minstens zo vaak in de carrièrepaden voorkomt, is "gekend" en krijgt voorrang als gat: zo
+    /// wordt het geen AGOVV Apeldoorn als er ook een Napoli in het pad staat.
+    /// </summary>
+    public const int GatKnownClub = 3;
+
+    /// <summary>Het Gat: 100 bij een bliksemsnel antwoord, 50 op de valreep, min strafpunten; de helft met de keuzes.</summary>
+    public static int GatPoints(double elapsed, int wrongGuesses, bool choices)
+    {
+        var points = Math.Max(0, SpeedPoints(elapsed, GatSeconds) - wrongGuesses * GameRules.WrongGuessPenalty);
+        return choices ? points / 2 : points;
+    }
+
     /// <summary>De Makelaar: één klok voor de hele ronde, van 23:58:30 tot middernacht.</summary>
     public const double MakelaarSeconds = 90;
 
@@ -501,7 +536,7 @@ public static class QuestionRules
     /// </summary>
     public static bool AnswerIsSubject(QuestionType type) =>
         type is QuestionType.Emoji or QuestionType.Carriere or QuestionType.Wissel or QuestionType.Rugnummer or QuestionType.Mannetje
-            or QuestionType.Fiche or QuestionType.CloseUp;
+            or QuestionType.Fiche or QuestionType.CloseUp or QuestionType.Gat;
 
     /// <summary>Juist antwoord: 100 bij een bliksemsnel antwoord, 50 op de valreep.</summary>
     public static int SpeedPoints(double elapsed, double limit) =>
@@ -852,6 +887,17 @@ public record MakelaarDeal(string Club, string Sold, bool Right, string? Answer)
 /// </summary>
 public record MakelaarView(List<MakelaarKaart> Portfolio, string? Club, List<string> Eisen, int Call, int Calls,
     List<MakelaarDeal> Deals, bool ScoutAvailable, int PointsNow);
+
+/// <summary>
+/// Het Gat: een station van de carrière. Club null = het gat (tot na afloop). Loan: een huurbeurt, getekend als zijtak.
+/// </summary>
+public record GatStation(string? Club, string Years, bool Loan, bool IsGap);
+
+/// <summary>
+/// Het Gat tijdens het spelen: de speler, zijn stations en, als de hulplijn gevraagd is, de keuzes (de juiste ertussen,
+/// in een vaste volgorde). Choices null = nog niet gevraagd.
+/// </summary>
+public record GatView(string Player, List<GatStation> Stations, List<string>? Choices);
 
 /// <summary>Een plaats in een opstelling zoals de speler hem ziet (Name null = nog in te vullen).</summary>
 public record LineupSlot(string Position, string? Name, bool IsBlank);

@@ -21,6 +21,7 @@ public static class QuestionDisplay
         // Kaart: wat al juist staat (clubs in deel 1, stadions in deel 2); de server rekent de punten.
         QuestionType.Kaart => (view?.Pins?.Sum(p => p.Hits ?? 0) ?? 0).ToString(),
         QuestionType.Emoji => QuestionRules.EmojiPoints(elapsed, wrongGuesses).ToString(),
+        QuestionType.Gat => QuestionRules.GatPoints(elapsed, wrongGuesses, view?.Gat?.Choices is not null).ToString(),
         QuestionType.Snelvuur or QuestionType.NietBij => QuestionRules.SpeedPoints(elapsed, timeLimit).ToString(),
         QuestionType.Jaar => "100",
         QuestionType.Volgorde => QuestionTypes.Get(QuestionType.Volgorde).MaxPoints.ToString(),
