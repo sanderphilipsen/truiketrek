@@ -58,13 +58,15 @@ Lopende planning: [planning-2026-10-23.md](planning-2026-10-23.md) (week 44 t/m 
 | [030](030-vraagtype-schat-het-getal.md) | Vraagtype "Schat het getal" | feature | idee | midden | S | niet gepland |
 | [031](031-correctie-gespeelde-dag.md) | Correctie op een gespeelde dag: vraag schrappen of neutraliseren (admin) | feature | concept | midden | M | niet gepland |
 | [032](032-vraag-betwisten.md) | Een vraag betwisten vanuit de daily | feature | concept | midden | M | samen met 031 |
-| [033](033-divisies.md) | Divisies met promotie en degradatie | feature | concept | midden | L | niet gepland |
+| [033](033-divisies.md) | Divisies met promotie en degradatie | feature | bezig | midden | L | nu |
 | [034](034-klassement-rond-mij.md) | Klassement: weergave "Rond mij" | ux | idee | laag | S | niet gepland |
 | [035](035-vraagtype-spelersfiche.md) | Vraagtype "Spelersfiche" | feature | bezig | midden | M | gebouwd, inhoud in review |
 | [036](036-schaakklok.md) | Schaakklok: om beurten een naam noemen (online) | feature | idee | midden | M | niet gepland |
 | [037](037-academie-kalender.md) | Academie als maandkalender met onderblad en dagklassement | ux | bezig | midden | L | nu |
 | [038](038-modus-wielrennen.md) | Modus Wielrennen | feature | idee | laag | L | niet gepland |
+| [039](039-spookhuis.md) | Het Spookhuis: vluchten of verder? (Halloween) | feature | concept | midden | L | niet gepland (Halloween 2026 gemist) |
 | [040](040-makelaar.md) | De Makelaar: deadline day aan de telefoon | feature | bezig | midden | M | niet gepland |
 | [042](042-vraagtype-close-up.md) | Vraagtype "Close-up": fotoronde met spelers en stadions | feature | bezig | midden | L | nu |
+| [043](043-vraagtype-tussenstation.md) | Vraagtype "Het Gat": de ontbrekende club | feature | bezig | midden | M | gebouwd, nog te committen |
 
 Recent gedaan: [002](002-herwerking-klassementen.md) fase 1 (`97fad5a`), [007](007-gemiste-daily-naspelen.md) Academie (`0e18e7b`), [011](011-vraagtype-op-volgorde.md) Op volgorde (`4803333`), [022](022-detectivedag.md) Detectivedag (`5471602`).
