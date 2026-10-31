@@ -169,7 +169,12 @@
         {
             <p class="prompt">@View?.Prompt</p>
         }
-        else if (Type is QuestionType.Carriere or QuestionType.Wissel)
+        else if (Type == QuestionType.Carriere)
+        {
+            @* Dezelfde lijn als Het Gat: de clubs komen er één voor één bij, de speler is het vraagteken. *@
+            <GatLijn Gat="View?.Gat" Label="@(View?.Prompt ?? "")" Hidden="Math.Max(0, (View?.Steps ?? 0) - (View?.Step ?? 0))" Growing="true" />
+        }
+        else if (Type == QuestionType.Wissel)
         {
             <p class="center light-text">@View?.Prompt</p>
         }
@@ -278,9 +283,9 @@
         {
             <LijstGrid Slots="View?.Rows ?? []" />
         }
-        else
+        else if (Type != QuestionType.Carriere)
         {
-            @* Nieuwste tip/club bovenaan, zodat hij zichtbaar blijft boven het toetsenbord. *@
+            @* Nieuwste tip bovenaan, zodat hij zichtbaar blijft boven het toetsenbord. *@
             <ol class="hints">
                 @for (var i = Hints.Count - 1; i >= 0; i--)
                 {

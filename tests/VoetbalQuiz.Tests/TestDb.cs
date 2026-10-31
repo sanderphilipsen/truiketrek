@@ -68,6 +68,7 @@ public sealed class TestDb : IDisposable
     private MonthRankingService? _ranking;
     private OnlineService? _online;
     private GoldenBallService? _goldenBall;
+    private AllTimeService? _allTime;
     private ProgressService? _progress;
     private TrainingService? _training;
     private FeedbackService? _feedback;
@@ -85,7 +86,8 @@ public sealed class TestDb : IDisposable
     public MonthRankingService Ranking => _ranking ??= new MonthRankingService(Db, Clock, Results);
     public OnlineService Online => _online ??= new OnlineService(Db, Results);
     public GoldenBallService GoldenBall => _goldenBall ??= new GoldenBallService(Db, Clock, Ranking, Results);
-    public ProgressService Progress => _progress ??= new ProgressService(Db, Clock, Results, Online, Ranking, GoldenBall);
+    public AllTimeService AllTime => _allTime ??= new AllTimeService(Db, Clock, Ranking, Results, new MemoryCache(new MemoryCacheOptions()));
+    public ProgressService Progress => _progress ??= new ProgressService(Db, Clock, Results, Online, Ranking, GoldenBall, AllTime);
     public TrainingService Training => _training ??= new TrainingService(Db, Clock, Quiz, Results);
     public FeedbackService Feedback => _feedback ??= new FeedbackService(Db, Clock, Notifications);
     public NotificationService Notifications => _notifications ??= new NotificationService(Db, Clock, Config);

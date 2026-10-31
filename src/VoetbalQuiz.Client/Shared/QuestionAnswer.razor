@@ -4,7 +4,6 @@
 @switch (Type)
 {
     case QuestionType.WieBenIk:
-    case QuestionType.Carriere:
     case QuestionType.Wissel:
     case QuestionType.Rugnummer:
     case QuestionType.Mannetje:
@@ -128,6 +127,7 @@
         break;
 
     case QuestionType.Gat:
+    case QuestionType.Carriere:
         <GatLijn Gat="Result.Gat" Reveal="true" Correct="Result.Correct" />
         break;
 

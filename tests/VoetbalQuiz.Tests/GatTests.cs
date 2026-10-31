@@ -148,6 +148,66 @@ public sealed class GatTests : IDisposable
         Assert.DoesNotContain(Answer(s), System.Text.Json.JsonSerializer.Serialize(s.View));
     }
 
+    [Theory]
+    [InlineData(92, 1)]
+    [InlineData(30, 1)]
+    [InlineData(29, 2)]
+    [InlineData(15, 2)]
+    [InlineData(8, 3)]
+    [InlineData(4, 4)]
+    [InlineData(3, 5)]
+    [InlineData(1, 5)]
+    public void A_club_in_more_career_paths_is_better_known(int paths, int stars) =>
+        Assert.Equal(stars, QuestionRules.GatClubStars(paths));
+
+    [Theory]
+    [InlineData(1, 1, 1)]
+    [InlineData(1, 2, 2)]
+    [InlineData(3, 4, 4)]
+    [InlineData(1, 5, 3)]
+    [InlineData(5, 1, 3)]
+    [InlineData(5, 5, 5)]
+    public void A_gap_is_as_hard_as_player_and_club_together(int player, int club, int difficulty) =>
+        Assert.Equal(difficulty, QuestionRules.GatDifficulty(player, club));
+
+    [Theory]
+    [InlineData(1, "Bekend")]
+    [InlineData(3, "Middel")]
+    [InlineData(5, "Onbekend")]
+    public void The_gap_follows_the_target_difficulty(int target, string club)
+    {
+        var d = new CarriereData("Proef", [], ["Start (2000–2001)", "Bekend (2001–2002)", "Middel (2002–2003)", "Onbekend (2003–2004)", "Eind (2004–2005)"]);
+        var counts = new Dictionary<string, int> { [HetGat.Key("Bekend")] = 50, [HetGat.Key("Middel")] = 10, [HetGat.Key("Onbekend")] = 1 };
+        var gap = HetGat.PickGap(d, counts, playerStars: target, target, new Random(1));
+        Assert.Equal(club, HetGat.Parse(d.Clubs[gap]).Club);
+    }
+
+    [Fact]
+    public async Task A_gap_day_goes_from_easy_to_hard_by_player_and_club_together()
+    {
+        await _t.Admin.SaveScheduleAsync([new ScheduleDay(DayOfWeek.Saturday, QuestionType.Gat)]);
+        var challenge = await _t.Quiz.GetOrCreateChallengeAsync(_t.Quiz.Today);
+        var questions = challenge.Questions.OrderBy(q => q.Number).ToList();
+        Assert.All(questions, q => Assert.NotNull(q.Difficulty));
+        Assert.Equal(questions.Select(q => q.Difficulty), questions.Select(q => q.Difficulty).Order());
+    }
+
+    [Fact]
+    public async Task A_career_path_uses_the_same_line_without_the_player_until_the_end()
+    {
+        await _t.Admin.SaveScheduleAsync([new ScheduleDay(DayOfWeek.Saturday, QuestionType.Carriere)]);
+        var s = await _t.Quiz.StartAsync(_me, 1);
+        var line = s.View!.Gat!;
+        Assert.Null(line.Player);
+        Assert.Equal(s.View.Step, line.Stations.Count);
+        Assert.DoesNotContain(line.Stations, st => st.IsGap);
+        Assert.DoesNotContain("Gatspeler", System.Text.Json.JsonSerializer.Serialize(s.View));
+
+        var done = await _t.Quiz.GiveUpAsync(_me, 1);
+        Assert.Equal(done.Result!.PlayerName, done.Result.Gat!.Player);
+        Assert.Equal(s.View.Steps, done.Result.Gat.Stations.Count);
+    }
+
     [Fact]
     public async Task Typing_the_club_gives_full_speed_points_and_a_wrong_club_costs_five()
     {

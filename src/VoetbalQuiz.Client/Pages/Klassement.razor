@@ -17,7 +17,7 @@
     </Aside>
 </PageHeader>
 
-@* De vaste set: dag, maand en online (backlog 002), en sinds 1 november 2026 all-time als eregalerij achteraan (backlog 041).
+@* De vaste set: dag, maand en online (backlog 002), en sinds 1 november 2026 all-time achteraan (backlog 041, telling uit 044).
    Specials hebben hun eigen klassement op hun pagina.
    Tab en maand staan in het adres, zodat je na een spelersprofiel en "terug" op dezelfde plek uitkomt. *@
 <div class="tabs board-tabs">
@@ -108,19 +108,36 @@ else if (_tab == Tab.Maand)
 }
 else if (_tab == Tab.AllTime)
 {
-    @* ---------- All-time: de afgesloten maanden samen, zonder zones of pijltjes (de stand verandert enkel op de 1e) ---------- *@
+    @* ---------- All-time: gemiddelde × een bonus voor volume (backlog 044), zonder zones; pijltjes tegenover het begin van vandaag ---------- *@
     @if (_allTime is null)
     {
         @BoardSkeleton
     }
-    else if (_allTime.Entries.Count == 0)
-    {
-        <div class="card center muted">Nog geen afgesloten maand met punten.</div>
-    }
     else
     {
-        <LeaderboardList Entries="@_allTime.Entries.Select(e => new LeaderboardList.Row(e.Rank, e.UserName, e.AvatarId, e.Total, e.IsMe,
-                             Sub: AllTimeLabel(e))).ToList()" />
+        @if (_allTime.MyQuestions is { } mine && Auth.User is { } user)
+        {
+            @* Nog onder het minimum: je ontbreekt in de lijst, dus hier hoeveel vragen je nog nodig hebt. *@
+            <div class="card board-cta">
+                <Avatar Id="@user.AvatarId" User="@user.UserName" Size="38" />
+                <div class="board-cta-text">
+                    <b>Nog niet gerangschikt: @mine/@MonthRules.AllTimeMinQuestions vragen</b>
+                    <small>Daily, specials en online tellen allemaal mee.</small>
+                </div>
+                <a class="btn primary small" href="daily">Speel</a>
+            </div>
+        }
+        @if (_allTime.Entries.Count == 0)
+        {
+            <div class="card center muted">Nog niemand speelde @MonthRules.AllTimeMinQuestions vragen.</div>
+        }
+        else
+        {
+            <LeaderboardList ShowMovement="true"
+                             Entries="@_allTime.Entries.Select(e => new LeaderboardList.Row(e.Rank, e.UserName, e.AvatarId, e.Score, e.IsMe,
+                                 e.Change, Sub: AllTimeLabel(e))).ToList()" />
+            <p class="section-note board-legend"><span>Pijltjes: tegenover het begin van vandaag.</span></p>
+        }
         <p class="section-note">@_allTime.Explanation</p>
     }
 }
@@ -226,8 +243,7 @@ else
                     _online = await Api.GetOnlineLeaderboardAsync();
                     break;
                 case Tab.AllTime:
-                    // Verandert enkel bij een maandwissel: eens geladen blijft ze staan.
-                    _allTime ??= await Api.GetAllTimeRankingAsync();
+                    _allTime = await Api.GetAllTimeRankingAsync();
                     break;
                 default:
                     _today = await Api.GetTodayLeaderboardAsync();
@@ -249,10 +265,11 @@ else
         var (c, p) => $"{c} juist · {p} deels",
     };
 
-    // Onder de naam: hoelang je meedoet en wat je al won, bv. "2 maanden · 1 beker · 1 Gouden Bal".
+    // Onder de naam: hoeveel je speelde, je gemiddelde en wat je al won, bv. "412 vragen · 78% · 1 beker · 1 Gouden Bal".
     private static string AllTimeLabel(AllTimeEntry e) => string.Join(" · ", new[]
     {
-        e.Months == 1 ? "1 maand" : $"{e.Months} maanden",
+        $"{e.Questions} vragen",
+        $"{e.Average}%",
         e.Trophies switch { 0 => null, 1 => "1 beker", var n => $"{n} bekers" },
         e.GoldenBalls switch { 0 => null, 1 => "1 Gouden Bal", var n => $"{n} Gouden Ballen" },
     }.Where(p => p is not null));

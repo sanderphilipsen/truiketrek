@@ -26,6 +26,8 @@ public class QuizDbContext(DbContextOptions<QuizDbContext> options) : IdentityDb
     public DbSet<MatchAnswer> MatchAnswers => Set<MatchAnswer>();
     public DbSet<GoldenBall> GoldenBalls => Set<GoldenBall>();
     public DbSet<GoldenBallMonth> GoldenBallMonths => Set<GoldenBallMonth>();
+    public DbSet<AllTimeLeader> AllTimeLeaders => Set<AllTimeLeader>();
+    public DbSet<AllTimeDay> AllTimeDays => Set<AllTimeDay>();
 
     // Sleutels van de aanmeldcookies: in de database, zodat spelers na een deploy aangemeld blijven.
     public DbSet<DataProtectionKey> DataProtectionKeys => Set<DataProtectionKey>();

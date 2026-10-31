@@ -5,6 +5,9 @@
 .section-title:first-child { margin-top: 4px; }
 .section-note { color: rgba(255, 255, 255, .8); font-size: .85rem; margin: 8px 2px 0; }
 .my-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+/* Spelersprofiel: vijf tegels (met de dagen op 1 in all-time), iets krapper. */
+.my-stats.five { grid-template-columns: repeat(5, 1fr); gap: 6px; }
+.my-stats.five b { font-size: 1.15rem; }
 .my-stats div {
     background: var(--tile-bg);
     border-radius: 12px;

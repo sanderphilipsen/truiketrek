@@ -221,11 +221,16 @@
     background: var(--tile-bg); border: 1px solid var(--sb-line); border-radius: var(--radius);
     padding: 12px 14px; margin: 6px 0 12px;
 }
-.gat-head { display: flex; align-items: center; gap: 10px; padding-bottom: 10px; border-bottom: 1px solid var(--divider); }
+.gat-head { display: flex; align-items: center; gap: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--divider); }
 .gat-icon {
-    width: 36px; height: 36px; flex: none; display: grid; place-items: center; border-radius: 10px;
-    background: var(--surface-soft); color: var(--muted); font-size: 1.2rem;
+    width: 44px; height: 44px; flex: none; display: grid; place-items: center; border-radius: 12px;
+    background: var(--surface-soft); color: var(--accent); font-size: 1.4rem;
 }
+/* De speler is het onderwerp van de lijn: groot, met een klein label erboven. */
+.gat-who { display: flex; flex-direction: column; min-width: 0; }
+.gat-who small { color: var(--muted); font-size: .75rem; font-weight: 600; }
+.gat-player { font-size: 1.35rem; font-weight: 800; line-height: 1.15; overflow-wrap: anywhere; }
+.gat-player.unknown { color: var(--accent-text); letter-spacing: .15em; }
 .gat-line { list-style: none; margin: 8px 0 0; padding: 0; }
 .gat-stop {
     --dot: 14px;
@@ -257,6 +262,13 @@
 .gat-stop.loan .gat-dot::before {
     content: ""; position: absolute; right: 100%; top: 50%; width: 18px; border-top: 2px dashed var(--control-border);
 }
+
+/* Carrièrepad: clubs die de klok nog niet vrijgaf, als vage lege stations; een nieuwe club schuift in. */
+.gat-stop.hidden { min-height: 28px; opacity: .4; }
+.gat-stop.hidden .gat-dot { border-style: dashed; }
+.gat-stop.grow { animation: gat-grow .35s ease-out; }
+@keyframes gat-grow { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .gat-stop.grow { animation: none; } }
 
 /* Het gat: een groter, leeg station in het geel. */
 .gat-stop.gap { min-height: 48px; }

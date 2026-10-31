@@ -75,7 +75,7 @@ Elke dag is maximaal 1000 punten waard. De vragen voor de nieuwe types staan in 
 
 ### Klassementen
 
-Eén klassementscherm met vier tabbladen (zie [docs/backlog/002](docs/backlog/002-herwerking-klassementen.md) en [041](docs/backlog/041-all-time-klassement.md)). Dag en maand zijn de klassementen waar het om draait; all-time is een eregalerij:
+Eén klassementscherm met vier tabbladen (zie [docs/backlog/002](docs/backlog/002-herwerking-klassementen.md), [041](docs/backlog/041-all-time-klassement.md) en [044](docs/backlog/044-all-time-gemiddelde.md)). Dag en maand zijn de klassementen waar het om draait; all-time kijkt naar alles samen:
 
 - **Vandaag:** enkel de daily van vandaag.
 - **Maand:** daily en specials samen. Maandpunten = daily-scores + special-scores + podiumbonussen. Je kan bladeren naar vorige maanden.
@@ -84,7 +84,14 @@ Eén klassementscherm met vier tabbladen (zie [docs/backlog/002](docs/backlog/00
   - **Online telt niet meer mee** sinds oktober 2026 (`MonthRules.OnlineCountsUntil`). Oudere maanden houden hun oude telling (100 per wedstrijd + 100 per tegenstander die je achter je liet, 20 beste wedstrijden), zodat een afgelopen stand niet verschuift.
   - **Als de stand op tv:** de top 3 staat in een groene prijzenzone, en vanaf 10 spelers staan de onderste 3 in een rode degradatiezone (enkel een prikkel, zonder gevolg). In de lopende maand staat bij elke rij een pijltje tegenover de stand op het einde van gisteren (▲ gestegen, ▼ gezakt, – gelijk, • nieuw); een afgelopen maand is definitief en toont geen pijltjes. Jouw rij heeft een gele rand en het label "jij", en blijft boven- of onderaan in beeld plakken tot je ernaartoe scrolt.
 - **Online:** de Elo-rating van de online wedstrijden, los van de maand (`/api/leaderboard/online`).
-- **All-time** (pas zichtbaar vanaf 1 november 2026): de eindtotalen van alle afgesloten maanden vanaf oktober 2026 samen (`MonthRules.AllTimeFrom`, `/api/leaderboard/alltime`). De lopende maand telt pas mee als ze voorbij is, zodat de stand enkel op de 1e verandert. Onder de naam staan het aantal maanden, de bekers (top 3 van een maand) en de Gouden Ballen. Er zijn geen zones, geen pijltjes en geen beloning.
+- **All-time** (pas zichtbaar vanaf 1 november 2026; [AllTimeService.cs](src/VoetbalQuiz.Server/Services/AllTimeService.cs), `/api/leaderboard/alltime`): je gemiddelde per vraag × een bonus voor volume, over daily, specials en online vanaf oktober 2026 (`MonthRules.AllTimeFrom`). Alle getallen staan in `MonthRules.AllTime*`.
+  - Je staat erin vanaf 60 vragen. Zit je eronder, dan zie je bovenaan hoeveel vragen je al hebt.
+  - Score = kwaliteit × volume × 1000. Kwaliteit = (som van je scores per vraag + 60 × het gemiddelde van iedereen) / (je vragen + 60), met score per vraag = punten / maximum. Volume = 1 + 0,12 × log2(vragen / 60).
+  - Een vraag van een solo-type telt zoals bij de XP (`QuestionTypes.PlayedWeight`). Van een afgesloten daily of special telt elke vraag zodra je er één van begon (niet gespeeld = 0); van een lopende elke vraag die je begon (nog niet beantwoord = 0). De Academie telt niet mee.
+  - Online: gespeelde wedstrijden met minstens 2 spelers, ook als ze stopten omdat iedereen vertrok. Elke afgelopen vraag telt voor iedereen die meedeed (niet beantwoord of vertrokken = 0), met de basisscore zonder positiebonus en met half gewicht in het gemiddelde. Hoogstens 30 online vragen per dag. Derbyvragen tellen enkel voor het minimum, niet voor het gemiddelde of de volumebonus.
+  - De stand beweegt elke dag. De pijltjes vergelijken met de stand aan het begin van vandaag. Er zijn geen zones en geen beloning.
+  - Onder de naam staan je vragen, je gemiddelde, de bekers (top 3 van een maand) en de Gouden Ballen.
+  - Wie op het einde van een dag eerste stond, wordt vastgelegd in `AllTimeLeaders` (bij een gelijke stand allebei). Het spelersprofiel toont dat als "dagen 1e all-time".
 
 Specials houden hun eigen klassement op de specialpagina; hun punten tellen mee in de maand.
 

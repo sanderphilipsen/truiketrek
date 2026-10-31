@@ -67,23 +67,64 @@ public static class MonthRules
     }
 
     /// <summary>
-    /// Het all-time klassement telt de eindstanden van de afgesloten maanden op, vanaf deze maand: september 2026 had nog
-    /// de oude telling met online, zo staat iedereen met dezelfde regels in de stand.
+    /// All-time telt alle vragen vanaf deze dag: september 2026 had nog de oude telling met online, zo staat iedereen
+    /// met dezelfde regels in de stand.
     /// </summary>
     public static readonly DateOnly AllTimeFrom = OnlineCountsUntil;
 
-    /// <summary>All-time bestaat pas als de eerste maand afgesloten is (vanaf 1 november 2026).</summary>
+    /// <summary>De all-time tab bestaat pas als de eerste maand voorbij is (vanaf 1 november 2026).</summary>
     public static bool AllTimeOpen(DateOnly today) => today >= AllTimeFrom.AddMonths(1);
 
-    /// <summary>De maanden die in all-time tellen: vanaf <see cref="AllTimeFrom"/> tot en met vorige maand. De lopende maand telt niet.</summary>
+    /// <summary>De afgesloten maanden vanaf <see cref="AllTimeFrom"/>: daaruit komen de bekers en Gouden Ballen onder de naam.</summary>
     public static IEnumerable<(int Year, int Month)> AllTimeMonths(DateOnly today)
     {
         var thisMonth = new DateOnly(today.Year, today.Month, 1);
         for (var m = AllTimeFrom; m < thisMonth; m = m.AddMonths(1)) yield return (m.Year, m.Month);
     }
 
-    public const string AllTimeExplanation =
-        "All-time = je maandpunten van alle afgesloten maanden samen, vanaf oktober 2026. De lopende maand telt mee zodra ze voorbij is.";
+    // ---------- All-time: gemiddelde met een bonus voor volume (backlog 044) ----------
+
+    /// <summary>Pas vanaf zoveel gespeelde vragen (daily, specials en online samen) sta je in all-time.</summary>
+    public const int AllTimeMinQuestions = 60;
+
+    /// <summary>
+    /// Zoveel "vragen" aan het gemiddelde van iedereen tellen mee in je kwaliteit: wie weinig speelde, wordt naar het
+    /// gemiddelde getrokken, zodat een paar gelukstreffers je niet bovenaan zetten.
+    /// </summary>
+    public const double AllTimePriorWeight = 60;
+
+    /// <summary>Volume: elke verdubbeling van je aantal vragen (tegenover het minimum) is zoveel waard (0,12 = +12%).</summary>
+    public const double AllTimeVolumeWeight = 0.12;
+
+    /// <summary>
+    /// Een online vraag weegt zoveel in je gemiddelde (een daily-vraag 1): online kies je zelf de types en de
+    /// tegenstanders, en vragen kunnen terugkomen. Voor het minimum en het volume telt ze wel volledig (een derbyvraag
+    /// enkel voor het minimum).
+    /// </summary>
+    public const double AllTimeOnlineWeight = 0.5;
+
+    /// <summary>Zoveel online vragen per dag tellen hoogstens mee, zodat eindeloze partijtjes geen volume opleveren.</summary>
+    public const int AllTimeOnlinePerDay = 30;
+
+    /// <summary>Je kwaliteit (0–1): je gewogen gemiddelde, getrokken naar <paramref name="average"/> (dat van iedereen).</summary>
+    /// <param name="shares">De som van je gewogen scores per vraag (punten / maximum, maal het gewicht).</param>
+    /// <param name="weight">De som van de gewichten.</param>
+    public static double AllTimeQuality(double shares, double weight, double average) =>
+        (shares + AllTimePriorWeight * average) / (weight + AllTimePriorWeight);
+
+    /// <summary>De bonus voor volume: 1 op het minimum, +<see cref="AllTimeVolumeWeight"/> per verdubbeling.</summary>
+    public static double AllTimeVolume(double questions) =>
+        1 + AllTimeVolumeWeight * Math.Log2(Math.Max(1, questions / AllTimeMinQuestions));
+
+    /// <summary>De all-time score: kwaliteit × volume × 1000, afgerond.</summary>
+    public static int AllTimeScore(double shares, double weight, double questions, double average) =>
+        (int)Math.Round(1000 * AllTimeQuality(shares, weight, average) * AllTimeVolume(questions));
+
+    public static readonly string AllTimeExplanation =
+        $"All-time = je gemiddelde per vraag × een bonus voor hoeveel je speelt, vanaf oktober 2026. Daily, specials en " +
+        $"online tellen mee; je staat erin vanaf {AllTimeMinQuestions} vragen. Wie weinig speelde, wordt naar het gemiddelde " +
+        $"van iedereen getrokken. Twee keer zoveel vragen = +{AllTimeVolumeWeight * 100:0}%. Een online vraag weegt half in je " +
+        $"gemiddelde (zonder positiebonus, derby niet) en per dag tellen er hoogstens {AllTimeOnlinePerDay}.";
 
     public static string Explanation(int year, int month) =>
         (OnlineCounts(year, month)
@@ -119,11 +160,20 @@ public record MonthEntry(
 public record MonthRanking(string Title, int Year, int Month, string Explanation, List<MonthEntry> Entries, bool ShowMovement = false);
 
 /// <summary>
-/// Eén rij in het all-time klassement: de som van je maandtotalen, in hoeveel maanden je punten had,
-/// hoe vaak je in de top 3 van een maand eindigde (een beker) en hoe vaak bovenaan (de Gouden Bal).
+/// Eén rij in het all-time klassement: je score (zie <see cref="MonthRules.AllTimeScore"/>), je aantal vragen, je
+/// gemiddelde in procent, hoe vaak je in de top 3 van een maand eindigde (een beker) en hoe vaak bovenaan (de Gouden Bal).
+/// <paramref name="PreviousRank"/> is de plaats aan het begin van vandaag (null als je er toen nog niet in stond).
 /// </summary>
 public record AllTimeEntry(int Rank, string UserName, string? AvatarId, int Level, bool IsMe,
-    int Total, int Months, int Trophies, int GoldenBalls);
+    int Score, int Questions, int Average, int Trophies, int GoldenBalls, int? PreviousRank = null)
+{
+    /// <summary>Zoveel plaatsen gestegen sinds het begin van vandaag (negatief = gezakt, null = nieuw).</summary>
+    [JsonIgnore]
+    public int? Change => PreviousRank is { } p ? p - Rank : null;
+}
 
-/// <summary>Het all-time klassement over de afgesloten maanden (zie <see cref="MonthRules.AllTimeMonths"/>).</summary>
-public record AllTimeRanking(string Explanation, List<AllTimeEntry> Entries);
+/// <summary>
+/// Het all-time klassement. <paramref name="MyQuestions"/>: je eigen aantal vragen als je er nog niet in staat
+/// (onder <see cref="MonthRules.AllTimeMinQuestions"/>), anders null.
+/// </summary>
+public record AllTimeRanking(string Explanation, List<AllTimeEntry> Entries, int? MyQuestions = null);

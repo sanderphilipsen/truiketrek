@@ -222,26 +222,33 @@ public class QuestionPicker(QuizDbContext db, TimeProvider clock, ILogger<Questi
                 Blanks = type == QuestionType.Opstelling ? QuestionEngine.PickBlanks(i) : [],
             })
             .ToList();
-        if (type == QuestionType.Gat) await PlaceGatsAsync(questions);
+        if (type == QuestionType.Gat) await PlaceGatsAsync(questions, targets);
         return questions;
     }
 
     /// <summary>
     /// Het Gat: kiest per vraag het gat en de keuzes voor de hulplijn, met alle carrièrepaden als achtergrond (welke
     /// clubs bekend zijn, welke clubs naast elkaar voorkomen). Eén keer bij het samenstellen: zo krijgt iedereen hetzelfde.
+    /// Met een moeilijkheidsplan (daily, specials) krijgt elke vraag het gat dat speler en club samen het dichtst bij haar
+    /// doel brengt (de vragen staan, net als de doelen, van makkelijk naar moeilijk); online een gekende club.
     /// </summary>
-    private async Task PlaceGatsAsync(List<DailyQuestion> questions)
+    private async Task PlaceGatsAsync(List<DailyQuestion> questions, List<int>? targets)
     {
         var paths = (await db.QuizItems.Where(i => i.Type == QuestionType.Carriere && i.Status != PlayerStatus.Rejected)
                 .Select(i => i.Data).ToListAsync())
             .Select(QuestionEngine.Parse<CarriereData>).ToList();
         var counts = HetGat.ClubCounts(paths);
-        foreach (var q in questions)
+        var goals = targets?.Order().ToList();
+        foreach (var (q, n) in questions.Select((q, n) => (q, n)))
         {
             var d = QuestionEngine.Parse<CarriereData>(q.QuizItem!.Data);
-            var gap = HetGat.PickGap(d, counts, Random.Shared);
+            var player = q.QuizItem.Difficulty;
+            var gap = goals is not null && n < goals.Count
+                ? HetGat.PickGap(d, counts, player, goals[n], Random.Shared)
+                : HetGat.PickGap(d, counts, Random.Shared);
             q.Blanks = [gap];
             q.Choices = HetGat.PickChoices(d, gap, paths, Random.Shared);
+            q.Difficulty = QuestionRules.GatDifficulty(player, HetGat.ClubStars(d, gap, counts));
         }
     }
 

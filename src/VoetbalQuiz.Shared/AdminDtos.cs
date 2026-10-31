@@ -311,7 +311,9 @@ public record HeadToHead(
 public record PublicProfile(
     string UserName, string? AvatarId, LevelInfo Level, DateOnly MemberSince, bool IsMe,
     int DaysPlayed, int DaysWon, int BestDay, int Rating, int MatchesWon,
-    List<BadgeState> Badges, List<Trophy> Trophies, HeadToHead? VersusMe);
+    List<BadgeState> Badges, List<Trophy> Trophies, HeadToHead? VersusMe,
+    // Hoeveel dagen de speler op het einde van de dag eerste stond in all-time.
+    int DaysTopAllTime = 0);
 
 // ---------- Vragenbank en weekplanning ----------
 

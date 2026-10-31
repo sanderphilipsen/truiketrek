@@ -5,7 +5,8 @@ using VoetbalQuiz.Shared;
 namespace VoetbalQuiz.Server.Services;
 
 /// <summary>Badges, bekers per seizoen en het spelersprofiel met head-to-head.</summary>
-public class ProgressService(QuizDbContext db, TimeProvider clock, ResultsService results, OnlineService online, MonthRankingService ranking, GoldenBallService goldenBall)
+public class ProgressService(QuizDbContext db, TimeProvider clock, ResultsService results, OnlineService online, MonthRankingService ranking, GoldenBallService goldenBall,
+    AllTimeService allTime)
 {
     /// <summary>Alles wat we over één speler moeten weten om badges te bepalen.</summary>
     private record Facts(
@@ -123,7 +124,8 @@ public class ProgressService(QuizDbContext db, TimeProvider clock, ResultsServic
             user.UserName!, user.AvatarId, level, QuizClock.ToBrusselsDate(user.CreatedAt), user.Id == viewerId,
             facts.DaysPlayed, facts.DaysWon, facts.BestDay, rating, facts.MatchesWon,
             badges, trophies.OrderByDescending(t => t.Place == 1).ThenBy(t => t.Place).ToList(),
-            user.Id == viewerId ? null : await HeadToHeadAsync(viewerId, user.Id));
+            user.Id == viewerId ? null : await HeadToHeadAsync(viewerId, user.Id),
+            await allTime.DaysTopAsync(user.Id));
     }
 
     private async Task<(Facts Facts, List<BadgeState> Badges, List<Trophy> Trophies, int Rating)> BadgesAsync(string userId)

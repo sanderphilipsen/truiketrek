@@ -92,7 +92,8 @@ public static class QuestionEngine
                 var d = Data<CarriereData>(q);
                 var step = QuestionRules.CarriereVisible(elapsed, d.Clubs.Count);
                 return (d.Clubs.Take(step).ToList(),
-                    new QuestionView($"Welke {Speler(q)} had deze carrière?", Step: step, Steps: d.Clubs.Count));
+                    new QuestionView($"Welke {Speler(q)} had deze carrière?", Step: step, Steps: d.Clubs.Count,
+                        Gat: HetGat.Career(d, step, reveal: false)));
             }
             case QuestionType.NietBij:
             {
@@ -985,7 +986,9 @@ public static class QuestionEngine
         return q.Type switch
         {
             QuestionType.WieBenIk => baseResult with { AllHints = q.Player!.Hints },
-            QuestionType.Carriere => baseResult with { AllHints = Data<CarriereData>(q).Clubs },
+            QuestionType.Carriere => Data<CarriereData>(q) is var career
+                ? baseResult with { AllHints = career.Clubs, Gat = HetGat.Career(career, career.Clubs.Count, reveal: true) }
+                : baseResult,
             QuestionType.Gat => baseResult with
             {
                 Gat = HetGat.View(Data<CarriereData>(q), GatIndex(q), GatChoicesAsked(a) ? q.Choices : null, reveal: true),

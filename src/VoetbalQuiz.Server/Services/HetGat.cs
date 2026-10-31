@@ -215,6 +215,21 @@ public static partial class HetGat
         return pool[rng.Next(pool.Count)];
     }
 
+    /// <summary>Hoe bekend de club op plaats <paramref name="index"/> is, in sterren (zie <see cref="QuestionRules.GatClubStars"/>).</summary>
+    public static int ClubStars(CarriereData d, int index, IReadOnlyDictionary<string, int> counts) =>
+        QuestionRules.GatClubStars(counts.GetValueOrDefault(Key(Parse(d.Clubs[index]).Club)));
+
+    /// <summary>
+    /// Kiest het gat voor een gewenste moeilijkheid: de plaats waarvoor speler en club samen (zie
+    /// <see cref="QuestionRules.GatDifficulty"/>) het dichtst bij <paramref name="target"/> liggen; bij gelijkspel
+    /// willekeurig. -1 als het pad geen gat heeft.
+    /// </summary>
+    public static int PickGap(CarriereData d, IReadOnlyDictionary<string, int> counts, int playerStars, int target, Random rng) =>
+        Gaps(d).OrderBy(i => Math.Abs(QuestionRules.GatDifficulty(playerStars, ClubStars(d, i, counts)) - target))
+            .ThenBy(_ => rng.Next())
+            .DefaultIfEmpty(-1)
+            .First();
+
     /// <summary>
     /// De keuzes voor de hulplijn: de club van het gat en drie lokkers, geschud. Een goede lokker is een club die in andere
     /// paden naast de club van het gat of zijn buren staat (zelfde niveau, zelfde competitie), en nooit een club die al
@@ -262,4 +277,13 @@ public static partial class HetGat
         new(d.Answer,
             d.Clubs.Select(Parse).Select((s, i) => new GatStation(i == gap && !reveal ? null : s.Club, s.Years, s.Loan, i == gap)).ToList(),
             choices);
+
+    /// <summary>
+    /// Het Carrièrepad als dezelfde lijn: de eerste <paramref name="visible"/> clubs, zonder gat en zonder de speler (die
+    /// moet je raden), tenzij <paramref name="reveal"/>.
+    /// </summary>
+    public static GatView Career(CarriereData d, int visible, bool reveal) =>
+        new(reveal ? d.Answer : null,
+            d.Clubs.Take(visible).Select(Parse).Select(s => new GatStation(s.Club, s.Years, s.Loan, false)).ToList(),
+            null);
 }

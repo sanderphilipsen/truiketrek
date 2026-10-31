@@ -174,6 +174,56 @@ namespace VoetbalQuiz.Server.Data.Migrations
                     b.ToTable("AspNetUserTokens", (string)null);
                 });
 
+            modelBuilder.Entity("VoetbalQuiz.Server.Data.AllTimeDay", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("integer");
+
+                    NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("Id"));
+
+                    b.Property<DateOnly>("Date")
+                        .HasColumnType("date");
+
+                    b.Property<DateTime>("SettledAt")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("Date")
+                        .IsUnique();
+
+                    b.ToTable("AllTimeDays");
+                });
+
+            modelBuilder.Entity("VoetbalQuiz.Server.Data.AllTimeLeader", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("integer");
+
+                    NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("Id"));
+
+                    b.Property<DateOnly>("Date")
+                        .HasColumnType("date");
+
+                    b.Property<int>("Score")
+                        .HasColumnType("integer");
+
+                    b.Property<string>("UserId")
+                        .IsRequired()
+                        .HasColumnType("text");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("UserId");
+
+                    b.HasIndex("Date", "UserId")
+                        .IsUnique();
+
+                    b.ToTable("AllTimeLeaders");
+                });
+
             modelBuilder.Entity("VoetbalQuiz.Server.Data.Announcement", b =>
                 {
                     b.Property<int>("Id")
@@ -434,6 +484,9 @@ namespace VoetbalQuiz.Server.Data.Migrations
                         .HasColumnType("integer[]");
 
                     b.Property<int>("DailyChallengeId")
+                        .HasColumnType("integer");
+
+                    b.Property<int?>("Difficulty")
                         .HasColumnType("integer");
 
                     b.Property<int>("Number")
@@ -1270,6 +1323,17 @@ namespace VoetbalQuiz.Server.Data.Migrations
                         .HasForeignKey("UserId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
+                });
+
+            modelBuilder.Entity("VoetbalQuiz.Server.Data.AllTimeLeader", b =>
+                {
+                    b.HasOne("VoetbalQuiz.Server.Data.AppUser", "User")
+                        .WithMany()
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("User");
                 });
 
             modelBuilder.Entity("VoetbalQuiz.Server.Data.Attempt", b =>

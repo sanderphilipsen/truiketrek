@@ -47,8 +47,8 @@ public static class QuizEndpoints
             year is < 2000 or > 2100 || month is < 1 or > 12
                 ? Results.BadRequest(new ErrorResponse("Ongeldige maand."))
                 : Results.Ok(await ranking.GetAsync(user.UserId(), year, month)));
-        // All-time: de afgesloten maanden samen, pas vanaf 1 november 2026 (MonthRules.AllTimeOpen).
-        board.MapGet("/alltime", (ClaimsPrincipal user, MonthRankingService ranking) => ranking.GetAllTimeAsync(user.UserId()));
+        // All-time: gemiddelde met een bonus voor volume (backlog 044), pas vanaf 1 november 2026 (MonthRules.AllTimeOpen).
+        board.MapGet("/alltime", (ClaimsPrincipal user, AllTimeService allTime) => allTime.GetAsync(user.UserId()));
 
         // De maandwinnaars staan apart: zie /api/gouden-bal.
         app.MapGet("/api/stats", (ClaimsPrincipal user, ResultsService results) => results.GetStatsAsync(user.UserId()))

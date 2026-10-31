@@ -55,7 +55,24 @@
         <p>
             Nee. Sinds oktober 2026 tellen online wedstrijden niet meer mee voor het maandklassement; alleen dailies en specials
             tellen. Online heeft een eigen klassement met een rating, en uitgespeelde en gewonnen wedstrijden leveren wel XP en
-            badges op.
+            badges op. In het all-time klassement tellen ze wel mee.
+        </p>
+    </details>
+    <details>
+        <summary>Hoe werkt het all-time klassement?</summary>
+        <p>
+            All-time kijkt naar alles wat je speelde sinds oktober 2026: daily, specials en online. Je staat erin vanaf
+            @MonthRules.AllTimeMinQuestions vragen. Je score is je gemiddelde per vraag (je punten tegenover wat de vraag
+            waard was) maal een bonus voor hoeveel je speelt: twee keer zoveel vragen geeft +@(MonthRules.AllTimeVolumeWeight * 100)%.
+            Wie nog maar weinig speelde, wordt een beetje naar het gemiddelde van iedereen getrokken, zodat een paar
+            gelukstreffers je niet meteen bovenaan zetten. Zo kan een sterke speler die minder vaak speelt toch hoog eindigen.
+        </p>
+        <p>
+            Online telt een vraag half mee in je gemiddelde, zonder de bonus voor wie het eerst juist was, en per dag tellen
+            er hoogstens @MonthRules.AllTimeOnlinePerDay online vragen. Derbyvragen helpen je enkel aan de @MonthRules.AllTimeMinQuestions vragen, niet aan je gemiddelde of de bonus voor volume.
+            Van een daily of special die voorbij is, telt elke vraag zodra je eraan begon: wat je liet liggen, telt als 0.
+            De stand beweegt elke dag; de pijltjes tonen wie gestegen of gezakt is sinds het begin van de dag. Op je
+            spelersprofiel zie je hoeveel dagen je eerste stond.
         </p>
     </details>
     <details>

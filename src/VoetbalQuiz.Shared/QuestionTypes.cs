@@ -403,6 +403,23 @@ public static class QuestionRules
     /// </summary>
     public const int GatKnownClub = 3;
 
+    /// <summary>
+    /// Het Gat: hoe bekend de club van het gat is, in sterren. Hoe meer carrièrepaden de club hebben, hoe bekender:
+    /// minstens 30 paden = 1 ster (Anderlecht, Manchester United), 15 = 2, 8 = 3, 4 = 4, minder = 5 (SC Freiburg).
+    /// </summary>
+    public static readonly int[] GatClubStarPaths = [30, 15, 8, 4];
+
+    public static int GatClubStars(int paths)
+    {
+        for (var i = 0; i < GatClubStarPaths.Length; i++)
+            if (paths >= GatClubStarPaths[i]) return i + 1;
+        return Difficulty.Max;
+    }
+
+    /// <summary>Het Gat: de moeilijkheid van de vraag is het gemiddelde van de speler en de club, naar boven afgerond.</summary>
+    public static int GatDifficulty(int playerStars, int clubStars) =>
+        Difficulty.Clamp((int)Math.Round((Difficulty.Clamp(playerStars) + Difficulty.Clamp(clubStars)) / 2.0, MidpointRounding.AwayFromZero));
+
     /// <summary>Het Gat: 100 bij een bliksemsnel antwoord, 50 op de valreep, min strafpunten; de helft met de keuzes.</summary>
     public static int GatPoints(double elapsed, int wrongGuesses, bool choices)
     {
@@ -895,9 +912,10 @@ public record GatStation(string? Club, string Years, bool Loan, bool IsGap);
 
 /// <summary>
 /// Het Gat tijdens het spelen: de speler, zijn stations en, als de hulplijn gevraagd is, de keuzes (de juiste ertussen,
-/// in een vaste volgorde). Choices null = nog niet gevraagd.
+/// in een vaste volgorde). Choices null = nog niet gevraagd. Ook het Carrièrepad gebruikt deze lijn: dan is Player null
+/// tot na afloop (die moet je raden) en zijn er nog maar zoveel stations als de klok vrijgaf.
 /// </summary>
-public record GatView(string Player, List<GatStation> Stations, List<string>? Choices);
+public record GatView(string? Player, List<GatStation> Stations, List<string>? Choices);
 
 /// <summary>Een plaats in een opstelling zoals de speler hem ziet (Name null = nog in te vullen).</summary>
 public record LineupSlot(string Position, string? Name, bool IsBlank);

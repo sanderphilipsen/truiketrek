@@ -1,17 +1,37 @@
-@* Het Gat: de carrière als metrolijn, de recentste club bovenaan (de server geeft ze van oud naar nieuw). Een huurbeurt hangt als zijtak naast de lijn, het gat is
-   een leeg station met een vraagteken. Tijdens het spelen (QuestionPlay) en na afloop (QuestionAnswer, dan met de club). *@
+@* Het Gat en het Carrièrepad: de carrière als metrolijn, de recentste club bovenaan (de server geeft ze van oud naar nieuw).
+   Een huurbeurt hangt als zijtak naast de lijn, het gat is een leeg station met een vraagteken. Bij het Carrièrepad is de
+   speler het vraagteken en staan de clubs die de klok nog niet vrijgaf als lege stations bovenaan.
+   Tijdens het spelen (QuestionPlay) en na afloop (QuestionAnswer, dan met de club en de speler). *@
 
 @if (Gat is { } gat)
 {
-    <div class="gat" role="group" aria-label="Carrière van @gat.Player">
+    <div class="gat" role="group" aria-label="@(gat.Player is { } player ? $"Carrière van {player}" : Label)">
         <div class="gat-head">
             <span class="gat-icon" aria-hidden="true"><Icon Name="path" /></span>
-            <b>@gat.Player</b>
+            <div class="gat-who">
+                <small>@(gat.Player is null ? Label : "Carrière van")</small>
+                @if (gat.Player is { } name)
+                {
+                    <b class="gat-player">@name</b>
+                }
+                else
+                {
+                    <b class="gat-player unknown" aria-hidden="true">? ? ?</b>
+                }
+            </div>
         </div>
         <ol class="gat-line">
+            @for (var h = 0; h < Hidden; h++)
+            {
+                <li class="gat-stop hidden" @key="@("h" + h)">
+                    <span class="gat-dot" aria-hidden="true"></span>
+                    <span class="gat-club"><span class="sr-only">Nog niet onthulde club</span></span>
+                    <span class="gat-years"></span>
+                </li>
+            }
             @foreach (var (s, i) in gat.Stations.Select((s, i) => (s, i)).Reverse())
             {
-                <li class="gat-stop @(s.Loan ? "loan" : "") @(s.IsGap ? "gap" : "") @(s.IsGap && Reveal ? (Correct ? "gat-right" : "gat-wrong") : "")" @key="i">
+                <li class="gat-stop @(s.Loan ? "loan" : "") @(s.IsGap ? "gap" : "") @(s.IsGap && Reveal ? (Correct ? "gat-right" : "gat-wrong") : "") @(Growing ? "grow" : "")" @key="i">
                     <span class="gat-dot" aria-hidden="true">@(s.IsGap && s.Club is null ? "?" : "")</span>
                     <span class="gat-club">
                         @if (s.Club is null)
@@ -33,6 +53,15 @@
 
 @code {
     [Parameter] public GatView? Gat { get; set; }
+
+    /// <summary>Boven de naam zolang de speler nog te raden is (Carrièrepad), bv. "Welke speler had deze carrière?".</summary>
+    [Parameter] public string Label { get; set; } = "Wie had deze carrière?";
+
+    /// <summary>Carrièrepad: hoeveel clubs de klok nog moet vrijgeven (lege stations bovenaan).</summary>
+    [Parameter] public int Hidden { get; set; }
+
+    /// <summary>Carrièrepad tijdens het spelen: een nieuwe club schuift in met een animatie.</summary>
+    [Parameter] public bool Growing { get; set; }
 
     /// <summary>Na afloop: het gat is ingevuld en kleurt groen (juist) of rood (fout).</summary>
     [Parameter] public bool Reveal { get; set; }

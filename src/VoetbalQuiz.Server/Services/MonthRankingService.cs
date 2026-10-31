@@ -40,41 +40,8 @@ public class MonthRankingService(QuizDbContext db, TimeProvider clock, ResultsSe
         return new MonthRanking(DutchDates.MonthYear(year, month), year, month, MonthRules.Explanation(year, month), entries, current);
     }
 
-    /// <summary>
-    /// All-time: de eindstanden van de afgesloten maanden opgeteld (zie <see cref="MonthRules.AllTimeMonths"/>).
-    /// Een beker is een top 3 in een maand, een Gouden Bal een eerste plaats, met dezelfde regel als de prijzenkast.
-    /// </summary>
-    public async Task<AllTimeRanking> GetAllTimeAsync(string userId)
-    {
-        var sums = new Dictionary<string, (int Total, int Months, int Trophies, int GoldenBalls)>();
-        foreach (var (year, month) in MonthRules.AllTimeMonths(Today))
-        {
-            foreach (var e in Rank(await ComputeAsync(year, month)).Where(e => e.Total > 0))
-            {
-                var s = sums.GetValueOrDefault(e.UserName);
-                sums[e.UserName] = (s.Total + e.Total, s.Months + 1,
-                    s.Trophies + (e.Rank <= MonthRules.PrizeZone ? 1 : 0), s.GoldenBalls + (e.Rank == 1 ? 1 : 0));
-            }
-        }
-
-        var cards = await results.UserCardsAsync();
-        var names = await db.Users.ToDictionaryAsync(u => u.Id, u => u.UserName!);
-        var sorted = sums.OrderByDescending(s => s.Value.Total).ThenByDescending(s => s.Value.GoldenBalls)
-            .ThenByDescending(s => s.Value.Trophies).ThenBy(s => s.Key).ToList();
-        var entries = new List<AllTimeEntry>(sorted.Count);
-        for (var i = 0; i < sorted.Count; i++)
-        {
-            var (id, s) = (sorted[i].Key, sorted[i].Value);
-            // Gelijke totalen = gedeelde plaats, zoals in de maand.
-            var rank = i > 0 && entries[i - 1].Total == s.Total ? entries[i - 1].Rank : i + 1;
-            entries.Add(new AllTimeEntry(rank, names.GetValueOrDefault(id, "?"), cards.GetValueOrDefault(id)?.AvatarId,
-                cards.GetValueOrDefault(id)?.Level ?? 1, id == userId, s.Total, s.Months, s.Trophies, s.GoldenBalls));
-        }
-        return new AllTimeRanking(MonthRules.AllTimeExplanation, entries);
-    }
-
     /// <summary>Plaatsen toekennen aan de gesorteerde totalen: gelijke totalen = gedeelde plaats.</summary>
-    private static List<MonthEntry> Rank(List<MonthEntry> entries)
+    internal static List<MonthEntry> Rank(List<MonthEntry> entries)
     {
         var ranked = new List<MonthEntry>(entries.Count);
         for (var i = 0; i < entries.Count; i++)

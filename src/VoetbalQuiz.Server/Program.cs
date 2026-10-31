@@ -87,6 +87,7 @@ builder.Services.AddScoped<MatchService>();
 builder.Services.AddScoped<OnlineService>();
 builder.Services.AddScoped<MonthRankingService>();
 builder.Services.AddScoped<GoldenBallService>();
+builder.Services.AddScoped<AllTimeService>();
 builder.Services.AddScoped<AdminService>();
 builder.Services.AddScoped<PasswordResetService>();
 builder.Services.AddScoped<MemberEditService>();

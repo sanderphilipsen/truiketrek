@@ -42,6 +42,12 @@ public class DailyQuestion : IQuizQuestion
     /// <summary>Het Gat: de keuzes van de hulplijn, in de getoonde volgorde. Voor iedereen dezelfde.</summary>
     public List<string> Choices { get; set; } = [];
 
+    /// <summary>
+    /// De moeilijkheid van deze vraag als die afwijkt van die van de speler of de vraag. Het Gat: speler en club van het
+    /// gat samen (zie QuestionRules.GatDifficulty). Null = die van de speler of de vraag.
+    /// </summary>
+    public int? Difficulty { get; set; }
+
     /// <summary>Counter: de spelers (ids), in de volgorde waarin ze verschijnen.</summary>
     public List<int> CounterPlayerIds { get; set; } = [];
 
