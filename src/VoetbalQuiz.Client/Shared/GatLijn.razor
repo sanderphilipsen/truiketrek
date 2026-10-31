@@ -1,4 +1,4 @@
-@* Het Gat: de carrière als metrolijn, van boven naar beneden. Een huurbeurt hangt als zijtak naast de lijn, het gat is
+@* Het Gat: de carrière als metrolijn, de recentste club bovenaan (de server geeft ze van oud naar nieuw). Een huurbeurt hangt als zijtak naast de lijn, het gat is
    een leeg station met een vraagteken. Tijdens het spelen (QuestionPlay) en na afloop (QuestionAnswer, dan met de club). *@
 
 @if (Gat is { } gat)
@@ -9,7 +9,7 @@
             <b>@gat.Player</b>
         </div>
         <ol class="gat-line">
-            @foreach (var (s, i) in gat.Stations.Select((s, i) => (s, i)))
+            @foreach (var (s, i) in gat.Stations.Select((s, i) => (s, i)).Reverse())
             {
                 <li class="gat-stop @(s.Loan ? "loan" : "") @(s.IsGap ? "gap" : "") @(s.IsGap && Reveal ? (Correct ? "gat-right" : "gat-wrong") : "")" @key="i">
                     <span class="gat-dot" aria-hidden="true">@(s.IsGap && s.Club is null ? "?" : "")</span>
