@@ -209,6 +209,25 @@ public sealed class GatTests : IDisposable
     }
 
     [Fact]
+    public async Task A_career_path_and_a_gap_never_share_a_player_even_when_paths_run_short()
+    {
+        await _t.Admin.SaveScheduleAsync([new ScheduleDay(DayOfWeek.Saturday, QuestionType.Gat, [QuestionType.Carriere, QuestionType.Gat])]);
+        // Te weinig paden voor een volledige dag zonder overlap: dan liever een andere dag dan hetzelfde pad twee keer.
+        foreach (var item in _db.QuizItems.Where(i => i.Type == QuestionType.Carriere).OrderBy(i => i.Id).Skip(6))
+            item.Status = PlayerStatus.Rejected;
+        await _db.SaveChangesAsync();
+
+        string Player(DailyQuestion q) => QuestionEngine.Parse<CarriereData>(q.QuizItem!.Data).Answer;
+        for (var run = 0; run < 20; run++)
+        {
+            var questions = await _t.Picker.BuildDailyAsync(_t.Quiz.Today);
+            Assert.NotNull(questions);
+            var career = questions.Where(q => q.Type == QuestionType.Carriere).Select(Player).ToHashSet();
+            Assert.DoesNotContain(questions, q => q.Type == QuestionType.Gat && career.Contains(Player(q)));
+        }
+    }
+
+    [Fact]
     public async Task Every_real_career_path_with_a_gap_has_choices()
     {
         await new QuestionSeeder(_db, ServerContent.Environment(), NullLogger<QuestionSeeder>.Instance).SeedAsync();

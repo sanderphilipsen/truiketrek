@@ -329,10 +329,11 @@ public class QuestionPicker(QuizDbContext db, TimeProvider clock, ILogger<Questi
             .ToList();
 
         // Een fiche of makelaarsronde over een speler die de reeks (of online: de daily) al toont, liever niet. Zijn er te
-        // weinig andere, dan toch: een reeks met een kleine verklapper is beter dan geen reeks.
+        // weinig andere, dan toch: een reeks met een kleine verklapper is beter dan geen reeks. Carrièrepad en Het Gat
+        // nooit: dat is hetzelfde pad twee keer, het ene verklapt het andere volledig.
         if (avoidNames is { Count: > 0 }
             && ordered.Where(i => !QuestionEngine.SpoilerNames(type, i.Data).Any(avoidNames.Contains)).ToList() is var clean
-            && clean.Count >= count)
+            && (clean.Count >= count || type is QuestionType.Carriere or QuestionType.Gat))
             ordered = clean;
 
         // Is het antwoord het onderwerp (zie QuestionRules.AnswerIsSubject), dan nooit twee keer dezelfde speler of club op één dag.
