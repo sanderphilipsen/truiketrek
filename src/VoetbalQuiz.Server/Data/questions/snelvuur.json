@@ -11654,5 +11654,2936 @@
     ],
     "asOf": "2026-10-29",
     "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Bij welke club maakte Eden Hazard zijn profdebuut?",
+    "options": [
+      "Lille",
+      "Standard",
+      "Lens",
+      "Tubize"
+    ],
+    "correct": 0,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eden_Hazard"
+    ],
+    "tags": [
+      "rode-duivels"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Naar welke Turkse club trok Dries Mertens in 2022?",
+    "options": [
+      "Fenerbahçe",
+      "Trabzonspor",
+      "Beşiktaş",
+      "Galatasaray"
+    ],
+    "correct": 3,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dries_Mertens"
+    ],
+    "tags": [
+      "rode-duivels",
+      "turkije"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Wie werd in 2020 all-time topschutter van Napoli, voorbij Marek Hamšík?",
+    "options": [
+      "Lorenzo Insigne",
+      "Dries Mertens",
+      "Edinson Cavani",
+      "Gonzalo Higuaín"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dries_Mertens"
+    ],
+    "tags": [
+      "rode-duivels",
+      "italie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Bij welke Nederlandse club werd Jan Vertonghen opgeleid?",
+    "options": [
+      "Ajax",
+      "PSV",
+      "Feyenoord",
+      "AZ"
+    ],
+    "correct": 0,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jan_Vertonghen"
+    ],
+    "tags": [
+      "rode-duivels"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Naar welke Portugese club trok Jan Vertonghen in 2020?",
+    "options": [
+      "FC Porto",
+      "Sporting",
+      "Braga",
+      "Benfica"
+    ],
+    "correct": 3,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jan_Vertonghen"
+    ],
+    "tags": [
+      "rode-duivels",
+      "portugal"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Bij welke club sloot Jan Vertonghen in 2025 zijn spelerscarrière af?",
+    "options": [
+      "Club Brugge",
+      "Antwerp",
+      "Anderlecht",
+      "Beerschot"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jan_Vertonghen"
+    ],
+    "tags": [
+      "rode-duivels",
+      "anderlecht"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Bij welke Spaanse club speelde Toby Alderweireld in 2013-14?",
+    "options": [
+      "Atlético Madrid",
+      "Sevilla",
+      "Real Sociedad",
+      "Valencia"
+    ],
+    "correct": 0,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Toby_Alderweireld"
+    ],
+    "tags": [
+      "rode-duivels",
+      "spanje"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Naar welke Spaanse club trok Axel Witsel in 2022 transfervrij?",
+    "options": [
+      "Villarreal",
+      "Sevilla",
+      "Valencia",
+      "Atlético Madrid"
+    ],
+    "correct": 3,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Axel_Witsel"
+    ],
+    "tags": [
+      "rode-duivels",
+      "spanje"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Bij welke Chinese club speelde Axel Witsel van 2017 tot 2018?",
+    "options": [
+      "Shanghai SIPG",
+      "Tianjin Quanjian",
+      "Beijing Guoan",
+      "Guangzhou Evergrande"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Axel_Witsel"
+    ],
+    "tags": [
+      "rode-duivels"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Bij welke Chinese club speelde Marouane Fellaini vanaf 2019?",
+    "options": [
+      "Jiangsu Suning",
+      "Shanghai Shenhua",
+      "Shandong Luneng",
+      "Guangzhou Evergrande"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marouane_Fellaini"
+    ],
+    "tags": [
+      "rode-duivels"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Van welke Belgische club kwam Marouane Fellaini in 2008 naar Everton?",
+    "options": [
+      "Standard",
+      "Genk",
+      "Anderlecht",
+      "Club Brugge"
+    ],
+    "correct": 0,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marouane_Fellaini"
+    ],
+    "tags": [
+      "rode-duivels",
+      "standard"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke trainer haalde Marouane Fellaini in 2013 naar Manchester United?",
+    "options": [
+      "Alex Ferguson",
+      "Louis van Gaal",
+      "José Mourinho",
+      "David Moyes"
+    ],
+    "correct": 3,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marouane_Fellaini"
+    ],
+    "tags": [
+      "rode-duivels",
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke Braziliaan scoorde tegen België de 2-1 in de kwartfinale van het WK 2018?",
+    "options": [
+      "Neymar",
+      "Renato Augusto",
+      "Philippe Coutinho",
+      "Gabriel Jesus"
+    ],
+    "correct": 1,
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brazil_v_Belgium_(2018_FIFA_World_Cup)"
+    ],
+    "tags": [
+      "wk",
+      "rode-duivels"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Met welke score won België van Tunesië op het WK 2018?",
+    "options": [
+      "3-0",
+      "5-2",
+      "4-1",
+      "2-1"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_Group_G"
+    ],
+    "tags": [
+      "wk",
+      "rode-duivels"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Wie scoorde twee keer voor België tegen Panama op het WK 2018?",
+    "options": [
+      "Romelu Lukaku",
+      "Eden Hazard",
+      "Dries Mertens",
+      "Michy Batshuayi"
+    ],
+    "correct": 0,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_Group_G"
+    ],
+    "tags": [
+      "wk",
+      "rode-duivels",
+      "lukaku"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "In welke stad versloeg België Brazilië op het WK 2018?",
+    "options": [
+      "Moskou",
+      "Sint-Petersburg",
+      "Sotsji",
+      "Kazan"
+    ],
+    "correct": 3,
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brazil_v_Belgium_(2018_FIFA_World_Cup)"
+    ],
+    "tags": [
+      "wk",
+      "rode-duivels"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Wie zette België op voorsprong tegen Wales in de kwartfinale van EK 2016?",
+    "options": [
+      "Eden Hazard",
+      "Romelu Lukaku",
+      "Radja Nainggolan",
+      "Kevin De Bruyne"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2016_knockout_stage"
+    ],
+    "tags": [
+      "rode-duivels"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke Welshman scoorde tegen België op EK 2016 na een Cruijff-draai?",
+    "options": [
+      "Hal Robson-Kanu",
+      "Aaron Ramsey",
+      "Sam Vokes",
+      "Gareth Bale"
+    ],
+    "correct": 0,
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2016_knockout_stage"
+    ],
+    "tags": [
+      "rode-duivels"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Wie scoorde twee keer tegen Rusland in de eerste groepsmatch van EK 2020?",
+    "options": [
+      "Yannick Carrasco",
+      "Thomas Meunier",
+      "Eden Hazard",
+      "Romelu Lukaku"
+    ],
+    "correct": 3,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2020_Group_B"
+    ],
+    "tags": [
+      "rode-duivels",
+      "lukaku"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Wie scoorde de winnende 2-1 tegen Denemarken op EK 2020?",
+    "options": [
+      "Thorgan Hazard",
+      "Kevin De Bruyne",
+      "Dries Mertens",
+      "Romelu Lukaku"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2020_Group_B"
+    ],
+    "tags": [
+      "rode-duivels",
+      "de-bruyne"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Wie scoorde voor België in de kwartfinale tegen Italië op EK 2020?",
+    "options": [
+      "Kevin De Bruyne",
+      "Jérémy Doku",
+      "Romelu Lukaku",
+      "Youri Tielemans"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2020_knockout_stage"
+    ],
+    "tags": [
+      "rode-duivels",
+      "lukaku",
+      "italie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welk land versloeg België met 2-0 in de groepsfase van het WK 2022?",
+    "options": [
+      "Marokko",
+      "Canada",
+      "Kroatië",
+      "Japan"
+    ],
+    "correct": 0,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_F"
+    ],
+    "tags": [
+      "wk",
+      "rode-duivels"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Wie scoorde al in de tweede minuut tegen Roemenië op EK 2024?",
+    "options": [
+      "Romelu Lukaku",
+      "Kevin De Bruyne",
+      "Jérémy Doku",
+      "Youri Tielemans"
+    ],
+    "correct": 3,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2024_Group_E"
+    ],
+    "tags": [
+      "rode-duivels"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welk land ging Roberto Martínez na zijn periode bij België coachen?",
+    "options": [
+      "Spanje",
+      "Portugal",
+      "Mexico",
+      "Wales"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Roberto_Martínez"
+    ],
+    "tags": [
+      "rode-duivels",
+      "portugal"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Wie was aanvoerder van België op het WK 2018?",
+    "options": [
+      "Eden Hazard",
+      "Jan Vertonghen",
+      "Kevin De Bruyne",
+      "Vincent Kompany"
+    ],
+    "correct": 0,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eden_Hazard"
+    ],
+    "tags": [
+      "wk",
+      "rode-duivels"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welk rugnummer droeg Eden Hazard bij de Rode Duivels?",
+    "options": [
+      "7",
+      "10",
+      "11",
+      "17"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eden_Hazard"
+    ],
+    "tags": [
+      "rode-duivels"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Tegen welk land speelde Eden Hazard zijn laatste interland, op het WK 2022?",
+    "options": [
+      "Marokko",
+      "Canada",
+      "Japan",
+      "Kroatië"
+    ],
+    "correct": 3,
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eden_Hazard",
+      "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_F"
+    ],
+    "tags": [
+      "wk",
+      "rode-duivels"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "In welk jaar zette Eden Hazard een punt achter zijn spelerscarrière?",
+    "options": [
+      "2021",
+      "2022",
+      "2023",
+      "2024"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eden_Hazard"
+    ],
+    "tags": [
+      "rode-duivels",
+      "legende"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Bij welke Franse club speelde Divock Origi voor hij in 2014 naar Liverpool trok?",
+    "options": [
+      "Monaco",
+      "Lens",
+      "Lille",
+      "Marseille"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Divock_Origi"
+    ],
+    "tags": [
+      "rode-duivels",
+      "frankrijk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Van welke club kwam Michy Batshuayi in 2016 naar Chelsea?",
+    "options": [
+      "Marseille",
+      "Lyon",
+      "Standard",
+      "Monaco"
+    ],
+    "correct": 0,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Michy_Batshuayi"
+    ],
+    "tags": [
+      "rode-duivels",
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke Belg scoorde in mei 2017 bij West Bromwich het doelpunt dat Chelsea de titel bezorgde?",
+    "options": [
+      "Eden Hazard",
+      "Thibaut Courtois",
+      "Romelu Lukaku",
+      "Michy Batshuayi"
+    ],
+    "correct": 3,
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Michy_Batshuayi",
+      "https://en.wikipedia.org/wiki/2016–17_Chelsea_F.C._season"
+    ],
+    "tags": [
+      "rode-duivels",
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Bij welke Franse club brak Yannick Carrasco door?",
+    "options": [
+      "Lille",
+      "Monaco",
+      "PSG",
+      "Lyon"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yannick_Carrasco"
+    ],
+    "tags": [
+      "rode-duivels",
+      "frankrijk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke Belg scoorde in de Champions League-finale van 2016 voor Atlético tegen Real Madrid?",
+    "options": [
+      "Toby Alderweireld",
+      "Thibaut Courtois",
+      "Yannick Carrasco",
+      "Thomas Vermaelen"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016_UEFA_Champions_League_final"
+    ],
+    "tags": [
+      "rode-duivels",
+      "champions-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Bij welke Duitse club speelde Thomas Meunier van 2020 tot 2023?",
+    "options": [
+      "Dortmund",
+      "Bayern München",
+      "Schalke 04",
+      "RB Leipzig"
+    ],
+    "correct": 0,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Meunier"
+    ],
+    "tags": [
+      "rode-duivels",
+      "duitsland"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Naar welke club trok Youri Tielemans in 2017 bij Anderlecht weg?",
+    "options": [
+      "Lyon",
+      "Leicester City",
+      "Lille",
+      "Monaco"
+    ],
+    "correct": 3,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Youri_Tielemans"
+    ],
+    "tags": [
+      "rode-duivels",
+      "anderlecht"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Bij welke Belgische club maakte Jérémy Doku zijn profdebuut?",
+    "options": [
+      "Club Brugge",
+      "Anderlecht",
+      "Standard",
+      "Genk"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jérémy_Doku"
+    ],
+    "tags": [
+      "rode-duivels",
+      "anderlecht"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Van welke club kwam Leandro Trossard in 2023 naar Arsenal?",
+    "options": [
+      "Brighton",
+      "Leicester City",
+      "Crystal Palace",
+      "Genk"
+    ],
+    "correct": 0,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leandro_Trossard"
+    ],
+    "tags": [
+      "rode-duivels",
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Aan welke Nederlandse club leende Club Brugge Loïs Openda uit van 2020 tot 2022?",
+    "options": [
+      "Twente",
+      "Heerenveen",
+      "Groningen",
+      "Vitesse"
+    ],
+    "correct": 3,
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Loïs_Openda"
+    ],
+    "tags": [
+      "rode-duivels",
+      "club-brugge"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Van welke club kwam Amadou Onana in 2022 naar Everton?",
+    "options": [
+      "Hamburger SV",
+      "Zulte Waregem",
+      "Lille",
+      "Anderlecht"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Amadou_Onana"
+    ],
+    "tags": [
+      "rode-duivels",
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Naar welke Portugese club trok Zeno Debast in 2024 bij Anderlecht weg?",
+    "options": [
+      "Sporting",
+      "FC Porto",
+      "Braga",
+      "Benfica"
+    ],
+    "correct": 0,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zeno_Debast"
+    ],
+    "tags": [
+      "rode-duivels",
+      "anderlecht",
+      "portugal"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke bijnaam kreeg Marc Wilmots bij Schalke 04?",
+    "options": [
+      "Der Bomber",
+      "Der Kaiser",
+      "Der Titan",
+      "Das Kampfschwein"
+    ],
+    "correct": 3,
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://nl.wikipedia.org/wiki/Marc_Wilmots",
+      "https://de.wikipedia.org/wiki/Marc_Wilmots"
+    ],
+    "tags": [
+      "rode-duivels",
+      "legende"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Wiens kopbal werd op het WK 2002 tegen Brazilië ten onrechte afgekeurd?",
+    "options": [
+      "Wesley Sonck",
+      "Marc Wilmots",
+      "Bart Goor",
+      "Daniel Van Buyten"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_FIFA_World_Cup_knockout_stage"
+    ],
+    "tags": [
+      "wk",
+      "rode-duivels"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Tegen welk gastland speelde België 2-2 in zijn eerste groepsmatch van het WK 2002?",
+    "options": [
+      "Rusland",
+      "Zuid-Korea",
+      "Japan",
+      "Tunesië"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_FIFA_World_Cup_Group_H"
+    ],
+    "tags": [
+      "wk",
+      "rode-duivels"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Naar welke Italiaanse club trok Enzo Scifo in 1987 bij Anderlecht weg?",
+    "options": [
+      "Inter",
+      "Juventus",
+      "Roma",
+      "AC Milan"
+    ],
+    "correct": 0,
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Enzo_Scifo"
+    ],
+    "tags": [
+      "anderlecht",
+      "legende",
+      "italie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Bij welke club speelde Jan Ceulemans van 1978 tot 1992?",
+    "options": [
+      "Anderlecht",
+      "KV Mechelen",
+      "Standard",
+      "Club Brugge"
+    ],
+    "correct": 3,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jan_Ceulemans"
+    ],
+    "tags": [
+      "club-brugge",
+      "legende"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke Italiaanse topclub wees Jan Ceulemans in 1980 af om in Brugge te blijven?",
+    "options": [
+      "Juventus",
+      "AC Milan",
+      "Inter",
+      "Roma"
+    ],
+    "correct": 1,
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jan_Ceulemans",
+      "https://thesefootballtimes.co/2017/08/24/jan-ceulemans-and-the-route-to-belgiums-greatest/"
+    ],
+    "tags": [
+      "club-brugge",
+      "legende",
+      "italie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Met welke Nederlandse club won Eric Gerets in 1988 de Europacup I?",
+    "options": [
+      "PSV",
+      "Ajax",
+      "Feyenoord",
+      "AZ"
+    ],
+    "correct": 0,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eric_Gerets",
+      "https://en.wikipedia.org/wiki/1988_European_Cup_final"
+    ],
+    "tags": [
+      "legende",
+      "champions-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Bij welke Engelse club speelde Philippe Albert in de jaren negentig?",
+    "options": [
+      "Everton",
+      "Manchester United",
+      "Liverpool",
+      "Newcastle United"
+    ],
+    "correct": 3,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Philippe_Albert"
+    ],
+    "tags": [
+      "rode-duivels",
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Voor welke Duitse club speelde Émile Mpenza van 2000 tot 2003?",
+    "options": [
+      "Bayern München",
+      "Dortmund",
+      "Schalke 04",
+      "Leverkusen"
+    ],
+    "correct": 2,
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Émile_Mpenza"
+    ],
+    "tags": [
+      "rode-duivels",
+      "duitsland"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Met welke club won Daniel Van Buyten in 2013 de Champions League?",
+    "options": [
+      "Bayern München",
+      "Dortmund",
+      "Chelsea",
+      "Real Madrid"
+    ],
+    "correct": 0,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Daniel_Van_Buyten"
+    ],
+    "tags": [
+      "rode-duivels",
+      "champions-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Bij welke Portugese club speelde Michel Preud'homme vanaf 1994?",
+    "options": [
+      "Boavista",
+      "FC Porto",
+      "Sporting",
+      "Benfica"
+    ],
+    "correct": 3,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Michel_Preud'homme"
+    ],
+    "tags": [
+      "rode-duivels",
+      "portugal"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke club trainde Vincent Kompany van 2020 tot 2022?",
+    "options": [
+      "Club Brugge",
+      "Anderlecht",
+      "Genk",
+      "Standard"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vincent_Kompany"
+    ],
+    "tags": [
+      "anderlecht"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Van welke club kwam Hans Vanaken in 2015 naar Club Brugge?",
+    "options": [
+      "Genk",
+      "Sint-Truiden",
+      "Lokeren",
+      "KV Mechelen"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hans_Vanaken"
+    ],
+    "tags": [
+      "club-brugge"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Met welke trainer werd Club Brugge in 2022 kampioen?",
+    "options": [
+      "Alfred Schreuder",
+      "Carl Hoefkens",
+      "Philippe Clement",
+      "Ronny Deila"
+    ],
+    "correct": 0,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021–22_Club_Brugge_KV_season"
+    ],
+    "tags": [
+      "club-brugge",
+      "jupiler-pro-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Met welke trainer werd Club Brugge in 2024 kampioen?",
+    "options": [
+      "Carl Hoefkens",
+      "Alfred Schreuder",
+      "Scott Parker",
+      "Nicky Hayen"
+    ],
+    "correct": 3,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nicky_Hayen"
+    ],
+    "tags": [
+      "club-brugge",
+      "jupiler-pro-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke Engelse club schakelde Club Brugge uit in de achtste finales van de Champions League 2024-25?",
+    "options": [
+      "Arsenal",
+      "Aston Villa",
+      "Liverpool",
+      "Manchester City"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024–25_UEFA_Champions_League_knockout_phase"
+    ],
+    "tags": [
+      "club-brugge",
+      "champions-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Met welke trainer werd Anderlecht in 2017 kampioen?",
+    "options": [
+      "René Weiler",
+      "Besnik Hasi",
+      "Hein Vanhaezebrouck",
+      "John van den Brom"
+    ],
+    "correct": 0,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/René_Weiler"
+    ],
+    "tags": [
+      "anderlecht",
+      "jupiler-pro-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Met welke trainer werd Anderlecht in 2014 kampioen?",
+    "options": [
+      "Frank Vercauteren",
+      "René Weiler",
+      "Ariël Jacobs",
+      "Besnik Hasi"
+    ],
+    "correct": 3,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Besnik_Hasi"
+    ],
+    "tags": [
+      "anderlecht",
+      "jupiler-pro-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Met welke trainer werd Standard in 2008 na 25 jaar opnieuw kampioen?",
+    "options": [
+      "László Bölöni",
+      "Dominique D'Onofrio",
+      "Michel Preud'homme",
+      "Johan Boskamp"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Michel_Preud'homme"
+    ],
+    "tags": [
+      "standard",
+      "jupiler-pro-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Wie won de Gouden Schoen 2007?",
+    "options": [
+      "Steven Defour",
+      "Axel Witsel",
+      "Mbark Boussoufa",
+      "Marouane Fellaini"
+    ],
+    "correct": 0,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://nl.wikipedia.org/wiki/Gouden_Schoen_(België)"
+    ],
+    "tags": [
+      "gouden-schoen",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke Marokkaan won de Gouden Schoen in 2006 en 2010?",
+    "options": [
+      "Mehdi Carcela",
+      "Sofiane Hanni",
+      "Nacer Chadli",
+      "Mbark Boussoufa"
+    ],
+    "correct": 3,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://nl.wikipedia.org/wiki/Gouden_Schoen_(België)"
+    ],
+    "tags": [
+      "gouden-schoen",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke speler van Zulte Waregem won de Gouden Schoen 2013?",
+    "options": [
+      "Junior Malanda",
+      "Thorgan Hazard",
+      "Jens Naessens",
+      "Ibrahima Conté"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://nl.wikipedia.org/wiki/Gouden_Schoen_(België)"
+    ],
+    "tags": [
+      "gouden-schoen",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke Argentijn van Anderlecht won de Gouden Schoen 2011?",
+    "options": [
+      "Lucas Biglia",
+      "Nicolás Frutos",
+      "Matías Suárez",
+      "Cristian Leiva"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://nl.wikipedia.org/wiki/Gouden_Schoen_(België)"
+    ],
+    "tags": [
+      "gouden-schoen",
+      "anderlecht"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke Tanzaniaan werd in 2019 kampioen met Genk en trok daarna naar Aston Villa?",
+    "options": [
+      "Mbwana Samatta",
+      "Leandro Trossard",
+      "Paul Onuachu",
+      "Ruslan Malinovskyi"
+    ],
+    "correct": 0,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mbwana_Samatta"
+    ],
+    "tags": [
+      "jupiler-pro-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke ondernemer nam in 2018 Anderlecht over?",
+    "options": [
+      "Paul Gheysens",
+      "Roland Duchâtelet",
+      "Bart Verhaeghe",
+      "Marc Coucke"
+    ],
+    "correct": 3,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marc_Coucke"
+    ],
+    "tags": [
+      "anderlecht"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke Brighton-eigenaar nam in 2018 Union Sint-Gillis over?",
+    "options": [
+      "Daniel Levy",
+      "Tony Bloom",
+      "Stan Kroenke",
+      "Matthew Benham"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tony_Bloom"
+    ],
+    "tags": [
+      "jupiler-pro-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Tegen welke Duitse club strandde Union in de kwartfinale van de Europa League 2023?",
+    "options": [
+      "Bayer Leverkusen",
+      "Freiburg",
+      "Eintracht Frankfurt",
+      "VfB Stuttgart"
+    ],
+    "correct": 0,
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022–23_UEFA_Europa_League_knockout_phase"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "duitsland"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke club won de bekerfinale van 2023 tegen KV Mechelen?",
+    "options": [
+      "Union SG",
+      "Club Brugge",
+      "KAA Gent",
+      "Antwerp"
+    ],
+    "correct": 3,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Belgian_Cup_final"
+    ],
+    "tags": [
+      "beker-van-belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "In welk seizoen werden in de Belgische hoogste klasse de play-offs ingevoerd?",
+    "options": [
+      "2005-06",
+      "2009-10",
+      "2012-13",
+      "2015-16"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belgian_Pro_League"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Wat gebeurde er met de punten van de top zes bij de start van Play-off 1?",
+    "options": [
+      "Ze werden gewist",
+      "Ze werden verdubbeld",
+      "Ze werden gehalveerd",
+      "Ze bleven gelijk"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belgian_Pro_League"
+    ],
+    "tags": [
+      "jupiler-pro-league",
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke Belgische club noemt men 'Les Zèbres'?",
+    "options": [
+      "Charleroi",
+      "Standard",
+      "Eupen",
+      "Moeskroen"
+    ],
+    "correct": 0,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/R._Charleroi_S.C."
+    ],
+    "tags": [
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke club noemt men 'Malinwa'?",
+    "options": [
+      "Lierse",
+      "Beerschot",
+      "Racing Mechelen",
+      "KV Mechelen"
+    ],
+    "correct": 3,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/K.V._Mechelen"
+    ],
+    "tags": [
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke club noemt men 'De Kustboys'?",
+    "options": [
+      "Cercle Brugge",
+      "KV Oostende",
+      "KV Kortrijk",
+      "Club Brugge"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://nl.wikipedia.org/wiki/KV_Oostende"
+    ],
+    "tags": [
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke Belgische club noemt men 'Essevee'?",
+    "options": [
+      "Sint-Truiden",
+      "Lokeren",
+      "Zulte Waregem",
+      "Westerlo"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/S.V._Zulte_Waregem"
+    ],
+    "tags": [
+      "belgie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke club speelt op Stamford Bridge?",
+    "options": [
+      "Chelsea",
+      "Arsenal",
+      "Tottenham",
+      "Fulham"
+    ],
+    "correct": 0,
+    "difficulty": 1,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stamford_Bridge_(stadium)"
+    ],
+    "tags": [
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke club speelt in het Camp Nou?",
+    "options": [
+      "Real Madrid",
+      "Valencia",
+      "Espanyol",
+      "Barcelona"
+    ],
+    "correct": 3,
+    "difficulty": 1,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Camp_Nou"
+    ],
+    "tags": [
+      "spanje"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke club speelt in het Parc des Princes?",
+    "options": [
+      "Marseille",
+      "PSG",
+      "Monaco",
+      "Lyon"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Parc_des_Princes"
+    ],
+    "tags": [
+      "frankrijk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke club speelt in de Johan Cruijff ArenA?",
+    "options": [
+      "Ajax",
+      "PSV",
+      "Feyenoord",
+      "AZ"
+    ],
+    "correct": 0,
+    "difficulty": 1,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Johan_Cruyff_Arena"
+    ],
+    "tags": [],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke club speelt in het Estádio da Luz?",
+    "options": [
+      "FC Porto",
+      "Sporting",
+      "Braga",
+      "Benfica"
+    ],
+    "correct": 3,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Estádio_da_Luz"
+    ],
+    "tags": [
+      "portugal"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke club speelt in het Stade Vélodrome?",
+    "options": [
+      "Lyon",
+      "Nice",
+      "Marseille",
+      "Lille"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stade_Vélodrome"
+    ],
+    "tags": [
+      "frankrijk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke Real Madrid-legende droeg rugnummer 7 voor Cristiano Ronaldo?",
+    "options": [
+      "Raúl",
+      "Guti",
+      "Fernando Hierro",
+      "Iker Casillas"
+    ],
+    "correct": 0,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Raúl_(footballer)"
+    ],
+    "tags": [
+      "spanje"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Bij welke club speelde Francesco Totti zijn hele carrière?",
+    "options": [
+      "Lazio",
+      "Fiorentina",
+      "Napoli",
+      "AS Roma"
+    ],
+    "correct": 3,
+    "difficulty": 1,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Francesco_Totti"
+    ],
+    "tags": [
+      "italie",
+      "legende"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Bij welke club speelde Paolo Maldini zijn hele carrière?",
+    "options": [
+      "Inter",
+      "AC Milan",
+      "Juventus",
+      "Sampdoria"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paolo_Maldini"
+    ],
+    "tags": [
+      "italie",
+      "legende"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Met welke trainer werd Dortmund in 2011 en 2012 Duits kampioen?",
+    "options": [
+      "Thomas Tuchel",
+      "Lucien Favre",
+      "Jürgen Klopp",
+      "Ottmar Hitzfeld"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jürgen_Klopp"
+    ],
+    "tags": [
+      "duitsland",
+      "bundesliga"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke club werd van 2002 tot 2008 zeven keer op rij Frans kampioen?",
+    "options": [
+      "Lyon",
+      "Marseille",
+      "Bordeaux",
+      "PSG"
+    ],
+    "correct": 0,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Olympique_Lyonnais"
+    ],
+    "tags": [
+      "frankrijk",
+      "ligue-1"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke Nederlandse club won in 2002 de UEFA Cup?",
+    "options": [
+      "Ajax",
+      "PSV",
+      "AZ",
+      "Feyenoord"
+    ],
+    "correct": 3,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_UEFA_Cup_final"
+    ],
+    "tags": [],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke club won in 2023 de Europa League tegen AS Roma?",
+    "options": [
+      "Villarreal",
+      "Sevilla",
+      "Leverkusen",
+      "Juventus"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_League_final"
+    ],
+    "tags": [
+      "spanje"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke club won in 2021 de Europa League tegen Manchester United?",
+    "options": [
+      "Villarreal",
+      "Sevilla",
+      "Atalanta",
+      "Valencia"
+    ],
+    "correct": 0,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021_UEFA_Europa_League_final"
+    ],
+    "tags": [
+      "spanje"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke club won in 2023 de Conference League tegen Fiorentina?",
+    "options": [
+      "AZ",
+      "Olympiakos",
+      "AS Roma",
+      "West Ham United"
+    ],
+    "correct": 3,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_Conference_League_final"
+    ],
+    "tags": [
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke club won de Champions League-finale van 2006 tegen Arsenal?",
+    "options": [
+      "Real Madrid",
+      "AC Milan",
+      "Barcelona",
+      "Liverpool"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_UEFA_Champions_League_final"
+    ],
+    "tags": [
+      "champions-league",
+      "spanje"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke club won de Champions League-finale van 2007 tegen Liverpool?",
+    "options": [
+      "AC Milan",
+      "Inter",
+      "Chelsea",
+      "Barcelona"
+    ],
+    "correct": 0,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_UEFA_Champions_League_final"
+    ],
+    "tags": [
+      "champions-league",
+      "italie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Wie scoorde het enige doelpunt in de Champions League-finale van 2021?",
+    "options": [
+      "Mason Mount",
+      "Timo Werner",
+      "Kevin De Bruyne",
+      "Kai Havertz"
+    ],
+    "correct": 3,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021_UEFA_Champions_League_final"
+    ],
+    "tags": [
+      "champions-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Wie scoorde het enige doelpunt in de Champions League-finale van 2022?",
+    "options": [
+      "Karim Benzema",
+      "Vinícius Júnior",
+      "Luka Modrić",
+      "Rodrygo"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022_UEFA_Champions_League_final"
+    ],
+    "tags": [
+      "champions-league",
+      "spanje"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Tegen welke club won Real Madrid de Champions League-finale van 2024?",
+    "options": [
+      "Inter",
+      "Bayern München",
+      "Dortmund",
+      "PSG"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_UEFA_Champions_League_final"
+    ],
+    "tags": [
+      "champions-league",
+      "spanje"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke ex-PSG-speler kopte Bayern in 2020 naar de winst in de Champions League-finale tegen PSG?",
+    "options": [
+      "Kingsley Coman",
+      "Serge Gnabry",
+      "Thomas Müller",
+      "Robert Lewandowski"
+    ],
+    "correct": 0,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020_UEFA_Champions_League_final"
+    ],
+    "tags": [
+      "champions-league",
+      "duitsland"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke trainer won in 2012 als interim de Champions League met Chelsea?",
+    "options": [
+      "Rafael Benítez",
+      "André Villas-Boas",
+      "Guus Hiddink",
+      "Roberto Di Matteo"
+    ],
+    "correct": 3,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2012_UEFA_Champions_League_final"
+    ],
+    "tags": [
+      "champions-league",
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Wie trapte in 2012 de beslissende strafschop voor Chelsea in de Champions League-finale?",
+    "options": [
+      "Frank Lampard",
+      "Didier Drogba",
+      "Juan Mata",
+      "Ashley Cole"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2012_UEFA_Champions_League_final"
+    ],
+    "tags": [
+      "champions-league",
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke trainer won in 1995 de Champions League met Ajax?",
+    "options": [
+      "Louis van Gaal",
+      "Guus Hiddink",
+      "Johan Cruijff",
+      "Leo Beenhakker"
+    ],
+    "correct": 0,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1995_UEFA_Champions_League_final"
+    ],
+    "tags": [
+      "champions-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke club werd in 2025 Engels kampioen onder Arne Slot?",
+    "options": [
+      "Arsenal",
+      "Chelsea",
+      "Manchester City",
+      "Liverpool"
+    ],
+    "correct": 3,
+    "difficulty": 1,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024–25_Premier_League"
+    ],
+    "tags": [
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke club werd in 1995 Engels kampioen met Alan Shearer?",
+    "options": [
+      "Newcastle United",
+      "Manchester United",
+      "Blackburn Rovers",
+      "Leeds United"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994–95_FA_Premier_League"
+    ],
+    "tags": [
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Wie was van 1996 tot 2018 trainer van Arsenal?",
+    "options": [
+      "Arsène Wenger",
+      "George Graham",
+      "Unai Emery",
+      "Mikel Arteta"
+    ],
+    "correct": 0,
+    "difficulty": 1,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arsène_Wenger"
+    ],
+    "tags": [
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke club noemt men 'The Magpies'?",
+    "options": [
+      "Everton",
+      "Aston Villa",
+      "Leeds United",
+      "Newcastle United"
+    ],
+    "correct": 3,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newcastle_United_F.C."
+    ],
+    "tags": [
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke Londense club noemt men 'The Hammers'?",
+    "options": [
+      "Fulham",
+      "West Ham United",
+      "Chelsea",
+      "Crystal Palace"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/West_Ham_United_F.C."
+    ],
+    "tags": [
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke club noemt men 'De Godenzonen'?",
+    "options": [
+      "PSV",
+      "Feyenoord",
+      "Ajax",
+      "AZ"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://nl.wikipedia.org/wiki/AFC_Ajax"
+    ],
+    "tags": [],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke Portugese club noemt men 'Os Dragões'?",
+    "options": [
+      "FC Porto",
+      "Sporting",
+      "Braga",
+      "Benfica"
+    ],
+    "correct": 0,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Porto"
+    ],
+    "tags": [
+      "portugal"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welk land won het WK 2006?",
+    "options": [
+      "Frankrijk",
+      "Duitsland",
+      "Brazilië",
+      "Italië"
+    ],
+    "correct": 3,
+    "difficulty": 1,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup"
+    ],
+    "tags": [
+      "wk",
+      "italie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Tegen welk land won Spanje de WK-finale van 2010?",
+    "options": [
+      "Duitsland",
+      "Nederland",
+      "Argentinië",
+      "Uruguay"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_final"
+    ],
+    "tags": [
+      "wk",
+      "spanje"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Tegen welk land won Duitsland de WK-finale van 2014?",
+    "options": [
+      "Argentinië",
+      "Nederland",
+      "Brazilië",
+      "Frankrijk"
+    ],
+    "correct": 0,
+    "difficulty": 1,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_final"
+    ],
+    "tags": [
+      "wk",
+      "duitsland"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welk land verloor de WK-finale van 2018?",
+    "options": [
+      "Argentinië",
+      "België",
+      "Engeland",
+      "Kroatië"
+    ],
+    "correct": 3,
+    "difficulty": 1,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_final"
+    ],
+    "tags": [
+      "wk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welk land organiseerde het WK 2010?",
+    "options": [
+      "Brazilië",
+      "Duitsland",
+      "Zuid-Afrika",
+      "Marokko"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup"
+    ],
+    "tags": [
+      "wk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Wie trapte de beslissende strafschop voor Italië in de WK-finale van 2006?",
+    "options": [
+      "Fabio Grosso",
+      "Alessandro Del Piero",
+      "Andrea Pirlo",
+      "Francesco Totti"
+    ],
+    "correct": 0,
+    "difficulty": 4,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_final"
+    ],
+    "tags": [
+      "wk",
+      "italie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke Duitser werd met vijf goals topschutter en beste jonge speler van het WK 2010?",
+    "options": [
+      "Miroslav Klose",
+      "Lukas Podolski",
+      "Mesut Özil",
+      "Thomas Müller"
+    ],
+    "correct": 3,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_awards"
+    ],
+    "tags": [
+      "wk",
+      "duitsland"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Wie werd met acht goals topschutter van het WK 2002?",
+    "options": [
+      "Rivaldo",
+      "Ronaldo",
+      "Miroslav Klose",
+      "Christian Vieri"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_FIFA_World_Cup_awards"
+    ],
+    "tags": [
+      "wk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welk land eindigde derde op het WK 2022?",
+    "options": [
+      "Marokko",
+      "Nederland",
+      "Kroatië",
+      "Frankrijk"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_third_place_play-off"
+    ],
+    "tags": [
+      "wk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welk land won EK 2008?",
+    "options": [
+      "Spanje",
+      "Duitsland",
+      "Rusland",
+      "Turkije"
+    ],
+    "correct": 0,
+    "difficulty": 1,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2008"
+    ],
+    "tags": [
+      "spanje"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Wie scoorde het enige doelpunt in de EK-finale van 2008?",
+    "options": [
+      "David Villa",
+      "Xavi",
+      "Cesc Fàbregas",
+      "Fernando Torres"
+    ],
+    "correct": 3,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2008_final"
+    ],
+    "tags": [
+      "spanje"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Met welke score won Spanje de EK-finale van 2012 tegen Italië?",
+    "options": [
+      "1-0",
+      "2-0",
+      "3-1",
+      "4-0"
+    ],
+    "correct": 3,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2012_final"
+    ],
+    "tags": [
+      "spanje",
+      "italie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welk land won EK 2020 na strafschoppen tegen Engeland?",
+    "options": [
+      "Spanje",
+      "Italië",
+      "Denemarken",
+      "Frankrijk"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2020_final"
+    ],
+    "tags": [
+      "italie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke Italiaanse doelman werd speler van het toernooi op EK 2020?",
+    "options": [
+      "Gianluigi Donnarumma",
+      "Gianluigi Buffon",
+      "Salvatore Sirigu",
+      "Alex Meret"
+    ],
+    "correct": 0,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2020"
+    ],
+    "tags": [
+      "italie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke Spaanse tiener werd beste jonge speler van EK 2024?",
+    "options": [
+      "Pedri",
+      "Gavi",
+      "Nico Williams",
+      "Lamine Yamal"
+    ],
+    "correct": 3,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2024"
+    ],
+    "tags": [
+      "spanje"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Hoeveel wissels mag een ploeg sinds 2022-23 doen in een Premier League-wedstrijd?",
+    "options": [
+      "drie",
+      "vier",
+      "vijf",
+      "zes"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Substitute_(association_football)"
+    ],
+    "tags": [
+      "curiosa"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Op hoeveel meter van de doellijn ligt de strafschopstip?",
+    "options": [
+      "9 meter",
+      "11 meter",
+      "12 meter",
+      "16,5 meter"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Penalty_kick_(association_football)"
+    ],
+    "tags": [
+      "curiosa"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Hoe hoog is een officieel voetbaldoel?",
+    "options": [
+      "2,24 m",
+      "2,34 m",
+      "2,44 m",
+      "2,54 m"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Goal_(sports)"
+    ],
+    "tags": [
+      "curiosa"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Bij welke club speelde Johan Cruijff na zijn vertrek bij Ajax in 1973?",
+    "options": [
+      "Real Madrid",
+      "Feyenoord",
+      "Barcelona",
+      "Juventus"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Johan_Cruyff"
+    ],
+    "tags": [
+      "legende",
+      "spanje"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Bij welke Franse club speelde Ronaldinho voor zijn transfer naar Barcelona?",
+    "options": [
+      "PSG",
+      "Marseille",
+      "Lyon",
+      "Monaco"
+    ],
+    "correct": 0,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ronaldinho"
+    ],
+    "tags": [
+      "frankrijk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Van welke club kwam Cristiano Ronaldo in 2003 naar Manchester United?",
+    "options": [
+      "Benfica",
+      "FC Porto",
+      "Braga",
+      "Sporting"
+    ],
+    "correct": 3,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cristiano_Ronaldo"
+    ],
+    "tags": [
+      "portugal",
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Naar welke Saoedische club trok Cristiano Ronaldo eind 2022?",
+    "options": [
+      "Al-Hilal",
+      "Al-Nassr",
+      "Al-Ittihad",
+      "Al-Ahli"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cristiano_Ronaldo"
+    ],
+    "tags": [
+      "portugal"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Naar welke Amerikaanse club trok Lionel Messi in 2023?",
+    "options": [
+      "LA Galaxy",
+      "New York City FC",
+      "Inter Miami",
+      "LAFC"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lionel_Messi"
+    ],
+    "tags": [
+      "messi"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Hoeveel betaalde PSG in 2017 aan Barcelona voor Neymar, een wereldrecord?",
+    "options": [
+      "100 miljoen euro",
+      "180 miljoen euro",
+      "222 miljoen euro",
+      "250 miljoen euro"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Neymar"
+    ],
+    "tags": [
+      "frankrijk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Naar welke Saoedische club trok Neymar in 2023?",
+    "options": [
+      "Al-Hilal",
+      "Al-Nassr",
+      "Al-Ittihad",
+      "Al-Shabab"
+    ],
+    "correct": 0,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Neymar"
+    ],
+    "tags": [],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Bij welke Nederlandse club brak Zlatan Ibrahimović door?",
+    "options": [
+      "PSV",
+      "Feyenoord",
+      "AZ",
+      "Ajax"
+    ],
+    "correct": 3,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zlatan_Ibrahimović"
+    ],
+    "tags": [],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Van welke club kwam Luis Suárez in 2011 naar Liverpool?",
+    "options": [
+      "Groningen",
+      "Ajax",
+      "PSV",
+      "Nacional"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luis_Suárez"
+    ],
+    "tags": [
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke Engelsman kreeg op het WK 1998 rood tegen Argentinië na een trap naar Diego Simeone?",
+    "options": [
+      "David Beckham",
+      "Paul Scholes",
+      "Michael Owen",
+      "Paul Ince"
+    ],
+    "correct": 0,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Beckham"
+    ],
+    "tags": [
+      "wk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke Italiaanse aanvoerder werd in 2006 wereldkampioen en won daarna de Ballon d'Or?",
+    "options": [
+      "Paolo Maldini",
+      "Andrea Pirlo",
+      "Alessandro Nesta",
+      "Fabio Cannavaro"
+    ],
+    "correct": 3,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fabio_Cannavaro"
+    ],
+    "tags": [
+      "ballon-dor",
+      "italie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke Braziliaan won in 2007 de Ballon d'Or?",
+    "options": [
+      "Ronaldinho",
+      "Ronaldo",
+      "Kaká",
+      "Adriano"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Ballon_d'Or"
+    ],
+    "tags": [
+      "ballon-dor"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke trainer won met Barcelona in 2009 zes prijzen in één kalenderjaar?",
+    "options": [
+      "Pep Guardiola",
+      "Luis Enrique",
+      "Frank Rijkaard",
+      "Tito Vilanova"
+    ],
+    "correct": 0,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pep_Guardiola"
+    ],
+    "tags": [
+      "spanje"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke trainer won de Champions League met FC Porto én Inter?",
+    "options": [
+      "Carlo Ancelotti",
+      "Jupp Heynckes",
+      "Rafael Benítez",
+      "José Mourinho"
+    ],
+    "correct": 3,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/José_Mourinho"
+    ],
+    "tags": [
+      "champions-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke trainer won in 2005 de Champions League met Liverpool?",
+    "options": [
+      "Gérard Houllier",
+      "Rafael Benítez",
+      "Kenny Dalglish",
+      "Roy Hodgson"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_UEFA_Champions_League_final"
+    ],
+    "tags": [
+      "champions-league",
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke Duitser begon in januari 2025 als bondscoach van Engeland?",
+    "options": [
+      "Jürgen Klopp",
+      "Julian Nagelsmann",
+      "Thomas Tuchel",
+      "Hansi Flick"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Tuchel"
+    ],
+    "tags": [
+      "verenigd-koninkrijk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke bondscoach won met Spanje EK 2024?",
+    "options": [
+      "Luis de la Fuente",
+      "Vicente del Bosque",
+      "Luis Enrique",
+      "Julen Lopetegui"
+    ],
+    "correct": 0,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luis_de_la_Fuente"
+    ],
+    "tags": [
+      "spanje"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke bondscoach won met Brazilië het WK 2002?",
+    "options": [
+      "Carlos Alberto Parreira",
+      "Dunga",
+      "Tite",
+      "Luiz Felipe Scolari"
+    ],
+    "correct": 3,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luiz_Felipe_Scolari"
+    ],
+    "tags": [
+      "wk"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke bondscoach won met Italië het WK 2006?",
+    "options": [
+      "Giovanni Trapattoni",
+      "Marcello Lippi",
+      "Roberto Donadoni",
+      "Cesare Prandelli"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marcello_Lippi"
+    ],
+    "tags": [
+      "wk",
+      "italie"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Van welke club kwam Jude Bellingham in 2023 naar Real Madrid?",
+    "options": [
+      "Dortmund",
+      "Birmingham City",
+      "RB Leipzig",
+      "Liverpool"
+    ],
+    "correct": 0,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jude_Bellingham"
+    ],
+    "tags": [
+      "spanje"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Van welke club kwam Mohamed Salah in 2017 naar Liverpool?",
+    "options": [
+      "Chelsea",
+      "Fiorentina",
+      "Basel",
+      "AS Roma"
+    ],
+    "correct": 3,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mohamed_Salah"
+    ],
+    "tags": [
+      "premier-league"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Van welke club kwam Luka Modrić in 2012 naar Real Madrid?",
+    "options": [
+      "Dinamo Zagreb",
+      "Arsenal",
+      "Tottenham",
+      "Inter"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luka_Modrić"
+    ],
+    "tags": [
+      "spanje"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke club betaalde in 2019 126 miljoen euro aan Benfica voor João Félix?",
+    "options": [
+      "Atlético Madrid",
+      "Barcelona",
+      "Real Madrid",
+      "Chelsea"
+    ],
+    "correct": 0,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/João_Félix"
+    ],
+    "tags": [
+      "spanje",
+      "portugal"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "In welk land speelden de Red Flames in 2017 hun eerste EK?",
+    "options": [
+      "Engeland",
+      "Zwitserland",
+      "Zweden",
+      "Nederland"
+    ],
+    "correct": 3,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Women's_Euro_2017"
+    ],
+    "tags": [
+      "red-flames",
+      "vrouwen"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welk land won het WK voor vrouwen in 2019?",
+    "options": [
+      "Nederland",
+      "Verenigde Staten",
+      "Duitsland",
+      "Zweden"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019_FIFA_Women's_World_Cup"
+    ],
+    "tags": [
+      "vrouwen"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Welke Amerikaanse werd op het WK voor vrouwen van 2019 topschutter én beste speelster?",
+    "options": [
+      "Alex Morgan",
+      "Carli Lloyd",
+      "Megan Rapinoe",
+      "Rose Lavelle"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Megan_Rapinoe"
+    ],
+    "tags": [
+      "vrouwen"
+    ],
+    "checkedAt": "2026-10-29"
+  },
+  {
+    "question": "Bij welke club speelde Harry Kane voor zijn transfer naar Bayern?",
+    "options": [
+      "Tottenham",
+      "Arsenal",
+      "Leicester City",
+      "Manchester United"
+    ],
+    "correct": 0,
+    "difficulty": 1,
+    "status": "approved",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Kane"
+    ],
+    "tags": [
+      "premier-league",
+      "bundesliga"
+    ],
+    "checkedAt": "2026-10-29"
   }
 ]
