@@ -1655,13 +1655,13 @@
     "tags": ["rode-duivels","wk"], "checkedAt": "2026-11-04"
   },
   {
-    "question": "Vul deze tien spelers aan die voor zowel PSV als Club Brugge speelden (er zijn er nog meer; de hints wijzen er tien aan).",
+    "question": "Vul de tien recentste spelers aan die voor zowel PSV als Club Brugge speelden. Enkel wie in het eerste elftal zat telt mee (ook op huurbasis). Jeugdspelers tellen niet: Hans Vanaken speelde in de jeugd van PSV, maar staat dus niet in de lijst.",
     "rows": [
       { "label": "GHA · verdediger", "answer": "Eric Addo" },
-      { "label": "DEN · spits · jaren 80", "answer": "Kenneth Brylle" },
+      { "label": "BEL · linksback · 2026", "answer": "Matteo Dams" },
       { "label": "BEL · spits · WK 1990", "answer": "Marc Degryse" },
       { "label": "NED · spits · jaren 90", "answer": "René Eykelkamp" },
-      { "label": "NED · spits · jaren 70", "answer": "Ruud Geels" },
+      { "label": "BEL · doelman", "answer": "Yves Lenaerts" },
       { "label": "BEL · middenv. · 2000s", "answer": "Timmy Simons" },
       { "label": "ISL · aanvaller", "answer": "Eidur Gudjohnsen" },
       { "label": "BEL · vleugel", "answer": "Maxime Lestienne" },
@@ -1670,10 +1670,10 @@
     ],
     "names": [
       { "name": "Eric Addo", "aliases": ["Addo"] },
-      { "name": "Kenneth Brylle", "aliases": ["Brylle","Kenneth Brylle Larsen"] },
+      { "name": "Matteo Dams", "aliases": ["Dams"] },
       { "name": "Marc Degryse", "aliases": ["Degryse"] },
       { "name": "René Eykelkamp", "aliases": ["Eykelkamp","Rene Eykelkamp"] },
-      { "name": "Ruud Geels", "aliases": ["Geels"] },
+      { "name": "Yves Lenaerts", "aliases": ["Lenaerts"] },
       { "name": "Timmy Simons", "aliases": ["Simons","Timmy Simons"] },
       { "name": "Eidur Gudjohnsen", "aliases": ["Gudjohnsen","Guðjohnsen","Eiður Guðjohnsen","Eidur Gudjohnsen","Eiður Smári Guðjohnsen","Gudjonsen"] },
       { "name": "Maxime Lestienne", "aliases": ["Lestienne"] },
@@ -1681,7 +1681,7 @@
       { "name": "Noa Lang", "aliases": ["Lang"] }
     ],
     "difficulty": 4, "status": "approved",
-    "sources": ["https://www.clubbrugge.be/en/news/psv-club-brugge-de-club-facts","https://en.wikipedia.org/wiki/Ivan_Perišić","https://en.wikipedia.org/wiki/Noa_Lang","https://en.wikipedia.org/wiki/Maxime_Lestienne","https://en.wikipedia.org/wiki/Timmy_Simons","https://en.wikipedia.org/wiki/Marc_Degryse","https://en.wikipedia.org/wiki/Ruud_Geels","https://en.wikipedia.org/wiki/Eric_Addo","https://en.wikipedia.org/wiki/Kenneth_Brylle","https://en.wikipedia.org/wiki/Eiður_Smári_Guðjohnsen","https://nl.wikipedia.org/wiki/René_Eykelkamp"],
+    "sources": ["https://www.clubbrugge.be/en/news/psv-club-brugge-de-club-facts","https://en.wikipedia.org/wiki/Ivan_Perišić","https://en.wikipedia.org/wiki/Noa_Lang","https://en.wikipedia.org/wiki/Maxime_Lestienne","https://en.wikipedia.org/wiki/Timmy_Simons","https://en.wikipedia.org/wiki/Marc_Degryse","https://en.wikipedia.org/wiki/Eric_Addo","https://en.wikipedia.org/wiki/Matteo_Dams","https://sporza.be/nl/2026/08/22/belgische-versterking-in-de-defensie-club-brugge-haalt-matteo-dams-terug-naar-europa~1787386161402/","https://en.wikipedia.org/wiki/Yves_Lenaerts","https://www.psv.nl/media/artikel/alles-over-psv-treft-club-brugge-in-vorm","https://en.wikipedia.org/wiki/Eiður_Smári_Guðjohnsen","https://nl.wikipedia.org/wiki/René_Eykelkamp"],
     "tags": ["club-brugge","psv"], "checkedAt": "2026-11-04", "asOf": "2026-11-04"
   },
   {
