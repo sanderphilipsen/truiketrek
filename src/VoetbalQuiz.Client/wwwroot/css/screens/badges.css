@@ -5,10 +5,12 @@
 .trophies { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 8px; }
 .trophy-item { background: var(--tile-bg); border-radius: var(--radius); padding: 16px 6px 12px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 6px; border: 2px solid transparent; }
 .trophy-item.place-1 { border-color: var(--accent); background: linear-gradient(rgba(245, 196, 0, .14), rgba(245, 196, 0, .04)), var(--tile-bg); }
-/* De bal in goud, zilver of brons. */
-.trophy-icon { font-size: 3rem; line-height: 1; color: #c97a3a; }
-.trophy-item.place-1 .trophy-icon { color: var(--accent); filter: drop-shadow(0 0 6px rgba(245, 196, 0, .55)); }
+/* De beker (Shared/TrophyBall): een gegraveerde bal op een sokkel, in goud, zilver of brons via de tekstkleur. */
+.trophy-icon { display: flex; justify-content: center; line-height: 1; color: #c97a3a; }
+.trophy-item.place-1 .trophy-icon { color: var(--accent); }
 .trophy-item.place-2 .trophy-icon { color: #c5cbd1; }
+.trophy-ball { font-size: 4rem; }
+.trophy-item.place-1 .trophy-ball { filter: drop-shadow(0 0 6px rgba(245, 196, 0, .45)); }
 .trophy-month { font-weight: 700; font-size: .85rem; }
 
 /* Vaantjes = gewonnen specials: kleiner dan de bekers, een wimpel met het icoon van de special. */

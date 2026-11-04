@@ -1,0 +1,68 @@
+@* De beker in de prijzenkast (backlog 061): een glanzende bal in de tekstkleur (goud, zilver of brons) met gegraveerde
+   naden, op een sokkel met twee treden en een plaatje. Eén tekening, zodat bal en voet altijd in verhouding staan.
+   Decoratief: de betekenis staat in de tekst ernaast. *@
+<svg class="trophy-ball" viewBox="0 0 64 88" width="1em" height="1.375em" aria-hidden="true" focusable="false">
+    <defs>
+        <clipPath id="@($"{_id}-clip")"><circle cx="32" cy="31" r="30" /></clipPath>
+        <radialGradient id="@($"{_id}-shade")" cx="36%" cy="30%" r="75%">
+            <stop offset="0" stop-color="#fff" stop-opacity=".75" />
+            <stop offset=".22" stop-color="#fff" stop-opacity=".15" />
+            <stop offset=".6" stop-color="#000" stop-opacity="0" />
+            <stop offset="1" stop-color="#000" stop-opacity=".45" />
+        </radialGradient>
+    </defs>
+
+    @* Sokkel: een kelkje onder de bal, een steel, dan twee donkere treden met een metalen rand en een plaatje. *@
+    <path d="M23 57 L41 57 L36 64 L28 64 Z" fill="currentColor" />
+    <rect x="27" y="63" width="10" height="7" fill="currentColor" />
+    <rect x="27" y="63" width="3" height="7" fill="#000" fill-opacity=".2" />
+    <rect x="16" y="70" width="32" height="8" rx="1.5" fill="#2a1d12" />
+    <rect x="16" y="70" width="32" height="2" fill="currentColor" />
+    <rect x="10" y="77" width="44" height="11" rx="2" fill="#1f150d" />
+    <rect x="21" y="80.5" width="22" height="4" rx="1" fill="currentColor" fill-opacity=".85" />
+
+    @* De bal: effen metaal, de vlakken en naden als fijne gravure, dan licht en schaduw voor de bolling. *@
+    <circle cx="32" cy="31" r="30" fill="currentColor" />
+    <g clip-path="@($"url(#{_id}-clip)")">
+        <path d="@Engraving" fill="none" stroke="#000" stroke-opacity=".42" stroke-width="1.1" stroke-linejoin="round" />
+    </g>
+    <circle cx="32" cy="31" r="30" fill="@($"url(#{_id}-shade)")" />
+</svg>
+
+@code {
+    // Eén id per bal: een pagina toont er meerdere, en een gradiënt of clipPath wordt op id gevonden.
+    private readonly string _id = $"tb{Guid.NewGuid():N}"[..10];
+
+    private static readonly string Engraving = Build();
+
+    /// <summary>
+    /// De gravure, één keer berekend: een vijfhoek in het midden (straal 9), vijf aan de rand in de richting van zijn hoeken
+    /// (op afstand 27, met een punt naar het midden), en naden van elke hoek naar die punt en tussen buren.
+    /// </summary>
+    private static string Build()
+    {
+        const double cx = 32, cy = 31;
+        static (double X, double Y) At(double x, double y, double r, double deg) =>
+            (x + r * Math.Cos(deg * Math.PI / 180), y + r * Math.Sin(deg * Math.PI / 180));
+        static string P((double X, double Y) p) => FormattableString.Invariant($"{p.X:0.##},{p.Y:0.##}");
+        static string Polygon(IEnumerable<(double X, double Y)> pts) => "M" + string.Join(" L", pts.Select(P)) + " Z";
+
+        var center = Enumerable.Range(0, 5).Select(k => At(cx, cy, 9, -90 + 72 * k)).ToList();
+        var rims = Enumerable.Range(0, 5).Select(k =>
+        {
+            var angle = -90 + 72 * k;
+            var (x, y) = At(cx, cy, 27, angle);
+            // Hoek 0 wijst naar het midden; 1 en 4 liggen naar de buren toe.
+            return Enumerable.Range(0, 5).Select(j => At(x, y, 9, angle + 180 + 72 * j)).ToList();
+        }).ToList();
+
+        var parts = new List<string> { Polygon(center) };
+        parts.AddRange(rims.Select(Polygon));
+        for (var k = 0; k < 5; k++)
+        {
+            parts.Add($"M{P(center[k])} L{P(rims[k][0])}");          // van het midden naar de rand
+            parts.Add($"M{P(rims[k][4])} L{P(rims[(k + 1) % 5][1])}"); // tussen twee buren aan de rand
+        }
+        return string.Join(" ", parts);
+    }
+}

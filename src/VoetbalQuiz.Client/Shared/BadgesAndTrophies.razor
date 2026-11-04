@@ -16,7 +16,8 @@ else
         {
             @* Enkel de bal en de maand eronder; de naam van de bal staat er voor schermlezers bij. *@
             <div class="trophy-item place-@t.Place" title="@BallName(t.Place)">
-                <div class="trophy-icon"><Icon Name="soccer-ball" /></div>
+                @* Een echte trofee: de bal op een sokkel, in goud, zilver of brons. *@
+                <div class="trophy-icon" aria-hidden="true"><TrophyBall /></div>
                 <span class="sr-only">@BallName(t.Place)</span>
                 <span class="trophy-month">@t.Season.ToLowerInvariant()</span>
             </div>

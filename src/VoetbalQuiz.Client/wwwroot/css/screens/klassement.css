@@ -72,11 +72,14 @@
 /* Vier tabs op een gsm: iets krapper, zodat "All-time" nog naast de andere past. */
 .board-tabs button { padding: 10px 4px; font-size: .9rem; }
 
-/* Dagklassement: keuzeknoppen onder de datum als er die dag een special liep (backlog 059), zoals de filterchips. */
-.day-chips { display: flex; gap: 6px; flex-wrap: wrap; justify-content: center; margin: -4px 0 12px; }
-.day-chips button {
-    display: inline-flex; align-items: center; gap: 6px;
-    border: 0; border-radius: 999px; padding: 8px 14px; min-height: 36px; font-weight: 700; cursor: pointer;
-    background: var(--tile-bg); color: var(--text); box-shadow: inset 0 0 0 1px var(--sb-line);
+/* Dagklassement: wissel tussen de daily en de special van die dag (backlog 059). Er loopt nooit meer dan één special per dag,
+   dus altijd twee even brede helften, los van hoe lang de naam is; een lange naam wordt afgekapt. De gekozen helft is fel gevuld. */
+.day-switch { display: flex; gap: 4px; margin: -4px 0 12px; padding: 4px; background: rgba(255, 255, 255, .1); border-radius: 12px; }
+.day-switch button {
+    flex: 1 1 0; min-width: 0; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    border: 0; background: none; color: #fff; padding: 8px 10px; min-height: 38px; border-radius: 9px;
+    font-weight: 700; font-size: .88rem; cursor: pointer;
 }
-.day-chips button.on { background: var(--active-bg); color: #fff; box-shadow: inset 0 0 0 1.5px var(--control-border); }
+.day-switch button .icon { flex: none; }
+.day-switch button span.label { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.day-switch button.on { background: var(--accent); color: #1a1a1a; }

@@ -44,11 +44,12 @@ else if (_tab == Tab.Vandaag)
     </div>
     @if (Day is { Specials.Count: > 0 } day)
     {
-        <div class="day-chips" role="group" aria-label="Daily of special">
-            <button class="@(_special is null ? "on" : "")" aria-pressed="@(_special is null ? "true" : "false")" @onclick="() => GoDay(_date, null)">Daily</button>
-            @foreach (var s in day.Specials)
+        <div class="day-switch" role="group" aria-label="Daily of special">
+            <button class="@(_special is null ? "on" : "")" aria-pressed="@(_special is null ? "true" : "false")" @onclick="() => GoDay(_date, null)"><Icon Name="soccer-ball" /> <span class="label">Daily</span></button>
+            @* Nooit meer dan één special per dag: Daily en special zijn altijd twee helften. *@
+            @foreach (var s in day.Specials.Take(1))
             {
-                <button class="@(_special == s.Id ? "on" : "")" aria-pressed="@(_special == s.Id ? "true" : "false")" @onclick="() => GoDay(_date, s.Id)"><Icon Name="@s.Icon" /> @s.Name</button>
+                <button class="@(_special == s.Id ? "on" : "")" aria-pressed="@(_special == s.Id ? "true" : "false")" @onclick="() => GoDay(_date, s.Id)"><Icon Name="@s.Icon" /> <span class="label">@s.Name</span></button>
             }
         </div>
     }
