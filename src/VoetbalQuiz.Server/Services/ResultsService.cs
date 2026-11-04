@@ -335,6 +335,37 @@ public class ResultsService(QuizDbContext db, TimeProvider clock, IMemoryCache c
     }
 
     /// <summary>
+    /// Het dagklassement van een dag tot en met vandaag (backlog 059): vandaag zoals <see cref="GetDailyLeaderboardAsync"/>,
+    /// een afgelopen dag zoals in de academie (wie naspeelde staat erbij, zonder plaats). Met de specials die die dag liepen.
+    /// Een dag in de toekomst geeft null: daar valt niets te tonen, en zo lekt er niets.
+    /// </summary>
+    public async Task<DayBoard?> GetDayBoardAsync(string userId, DateOnly date)
+    {
+        var today = Today;
+        if (date > today) return null;
+
+        var dailies = db.DailyChallenges.Where(c => c.SpecialEventId == null);
+        var first = await dailies.MinAsync(c => (DateOnly?)c.Date) ?? today;
+
+        Leaderboard board;
+        if (date == today)
+            board = await GetDailyLeaderboardAsync(userId);
+        else if (await dailies.Where(c => c.Date == date).Select(c => (int?)c.Id).FirstOrDefaultAsync() is { } id)
+            board = await GetPastDayLeaderboardAsync(userId, id);
+        else
+            board = new Leaderboard("Klassement", null, []);
+
+        // Enkel specials met een eigen reeks: zonder reeks is er geen klassement.
+        var specials = await db.DailyChallenges
+            .Where(c => c.SpecialEventId != null && c.SpecialEvent!.StartDate <= date && c.SpecialEvent.EndDate >= date)
+            .OrderBy(c => c.SpecialEvent!.StartDate).ThenBy(c => c.SpecialEventId)
+            .Select(c => new DaySpecial(c.SpecialEventId!.Value, c.SpecialEvent!.Name, c.SpecialEvent.Icon))
+            .ToListAsync();
+
+        return new DayBoard(date, first, board, specials.DistinctBy(s => s.Id).ToList());
+    }
+
+    /// <summary>
     /// Het klassement van één special, met dezelfde volgorde als de dagwinnaar. Na afloop staan wie haar in de academie naspeelde erbij.
     /// Zolang ze loopt niet, ook niet als een admin een afgelopen special verlengt: dan kan er al nagespeeld zijn.
     /// </summary>

@@ -92,7 +92,7 @@
     .profile-side { position: sticky; top: 12px; }
     .profile-hero { flex-direction: column; text-align: center; }
     .profile-hero .level-line { justify-content: center; }
-    .profile-stats { grid-template-columns: 1fr 1fr; }
+    .profile-side .key-stats b { font-size: 1.6rem; }
 }
 .card-link { display: flex; align-items: center; justify-content: center; min-height: var(--tap); margin-top: 4px; font-weight: 700; font-size: .9rem; color: var(--sb-digit); text-decoration: none; }
 .home-card-head .card-link { margin-top: 0; white-space: nowrap; }

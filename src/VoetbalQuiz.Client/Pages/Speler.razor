@@ -25,13 +25,7 @@ else
         </div>
     </section>
 
-    <div class="my-stats five">
-        <div><b>@_p.DaysPlayed</b><small>dagen gespeeld</small></div>
-        <div><b>@_p.DaysWon</b><small>dagzeges</small></div>
-        <div><b>@_p.BestDay</b><small>beste dag</small></div>
-        <div><b>@_p.Rating</b><small>online rating</small></div>
-        <div><b>@_p.DaysTopAllTime</b><small>dagen 1e all-time</small></div>
-    </div>
+    <PlayerKeyStats Profile="_p" />
 
     @if (_p.VersusMe is { } h)
     {

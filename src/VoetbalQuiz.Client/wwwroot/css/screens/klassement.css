@@ -71,3 +71,12 @@
 
 /* Vier tabs op een gsm: iets krapper, zodat "All-time" nog naast de andere past. */
 .board-tabs button { padding: 10px 4px; font-size: .9rem; }
+
+/* Dagklassement: keuzeknoppen onder de datum als er die dag een special liep (backlog 059), zoals de filterchips. */
+.day-chips { display: flex; gap: 6px; flex-wrap: wrap; justify-content: center; margin: -4px 0 12px; }
+.day-chips button {
+    display: inline-flex; align-items: center; gap: 6px;
+    border: 0; border-radius: 999px; padding: 8px 14px; min-height: 36px; font-weight: 700; cursor: pointer;
+    background: var(--tile-bg); color: var(--text); box-shadow: inset 0 0 0 1px var(--sb-line);
+}
+.day-chips button.on { background: var(--active-bg); color: #fff; box-shadow: inset 0 0 0 1.5px var(--control-border); }

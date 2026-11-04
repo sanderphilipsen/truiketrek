@@ -1,0 +1,23 @@
+@* De drie cijfers die het verhaal van een speler vertellen (backlog 062), groot en met een icoon:
+   op het profiel van een andere speler en op je eigen spelersfiche. *@
+<div class="key-stats">
+    <div>
+        <Icon Name="calendar-check" Class="key-stat-icon" />
+        <b>@Profile.DaysPlayed</b>
+        <small>@(Profile.DaysPlayed == 1 ? "dag" : "dagen") gespeeld</small>
+    </div>
+    <div>
+        <Icon Name="crown-simple" Class="key-stat-icon" />
+        <b>@Profile.DaysWon</b>
+        <small>@(Profile.DaysWon == 1 ? "dagzege" : "dagzeges")</small>
+    </div>
+    <div>
+        <Icon Name="number-circle-one" Class="key-stat-icon" />
+        <b>@Profile.DaysTopAllTime</b>
+        <small>@(Profile.DaysTopAllTime == 1 ? "dag" : "dagen") 1e all-time</small>
+    </div>
+</div>
+
+@code {
+    [Parameter, EditorRequired] public PublicProfile Profile { get; set; } = null!;
+}

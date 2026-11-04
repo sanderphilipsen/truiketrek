@@ -26,9 +26,10 @@ else if (_p is null)
 else
 {
     var earned = _p.Badges.Count(b => b.Earned);
+    var cups = _p.Trophies.Count(t => t.IsCup);
     <section class="card badge-summary">
         <div class="badge-meter"><span style="width:@(earned * 100 / Math.Max(1, _p.Badges.Count))%"></span></div>
-        <p class="center"><b>@earned</b> / @_p.Badges.Count · @_p.Trophies.Count @(_p.Trophies.Count == 1 ? "beker" : "bekers")</p>
+        <p class="center"><b>@earned</b> / @_p.Badges.Count · @cups @(cups == 1 ? "beker" : "bekers")</p>
     </section>
 
     <BadgesAndTrophies Profile="_p" />

@@ -1,19 +1,42 @@
-@* Bekers (per seizoen en specials) en badges van een speler. *@
+@* De prijzenkast van een speler (backlog 061): bovenaan en groot de bekers (de gouden, zilveren en bronzen bal van het
+   maandpodium), daaronder de vaantjes van gewonnen specials, dan de badges. *@
+@{
+    var cups = Profile.Trophies.Where(t => t.IsCup).ToList();
+    var pennants = Profile.Trophies.Where(t => !t.IsCup).ToList();
+}
 <h2 class="section-title">Bekers</h2>
-@if (Profile.Trophies.Count == 0)
+@if (cups.Count == 0)
 {
-    <div class="card center muted">Nog geen bekers. Eindig in de top 3 van een maand of win een special!</div>
+    <div class="card center muted">Nog geen bekers. Eindig in de top @MonthRules.PrizeZone van een maand: de eerste wint de Gouden Bal.</div>
 }
 else
 {
     <div class="trophies">
-        @foreach (var t in Profile.Trophies)
+        @foreach (var t in cups)
         {
-            <div class="trophy-item place-@t.Place">
-                <div class="trophy-icon" aria-label="@(t.Place switch { 1 => "eerste", 2 => "tweede", _ => "derde" })"><Icon Name="@(t.Place == 1 ? "trophy" : "medal")" /></div>
-                <b>@(t.Kind switch { TrophyKind.Month => "Maand", TrophyKind.Daily => "Daily", _ => "Special" })</b>
-                <small class="cap">@t.Season</small>
-                <small>@t.Points pnt</small>
+            @* Enkel de bal en de maand eronder; de naam van de bal staat er voor schermlezers bij. *@
+            <div class="trophy-item place-@t.Place" title="@BallName(t.Place)">
+                <div class="trophy-icon"><Icon Name="soccer-ball" /></div>
+                <span class="sr-only">@BallName(t.Place)</span>
+                <span class="trophy-month">@t.Season.ToLowerInvariant()</span>
+            </div>
+        }
+    </div>
+}
+
+@if (pennants.Count > 0)
+{
+    <h2 class="section-title">Vaantjes</h2>
+    <div class="pennants">
+        @foreach (var t in pennants)
+        {
+            <div class="pennant">
+                <div class="pennant-flag"><Icon Name="@(t.Icon ?? "flag-pennant")" /></div>
+                <b>@t.Season</b>
+                @if (t.Date is { } d)
+                {
+                    <small>@d.Day @DutchDates.Month(d.Month).ToLowerInvariant() @d.Year</small>
+                }
             </div>
         }
     </div>
@@ -34,4 +57,6 @@ else
 
 @code {
     [Parameter, EditorRequired] public PublicProfile Profile { get; set; } = null!;
+
+    private static string BallName(int place) => place switch { 1 => "Gouden Bal", 2 => "Zilveren Bal", _ => "Bronzen Bal" };
 }

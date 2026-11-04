@@ -175,6 +175,48 @@ public sealed class SpecialAndProgressTests : IDisposable
     }
 
     [Fact]
+    public async Task Day_board_can_go_back_to_a_past_day_and_lists_the_specials_of_that_day()
+    {
+        var first = _quiz.Today;
+        await PlayAllAsync(_me, null, correct: true);
+        var halloween = await HalloweenAsync();
+        await PlayAllAsync(_friend, halloween, correct: true);
+        _clock.Advance(TimeSpan.FromDays(1));
+        await PlayAllAsync(_friend, null, correct: false);
+
+        // Gisteren: enkel de daily van die dag (Sander), met de special als keuzeknop.
+        var yesterday = await _results.GetDayBoardAsync(_friend, first);
+        Assert.NotNull(yesterday);
+        Assert.Equal(first, yesterday.FirstDate);
+        Assert.Equal("sander", Assert.Single(yesterday.Board.Entries).UserName);
+        var special = Assert.Single(yesterday.Specials);
+        Assert.Equal((halloween, "Halloween Special"), (special.Id, special.Name));
+
+        // Vandaag: de daily van vandaag (Tom), zonder special.
+        var today = await _results.GetDayBoardAsync(_friend, _quiz.Today);
+        Assert.Equal("tom", Assert.Single(today!.Board.Entries).UserName);
+        Assert.Empty(today.Specials);
+
+        // Een dag zonder daily is leeg; een dag in de toekomst geeft niets (geen lek).
+        Assert.Empty((await _results.GetDayBoardAsync(_me, first.AddDays(-5)))!.Board.Entries);
+        Assert.Null(await _results.GetDayBoardAsync(_me, _quiz.Today.AddDays(1)));
+    }
+
+    [Fact]
+    public async Task A_won_special_is_a_pennant_not_a_cup()
+    {
+        var halloween = await HalloweenAsync();
+        await PlayAllAsync(_me, halloween, correct: true);
+        _clock.Advance(TimeSpan.FromDays(1));
+
+        var profile = await _progress.GetProfileAsync(_me, "sander");
+        var pennant = Assert.Single(profile.Trophies, t => t.Kind == TrophyKind.Special);
+        Assert.False(pennant.IsCup);
+        Assert.False(string.IsNullOrEmpty(pennant.Icon)); // het icoon van de special, voor op het vaantje
+        Assert.NotNull(pennant.Date);
+    }
+
+    [Fact]
     public async Task Profile_shows_badges_trophies_and_head_to_head()
     {
         // Oktober: ik win elke dag van Tom.

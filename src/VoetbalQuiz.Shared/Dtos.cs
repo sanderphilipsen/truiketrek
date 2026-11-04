@@ -211,6 +211,15 @@ public record MyStats(
     int FirstHintHits, int CurrentStreak, int LongestStreak);
 
 /// <summary>Eén record in de eregalerij, bv. "Meeste dagzeges".</summary>
+/// <summary>Een special die op een bepaalde dag liep: een keuzeknop onder de datum in het dagklassement (backlog 059).</summary>
+public record DaySpecial(int Id, string Name, string Icon);
+
+/// <summary>
+/// Het dagklassement van één dag (vandaag of vroeger, backlog 059), met de specials die die dag liepen
+/// en de eerste dag met een daily, zodat de navigatie weet hoe ver ze terug kan.
+/// </summary>
+public record DayBoard(DateOnly Date, DateOnly FirstDate, Leaderboard Board, List<DaySpecial> Specials);
+
 public record StatCard(string Icon, string Title, string Caption, string UserName, string? AvatarId, string Value, bool IsMe);
 
 public record HardQuestion(string PlayerName, int CorrectPercent, int Attempts);

@@ -5,9 +5,6 @@
 .section-title:first-child { margin-top: 4px; }
 .section-note { color: rgba(255, 255, 255, .8); font-size: .85rem; margin: 8px 2px 0; }
 .my-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
-/* Spelersprofiel: vijf tegels (met de dagen op 1 in all-time), iets krapper. */
-.my-stats.five { grid-template-columns: repeat(5, 1fr); gap: 6px; }
-.my-stats.five b { font-size: 1.15rem; }
 .my-stats div {
     background: var(--tile-bg);
     border-radius: 12px;
@@ -18,6 +15,22 @@
 }
 .my-stats b { font-size: 1.3rem; }
 .my-stats small { color: var(--muted); font-size: .7rem; line-height: 1.2; }
+
+/* Spelersprofiel en spelersfiche (Shared/PlayerKeyStats): drie grote tegels, het cijfer springt eruit (backlog 062). */
+.key-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 12px; }
+.key-stats div {
+    background: var(--tile-bg);
+    border-radius: var(--radius);
+    padding: 14px 6px 12px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+}
+.key-stats .key-stat-icon { font-size: 1.3rem; color: var(--sb-digit); margin-bottom: 2px; }
+.key-stats b { font-size: 2rem; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.key-stats small { color: var(--muted); font-size: .75rem; line-height: 1.2; }
 
 .hall { display: grid; gap: 8px; }
 .record { display: flex; align-items: center; gap: 12px; background: var(--tile-bg); border-radius: 12px; padding: 12px 14px; }

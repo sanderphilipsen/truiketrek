@@ -312,8 +312,8 @@ public class ProgressService(QuizDbContext db, TimeProvider clock, ResultsServic
     // ---------- Seizoenen en bekers ----------
 
     /// <summary>
-    /// Elke afgelopen maand is een seizoen: de top 3 van het maandklassement (daily + specials) krijgt een beker.
-    /// Wie een special wint, krijgt ook een beker.
+    /// Elke afgelopen maand is een seizoen: de top 3 van het maandklassement (daily + specials) krijgt een beker,
+    /// een gouden, zilveren of bronzen bal. Wie een special wint, krijgt een vaantje (geen beker, backlog 061).
     /// </summary>
     public async Task<Dictionary<string, List<Trophy>>> TrophiesAsync()
     {
@@ -336,10 +336,10 @@ public class ProgressService(QuizDbContext db, TimeProvider clock, ResultsServic
 
         var specialWins = await db.DailyChallenges
             .Where(c => c.SpecialEventId != null && c.WinnerUserId != null)
-            .Select(c => new { c.Winner!.UserName, c.SpecialEvent!.Name, c.WinnerPoints })
+            .Select(c => new { c.Winner!.UserName, c.SpecialEvent!.Name, c.SpecialEvent.Icon, c.SpecialEvent.EndDate, c.WinnerPoints })
             .ToListAsync();
-        foreach (var w in specialWins)
-            Add(w.UserName!, new Trophy(TrophyKind.Special, w.Name, 1, w.WinnerPoints ?? 0));
+        foreach (var w in specialWins.OrderBy(w => w.EndDate))
+            Add(w.UserName!, new Trophy(TrophyKind.Special, w.Name, 1, w.WinnerPoints ?? 0, w.Icon, w.EndDate));
 
         return trophies;
     }

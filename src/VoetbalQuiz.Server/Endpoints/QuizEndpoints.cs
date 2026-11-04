@@ -41,6 +41,11 @@ public static class QuizEndpoints
         var board = app.MapGroup("/api/leaderboard").RequireAuthorization();
 
         board.MapGet("/today", (ClaimsPrincipal user, ResultsService results) => results.GetDailyLeaderboardAsync(user.UserId()));
+        // Dagklassement van vandaag of een afgelopen dag, met de specials van die dag (backlog 059). Niet in de toekomst.
+        board.MapGet("/day/{date}", async (DateOnly date, ClaimsPrincipal user, ResultsService results) =>
+            await results.GetDayBoardAsync(user.UserId(), date) is { } day
+                ? Results.Ok(day)
+                : Results.BadRequest(new ErrorResponse("Die dag is nog niet gespeeld.")));
         board.MapGet("/special/{id:int}", (int id, ClaimsPrincipal user, ResultsService results) => results.GetSpecialLeaderboardAsync(user.UserId(), id));
         board.MapGet("/online", (ClaimsPrincipal user, OnlineService online) => online.GetRatingLeaderboardAsync(user.UserId()));
         board.MapGet("/month/{year:int}/{month:int}", async (int year, int month, ClaimsPrincipal user, MonthRankingService ranking) =>

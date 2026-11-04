@@ -128,6 +128,7 @@ public class ApiClient(HttpClient http)
     private record CreatedId(int Id);
 
     public Task<Leaderboard> GetTodayLeaderboardAsync() => GetAsync<Leaderboard>("api/leaderboard/today");
+    public Task<DayBoard> GetDayBoardAsync(DateOnly date) => GetAsync<DayBoard>($"api/leaderboard/day/{date:yyyy-MM-dd}");
     public Task<Leaderboard> GetSpecialLeaderboardAsync(int specialId) => GetAsync<Leaderboard>($"api/leaderboard/special/{specialId}");
     public Task<MonthRanking> GetMonthRankingAsync(int year, int month) => GetAsync<MonthRanking>($"api/leaderboard/month/{year}/{month}");
     public Task<AllTimeRanking> GetAllTimeRankingAsync() => GetAsync<AllTimeRanking>("api/leaderboard/alltime");

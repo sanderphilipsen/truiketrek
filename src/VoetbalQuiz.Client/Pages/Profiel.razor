@@ -40,18 +40,13 @@ else
 
             @if (_public is not null)
             {
-                <div class="my-stats profile-stats">
-                    <div><b>@_public.DaysPlayed</b><small>@(_public.DaysPlayed == 1 ? "dag" : "dagen") gespeeld</small></div>
-                    <div><b>@_public.DaysWon</b><small>dagzeges</small></div>
-                    <div><b>@_public.BestDay</b><small>beste dag</small></div>
-                    <div><b>@_public.Rating</b><small>online rating</small></div>
-                </div>
+                <PlayerKeyStats Profile="_public" />
 
                 var earned = _public.Badges.Where(b => b.Earned).ToList();
                 <a class="card badge-teaser" href="badges">
                     <div class="teaser-text">
                         <b><Icon Name="medal" Class="sb-icon" /> @earned.Count/@_public.Badges.Count badges</b>
-                        <small class="muted">@_public.Trophies.Count @(_public.Trophies.Count == 1 ? "beker" : "bekers") · @(earned.Count == 0 ? "bekijk wat je kan verdienen" : "bekijk ze allemaal")</small>
+                        <small class="muted">@_public.Trophies.Count(t => t.IsCup) @(_public.Trophies.Count(t => t.IsCup) == 1 ? "beker" : "bekers") · @(earned.Count == 0 ? "bekijk wat je kan verdienen" : "bekijk ze allemaal")</small>
                         @if (earned.Count > 0)
                         {
                             <div class="teaser-icons">

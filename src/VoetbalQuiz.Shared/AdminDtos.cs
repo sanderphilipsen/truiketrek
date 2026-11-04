@@ -301,10 +301,18 @@ public enum BadgeTier { Brons, Zilver, Goud }
 
 public record BadgeState(string Id, string Icon, string Name, string Description, BadgeTier Tier, bool Earned, string? Progress);
 
-/// <summary>Month = top 3 van het maandklassement (Daily/Online bleven voor oude gegevens).</summary>
+/// <summary>Month = top 3 van het maandklassement (Daily/Online bleven voor oude gegevens); Special = een gewonnen special.</summary>
 public enum TrophyKind { Daily, Special, Month }
 
-public record Trophy(TrophyKind Kind, string Season, int Place, int Points);
+/// <summary>
+/// Een prijs in de prijzenkast (backlog 061). Het maandpodium is een beker: een gouden, zilveren of bronzen bal.
+/// Een gewonnen special is géén beker maar een vaantje, met het icoon en de laatste dag van de special.
+/// </summary>
+public record Trophy(TrophyKind Kind, string Season, int Place, int Points, string? Icon = null, DateOnly? Date = null)
+{
+    /// <summary>Hoort bij de bekers (de ballen van het maandpodium); false = een vaantje.</summary>
+    public bool IsCup => Kind != TrophyKind.Special;
+}
 
 public record HeadToHead(
     int DailyDaysTogether, int MyDailyWins, int TheirDailyWins, int DailyDraws,
