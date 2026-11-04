@@ -67,6 +67,8 @@ public static class PlayerTags
         ("anderlecht", "Speelde bij Anderlecht"),
         ("club-brugge", "Speelde bij Club Brugge"),
         ("standard", "Speelde bij Standard"),
+        ("genk", "Speelde bij Genk"),
+        ("psv", "Speelde bij PSV"),
         ("oranje", "Nederlander"),
         ("legende", "Legende (klassieker)"),
         ("wk", "WK-geschiedenis"),

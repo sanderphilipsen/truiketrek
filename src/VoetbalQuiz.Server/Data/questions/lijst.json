@@ -1503,5 +1503,275 @@
     "difficulty": 4, "status": "approved",
     "sources": ["https://en.wikipedia.org/wiki/Pichichi_Trophy", "https://en.wikipedia.org/wiki/2025%E2%80%9326_La_Liga"],
     "tags": ["la-liga", "spanje"], "checkedAt": "2026-10-26"
+  },
+  {
+    "question": "Vul de tien meest gecapte Rode Duivels aller tijden aan (in willekeurige volgorde).",
+    "rows": [
+      { "label": "DF · debuut 2007", "answer": "Jan Vertonghen" },
+      { "label": "MF · debuut 2008", "answer": "Axel Witsel" },
+      { "label": "FW · debuut 2010", "answer": "Romelu Lukaku" },
+      { "label": "DF · debuut 2009", "answer": "Toby Alderweireld" },
+      { "label": "MF · debuut 2010", "answer": "Kevin De Bruyne" },
+      { "label": "MF · debuut 2008", "answer": "Eden Hazard" },
+      { "label": "GK · debuut 2011", "answer": "Thibaut Courtois" },
+      { "label": "FW · debuut 2011", "answer": "Dries Mertens" },
+      { "label": "MF · debuut 1977", "answer": "Jan Ceulemans" },
+      { "label": "DF · debuut 2001", "answer": "Timmy Simons" }
+    ],
+    "names": [
+      { "name": "Jan Vertonghen", "aliases": ["Vertonghen","Jan Vertonghen"] },
+      { "name": "Axel Witsel", "aliases": ["Witsel"] },
+      { "name": "Romelu Lukaku", "aliases": ["Lukaku","Rom Lukaku","Big Rom"] },
+      { "name": "Toby Alderweireld", "aliases": ["Alderweireld","Toby"] },
+      { "name": "Kevin De Bruyne", "aliases": ["De Bruyne","Debruyne","KDB","Kevin Debruyne"] },
+      { "name": "Eden Hazard", "aliases": ["Hazard"] },
+      { "name": "Thibaut Courtois", "aliases": ["Courtois"] },
+      { "name": "Dries Mertens", "aliases": ["Mertens","Dries","Ciro Mertens"] },
+      { "name": "Jan Ceulemans", "aliases": ["Ceulemans","Jan Ceulemans"] },
+      { "name": "Timmy Simons", "aliases": ["Simons","Timmy"] }
+    ],
+    "difficulty": 2, "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/Belgium_national_football_team_records_and_statistics","https://en.wikipedia.org/wiki/List_of_Belgium_international_footballers"],
+    "tags": ["rode-duivels"], "checkedAt": "2026-11-04", "asOf": "2026-11-04"
+  },
+  {
+    "question": "Vul de tien jongste debutanten ooit bij de Rode Duivels aan (met hun leeftijd bij hun debuut).",
+    "rows": [
+      { "label": "1e · 16j 19d · FW", "answer": "Fernand Nisot" },
+      { "label": "2e · 16j 187d · DF", "answer": "Anthony Vanden Borre" },
+      { "label": "3e · 16j 294d · FW", "answer": "Romelu Lukaku" },
+      { "label": "4e · 17j 17d · FW", "answer": "Paul Van Himst" },
+      { "label": "5e · 17j 20d · MF", "answer": "Jorthy Mokio" },
+      { "label": "6e · 17j 154d · FW", "answer": "Jean Capelle" },
+      { "label": "7e · 17j 200d · DF", "answer": "Joseph Musch" },
+      { "label": "8e · 17j 252d · MF", "answer": "Nathan De Cat" },
+      { "label": "9e · 17j 262d · MF", "answer": "Zakaria Bakkali" },
+      { "label": "10e · 17j 314d · DF", "answer": "Vincent Kompany" }
+    ],
+    "names": [
+      { "name": "Fernand Nisot", "aliases": ["Nisot"] },
+      { "name": "Anthony Vanden Borre", "aliases": ["Vanden Borre","Vandenborre","Van den Borre"] },
+      { "name": "Romelu Lukaku", "aliases": ["Lukaku","Big Rom"] },
+      { "name": "Paul Van Himst", "aliases": ["Van Himst","Vanhimst","Pol Van Himst","Polle Van Himst"] },
+      { "name": "Jorthy Mokio", "aliases": ["Mokio"] },
+      { "name": "Jean Capelle", "aliases": ["Capelle"] },
+      { "name": "Joseph Musch", "aliases": ["Musch","Joseph Musch"] },
+      { "name": "Nathan De Cat", "aliases": ["De Cat","Decat"] },
+      { "name": "Zakaria Bakkali", "aliases": ["Bakkali"] },
+      { "name": "Vincent Kompany", "aliases": ["Kompany","Vince Kompany"] }
+    ],
+    "difficulty": 5, "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/Belgium_national_football_team_records_and_statistics"],
+    "tags": ["rode-duivels"], "checkedAt": "2026-11-04", "asOf": "2026-11-04"
+  },
+  {
+    "question": "Vul de tien Belgen aan met de meeste wedstrijden in de Premier League (stand begin november 2026).",
+    "rows": [
+      { "label": "1e · 288 wedstr.", "answer": "Kevin De Bruyne" },
+      { "label": "2e · 280 wedstr.", "answer": "Christian Benteke" },
+      { "label": "3e · 278 wedstr.", "answer": "Romelu Lukaku" },
+      { "label": "4e · 265 wedstr.", "answer": "Vincent Kompany" },
+      { "label": "5e · 260 wedstr.", "answer": "Marouane Fellaini" },
+      { "label": "6e · ±250 wedstr.", "answer": "Youri Tielemans" },
+      { "label": "7e-8e · 245 wedstr.", "answer": "Eden Hazard" },
+      { "label": "7e-8e · 245 · keeper", "answer": "Simon Mignolet" },
+      { "label": "9e · 243 wedstr.", "answer": "Mousa Dembélé" },
+      { "label": "10e · 239 wedstr.", "answer": "Leandro Trossard" }
+    ],
+    "names": [
+      { "name": "Kevin De Bruyne", "aliases": ["De Bruyne","De Bruyn","KDB","Kevin De Bruyn"] },
+      { "name": "Christian Benteke", "aliases": ["Benteke"] },
+      { "name": "Romelu Lukaku", "aliases": ["Lukaku","Rom Lukaku","Big Rom"] },
+      { "name": "Vincent Kompany", "aliases": ["Kompany","Vince Kompany"] },
+      { "name": "Marouane Fellaini", "aliases": ["Fellaini"] },
+      { "name": "Youri Tielemans", "aliases": ["Tielemans","Youri Tielemans"] },
+      { "name": "Eden Hazard", "aliases": ["Hazard"] },
+      { "name": "Simon Mignolet", "aliases": ["Mignolet"] },
+      { "name": "Mousa Dembélé", "aliases": ["Dembélé","Dembele","Mousa Dembele","Moussa Dembélé","Moussa Dembele"] },
+      { "name": "Leandro Trossard", "aliases": ["Trossard"] }
+    ],
+    "difficulty": 3, "status": "approved",
+    "sources": ["https://www.statmuse.com/fc/ask/belgium-players-with-most-premier-league-appearances-and-goals","https://onefootball.com/en/news/de-bruyne-becomes-belgian-with-most-premier-league-appearances-40939271"],
+    "tags": ["premier-league","rode-duivels"], "checkedAt": "2026-11-04", "asOf": "2026-11-04"
+  },
+  {
+    "question": "Vul de tien Belgen aan met de meeste doelpunten in de Premier League (stand begin november 2026).",
+    "rows": [
+      { "label": "1e · 121 goals", "answer": "Romelu Lukaku" },
+      { "label": "2e · 86 goals", "answer": "Christian Benteke" },
+      { "label": "3e · 85 goals", "answer": "Eden Hazard" },
+      { "label": "4e · 72 goals", "answer": "Kevin De Bruyne" },
+      { "label": "5e · 52 goals", "answer": "Leandro Trossard" },
+      { "label": "6e · 37 goals", "answer": "Marouane Fellaini" },
+      { "label": "7e · 29 goals", "answer": "Kevin Mirallas" },
+      { "label": "8e · 26 goals", "answer": "Youri Tielemans" },
+      { "label": "9e · 22 goals", "answer": "Divock Origi" },
+      { "label": "10e · 21 goals", "answer": "Nacer Chadli" }
+    ],
+    "names": [
+      { "name": "Romelu Lukaku", "aliases": ["Lukaku","Rom Lukaku","Big Rom"] },
+      { "name": "Christian Benteke", "aliases": ["Benteke"] },
+      { "name": "Eden Hazard", "aliases": ["Hazard"] },
+      { "name": "Kevin De Bruyne", "aliases": ["De Bruyne","De Bruyn","KDB","Kevin De Bruyn"] },
+      { "name": "Leandro Trossard", "aliases": ["Trossard"] },
+      { "name": "Marouane Fellaini", "aliases": ["Fellaini"] },
+      { "name": "Kevin Mirallas", "aliases": ["Mirallas"] },
+      { "name": "Youri Tielemans", "aliases": ["Tielemans"] },
+      { "name": "Divock Origi", "aliases": ["Origi","Divock"] },
+      { "name": "Nacer Chadli", "aliases": ["Chadli"] }
+    ],
+    "difficulty": 4, "status": "approved",
+    "sources": ["https://www.statmuse.com/fc/ask/belgium-players-with-most-premier-league-appearances-and-goals"],
+    "tags": ["premier-league","rode-duivels"], "checkedAt": "2026-11-04", "asOf": "2026-11-04"
+  },
+  {
+    "question": "Vul alle tien Belgische doelpuntenmakers van het WK 2018 in Rusland aan (een eigen doelpunt van de tegenstander telt niet mee).",
+    "rows": [
+      { "label": "Panama, Tunesië", "answer": "Romelu Lukaku" },
+      { "label": "Tunesië, Engeland", "answer": "Eden Hazard" },
+      { "label": "Panama · 47'", "answer": "Dries Mertens" },
+      { "label": "Tunesië · 90'", "answer": "Michy Batshuayi" },
+      { "label": "Engeland · 51'", "answer": "Adnan Januzaj" },
+      { "label": "Japan · 69'", "answer": "Jan Vertonghen" },
+      { "label": "Japan · 74'", "answer": "Marouane Fellaini" },
+      { "label": "Japan · 90+4'", "answer": "Nacer Chadli" },
+      { "label": "Brazilië · 31'", "answer": "Kevin De Bruyne" },
+      { "label": "Engeland · 4'", "answer": "Thomas Meunier" }
+    ],
+    "names": [
+      { "name": "Romelu Lukaku", "aliases": ["Lukaku","Rom Lukaku","Big Rom"] },
+      { "name": "Eden Hazard", "aliases": ["Hazard"] },
+      { "name": "Dries Mertens", "aliases": ["Mertens","Ciro Mertens"] },
+      { "name": "Michy Batshuayi", "aliases": ["Batshuayi","Batshuai","Michy"] },
+      { "name": "Adnan Januzaj", "aliases": ["Januzaj"] },
+      { "name": "Jan Vertonghen", "aliases": ["Vertonghen"] },
+      { "name": "Marouane Fellaini", "aliases": ["Fellaini"] },
+      { "name": "Nacer Chadli", "aliases": ["Chadli"] },
+      { "name": "Kevin De Bruyne", "aliases": ["De Bruyne","De Bruyn","KDB","Kevin De Bruyn"] },
+      { "name": "Thomas Meunier", "aliases": ["Meunier"] }
+    ],
+    "difficulty": 2, "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_Group_G","https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_knockout_stage"],
+    "tags": ["rode-duivels","wk"], "checkedAt": "2026-11-04"
+  },
+  {
+    "question": "Vul deze tien spelers aan die voor zowel PSV als Club Brugge speelden (er zijn er nog meer; de hints wijzen er tien aan).",
+    "rows": [
+      { "label": "GHA · verdediger", "answer": "Eric Addo" },
+      { "label": "DEN · spits · jaren 80", "answer": "Kenneth Brylle" },
+      { "label": "BEL · spits · WK 1990", "answer": "Marc Degryse" },
+      { "label": "NED · spits · jaren 90", "answer": "René Eykelkamp" },
+      { "label": "NED · spits · jaren 70", "answer": "Ruud Geels" },
+      { "label": "BEL · middenv. · 2000s", "answer": "Timmy Simons" },
+      { "label": "ISL · aanvaller", "answer": "Eidur Gudjohnsen" },
+      { "label": "BEL · vleugel", "answer": "Maxime Lestienne" },
+      { "label": "CRO · vleugel", "answer": "Ivan Perišić" },
+      { "label": "NED · vleugel", "answer": "Noa Lang" }
+    ],
+    "names": [
+      { "name": "Eric Addo", "aliases": ["Addo"] },
+      { "name": "Kenneth Brylle", "aliases": ["Brylle","Kenneth Brylle Larsen"] },
+      { "name": "Marc Degryse", "aliases": ["Degryse"] },
+      { "name": "René Eykelkamp", "aliases": ["Eykelkamp","Rene Eykelkamp"] },
+      { "name": "Ruud Geels", "aliases": ["Geels"] },
+      { "name": "Timmy Simons", "aliases": ["Simons","Timmy Simons"] },
+      { "name": "Eidur Gudjohnsen", "aliases": ["Gudjohnsen","Guðjohnsen","Eiður Guðjohnsen","Eidur Gudjohnsen","Eiður Smári Guðjohnsen","Gudjonsen"] },
+      { "name": "Maxime Lestienne", "aliases": ["Lestienne"] },
+      { "name": "Ivan Perišić", "aliases": ["Perišić","Perisic","Ivan Perisic"] },
+      { "name": "Noa Lang", "aliases": ["Lang"] }
+    ],
+    "difficulty": 4, "status": "approved",
+    "sources": ["https://www.clubbrugge.be/en/news/psv-club-brugge-de-club-facts","https://en.wikipedia.org/wiki/Ivan_Perišić","https://en.wikipedia.org/wiki/Noa_Lang","https://en.wikipedia.org/wiki/Maxime_Lestienne","https://en.wikipedia.org/wiki/Timmy_Simons","https://en.wikipedia.org/wiki/Marc_Degryse","https://en.wikipedia.org/wiki/Ruud_Geels","https://en.wikipedia.org/wiki/Eric_Addo","https://en.wikipedia.org/wiki/Kenneth_Brylle","https://en.wikipedia.org/wiki/Eiður_Smári_Guðjohnsen","https://nl.wikipedia.org/wiki/René_Eykelkamp"],
+    "tags": ["club-brugge","psv"], "checkedAt": "2026-11-04", "asOf": "2026-11-04"
+  },
+  {
+    "question": "Vul deze tien spelers aan die in de 21e eeuw voor zowel Anderlecht als Standard speelden (er zijn er meer dan tien; de hints wijzen er tien aan).",
+    "rows": [
+      { "label": "BEL · verdediger", "answer": "Jelle Van Damme" },
+      { "label": "BDI · spits", "answer": "Mohammed Tchité" },
+      { "label": "CIV · spits", "answer": "Cyriac" },
+      { "label": "CRO · spits · 2001-04", "answer": "Ivica Mornar" },
+      { "label": "BEL · flankspeler", "answer": "Jonathan Legear" },
+      { "label": "FRA · middenvelder", "answer": "Adrien Trebel" },
+      { "label": "CRO · spits · 2018-19", "answer": "Ivan Santini" },
+      { "label": "BEL · middenvelder", "answer": "Steven Defour" },
+      { "label": "COD · spits", "answer": "Dieumerci Mbokani" },
+      { "label": "SRB · flankspeler", "answer": "Milan Jovanović" }
+    ],
+    "names": [
+      { "name": "Jelle Van Damme", "aliases": ["Van Damme","Vandamme","Jelle Vandamme"] },
+      { "name": "Mohammed Tchité", "aliases": ["Tchité","Tchite","Mohamed Tchite","Mémé Tchité","Meme Tchite","Mémé","Meme"] },
+      { "name": "Cyriac", "aliases": ["Gohi Bi Cyriac","Cyriac Gohi Bi","Gohi Bi Zoro Cyriac","Gohi"] },
+      { "name": "Ivica Mornar", "aliases": ["Mornar"] },
+      { "name": "Jonathan Legear", "aliases": ["Legear"] },
+      { "name": "Adrien Trebel", "aliases": ["Trebel"] },
+      { "name": "Ivan Santini", "aliases": ["Santini"] },
+      { "name": "Steven Defour", "aliases": ["Defour"] },
+      { "name": "Dieumerci Mbokani", "aliases": ["Mbokani","Mbokani Bezua"] },
+      { "name": "Milan Jovanović", "aliases": ["Jovanović","Jovanovic","Milan Jovanovic"] }
+    ],
+    "difficulty": 4, "status": "approved",
+    "sources": ["https://nl.wikipedia.org/wiki/Anderlecht-Standard","https://voetbalflitsen.be/nieuws/k0qt3h/clasico-22-bekende-spelers-die-zowel-voor-anderlecht-als-voor-standard-speelden-in-hun-carriere","https://en.wikipedia.org/wiki/Jelle_Van_Damme","https://en.wikipedia.org/wiki/Mohammed_Tchité","https://en.wikipedia.org/wiki/Cyriac_(footballer)","https://en.wikipedia.org/wiki/Ivica_Mornar","https://en.wikipedia.org/wiki/Jonathan_Legear","https://en.wikipedia.org/wiki/Adrien_Trebel","https://en.wikipedia.org/wiki/Ivan_Santini","https://en.wikipedia.org/wiki/Steven_Defour","https://en.wikipedia.org/wiki/Dieumerci_Mbokani"],
+    "tags": ["anderlecht","standard"], "checkedAt": "2026-11-04", "asOf": "2026-11-04"
+  },
+  {
+    "question": "Vul deze tien spelers aan die zowel bij Club Brugge als bij Anderlecht in de A-kern stonden en bij hun tweede club aankwamen in 2008 of later (ook met een omweg of op huurbasis). Het jaartal is dat van die aankomst.",
+    "rows": [
+      { "label": "BEL · doelman · 2008", "answer": "Geert De Vlieger" },
+      { "label": "BEL · middenv. · 2009", "answer": "Vadis Odjidja-Ofoe" },
+      { "label": "VEN · aanvaller · 2011", "answer": "Ronald Vargas" },
+      { "label": "BDI · spits · 2012", "answer": "Mohammed Tchité" },
+      { "label": "BEL · spits · 2013", "answer": "Tom De Sutter" },
+      { "label": "BEL · doelman · 2015", "answer": "Sébastien Bruzzese" },
+      { "label": "RSA · vleugel · 2020", "answer": "Percy Tau" },
+      { "label": "MLI · vleugel · 2021", "answer": "Abdoulay Diaby" },
+      { "label": "ISR · middenv. · 2021", "answer": "Lior Refaelov" },
+      { "label": "BEL · middenv. · 2023", "answer": "Mats Rits" }
+    ],
+    "names": [
+      { "name": "Geert De Vlieger", "aliases": ["De Vlieger","Devlieger","Vlieger"] },
+      { "name": "Vadis Odjidja-Ofoe", "aliases": ["Odjidja","Odjidja-Ofoe","Vadis Odjidja","Vadis","Odjidja Ofoe"] },
+      { "name": "Ronald Vargas", "aliases": ["Vargas"] },
+      { "name": "Mohammed Tchité", "aliases": ["Tchité","Tchite","Mohamed Tchite","Mémé Tchité","Meme Tchite","Mémé","Meme"] },
+      { "name": "Tom De Sutter", "aliases": ["De Sutter","Desutter","Tom Desutter"] },
+      { "name": "Sébastien Bruzzese", "aliases": ["Bruzzese","Sebastien Bruzzese"] },
+      { "name": "Percy Tau", "aliases": ["Tau"] },
+      { "name": "Abdoulay Diaby", "aliases": ["Diaby","Abdoulaye Diaby"] },
+      { "name": "Lior Refaelov", "aliases": ["Refaelov"] },
+      { "name": "Mats Rits", "aliases": ["Rits"] }
+    ],
+    "difficulty": 5, "status": "approved",
+    "sources": ["https://nl.wikipedia.org/wiki/Anderlecht-Club_Brugge","https://www.voetbalkrant.com/nieuws/2025-07-10/buitenlandse-kapers-op-de-kust-maar-wat-als-de-pittige-transfers-van-de-overlopers-tussen-anderlecht-en-club-brugge","https://en.wikipedia.org/wiki/Geert_De_Vlieger","https://en.wikipedia.org/wiki/Vadis_Odjidja-Ofoe","https://en.wikipedia.org/wiki/Ronald_Vargas","https://en.wikipedia.org/wiki/Mohammed_Tchité","https://en.wikipedia.org/wiki/Tom_De_Sutter","https://en.wikipedia.org/wiki/Sébastien_Bruzzese","https://en.wikipedia.org/wiki/Percy_Tau","https://en.wikipedia.org/wiki/Abdoulay_Diaby","https://en.wikipedia.org/wiki/Lior_Refaelov","https://en.wikipedia.org/wiki/Mats_Rits"],
+    "tags": ["club-brugge","anderlecht"], "checkedAt": "2026-11-04", "asOf": "2026-11-04"
+  },
+  {
+    "question": "Vul deze tien spelers aan die rechtstreeks van KRC Genk naar een Premier League-club trokken (er zijn er elf, huurovereenkomsten niet meegeteld; de hints wijzen er tien aan). Het jaartal is dat van de overstap.",
+    "rows": [
+      { "label": "BEL · doelman · 2011", "answer": "Thibaut Courtois" },
+      { "label": "BEL · middenv. · 2012", "answer": "Kevin De Bruyne" },
+      { "label": "BEL · spits · 2012", "answer": "Christian Benteke" },
+      { "label": "NGA · middenv. · 2017", "answer": "Wilfred Ndidi" },
+      { "label": "BEL · vleugel · 2019", "answer": "Leandro Trossard" },
+      { "label": "NOR · middenv. · 2020", "answer": "Sander Berge" },
+      { "label": "TAN · spits · 2020", "answer": "Mbwana Samatta" },
+      { "label": "NGA · spits · 2023", "answer": "Paul Onuachu" },
+      { "label": "COL · verdediger · 2024", "answer": "Daniel Muñoz" },
+      { "label": "NGA · spits · 2025", "answer": "Tolu Arokodare" }
+    ],
+    "names": [
+      { "name": "Thibaut Courtois", "aliases": ["Courtois"] },
+      { "name": "Kevin De Bruyne", "aliases": ["De Bruyne","Debruyne","KDB"] },
+      { "name": "Christian Benteke", "aliases": ["Benteke"] },
+      { "name": "Wilfred Ndidi", "aliases": ["Ndidi"] },
+      { "name": "Leandro Trossard", "aliases": ["Trossard"] },
+      { "name": "Sander Berge", "aliases": ["Berge"] },
+      { "name": "Mbwana Samatta", "aliases": ["Samatta","Ally Samatta"] },
+      { "name": "Paul Onuachu", "aliases": ["Onuachu"] },
+      { "name": "Daniel Muñoz", "aliases": ["Muñoz","Munoz","Daniel Munoz"] },
+      { "name": "Tolu Arokodare", "aliases": ["Arokodare","Tolu"] }
+    ],
+    "difficulty": 3, "status": "approved",
+    "sources": ["https://en.wikipedia.org/wiki/Tolu_Arokodare","https://en.wikipedia.org/wiki/Paul_Onuachu","https://en.wikipedia.org/wiki/Neeskens_Kebano","https://en.wikipedia.org/wiki/Thibaut_Courtois","https://en.wikipedia.org/wiki/Kevin_De_Bruyne","https://en.wikipedia.org/wiki/Christian_Benteke","https://en.wikipedia.org/wiki/Wilfred_Ndidi","https://en.wikipedia.org/wiki/Leandro_Trossard","https://en.wikipedia.org/wiki/Sander_Berge","https://en.wikipedia.org/wiki/Mbwana_Samatta","https://en.wikipedia.org/wiki/Daniel_Muñoz_(footballer,_born_1996)"],
+    "tags": ["genk","premier-league"], "checkedAt": "2026-11-04", "asOf": "2026-11-04"
   }
 ]

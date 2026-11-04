@@ -1,6 +1,7 @@
 @* Een lijst (bv. de winnaars per jaar): label links, naam rechts. Een open rij blijft leeg tot de naam gevonden is;
-   na afloop zijn de rijen die jij vond groen en de gemiste gedimd. *@
-<ol class="lijst" aria-label="De lijst">
+   na afloop zijn de rijen die jij vond groen en de gemiste gedimd.
+   Een lijst met hints als label (bv. "2e · € 75 mln · 2017") staat in één kolom: in twee kolommen is er geen plaats voor naam én hint. *@
+<ol class="lijst @(Hints ? "hints" : "")" aria-label="De lijst">
     @foreach (var slot in Slots)
     {
         var css = !slot.Open ? "given" : slot.Mine is { } mine ? (mine ? "found mine" : "missed") : slot.Name is null ? "open" : "found new";
@@ -14,4 +15,9 @@
 
 @code {
     [Parameter, EditorRequired] public List<LijstSlot> Slots { get; set; } = [];
+
+    // Een korte lijst (een top 10) met labels langer dan een seizoen ("2005-06"): de labels zijn hints, één kolom.
+    // Lange lijsten (bv. 26 seizoenen met de club erbij) blijven in twee kolommen, anders passen ze niet op een scherm.
+    private const int WideLabel = 9, MaxHintRows = 12;
+    private bool Hints => Slots.Count <= MaxHintRows && Slots.Any(s => s.Label.Length > WideLabel);
 }

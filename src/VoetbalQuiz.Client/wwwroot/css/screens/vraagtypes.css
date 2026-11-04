@@ -11,6 +11,11 @@
 }
 .lijst-label { flex: none; font-family: var(--digits); color: var(--sb-digit); font-size: .8rem; }
 .lijst-name { min-width: 0; overflow-wrap: anywhere; }
+/* Lijst met hints als label: één kolom, het label in een vaste breedte zodat de namen netjes onder elkaar staan. */
+.lijst.hints { columns: 1; }
+/* De hint in de gewone letter: in de cijferletter breekt "BEL · spits · WK 1990" op 375 px over twee regels. */
+.lijst.hints .lijst-row { min-height: 36px; align-items: center; }
+.lijst.hints .lijst-label { flex: 0 0 54%; font-family: inherit; font-weight: 600; overflow-wrap: anywhere; }
 .lijst-row.open .lijst-name::before { content: "…"; color: var(--muted); }
 .lijst-row.given { opacity: .6; font-style: italic; }
 .lijst-row.found { box-shadow: inset 0 0 0 1px var(--ok); background: var(--success-bg); }
