@@ -3,7 +3,8 @@
 
 <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <!-- interactive-widget: op Android krimpt de pagina mee met het toetsenbord (iOS negeert het; zie "Toetsenbord" onderaan). -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content" />
     <meta name="theme-color" content="#0b3d24" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
@@ -49,6 +50,7 @@
     <link rel="stylesheet" href="css/screens/makelaar.css" />
     <link rel="stylesheet" href="css/components/kaart.css" />
     <link rel="stylesheet" href="css/screens/sfeer.css" />
+    <link rel="stylesheet" href="css/screens/toetsenbord.css" />
     <link rel="icon" type="image/svg+xml" href="logo.svg" />
     <link rel="icon" type="image/png" href="favicon.png" />
     <link href="manifest.webmanifest" rel="manifest" />
@@ -170,6 +172,83 @@
             addEventListener('popstate', () => { depth = Math.max(0, depth - 1); slide('back'); });
             window.truitje.canGoBack = () => depth > 0;
             window.truitje.markBack = () => { nextIsBack = true; };
+        })();
+
+        // Toetsenbord op de gsm tijdens een vraag. Zelf laat de browser het invoerveld in het midden springen, waardoor
+        // de vraag erboven uit beeld schuift. Daarom: zolang je typt staat er kb-open op <html> (compacte opmaak, zie
+        // vraag.css) en scrollen we zelf: de klok (.stake) bovenaan, de vraag eronder, het invoerveld zeker boven het
+        // toetsenbord. Bij de krant komt het gekozen gat boven de balk met het invoerveld. --kb is de hoogte van het
+        // toetsenbord voor balken die onderaan plakken (iOS krimpt de pagina zelf niet mee).
+        (() => {
+            const html = document.documentElement;
+            const vv = window.visualViewport;
+            const touch = matchMedia('(pointer: coarse)');
+            const textField = el => el instanceof HTMLElement
+                && el.matches('input:not([type=range],[type=checkbox],[type=radio],[type=button],[type=submit]), textarea')
+                && !el.closest('.sheet') && !!document.querySelector('.content .stake');
+            let field = null, leaveTimer = 0, observer = null;
+
+            const setKb = () => {
+                const kb = vv ? Math.max(0, Math.round(innerHeight - vv.height - vv.offsetTop)) : 0;
+                html.style.setProperty('--kb', kb + 'px');
+                html.style.setProperty('--vvh', Math.round(vv ? vv.height : innerHeight) + 'px');
+            };
+            // full: de klok bovenaan zetten. Anders enkel bijschuiven als het invoerveld onder het toetsenbord verdwijnt
+            // (de vraag groeide, bv. een nieuwe club in het carrièrepad of een veld dat opengaat op de fiche).
+            const place = full => {
+                if (!field || document.activeElement !== field) return;
+                const top = vv ? vv.offsetTop : 0, bottom = top + (vv ? vv.height : innerHeight) - 8;
+                const dock = field.closest('.krant-dock');
+                let delta = 0;
+                if (dock) {
+                    const gap = document.querySelector('.krant-gap.selected');
+                    if (!full || !gap) return;
+                    const g = gap.getBoundingClientRect(), d = dock.getBoundingClientRect();
+                    if (g.top >= top + 8 && g.bottom <= d.top - 8) return; // het gat staat al in beeld
+                    delta = (g.top + g.bottom) / 2 - (top + d.top) / 2;
+                } else {
+                    const r = field.getBoundingClientRect();
+                    if (full) {
+                        delta = document.querySelector('.content .stake').getBoundingClientRect().top - top - 8;
+                        // Het Gat: de metrolijn scrolt dan in zichzelf (zie toetsenbord.css); het lege station in het midden.
+                        const line = document.querySelector('.gat-line'), gap = line?.querySelector('.gat-stop.gap');
+                        if (gap) {
+                            const l = line.getBoundingClientRect(), g = gap.getBoundingClientRect();
+                            line.scrollTop += g.top - l.top - (l.height - g.height) / 2;
+                        }
+                    }
+                    if (r.bottom - delta > bottom) delta = r.bottom - bottom; // het invoerveld gaat altijd voor
+                }
+                if (Math.abs(delta) > 2) scrollBy({ top: delta, behavior: 'instant' });
+            };
+
+            document.addEventListener('focusin', e => {
+                if (!touch.matches || !textField(e.target)) return;
+                clearTimeout(leaveTimer);
+                const fresh = !html.classList.contains('kb-open');
+                field = e.target;
+                html.classList.add('kb-open');
+                if (!fresh) return; // terug in het veld na een antwoord: niets laten verspringen
+                // Het toetsenbord schuift nog open (vv resize); iOS scrolt daarna soms zelf nog eens.
+                [60, 320, 650].forEach(ms => setTimeout(() => place(true), ms));
+                observer ??= new ResizeObserver(() => place(false));
+                observer.observe(document.querySelector('.content'));
+            });
+            document.addEventListener('focusout', () => {
+                // Even wachten: na OK of Enter zet QuestionPlay de focus terug in het veld.
+                clearTimeout(leaveTimer);
+                leaveTimer = setTimeout(() => {
+                    if (textField(document.activeElement)) return;
+                    html.classList.remove('kb-open');
+                    field = null;
+                    observer?.disconnect();
+                }, 250);
+            });
+            if (vv) {
+                vv.addEventListener('resize', () => { setKb(); place(false); });
+                vv.addEventListener('scroll', setKb);
+            }
+            setKb();
         })();
     </script>
     <script src="pitch.js"></script>

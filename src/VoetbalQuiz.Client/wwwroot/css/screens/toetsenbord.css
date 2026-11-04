@@ -1,0 +1,63 @@
+/* Toetsenbord open tijdens een vraag (gsm). index.html zet dan kb-open op <html> en scrolt de klok (.stake) naar boven.
+   Hier wordt alles compacter, zodat klok, vraag en invoerveld samen boven het toetsenbord passen: op een gewone gsm
+   blijft er met het toetsenbord open maar 300 à 400 px over. Staat als laatste: het overschrijft de schermen. */
+
+/* Ruimte onder de vraag, zodat de klok ook bij een korte vraag tot bovenaan kan schuiven. */
+html.kb-open .content { padding-bottom: calc(env(safe-area-inset-bottom) + 60vh); }
+html.kb-open .leave-note { display: none; }
+
+/* Klok en punten: één smalle balk. */
+html.kb-open .stake { padding: 6px 12px; margin-bottom: 8px; }
+html.kb-open .stake-points { font-size: 1.5rem; }
+html.kb-open .clock { font-size: 1.15rem; padding: 1px 8px; }
+html.kb-open .timebar { height: 4px; margin-top: 6px; }
+
+/* Opgave, reacties en tips. */
+html.kb-open .prompt { margin: 2px 0 8px; }
+html.kb-open .prompt.big { font-size: 1.1rem; }
+html.kb-open .content p.center.light-text { margin: 2px 0 8px; font-size: .9rem; }
+html.kb-open .answer { margin-bottom: 8px; }
+html.kb-open .goal, html.kb-open .wrong { padding: 6px 10px; margin-bottom: 8px; }
+html.kb-open .hint { padding: 8px 12px; }
+html.kb-open .hints { gap: 6px; }
+
+/* Beeld boven het invoerveld: kleiner, maar herkenbaar. */
+html.kb-open .emoji-big { font-size: 2.2rem; letter-spacing: 4px; margin: 2px 0; }
+html.kb-open .shirt-big { width: 80px; height: 80px; font-size: 2.2rem; margin: 2px auto; }
+html.kb-open .shirt-big span { margin-top: 12px; }
+html.kb-open .mannetje { margin: 2px 0; }
+html.kb-open .mannetje svg { width: 96px; height: 96px; }
+html.kb-open .closeup { margin: 2px 0 8px; }
+/* De foto krijgt wat er boven het toetsenbord overblijft naast klok, vraagregel en invoerveld (±190 px). */
+html.kb-open .closeup img { max-height: min(52vh, max(110px, calc(var(--vvh, 100vh) - 190px))); }
+html.kb-open .kluts { gap: 4px; margin: 4px 0; }
+html.kb-open .kluts .tile { height: 30px; min-width: 26px; font-size: 1.05rem; }
+html.kb-open .kluts + p { display: none; } /* de uitleg over de letters las je al vóór het typen */
+html.kb-open .counter-card { padding: 8px 12px; margin-bottom: 8px; }
+html.kb-open .counter-card p { font-size: 1rem; }
+
+/* Spelersfiche, Het Gat en Carrièrepad: kaarten met rijen, alles iets dichter op elkaar. */
+html.kb-open .fiche, html.kb-open .gat { padding: 8px 12px; margin: 2px 0 8px; }
+html.kb-open .fiche-head, html.kb-open .gat-head { padding-bottom: 6px; gap: 8px; }
+html.kb-open .fiche-photo, html.kb-open .gat-icon { width: 32px; height: 32px; font-size: 1.1rem; }
+html.kb-open .fiche-row { padding: 4px 0; }
+html.kb-open .gat-player { font-size: 1.1rem; }
+html.kb-open .gat-line { margin-top: 4px; }
+html.kb-open .gat-stop { min-height: 30px; padding: 2px 0; }
+/* Een lange carrière past niet boven het toetsenbord: de lijn krijgt de hoogte die overblijft naast klok, kop en
+   invoerveld (±210 px) en scrolt in zichzelf; index.html zet het lege station van Het Gat in het midden. */
+html.kb-open .gat-line { max-height: max(96px, calc(var(--vvh, 100vh) - 210px)); overflow-y: auto; overscroll-behavior: contain; scrollbar-width: none; }
+
+/* Opstelling en lijst staan onder het invoerveld: dichter, zodat je meteen ziet welke plaats er open of gevonden is. */
+html.kb-open .pitch { padding: 8px 4px; gap: 8px; }
+html.kb-open .pitch-player .shirt { width: 24px; height: 24px; }
+html.kb-open .lijst-row { min-height: 28px; padding: 4px 8px; }
+
+/* Raad het jaar: je typt, dus de schuifbalk mag weg. */
+html.kb-open .year-slider, html.kb-open .year-scale { display: none; }
+html.kb-open .year-picker { margin: 4px 0 8px; }
+html.kb-open .year-value { font-size: 2.4rem; padding: 2px 8px; }
+
+/* Balken die onderaan plakken, komen boven het toetsenbord (iOS; op Android is --kb 0). */
+.krant-dock { bottom: var(--kb, 0px); }
+.kaart-panel { bottom: var(--kb, 0px); }
