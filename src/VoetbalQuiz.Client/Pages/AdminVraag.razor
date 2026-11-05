@@ -298,6 +298,27 @@
                             }
                             break;
 
+                        case QuestionType.Koppelen:
+                            var thema = ParseThema(_lines);
+                            <p class="muted">
+                                Een thema als JSON: <code>theme</code> ("Rugnummers"), <code>question</code> ("Welk rugnummer droeg hij?"),
+                                <code>leftLabel</code> en <code>rightLabel</code> ("Speler", "Rugnummer") en <code>pairs</code> (minstens
+                                @QuestionRules.KoppelenMinPool, elk met <code>left</code>, <code>right</code> en eventueel <code>sub</code>, een klein
+                                regeltje onder het kaartje links). Met <code>numeric</code> staat de rechterkolom van klein naar groot en liggen twee
+                                getallen minstens <code>minGap</code> uit elkaar. De server trekt per vraag @QuestionRules.KoppelenPairs paren met één
+                                oplossing; een gespeelde vraag houdt haar eigen paren, dus bijwerken mag altijd.
+                            </p>
+                            <label>Thema (JSON) <textarea rows="20" style="font-family: var(--digits)" @bind="_lines" @bind:event="oninput" @bind:after="Touch"></textarea></label>
+                            @if (thema is null)
+                            {
+                                @if (!string.IsNullOrWhiteSpace(_lines)) { <p class="error">Geen geldige JSON.</p> }
+                            }
+                            else
+                            {
+                                <p class="muted">@thema.Pairs.Count paren: @string.Join(" · ", thema.Pairs.Take(6).Select(p => $"{p.Left} → {p.Right}"))@(thema.Pairs.Count > 6 ? " · …" : "")</p>
+                            }
+                            break;
+
                         case QuestionType.Lijst:
                             var lijst = ParseList(_lines);
                             <p class="muted">
@@ -600,6 +621,9 @@
             case QuestionType.Weegschaal:
                 _lines = System.Text.Json.JsonSerializer.Serialize(System.Text.Json.JsonSerializer.Deserialize<WeegschaalData>(data, Json)!, PrettyJson);
                 break;
+            case QuestionType.Koppelen:
+                _lines = System.Text.Json.JsonSerializer.Serialize(System.Text.Json.JsonSerializer.Deserialize<KoppelenData>(data, Json)!, PrettyJson);
+                break;
             case QuestionType.Kaart:
                 (_raw, _kaart) = (data, System.Text.Json.JsonSerializer.Deserialize<KaartData>(data, Json));
                 break;
@@ -636,6 +660,13 @@
     private static WeegschaalData? ParseScale(string json)
     {
         try { return System.Text.Json.JsonSerializer.Deserialize<WeegschaalData>(json, Json) is { Players: not null } d ? d : null; }
+        catch (System.Text.Json.JsonException) { return null; }
+    }
+
+    /// <summary>Koppelen: het thema uit het tekstvak, of null als het (nog) geen geldige JSON is.</summary>
+    private static KoppelenData? ParseThema(string json)
+    {
+        try { return System.Text.Json.JsonSerializer.Deserialize<KoppelenData>(json, Json) is { Pairs: not null } d ? d : null; }
         catch (System.Text.Json.JsonException) { return null; }
     }
 
@@ -702,6 +733,7 @@
         QuestionType.Makelaar => ParseRound(_lines) is { } r ? Serialize(r) : _lines,
         QuestionType.Eindstand => ParseStand(_lines) is { } e ? Serialize(e) : _lines,
         QuestionType.Weegschaal => ParseScale(_lines) is { } w ? Serialize(w) : _lines,
+        QuestionType.Koppelen => ParseThema(_lines) is { } k ? Serialize(k) : _lines,
         _ => "{}",
     };
 
@@ -785,6 +817,9 @@
                 break;
             case QuestionType.Weegschaal:
                 if (ParseScale(_lines) is null) missing.Add("De maatstaf is geen geldige JSON.");
+                break;
+            case QuestionType.Koppelen:
+                if (ParseThema(_lines) is null) missing.Add("Het thema is geen geldige JSON.");
                 break;
         }
         return missing;

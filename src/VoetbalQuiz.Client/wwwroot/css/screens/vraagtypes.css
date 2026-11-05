@@ -399,3 +399,47 @@ button.weeg-pan:disabled { opacity: .7; cursor: default; }
     .weeg-beam, .weeg-pan { transition: none; }
     .weeg-stage, .weeg-value { animation: none; }
 }
+
+/* ---------- Koppelen (backlog 048): twee kolommen, lijnen ertussen ---------- */
+.koppel-head {
+    display: grid; grid-template-columns: 1fr auto 1fr; gap: 8px; align-items: baseline;
+    font-size: .8rem; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; margin: 0 2px 6px;
+}
+.koppel-head > :last-child { text-align: right; }
+.koppel-theme { color: var(--accent-text); text-transform: none; letter-spacing: 0; font-size: .85rem; }
+/* Alle rijen even hoog: zo lopen de lijnen (SVG, rij i op hoogte i·100+50) zonder meten van midden naar midden. */
+.koppel-board {
+    display: grid; grid-template-columns: minmax(0, 1.5fr) 40px minmax(0, 1fr);
+    /* 1fr bij een grid zonder vaste hoogte: elke rij wordt even hoog als de hoogste. */
+    /* Geen row-gap: de ruimte zit in de marge van de kaartjes, zodat het midden van een rij op i·100+50 blijft. */
+    grid-template-rows: repeat(var(--rows), minmax(60px, 1fr)); margin-bottom: 14px;
+}
+.koppel-left { grid-column: 1; }
+.koppel-right { grid-column: 3; justify-content: flex-start; }
+.koppel-lines { grid-column: 2; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.koppel-card {
+    background: var(--card); border: 3px solid var(--border); color: var(--text); border-radius: 14px;
+    padding: 6px 10px; font: inherit; font-weight: 700; font-size: .95rem; text-align: left; cursor: pointer;
+    min-height: var(--tap); display: flex; align-items: center; justify-content: space-between; gap: 8px; min-width: 0; margin: 4px 0;
+}
+.koppel-card:active:not(:disabled) { transform: scale(.98); }
+.koppel-card:disabled { cursor: default; opacity: 1; }
+.koppel-text { display: flex; flex-direction: column; min-width: 0; line-height: 1.2; overflow-wrap: anywhere; }
+.koppel-text small { font-weight: 500; font-size: .75rem; color: var(--muted); margin-top: 2px; }
+.koppel-num {
+    flex: none; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center;
+    border: 2px dashed var(--border); font-weight: 900; font-size: .85rem;
+}
+.koppel-card.selected { border-color: var(--accent); border-style: dashed; background: var(--active-bg); }
+.koppel-card.linked { border-color: var(--accent); }
+.koppel-card.linked .koppel-num { background: var(--accent); color: #1b1600; border: none; animation: pop .25s ease-out; }
+.koppel-card.ok { border-color: var(--ok); }
+.koppel-card.ok .koppel-num { background: var(--ok); color: #fff; border: none; }
+.koppel-card.bad { border-color: var(--fail); }
+.koppel-card.bad .koppel-num { background: var(--fail); color: #fff; border: none; }
+.koppel-card.bad .koppel-num:empty { background: none; border: 2px dashed var(--border); }
+.koppel-line { stroke: var(--accent); stroke-width: 3; stroke-linecap: round; }
+.koppel-line.ok { stroke: var(--ok); }
+.koppel-line.bad { stroke: var(--fail); }
+.koppel-line.answer { stroke: var(--ok-text); stroke-width: 2; stroke-dasharray: 6 5; opacity: .9; }
+@media (prefers-reduced-motion: reduce) { .koppel-card.linked .koppel-num { animation: none; } }

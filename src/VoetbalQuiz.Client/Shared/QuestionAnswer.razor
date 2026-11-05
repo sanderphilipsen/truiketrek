@@ -160,6 +160,16 @@
         }
         break;
 
+    case QuestionType.Koppelen:
+        @* Het bord met jouw lijnen (groen juist, rood fout) en gestippeld de juiste die je miste. *@
+        <p class="prompt">@View?.Prompt</p>
+        @if (Result.Koppelen is { Mine: null })
+        {
+            <p class="center light-text">@(Result.TimedOut ? "Niet op tijd ingestuurd." : "Je paste.")</p>
+        }
+        <KoppelenBord Result="Result.Koppelen" />
+        break;
+
     case QuestionType.Kaart:
         @* De volle kaart: elke speld groen, oranje (deels) of rood met de club(s), daaronder dezelfde lijst als tekst,
            met bij een fout wat jij koos. *@
@@ -198,6 +208,7 @@
         QuestionType.Kaart => r.Correct ? "Foutloze kaart!" : r.PlayerName,
         QuestionType.Lijst => r.Correct ? "De hele lijst!" : r.PlayerName,
         QuestionType.Makelaar => r.Correct ? "Supermakelaar: alle deals rond!" : r.PlayerName,
+        QuestionType.Koppelen => r.Correct ? "Alles juist gekoppeld!" : r.Points > 0 ? "Deels juist gekoppeld" : "Alle lijnen verkeerd",
         QuestionType.Weegschaal => r.Correct ? "Alles juist gewogen!" : r.Points > 0 ? "Deels juist gewogen" : "Scheefgewogen",
         _ => r.PlayerName,
     };

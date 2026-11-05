@@ -106,6 +106,10 @@
         <WeegschaalBord View="View" Busy="Busy" ReadOnly="ReadOnly" Send="Send" />
         break;
 
+    case QuestionType.Koppelen:
+        <KoppelenBord @ref="_koppel" View="View" Busy="Busy" ReadOnly="ReadOnly" SecondsLeft="SecondsLeft" Send="Send" />
+        break;
+
     case QuestionType.Kaart:
         @* Deel 1: bij elke speld de club(s) kiezen. Deel 2: de club staat bij de speld, kies het stadion. *@
         var stadiums = View?.Part == QuestionRules.KaartStadiumsPart;
@@ -310,6 +314,14 @@
 @code {
     /// <summary>Wat de pagina na een poging teruggeeft, zodat we de juiste reactie tonen.</summary>
     public record Feedback(string? WrongGuess, QuestionView? View, bool Finished);
+
+    private KoppelenBord? _koppel;
+
+    /// <summary>
+    /// Wat er nog niet ingestuurd is maar wel punten waard kan zijn (Koppelen: de gelegde lijnen). Wie stopt of de app
+    /// verlaat, stuurt dat eerst in, zodat de juiste lijnen nog tellen. Null als er niets ligt.
+    /// </summary>
+    public string? PendingGuess => Type == QuestionType.Koppelen ? _koppel?.PendingGuess : null;
 
     [Parameter, EditorRequired] public QuestionType Type { get; set; }
     [Parameter] public QuestionView? View { get; set; }

@@ -145,7 +145,9 @@ public record QuestionView(
     // Eindstand: de tabel met het gat en (na de hulplijn) de keuzes.
     EindstandView? Eindstand = null,
     // De Weegschaal: de gewogen weegschalen en de huidige (Prompt is de vraag van de maatstaf).
-    WeegschaalView? Weegschaal = null);
+    WeegschaalView? Weegschaal = null,
+    // Koppelen: de twee kolommen, zonder de koppeling (Prompt is de vraag van het thema).
+    KoppelenView? Koppelen = null);
 
 /// <summary>
 /// Kaart: een speld zoals de speler ze ziet. Choices = hoeveel keuzelijsten (deel 1: één per club die er speelt; deel 2: één).
@@ -198,7 +200,9 @@ public record AnswerResult(
     // Eindstand: de volledige tabel, met de ploeg van het gat ingevuld.
     EindstandView? Eindstand = null,
     // De Weegschaal: alle weegschalen gewogen, met jouw keuze en punten per weegschaal.
-    WeegschaalView? Weegschaal = null);
+    WeegschaalView? Weegschaal = null,
+    // Koppelen: de twee kolommen met jouw koppelingen en de juiste.
+    KoppelenView? Koppelen = null);
 
 // Leaderboard
 public record LeaderboardEntry(

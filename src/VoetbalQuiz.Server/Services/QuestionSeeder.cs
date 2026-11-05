@@ -212,6 +212,18 @@ public class QuestionSeeder(QuizDbContext db, IWebHostEnvironment env, ILogger<Q
                         Players = d.Players.Select(p => p with { Name = p.Name?.Trim() ?? "" }).ToList(),
                     }))
                     : (null, ""),
+                // Koppelen: alles getrimd. Gespeelde vragen dragen hun eigen paren mee (zie Koppelingen), dus bijwerken mag altijd.
+                QuestionType.Koppelen => e.Deserialize<KoppelenData>(Json) is { Pairs: not null } d
+                    ? (d.Theme?.Trim(), QuestionEngine.Serialize(d with
+                    {
+                        Theme = d.Theme?.Trim() ?? "",
+                        Question = d.Question?.Trim() ?? "",
+                        LeftLabel = d.LeftLabel?.Trim() ?? "",
+                        RightLabel = d.RightLabel?.Trim() ?? "",
+                        Pairs = d.Pairs.Select(p => new KoppelenPaar(p.Left?.Trim() ?? "", p.Right?.Trim() ?? "",
+                            string.IsNullOrWhiteSpace(p.Sub) ? null : p.Sub.Trim())).ToList(),
+                    }))
+                    : (null, ""),
                 _ => (null, ""),
             };
         }

@@ -67,6 +67,12 @@ De bouw is klein. De mechaniek is die van Het Gat (club intypen, of 4 keuzes voo
 
 9. **"Recent"** (beslist op 04/11): buitenlandse competities vanaf **2016-17**, kwalificatiegroepen vanaf de **kwalificatie voor het WK 2006** (11 campagnes, t/m de kwalificatie voor het WK 2026).
 
+### 2026-11-05
+
+10. **Hoogstens 2 buitenlandse tabellen per reeks** (daily en special), want een buitenlandse stand is pittig voor een Vlaamse fan. "Belgisch" = een tabel met de tag `belgie` of `rode-duivels` (`QuestionRules.EindstandMaxBuitenland`, `EindstandBuitenland`). Een special met het thema van de tabel (bv. `premier-league`) telt die tabellen niet mee. Zijn er te weinig Belgische tabellen, dan vult het buitenland aan: een volle reeks gaat voor.
+11. **Noten noemen geen ploeg die het gat kan zijn**, want de noot staat tijdens het spelen in beeld. Gebruik plaatsnummers ("plaats 2 en 3 gelijk op 41 punten"). `Eindstanden.Problems` weigert zo'n noot.
+12. **Moeilijkheid herijkt** door `moeilijkheid-inschatter` (05/11): het buitenland staat hoger (vooral Bundesliga en Eredivisie), de recente Belgische top-4-seizoenen lager.
+
 ## Aanpak (optioneel)
 
 Volg de skill `nieuw-vraagtype`:

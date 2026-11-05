@@ -1,6 +1,6 @@
 namespace VoetbalQuiz.Shared;
 
-public enum QuestionType { WieBenIk, Snelvuur, Carriere, NietBij, Jaar, Emoji, Opstelling, Wissel, Rugnummer, Mannetje, Kluts, Counter, Volgorde, Krant, Detective, Kaart, Lijst, Fiche, Makelaar, CloseUp, Gat, Eindstand, Weegschaal }
+public enum QuestionType { WieBenIk, Snelvuur, Carriere, NietBij, Jaar, Emoji, Opstelling, Wissel, Rugnummer, Mannetje, Kluts, Counter, Volgorde, Krant, Detective, Kaart, Lijst, Fiche, Makelaar, CloseUp, Gat, Eindstand, Weegschaal, Koppelen }
 
 /// <summary>
 /// Vaste eigenschappen per vraagtype. Een dag is altijd maximaal 1000 punten waard.
@@ -66,6 +66,11 @@ public static class QuestionTypes
             $"{QuestionRules.WeegschaalScales} weegschalen met links en rechts een paar spelers. Tik de kant die samen het zwaarst weegt: " +
             "de meeste interlands, goals, wedstrijden of de hoogste transfersom. Sneller = meer.",
             10, 100, "weegschaal"),
+        new(QuestionType.Koppelen, "Koppelen", "link",
+            $"{QuestionRules.KoppelenRounds} rondes met elk {QuestionRules.KoppelenPairs} kaartjes links en rechts. Tik er een links en een rechts aan " +
+            $"om ze te koppelen. {QuestionRules.KoppelenPointsPerPair} punten per juiste koppeling, sneller = meer. " +
+            $"Je hebt {(int)QuestionRules.KoppelenSeconds} seconden per ronde.",
+            QuestionRules.KoppelenRounds, QuestionRules.KoppelenPairs * QuestionRules.KoppelenPointsPerPair, "koppelen", Alone: true),
     ];
 
     public static QuestionTypeInfo Get(QuestionType type) => All.First(t => t.Type == type);
@@ -86,6 +91,8 @@ public static class QuestionTypes
         QuestionType.Kaart => (questions + QuestionRules.KaartParts - 1) / QuestionRules.KaartParts,
         // De Weegschaal: een maatstaf geeft telkens andere weegschalen, dus hij mag meer dan één vraag dragen.
         QuestionType.Weegschaal => (questions + QuestionRules.WeegschaalPerMaatstaf - 1) / QuestionRules.WeegschaalPerMaatstaf,
+        // Koppelen: een thema trekt per ronde andere paren, dus het mag ook meer dan één ronde dragen.
+        QuestionType.Koppelen => (questions + QuestionRules.KoppelenPerThema - 1) / QuestionRules.KoppelenPerThema,
         _ => questions,
     };
 
@@ -104,9 +111,11 @@ public static class QuestionTypes
 
     /// <summary>
     /// Kan de admin dit type als dag in de weekplanning kiezen? Gewone types wel, en van de solo-types de kaart (de
-    /// eigenaar kiest per kaartdag een land) en de Detectivedag (vier zaken). De Zondag staat vast op zondag (<see cref="ZondagDay"/>).
+    /// eigenaar kiest per kaartdag een land), de Detectivedag (vier zaken) en Koppelen (vier rondes). De Zondag staat vast op
+    /// zondag (<see cref="ZondagDay"/>).
     /// </summary>
-    public static bool InWeekPlanning(QuestionType type) => !Get(type).Alone || type is QuestionType.Kaart or QuestionType.Detective;
+    public static bool InWeekPlanning(QuestionType type) =>
+        !Get(type).Alone || type is QuestionType.Kaart or QuestionType.Detective or QuestionType.Koppelen;
 
     /// <summary>
     /// "Gespeelde vragen" voor de XP: een vraag telt als één, maar de vragen van een solo-type tellen samen als een volle
@@ -449,6 +458,19 @@ public static class QuestionRules
     /// <summary>Eindstand: deze ploeg is nooit het gat (in een groep van België zou dat te makkelijk zijn).</summary>
     public const string EindstandNeverGap = "België";
 
+    /// <summary>
+    /// Eindstand: hoogstens zoveel buitenlandse tabellen per reeks (daily of special): een buitenlandse stand is voor een
+    /// Vlaamse fan pittig. Een special met het thema van de tabel (bv. "premier-league") telt die tabellen niet mee.
+    /// Zijn er te weinig andere tabellen, dan toch meer: een volle reeks gaat voor.
+    /// </summary>
+    public const int EindstandMaxBuitenland = 2;
+
+    /// <summary>Eindstand: een tabel met een van deze tags is Belgisch (onze competitie of een groep van de Rode Duivels).</summary>
+    public static readonly string[] EindstandBelgischeTags = ["belgie", "rode-duivels"];
+
+    /// <summary>Eindstand: is deze tabel buitenlands (geen tag uit <see cref="EindstandBelgischeTags"/>)?</summary>
+    public static bool EindstandBuitenland(IEnumerable<string> tags) => !tags.Any(EindstandBelgischeTags.Contains);
+
     /// <summary>Eindstand: een competitie toont de top 6 (of de 4 play-offploegen), een groep alle ploegen (4 op een eindronde, 5–6 in de kwalificatie).</summary>
     public const int EindstandMinRows = 4, EindstandMaxRows = 6;
 
@@ -532,6 +554,57 @@ public static class QuestionRules
     /// <summary>De Weegschaal: de punten voor een juiste weegschaal, na <paramref name="seconds"/> op die weegschaal.</summary>
     public static int WeegschaalPoints(int scale, double seconds) =>
         (int)Math.Round(WeegschaalScaleMax(scale) * SpeedPoints(seconds, WeegschaalScaleSeconds) / 100.0, MidpointRounding.AwayFromZero);
+
+    /// <summary>Koppelen: zoveel paren per vraag (5 past op een gsm van 375 px zonder te scrollen).</summary>
+    public const int KoppelenPairs = 5;
+
+    /// <summary>
+    /// Koppelen is een dag op zich (<see cref="QuestionTypeInfo.Alone"/>): zoveel rondes, samen de hele dag
+    /// (<see cref="QuestionTypes.DayMaxPoints"/>), dus elke ronde 250 punten.
+    /// </summary>
+    public const int KoppelenRounds = 4;
+
+    /// <summary>Koppelen: een juiste koppeling is zoveel punten waard (× de snelheidsfactor, zie <see cref="KoppelenPoints"/>): 5 × 50 = 250.</summary>
+    public const int KoppelenPointsPerPair = QuestionTypes.DayMaxPoints / KoppelenRounds / KoppelenPairs;
+
+    /// <summary>Koppelen: één klok per ronde.</summary>
+    public const double KoppelenSeconds = 45;
+
+    /// <summary>
+    /// Koppelen: een thema mag zoveel rondes van één dag dragen, telkens met andere paren (zoals een maatstaf bij De
+    /// Weegschaal). Liever verschillende thema's: die komen eerst.
+    /// </summary>
+    public const int KoppelenPerThema = 2;
+
+    /// <summary>Koppelen: een thema heeft minstens zoveel paren, anders komen dezelfde paren steeds terug.</summary>
+    public const int KoppelenMinPool = 10;
+
+    /// <summary>
+    /// Koppelen: een kaartje rechts verraadt zijn partner als het een woord van minstens zoveel letters van het kaartje
+    /// links (of zijn regeltje) bevat, bv. "Charleroi" in "Stade du Pays de Charleroi". Kortere woorden ("FC", "de") tellen niet.
+    /// </summary>
+    public const int KoppelenLeakWordLength = 4;
+
+    /// <summary>
+    /// Koppelen: zo lang vóór het einde stuurt de app de koppelingen die er liggen zelf door (zoals bij Op volgorde).
+    /// Losse kaartjes tellen dan als fout.
+    /// </summary>
+    public const double KoppelenAutoSendSeconds = VolgordeAutoSendSeconds;
+
+    /// <summary>Koppelen: in de gok staat dit voor een kaartje links dat nergens aan gekoppeld is.</summary>
+    public const int KoppelenNone = -1;
+
+    /// <summary>
+    /// Koppelen: de punten voor <paramref name="right"/> juiste koppelingen, ingestuurd na <paramref name="elapsed"/>
+    /// seconden: 50 per juist paar × de snelheidsfactor (100 % → 50 % over de hele klok), zoals De Weegschaal.
+    /// Met 5 paren zijn 0, 1, 2, 3 of 5 juist mogelijk (4 juist kan niet: dan ligt de vijfde ook juist).
+    /// </summary>
+    public static int KoppelenPoints(int right, double elapsed) =>
+        (int)Math.Round(Math.Clamp(right, 0, KoppelenPairs) * KoppelenPointsPerPair * SpeedPoints(elapsed, KoppelenSeconds) / 100.0,
+            MidpointRounding.AwayFromZero);
+
+    /// <summary>Koppelen: de gok, per kaartje links de index van het kaartje rechts (of <see cref="KoppelenNone"/>): "2,0,-1,4,1".</summary>
+    public static string KoppelenGuess(IEnumerable<int> rightPerLeft) => string.Join(",", rightPerLeft);
 
     /// <summary>De Makelaar: één klok voor de hele ronde, van 23:58:30 tot middernacht.</summary>
     public const double MakelaarSeconds = 90;
@@ -1067,6 +1140,29 @@ public record WeegschaalSchaal(List<WeegschaalNaam> Left, List<WeegschaalNaam> R
 /// </summary>
 public record WeegschaalView(string Unit, int Scale, int Scales, List<WeegschaalSchaal> Done, WeegschaalSchaal? Current,
     int PointsNow, string? AsOf);
+
+/// <summary>
+/// Koppelen: een thema met een pool van paren (bv. speler en rugnummer). De server trekt er per vraag
+/// <see cref="QuestionRules.KoppelenPairs"/> uit (zie Koppelingen.Compose). Theme: het label boven de vraag ("Rugnummers").
+/// LeftLabel/RightLabel: wat er in de kolommen staat ("Speler", "Rugnummer"). Numeric: de rechterkant is een getal; dan
+/// staat de rechterkolom van klein naar groot en liggen twee getallen in een set minstens <see cref="MinGap"/> uit elkaar.
+/// </summary>
+public record KoppelenData(string Theme, string Question, string LeftLabel, string RightLabel, List<KoppelenPaar> Pairs,
+    bool Numeric = false, double MinGap = 0);
+
+/// <summary>Koppelen: één paar uit de pool. Sub: een klein regeltje onder het linkerkaartje (club, periode), mag leeg.</summary>
+public record KoppelenPaar(string Left, string Right, string? Sub = null);
+
+/// <summary>Koppelen: een kaartje zoals de speler het ziet.</summary>
+public record KoppelenKaart(string Text, string? Sub = null);
+
+/// <summary>
+/// Koppelen: de twee kolommen in de volgorde op het scherm. Tijdens het spelen enkel de kaartjes. Na afloop ook Mine (per
+/// kaartje links de index rechts die jij koos, <see cref="QuestionRules.KoppelenNone"/> = los; null = niets ingestuurd) en
+/// Answer (per kaartje links de juiste index rechts).
+/// </summary>
+public record KoppelenView(string Theme, string LeftLabel, string RightLabel, List<KoppelenKaart> Left, List<KoppelenKaart> Right,
+    List<int>? Mine = null, List<int>? Answer = null);
 
 /// <summary>Een plaats in een opstelling zoals de speler hem ziet (Name null = nog in te vullen).</summary>
 public record LineupSlot(string Position, string? Name, bool IsBlank);

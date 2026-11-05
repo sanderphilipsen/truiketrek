@@ -31,6 +31,8 @@ public static class QuestionDisplay
         QuestionType.Detective => (view?.Detective?.PointsNow ?? 0).ToString(),
         QuestionType.Makelaar => (view?.Makelaar?.PointsNow ?? 0).ToString(),
         QuestionType.Weegschaal => (view?.Weegschaal?.PointsNow ?? 0).ToString(),
+        // Koppelen: wat alles juist nu waard is (de server rekent bij het insturen).
+        QuestionType.Koppelen => QuestionRules.KoppelenPoints(QuestionRules.KoppelenPairs, elapsed).ToString(),
         _ => "",
     };
 
@@ -54,6 +56,7 @@ public static class QuestionDisplay
         QuestionType.Detective => "punten als je nu de dader aanwijst",
         QuestionType.Makelaar => $"punten, +{QuestionRules.MakelaarDealPoints} per deal en commissie op het einde",
         QuestionType.Volgorde => "punten bij de juiste volgorde",
+        QuestionType.Koppelen => $"punten als alles juist is ({QuestionRules.KoppelenPointsPerPair} per koppeling, sneller = meer)",
         QuestionType.Weegschaal => $"punten, tot {QuestionRules.WeegschaalScaleMax(0)} per weegschaal (sneller = meer)",
         QuestionType.Kaart => "juist geplaatst",
         QuestionType.Counter => $"spelers geraden (+{QuestionRules.CounterPointsPerPlayer} per speler)",

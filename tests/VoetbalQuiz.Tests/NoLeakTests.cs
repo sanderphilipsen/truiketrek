@@ -65,6 +65,8 @@ public sealed class NoLeakTests : IDisposable
         // De Weegschaal: de namen staan op het scherm; de getallen zijn geheim. Als tekst zijn die niet te zoeken (een 3 staat
         // ook in "scales":3), dus Leaks controleert de structuur: geen enkel getal of totaal vóór de tik.
         QuestionType.Weegschaal => [],
+        // Koppelen: beide kolommen staan op het scherm; geheim is welke bij welke hoort. Leaks controleert de structuur.
+        QuestionType.Koppelen => [],
         _ => throw new InvalidOperationException($"Geen geheimen voor {q.Type}: voeg ze toe aan {nameof(NoLeakTests)}.{nameof(Secrets)}."),
     };
 
@@ -133,6 +135,11 @@ public sealed class NoLeakTests : IDisposable
                 yield return new Question(item.Id, info.Type, QuizItem: item,
                     Choices: Weegschalen.Compose(QuestionEngine.Parse<WeegschaalData>(item.Data), new Random(item.Id)));
             }
+            else if (info.Type == QuestionType.Koppelen)
+            {
+                yield return new Question(item.Id, info.Type, QuizItem: item,
+                    Choices: Koppelingen.Compose(QuestionEngine.Parse<KoppelenData>(item.Data), new Random(item.Id)));
+            }
             else if (info.Type == QuestionType.Kaart)
             {
                 yield return new Question(item.Id, info.Type, QuizItem: item, Part: QuestionRules.KaartClubsPart);
@@ -168,6 +175,8 @@ public sealed class NoLeakTests : IDisposable
                 && (w.Done.Count > 0 || w.Current is not { Heavier: null, LeftTotal: null, RightTotal: null }
                     || w.Current.Left.Concat(w.Current.Right).Any(n => n.Value is not null)))
                 yield return $"{where}: een weegschaal toont getallen vóór de tik";
+            if (view.Koppelen is { } k && (k.Answer is not null || k.Mine is not null))
+                yield return $"{where}: Koppelen toont de koppeling vóór het insturen";
         }
     }
 

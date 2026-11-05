@@ -126,7 +126,7 @@ else
         <div class="timebar"><div style="width:@QuestionDisplay.Percent(LocalElapsed / _state.TimeLimit)"></div></div>
     </div>
 
-    <QuestionPlay @key="Number" Type="_state.Type" View="_state.View" Hints="_state.Hints" Busy="_busy" SecondsLeft="SecondsLeft" Send="PlayAsync"
+    <QuestionPlay @ref="_play" @key="Number" Type="_state.Type" View="_state.View" Hints="_state.Hints" Busy="_busy" SecondsLeft="SecondsLeft" Send="PlayAsync"
                   GiveUp="@(_state.Type == QuestionType.Krant ? GiveUpAsync : null)" />
 
     @if (_state.Type != QuestionType.Kaart)
@@ -135,7 +135,7 @@ else
         <div class="actions">
             <button class="linkish" @onclick="GiveUpAsync" disabled="@_busy">
                 @(_state.Type is QuestionType.Opstelling or QuestionType.Krant or QuestionType.Lijst ? "Ik ben klaar"
-                    : _state.Type is QuestionType.Counter or QuestionType.Makelaar or QuestionType.Weegschaal ? "Ik stop" : _state.Type == QuestionType.Detective ? "Ik geef de zaak op" : "Ik pas")
+                    : _state.Type is QuestionType.Counter or QuestionType.Makelaar or QuestionType.Weegschaal or QuestionType.Koppelen ? "Ik stop" : _state.Type == QuestionType.Detective ? "Ik geef de zaak op" : "Ik pas")
             </button>
         </div>
     }
@@ -293,8 +293,11 @@ else
     {
         if (_state is not { Status: QuestionStatus.InProgress, Result: null }) return;
         _leftScreen = true;
-        await RunAsync(() => Api.GiveUpAsync(QuizApi, Number), busy: true);
+        if (_play?.PendingGuess is { } pending) await PlayAsync(pending);
+        else await RunAsync(() => Api.GiveUpAsync(QuizApi, Number), busy: true);
     }
+
+    private QuestionPlay? _play;
 
     private void StartTimer()
     {
@@ -348,6 +351,12 @@ else
         if (_state?.Type == QuestionType.Detective && !await _confirm.AskAsync("Zaak opgeven?",
                 "Je krijgt dan 0 punten en ziet meteen wie de dader was. Je kan de zaak niet opnieuw spelen.", "Ja, geef op"))
             return;
+        // Koppelen: wat er al ligt, telt (losse kaartjes zijn fout).
+        if (_play?.PendingGuess is { } pending)
+        {
+            await PlayAsync(pending);
+            return;
+        }
         await RunAsync(() => Api.GiveUpAsync(QuizApi, Number), busy: true);
     }
 

@@ -214,6 +214,8 @@ public class QuestionPicker(QuizDbContext db, TimeProvider clock, ILogger<Questi
         var items = await PickItemsAsync(type, count, tag, excludeItems, targets, vrouwenLeft, avoidNames);
         if (type == QuestionType.Weegschaal && items.Count < count && items.Count >= QuestionTypes.ItemsFor(type, count))
             return WeegschaalQuestions(items, count);
+        if (type == QuestionType.Koppelen && items.Count < count && items.Count >= QuestionTypes.ItemsFor(type, count))
+            return KoppelenQuestions(items, count);
         if (items.Count < count) return null;
         var questions = items.OrderBy(i => i.Difficulty).ThenBy(_ => Random.Shared.Next())
             .Select(i => new DailyQuestion
@@ -230,6 +232,10 @@ public class QuestionPicker(QuizDbContext db, TimeProvider clock, ILogger<Questi
         if (type == QuestionType.Weegschaal)
             foreach (var q in questions)
                 q.Choices = Weegschalen.Compose(QuestionEngine.Parse<WeegschaalData>(q.QuizItem!.Data), Random.Shared);
+        // Koppelen: de paren en de volgorde op het scherm één keer trekken, met de teksten erbij: zo krijgt iedereen dezelfde.
+        if (type == QuestionType.Koppelen)
+            foreach (var q in questions)
+                q.Choices = Koppelingen.Compose(QuestionEngine.Parse<KoppelenData>(q.QuizItem!.Data), Random.Shared);
         return questions;
     }
 
@@ -249,6 +255,26 @@ public class QuestionPicker(QuizDbContext db, TimeProvider clock, ILogger<Questi
                 var choices = Weegschalen.Compose(QuestionEngine.Parse<WeegschaalData>(i.Data), Random.Shared, seen);
                 seen.UnionWith(Weegschalen.Decode(choices).SelectMany(x => x.Left.Concat(x.Right)).Select(p => p.Name));
                 return new DailyQuestion { Type = QuestionType.Weegschaal, QuizItemId = i.Id, QuizItem = i, Choices = choices };
+            })
+            .ToList();
+    }
+
+    /// <summary>
+    /// Koppelen met te weinig thema's voor één per ronde: elk thema draagt er dan hoogstens
+    /// <see cref="QuestionRules.KoppelenPerThema"/>, en een tweede ronde van hetzelfde thema trekt liefst andere kaartjes links
+    /// (zie <see cref="Koppelingen.Compose"/>). Van makkelijk naar moeilijk, zoals de andere types.
+    /// </summary>
+    private static List<DailyQuestion> KoppelenQuestions(List<QuizItem> items, int count)
+    {
+        var shown = new Dictionary<int, HashSet<string>>();
+        return Enumerable.Range(0, count).Select(n => items[n % items.Count])
+            .OrderBy(i => i.Difficulty).ThenBy(i => i.Id)
+            .Select(i =>
+            {
+                var seen = shown.TryGetValue(i.Id, out var s) ? s : shown[i.Id] = [];
+                var choices = Koppelingen.Compose(QuestionEngine.Parse<KoppelenData>(i.Data), Random.Shared, seen);
+                seen.UnionWith(Koppelingen.Decode(choices).Left.Select(l => l.Text));
+                return new DailyQuestion { Type = QuestionType.Koppelen, QuizItemId = i.Id, QuizItem = i, Choices = choices };
             })
             .ToList();
     }
@@ -377,7 +403,7 @@ public class QuestionPicker(QuizDbContext db, TimeProvider clock, ILogger<Questi
             // Het Gat: enkel paden met een plaats die als gat kan (zie HetGat.Gaps).
             .Where(i => type != QuestionType.Gat || HetGat.Gaps(QuestionEngine.Parse<CarriereData>(i.Data)).Count > 0)
             // Eindstand: enkel geldige tabellen (een gat en genoeg lokkers, zie Eindstanden.Problems).
-            .Where(i => type is not (QuestionType.Eindstand or QuestionType.Weegschaal) || QuestionEngine.Problems(type, i.Data).Count == 0)
+            .Where(i => type is not (QuestionType.Eindstand or QuestionType.Weegschaal or QuestionType.Koppelen) || QuestionEngine.Problems(type, i.Data).Count == 0)
             .OrderBy(i => PlayerTags.Any(i.Tags, tag) ? 0 : 1)
             .ThenBy(i => i.Status == PlayerStatus.Approved ? 0 : 1)
             .ThenBy(i => lastUsed.TryGetValue(i.Id, out var d) ? d : DateOnly.MinValue)
@@ -398,20 +424,33 @@ public class QuestionPicker(QuizDbContext db, TimeProvider clock, ILogger<Questi
                 ? AnswerMatcher.Normalize(QuestionEngine.Describe(i.Type, i.Data).Answer)
                 : i.Id.ToString();
 
+        // Eindstand: hoogstens QuestionRules.EindstandMaxBuitenland buitenlandse tabellen, behalve die met het thema van de special.
+        bool Buitenland(QuizItem i) =>
+            type == QuestionType.Eindstand && QuestionRules.EindstandBuitenland(i.Tags) && !PlayerTags.Any(i.Tags, tag);
+        bool RoomFor(List<QuizItem> picked, QuizItem i) =>
+            !Buitenland(i) || picked.Count(Buitenland) < QuestionRules.EindstandMaxBuitenland;
+
         if (targets is not null)
         {
             List<QuizItem> Plan(bool apart) => PickByPlan(ordered, targets, i => i.Difficulty,
                 i => (PlayerTags.Any(i.Tags, tag) ? 0 : 2) + (i.Status == PlayerStatus.Approved ? 0 : 1),
                 (picked, i) => picked.All(p => Subject(p) != Subject(i) && (!apart || !QuestionEngine.KrantClash(p.Data, i.Data)))
                                && (vrouwenLeft is not { } left || !QuestionRules.IsVrouwen(i.Tags)
-                                   || picked.Count(p => QuestionRules.IsVrouwen(p.Tags)) < left));
+                                   || picked.Count(p => QuestionRules.IsVrouwen(p.Tags)) < left),
+                // Eindstand: een buitenlandse tabel boven de grens enkel als er geen andere meer is (een volle reeks gaat voor).
+                avoid: (picked, i) => !RoomFor(picked, i));
             // De Zondag: geen twee artikels die elkaars antwoorden tonen. Lukt dat niet (bv. een kleine special), dan toch.
             if (type != QuestionType.Krant) return Plan(apart: false);
             var apart = Plan(apart: true);
             return apart.Count >= targets.Count ? apart : Plan(apart: false);
         }
 
-        return ordered.DistinctBy(Subject).Take(count).ToList();
+        var distinct = ordered.DistinctBy(Subject).ToList();
+        if (type != QuestionType.Eindstand) return distinct.Take(count).ToList();
+        // Online (geen plan): dezelfde grens, aangevuld met de rest als er te weinig Belgische tabellen zijn.
+        var chosen = new List<QuizItem>();
+        foreach (var i in distinct.Where(i => chosen.Count < count && RoomFor(chosen, i))) chosen.Add(i);
+        return [.. chosen, .. distinct.Except(chosen).Take(count - chosen.Count)];
     }
 
     /// <summary>
@@ -484,11 +523,12 @@ public class QuestionPicker(QuizDbContext db, TimeProvider clock, ILogger<Questi
     /// <summary>
     /// Kiest per gewenste moeilijkheid uit <paramref name="targets"/> één kandidaat: eerst de laagste <paramref name="tier"/>
     /// (thema, goedgekeurd), dan de moeilijkheid die het dichtst bij het doel ligt, dan de volgorde van <paramref name="candidates"/> (rotatie).
-    /// Meer vragen van 1 of 5 sterren dan gepland komen er enkel in als er niets anders over is.
+    /// Meer vragen van 1 of 5 sterren dan gepland komen er enkel in als er niets anders over is, net als een kandidaat
+    /// die <paramref name="avoid"/> liever niet heeft (bv. een buitenlandse eindstand boven de grens).
     /// Geeft minder terug dan gevraagd als de kandidaten op zijn.
     /// </summary>
     internal static List<T> PickByPlan<T>(IReadOnlyList<T> candidates, IReadOnlyList<int> targets,
-        Func<T, int> difficulty, Func<T, int> tier, Func<List<T>, T, bool> allowed) where T : class
+        Func<T, int> difficulty, Func<T, int> tier, Func<List<T>, T, bool> allowed, Func<List<T>, T, bool>? avoid = null) where T : class
     {
         var picked = new List<T>();
         var left = candidates.ToList();
@@ -500,7 +540,8 @@ public class QuestionPicker(QuizDbContext db, TimeProvider clock, ILogger<Questi
         {
             var choice = left.Select((c, index) => (c, index))
                 .Where(x => allowed(picked, x.c))
-                .OrderBy(x => TooMany(x.c) ? 1 : 0)
+                .OrderBy(x => avoid?.Invoke(picked, x.c) == true ? 1 : 0)
+                .ThenBy(x => TooMany(x.c) ? 1 : 0)
                 .ThenBy(x => tier(x.c))
                 .ThenBy(x => Math.Abs(difficulty(x.c) - target))
                 .ThenBy(x => x.index)

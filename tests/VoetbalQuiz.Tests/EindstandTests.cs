@@ -169,6 +169,68 @@ public sealed class EindstandTests : IDisposable
         Assert.Empty(Eindstanden.Problems(Groep with { Note = "Japan was er niet bij" }));              // een lokker mag wel
     }
 
+    /// <summary>Extra goedgekeurde tabellen met deze tags (de tabellen uit de constructor hebben geen tags: buitenlands).</summary>
+    private void AddTables(string competition, int count, params string[] tags)
+    {
+        for (var i = 0; i < count; i++)
+        {
+            var data = QuestionEngine.Serialize(Competitie(i) with { Competition = competition });
+            _t.Db.QuizItems.Add(new QuizItem
+            {
+                Type = QuestionType.Eindstand, Key = QuestionEngine.KeyFor(QuestionType.Eindstand, data), Data = data,
+                Status = PlayerStatus.Approved, Difficulty = 1 + i % 5, Tags = [.. tags],
+            });
+        }
+        _t.Db.SaveChanges();
+    }
+
+    private int ForeignIn(DailyChallenge c) =>
+        _t.Db.DailyQuestions.Where(q => q.DailyChallengeId == c.Id).Select(q => q.QuizItem!.Tags).ToList()
+            .Count(QuestionRules.EindstandBuitenland);
+
+    [Fact]
+    public void A_table_is_Belgian_with_a_Belgian_or_Red_Devils_tag()
+    {
+        Assert.False(QuestionRules.EindstandBuitenland(["jupiler-pro-league", "belgie"]));
+        Assert.False(QuestionRules.EindstandBuitenland(["wk", "rode-duivels"]));
+        Assert.True(QuestionRules.EindstandBuitenland(["bundesliga", "duitsland"]));
+        Assert.True(QuestionRules.EindstandBuitenland([]));
+    }
+
+    [Fact]
+    public async Task A_daily_has_at_most_two_foreign_tables()
+    {
+        AddTables("Jupiler Pro League", 10, "jupiler-pro-league", "belgie");
+        await _t.Admin.SaveScheduleAsync([new ScheduleDay(DayOfWeek.Saturday, QuestionType.Eindstand)]);
+        var daily = await _t.Quiz.GetOrCreateChallengeAsync(_t.Quiz.Today);
+        Assert.Equal(GameRules.QuestionsPerDay, _t.Db.DailyQuestions.Count(q => q.DailyChallengeId == daily.Id));
+        Assert.Equal(QuestionRules.EindstandMaxBuitenland, ForeignIn(daily));
+    }
+
+    [Fact]
+    public async Task With_too_few_Belgian_tables_the_daily_is_still_full()
+    {
+        AddTables("Jupiler Pro League", 3, "jupiler-pro-league", "belgie");
+        await _t.Admin.SaveScheduleAsync([new ScheduleDay(DayOfWeek.Saturday, QuestionType.Eindstand)]);
+        var daily = await _t.Quiz.GetOrCreateChallengeAsync(_t.Quiz.Today);
+        Assert.Equal(GameRules.QuestionsPerDay, _t.Db.DailyQuestions.Count(q => q.DailyChallengeId == daily.Id));
+        Assert.Equal(GameRules.QuestionsPerDay - 3, ForeignIn(daily));
+    }
+
+    [Fact]
+    public async Task A_special_with_a_foreign_theme_is_not_limited()
+    {
+        AddTables("Jupiler Pro League", 10, "jupiler-pro-league", "belgie");
+        AddTables("Premier League", 10, "premier-league", "verenigd-koninkrijk");
+        var id = await _t.Admin.SaveSpecialAsync(new SpecialEdit(0, "eigen", "Premier League-avond", "trophy", "", _t.Quiz.Today, _t.Quiz.Today,
+            "premier-league", [], [QuestionType.Eindstand]));
+        var special = await _t.Quiz.GetOrCreateSpecialChallengeAsync(id);
+        var tags = _t.Db.DailyQuestions.Where(q => q.DailyChallengeId == special.Id).Select(q => q.QuizItem!.Tags).ToList();
+        Assert.Equal(GameRules.QuestionsPerDay, tags.Count);
+        // Het thema gaat voor: meer Premier League dan de grens.
+        Assert.True(tags.Count(t => t.Contains("premier-league")) > QuestionRules.EindstandMaxBuitenland);
+    }
+
     /// <summary>De echte bank: elke tabel is geldig (een gat, genoeg lokkers, de volgorde van de punten).</summary>
     [Fact]
     public void Every_table_in_the_bank_passes_the_checks()

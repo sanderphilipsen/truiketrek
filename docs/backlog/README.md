@@ -36,8 +36,7 @@ Lopende planning: [planning-2026-10-23.md](planning-2026-10-23.md) (week 44 t/m 
 | [005](005-seizoenssfeer.md) | Seizoenssfeer op feestdagen en voetbalmomenten | ux | concept | midden | M | wk 46 (lichte versie) |
 | [006](006-streaker.md) | Streaker die over het scherm loopt | feature | concept | laag | M | niet nu |
 | [008](008-vraagtype-kaart.md) | Kaartdag: "Wie speelt hier?" | feature | concept | midden | M | niet nu |
-| [009](009-vraagtype-raster.md) | Vraagtype "Raster" (3×3) | feature | concept | midden | L | niet nu |
-| [010](010-vraagtype-verbindingsman.md) | Vraagtype "Verbindingsman" | feature | idee | laag | L | voorstel: bij 009 |
+| [009](009-vraagtype-raster.md) | Vraagtype "Raster" (3×3), eerste toepassing van 064 | feature | klaar | midden | L | niet gepland |
 | [012](012-vraagtype-wie-zei-het.md) | Vraagtype "Wie zei het?" | feature | klaar | midden | M | inhoud wk 45-46, bouwen wk 47 |
 | [013](013-daag-uit.md) | Daag uit (asynchroon duel) | feature | idee | midden | L | concept wk 45, bouwen wk 48-49 |
 | [014](014-verzamelalbum.md) | Verzamelalbum (Panini-stijl) | feature | idee | midden | L | niet nu |
@@ -71,7 +70,7 @@ Lopende planning: [planning-2026-10-23.md](planning-2026-10-23.md) (week 44 t/m 
 | [045](045-vraagtype-eindstand.md) | Vraagtype "Eindstand": wie ontbreekt? | feature | bezig | midden | M | gecommit; Belgische competitie nog aan te vullen |
 | [046](046-vraagtype-bijnaam.md) | Vraagtype "Bijnaam": wie zit erachter? | feature | concept | midden | S | niet gepland |
 | [047](047-vraagtype-voetbalfamilie.md) | Vraagtype "Voetbalfamilie" | feature | concept | midden | M | niet gepland |
-| [048](048-vraagtype-koppelen.md) | Vraagtype "Koppelen": trek de juiste lijnen | feature | concept | midden | M | niet gepland |
+| [048](048-vraagtype-koppelen.md) | Vraagtype "Koppelen": trek de juiste lijnen | feature | bezig | midden | M | gebouwd als dag van 4 × 250, niet gecommit; Doorbraak in review |
 | [049](049-vraagtype-tijdmachine.md) | Vraagtype "Tijdmachine": het voetbal van één dag | feature | concept | midden | M | niet gepland |
 | [050](050-vraagtype-groepschat.md) | Vraagtype "De Groepschat": welke ploeg is dit? | feature | klaar | midden | M (inhoud L) | niet gepland |
 | [051](051-vraagtype-curve.md) | Vraagtype "De Curve": welke ploeg is dit? | feature | concept | midden | M | niet gepland |
@@ -83,4 +82,5 @@ Lopende planning: [planning-2026-10-23.md](planning-2026-10-23.md) (week 44 t/m 
 | [057](057-feestteksten-sinterklaas-nieuwjaar.md) | Feestteksten: Sinterklaasgedicht en Nieuwjaarsbrief | feature | klaar (Sint) | hoog | S | daily van 6 dec 2026 (Sint), Nieuwjaar daarna |
 | [058](058-vraagtype-kraslot.md) | Vraagtype "Kraslot": kras je eigen tips vrij | feature | concept | midden | M | niet gepland |
 | [063](063-maandplanning-daily.md) | Maandplanning van de daily met automatische aanvulling (admin) | feature | idee | midden | M | niet gepland |
+| [064](064-wikidata-bron.md) | Wikidata als bron: importeren, controleren, onderhouden | techniek | klaar | midden | M | samen met 009 |
 Recent gedaan: [059](059-dagklassement-terugbladeren.md) dagklassement terugbladeren, [060](060-all-time-enkel-percentage.md) all-time enkel %, [061](061-prijzenkast-ballen-en-bekers.md) ballen en vaantjes, [062](062-spelersprofiel-minder-statistieken.md) drie grote statistieken; [002](002-herwerking-klassementen.md) fase 1 (`97fad5a`), [007](007-gemiste-daily-naspelen.md) Academie (`0e18e7b`), [011](011-vraagtype-op-volgorde.md) Op volgorde (`4803333`), [022](022-detectivedag.md) Detectivedag (`5471602`).

@@ -1,0 +1,210 @@
+@* Koppelen (backlog 048): twee kolommen met kaartjes en lijnen ertussen. Tijdens het spelen tik je een kaartje links en een
+   rechts aan (of omgekeerd) om ze te koppelen; tik je op een gekoppeld kaartje, dan gaat die koppeling los. Liggen er nog
+   maar twee losse kaartjes, dan legt het bord die laatste koppeling zelf. Na afloop (View.Koppelen.Answer gevuld) toont
+   hetzelfde bord jouw lijnen in het groen of rood, met de juiste lijn erbij.
+   Alle rijen zijn even hoog, zodat de lijnen zonder meten van het scherm van midden naar midden lopen. *@
+
+@if (Board is { } k)
+{
+    var rows = Math.Max(k.Left.Count, k.Right.Count);
+    var reveal = k.Answer is not null;
+    var picks = reveal ? k.Mine ?? [] : _links;
+    <div class="koppel @(reveal ? "koppel-reveal" : "")">
+        @if (!reveal)
+        {
+            <p class="prompt big">@View?.Prompt</p>
+        }
+        <div class="koppel-head" aria-hidden="true">
+            <span>@k.LeftLabel</span><span class="koppel-theme">@k.Theme</span><span>@k.RightLabel</span>
+        </div>
+
+        <div class="koppel-board" style="--rows: @rows">
+            @for (var i = 0; i < k.Left.Count; i++)
+            {
+                var index = i;
+                var pick = Pick(picks, index);
+                <button class="koppel-card koppel-left @LeftCss(k, picks, index)" style="grid-row: @(index + 1)"
+                        @onclick="() => TapLeft(index)" disabled="@(reveal || Busy || ReadOnly || _sent)"
+                        aria-pressed="@(_selectedLeft == index ? "true" : "false")" aria-label="@LeftLabel(k, picks, index)">
+                    <span class="koppel-text">
+                        <span>@k.Left[index].Text</span>
+                        @if (k.Left[index].Sub is { } sub) { <small>@sub</small> }
+                    </span>
+                    <span class="koppel-num" aria-hidden="true">@(pick >= 0 ? (index + 1).ToString() : "")</span>
+                </button>
+            }
+
+            <svg class="koppel-lines" style="grid-row: 1 / span @rows" viewBox="0 0 100 @(rows * 100)" preserveAspectRatio="none" aria-hidden="true">
+                @if (reveal)
+                {
+                    @* Eerst de juiste lijnen die jij miste (gestippeld), dan jouw lijnen: groen juist, rood fout. *@
+                    @for (var i = 0; i < k.Left.Count; i++)
+                    {
+                        if (Pick(picks, i) != k.Answer![i])
+                        {
+                            <line class="koppel-line answer" x1="0" y1="@Y(i)" x2="100" y2="@Y(k.Answer[i])" vector-effect="non-scaling-stroke" />
+                        }
+                    }
+                }
+                @for (var i = 0; i < k.Left.Count; i++)
+                {
+                    var pick = Pick(picks, i);
+                    if (pick < 0) continue;
+                    var css = !reveal ? "" : pick == k.Answer![i] ? "ok" : "bad";
+                    <line class="koppel-line @css" x1="0" y1="@Y(i)" x2="100" y2="@Y(pick)" vector-effect="non-scaling-stroke" />
+                }
+            </svg>
+
+            @for (var j = 0; j < k.Right.Count; j++)
+            {
+                var index = j;
+                var from = FromLeft(picks, index);
+                <button class="koppel-card koppel-right @RightCss(k, picks, index)" style="grid-row: @(index + 1)"
+                        @onclick="() => TapRight(index)" disabled="@(reveal || Busy || ReadOnly || _sent)"
+                        aria-pressed="@(_selectedRight == index ? "true" : "false")" aria-label="@RightLabel(k, picks, index)">
+                    <span class="koppel-num" aria-hidden="true">@(from >= 0 ? (from + 1).ToString() : "")</span>
+                    <span class="koppel-text"><span>@k.Right[index].Text</span></span>
+                </button>
+            }
+        </div>
+
+        <p class="sr-only" role="status" aria-live="polite">@_announce</p>
+
+        @if (!reveal && !ReadOnly)
+        {
+            var open = k.Left.Count - _links.Count(l => l >= 0);
+            <button class="btn primary big" @onclick="SendAsync" disabled="@(Busy || _sent || open > 0)">
+                @(open > 0 ? $"Nog {open} koppeling{(open == 1 ? "" : "en")}" : "Bevestig")
+            </button>
+            <p class="center light-text">Tik links en rechts om te koppelen. Nog eens tikken maakt een koppeling los.</p>
+        }
+    </div>
+}
+
+@code {
+    [Parameter] public QuestionView? View { get; set; }
+
+    /// <summary>Na afloop: het bord met jouw koppelingen en de juiste (anders het bord uit <see cref="View"/>).</summary>
+    [Parameter] public KoppelenView? Result { get; set; }
+
+    [Parameter] public bool Busy { get; set; }
+    [Parameter] public bool ReadOnly { get; set; }
+
+    /// <summary>De resterende tijd: vlak voor het einde stuurt het bord zelf door wat er ligt.</summary>
+    [Parameter] public double SecondsLeft { get; set; } = double.MaxValue;
+
+    /// <summary>Stuurt de koppelingen ("2,0,-1,4,1"); null als het mislukte. Niet nodig na afloop.</summary>
+    [Parameter] public Func<string, Task<QuestionPlay.Feedback?>>? Send { get; set; }
+
+    private KoppelenView? Board => Result ?? View?.Koppelen;
+
+    /// <summary>De gelegde lijnen als gok, als er minstens één ligt en nog niets ingestuurd is (zie QuestionPlay.PendingGuess).</summary>
+    public string? PendingGuess => Result is null && !_sent && _links.Any(l => l >= 0) ? QuestionRules.KoppelenGuess(_links) : null;
+
+    /// <summary>Per kaartje links de index van het kaartje rechts, of <see cref="QuestionRules.KoppelenNone"/>.</summary>
+    private List<int> _links = [];
+
+    private int _selectedLeft = -1, _selectedRight = -1;
+    private bool _sent;
+    private string _announce = "";
+    private string? _for;
+
+    protected override void OnParametersSet()
+    {
+        // Een nieuwe vraag (andere kaartjes): alles los.
+        if (Board is not { } k) return;
+        var key = string.Join("|", k.Left.Select(c => c.Text)) + "#" + string.Join("|", k.Right.Select(c => c.Text));
+        if (key == _for) return;
+        _for = key;
+        _links = Enumerable.Repeat(QuestionRules.KoppelenNone, k.Left.Count).ToList();
+        (_selectedLeft, _selectedRight, _sent, _announce) = (-1, -1, false, "");
+    }
+
+    protected override async Task OnParametersSetAsync()
+    {
+        // Wat er ligt, telt: losse kaartjes zijn fout.
+        if (Result is null && !ReadOnly && !Busy && !_sent && SecondsLeft <= QuestionRules.KoppelenAutoSendSeconds) await SendAsync();
+    }
+
+    private static int Pick(List<int> picks, int left) => left < picks.Count ? picks[left] : QuestionRules.KoppelenNone;
+
+    private static int FromLeft(List<int> picks, int right) => picks.IndexOf(right);
+
+    private static double Y(int row) => row * 100 + 50;
+
+    private void TapLeft(int i)
+    {
+        if (_links[i] >= 0) { Unlink(i); return; }
+        if (_selectedRight >= 0) { Link(i, _selectedRight); return; }
+        _selectedLeft = _selectedLeft == i ? -1 : i;
+    }
+
+    private void TapRight(int j)
+    {
+        if (FromLeft(_links, j) is var i and >= 0) { Unlink(i); return; }
+        if (_selectedLeft >= 0) { Link(_selectedLeft, j); return; }
+        _selectedRight = _selectedRight == j ? -1 : j;
+    }
+
+    private void Link(int i, int j)
+    {
+        var k = Board!;
+        _links[i] = j;
+        (_selectedLeft, _selectedRight) = (-1, -1);
+        _announce = $"{k.Left[i].Text} gekoppeld aan {k.Right[j].Text}.";
+        // Nog één los kaartje aan elke kant: er is maar één mogelijkheid meer, dus die legt het bord zelf.
+        var openLeft = Enumerable.Range(0, _links.Count).Where(x => _links[x] < 0).ToList();
+        var openRight = Enumerable.Range(0, k.Right.Count).Where(x => !_links.Contains(x)).ToList();
+        if (openLeft is [var lastLeft] && openRight is [var lastRight])
+        {
+            _links[lastLeft] = lastRight;
+            _announce += $" De laatste koppeling ligt vast: {k.Left[lastLeft].Text} aan {k.Right[lastRight].Text}.";
+        }
+    }
+
+    private void Unlink(int i)
+    {
+        var k = Board!;
+        _announce = $"{k.Left[i].Text} is niet meer gekoppeld.";
+        _links[i] = QuestionRules.KoppelenNone;
+        (_selectedLeft, _selectedRight) = (-1, -1);
+    }
+
+    private async Task SendAsync()
+    {
+        if (_sent || Send is null || Board is null) return;
+        _sent = true;
+        if (await Send(QuestionRules.KoppelenGuess(_links)) is null) _sent = false;
+    }
+
+    private string LeftCss(KoppelenView k, List<int> picks, int i) =>
+        k.Answer is { } answer ? (Pick(picks, i) == answer[i] ? "ok" : "bad")
+        : _selectedLeft == i ? "selected" : Pick(picks, i) >= 0 ? "linked" : "";
+
+    private string RightCss(KoppelenView k, List<int> picks, int j)
+    {
+        if (k.Answer is { } answer)
+        {
+            var from = FromLeft(picks, j);
+            return from >= 0 && answer[from] == j ? "ok" : from >= 0 ? "bad" : "";
+        }
+        return _selectedRight == j ? "selected" : FromLeft(picks, j) >= 0 ? "linked" : "";
+    }
+
+    private string LeftLabel(KoppelenView k, List<int> picks, int i)
+    {
+        var card = k.Left[i].Sub is { } sub ? $"{k.Left[i].Text}, {sub}" : k.Left[i].Text;
+        var pick = Pick(picks, i);
+        if (k.Answer is { } answer)
+            return pick == answer[i] ? $"{card}: juist gekoppeld aan {k.Right[pick].Text}"
+                : $"{card}: hoort bij {k.Right[answer[i]].Text}" + (pick >= 0 ? $", jij koos {k.Right[pick].Text}" : ", niet gekoppeld");
+        return pick >= 0 ? $"{card}, gekoppeld aan {k.Right[pick].Text}" : _selectedLeft == i ? $"{card}, gekozen" : card;
+    }
+
+    private string RightLabel(KoppelenView k, List<int> picks, int j)
+    {
+        var from = FromLeft(picks, j);
+        return from >= 0 ? $"{k.Right[j].Text}, gekoppeld aan {k.Left[from].Text}"
+            : _selectedRight == j ? $"{k.Right[j].Text}, gekozen" : k.Right[j].Text;
+    }
+}

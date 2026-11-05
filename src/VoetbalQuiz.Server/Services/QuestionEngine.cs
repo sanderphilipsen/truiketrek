@@ -46,6 +46,10 @@ public static class QuestionEngine
         QuestionType.Gat => GatAnswer(q),
         QuestionType.Eindstand => EindstandGap(q).Team,
         QuestionType.Weegschaal => Data<WeegschaalData>(q).Question,
+        // De getrokken paren (een vraag zonder set, bv. een lichte kopie, toont het thema).
+        QuestionType.Koppelen => Koppelingen.Decode(q.Choices) is { Left.Count: > 0 } set
+            ? Koppelingen.AnswerLine(set)
+            : Data<KoppelenData>(q).Theme,
         _ => "",
     };
 
@@ -73,6 +77,7 @@ public static class QuestionEngine
         QuestionType.Gat => QuestionRules.GatSeconds,
         QuestionType.Eindstand => QuestionRules.EindstandSeconds,
         QuestionType.Weegschaal => QuestionRules.WeegschaalSeconds,
+        QuestionType.Koppelen => QuestionRules.KoppelenSeconds,
         _ => GameRules.TimeLimitSeconds,
     };
 
@@ -248,6 +253,12 @@ public static class QuestionEngine
                 var d = Data<WeegschaalData>(q);
                 return ([], new QuestionView(d.Question,
                     Weegschaal: Weegschalen.View(d, Weegschalen.Decode(q.Choices), a, q.QuizItem!.AsOf, reveal: false)));
+            }
+            case QuestionType.Koppelen:
+            {
+                // De twee kolommen in de volgorde op het scherm, zonder de koppeling.
+                var d = Data<KoppelenData>(q);
+                return ([], new QuestionView(d.Question, Koppelen: Koppelingen.View(d, Koppelingen.Decode(q.Choices), a, reveal: false)));
             }
             default:
                 return ([], new QuestionView());
@@ -802,6 +813,18 @@ public static class QuestionEngine
                 return new(done, done && Weegschalen.Right(scales, a) == scales.Count, Weegschalen.Points(scales, a), false);
             }
 
+            case QuestionType.Koppelen:
+            {
+                // Eén keer insturen: per kaartje links de index rechts ("2,0,-1,4,1"). Een gok die niet bij de set past,
+                // telt niet. Found: de keuzes; Skipped: het moment van insturen (tienden van seconden), voor de snelheid.
+                var set = Koppelingen.Decode(q.Choices);
+                if (Koppelingen.ParseGuess(set, guess) is not { } picks) return new(false, false, 0, false, Ignored: true);
+                a.Found = picks;
+                a.Skipped = [(int)Math.Round(Math.Max(0, elapsed) * 10)];
+                var right = Koppelingen.Right(set, picks);
+                return new(true, right == set.Left.Count, Koppelingen.Points(set, a), false);
+            }
+
             case QuestionType.Fiche:
             {
                 // Een foute naam opent het volgende veld; fout met alle velden open, dan is de vraag voorbij.
@@ -1032,6 +1055,8 @@ public static class QuestionEngine
             : 0,
         // De weegschalen die je al juist woog, tellen.
         QuestionType.Weegschaal => Weegschalen.Points(Weegschalen.Decode(q.Choices), a),
+        // Koppelen: niets ingestuurd, dus geen punten (de app stuurt vlak voor het einde zelf door wat er ligt).
+        QuestionType.Koppelen => Koppelingen.Points(Koppelingen.Decode(q.Choices), a),
         _ => 0,
     };
 
@@ -1152,6 +1177,14 @@ public static class QuestionEngine
                     Weegschaal = Weegschalen.View(w, scales, a, q.QuizItem!.AsOf, reveal: true),
                 }
                 : baseResult,
+            QuestionType.Koppelen => Data<KoppelenData>(q) is var kd && Koppelingen.Decode(q.Choices) is var set
+                ? baseResult with
+                {
+                    AllHints = Koppelingen.Lines(set, a.Found),
+                    Explanation = a.Found.Count == 0 ? null : $"{Koppelingen.Right(set, a.Found)} van de {set.Left.Count} juist gekoppeld",
+                    Koppelen = Koppelingen.View(kd, set, a, reveal: true),
+                }
+                : baseResult,
             _ => baseResult,
         };
     }
@@ -1219,6 +1252,10 @@ public static class QuestionEngine
         // De sleutel is de vraag: één maatstaf per vraag.
         QuestionType.Weegschaal => Parse<WeegschaalData>(data) is var d
             ? (d.Question, $"{d.Players?.Count ?? 0} spelers ({d.Unit})")
+            : ("", ""),
+        // De sleutel is het thema: één pool per thema.
+        QuestionType.Koppelen => Parse<KoppelenData>(data) is var d
+            ? (d.Theme?.Trim() ?? "", $"{d.Pairs?.Count ?? 0} paren ({d.LeftLabel} ↔ {d.RightLabel})")
             : ("", ""),
         _ => ("", ""),
     };
@@ -1333,6 +1370,7 @@ public static class QuestionEngine
                 QuestionType.Makelaar => Parse<MakelaarData>(data) is var d ? MakelaarProblems(d) : [],
                 QuestionType.Eindstand => Parse<EindstandData>(data) is var d ? Eindstanden.Problems(d) : [],
                 QuestionType.Weegschaal => Parse<WeegschaalData>(data) is var d ? Weegschalen.Problems(d) : [],
+                QuestionType.Koppelen => Parse<KoppelenData>(data) is var d ? Koppelingen.Problems(d) : [],
                 _ => ["Dit type hoort niet in de vragenbank."],
             };
         }
