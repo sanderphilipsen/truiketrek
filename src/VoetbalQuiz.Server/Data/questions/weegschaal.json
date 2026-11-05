@@ -96,7 +96,7 @@
       { "name": "Thomas Meunier", "value": 7 }
     ],
     "difficulty": 4,
-    "status": "review",
+    "status": "approved", "checkedAt": "2026-11-05",
     "asOf": "2026-11-04",
     "sources": [
       "https://en.wikipedia.org/wiki/List_of_most_expensive_association_football_transfers",
@@ -121,7 +121,7 @@
     "question": "Wie heeft samen de meeste officiële wedstrijden voor Club Brugge gespeeld?",
     "unit": "wedstrijden",
     "players": [
-      { "name": "Franky Van der Elst", "value": 622 },
+      { "name": "Franky Van der Elst", "value": 619 },
       { "name": "Dany Verlinden", "value": 570 },
       { "name": "Gert Verheyen", "value": 559 },
       { "name": "Jan Ceulemans", "value": 501 },
@@ -143,7 +143,7 @@
       { "name": "Joseph Akpala", "value": 168 }
     ],
     "difficulty": 4,
-    "status": "review",
+    "status": "approved", "checkedAt": "2026-11-05",
     "sources": [
       "https://en.wikipedia.org/wiki/List_of_Club_Brugge_KV_players"
     ],
@@ -172,7 +172,7 @@
       { "name": "Peter Van der Heyden", "value": 14 }
     ],
     "difficulty": 4,
-    "status": "review",
+    "status": "approved", "checkedAt": "2026-11-05",
     "sources": [
       "https://en.wikipedia.org/wiki/List_of_Club_Brugge_KV_players"
     ],
@@ -204,7 +204,7 @@
       { "name": "Lucas Biglia", "value": 204 }
     ],
     "difficulty": 4,
-    "status": "review",
+    "status": "approved", "checkedAt": "2026-11-05",
     "sources": [
       "https://en.wikipedia.org/wiki/List_of_R.S.C._Anderlecht_players"
     ],
@@ -236,14 +236,14 @@
       { "name": "Georges Heylens", "value": 10 }
     ],
     "difficulty": 4,
-    "status": "review",
+    "status": "approved", "checkedAt": "2026-11-05",
     "sources": [
       "https://en.wikipedia.org/wiki/List_of_R.S.C._Anderlecht_players"
     ],
     "tags": ["anderlecht"]
   },
   {
-    "question": "Wie heeft samen de meeste officiële wedstrijden voor Standard Luik gespeeld?",
+    "question": "Wie heeft samen de meeste competitiewedstrijden voor Standard Luik gespeeld?",
     "unit": "wedstrijden",
     "players": [
       { "name": "Henri Thellin", "value": 577 },
@@ -254,7 +254,7 @@
       { "name": "Jean Mathonet", "value": 375 },
       { "name": "Jacques Beurlet", "value": 348 },
       { "name": "Eric Gerets", "value": 322 },
-      { "name": "Christian Pilot", "value": 305 },
+      { "name": "Christian Piot", "value": 305 },
       { "name": "Theo Poel", "value": 289 },
       { "name": "Michel Renquin", "value": 274 },
       { "name": "Etienne Delangre", "value": 266 },
@@ -262,11 +262,11 @@
       { "name": "Michel Preud'homme", "value": 240 },
       { "name": "Roger Claessen", "value": 229 },
       { "name": "Michaël Goossens", "value": 226 },
-      { "name": "Oguchi Onyewu", "value": 210 },
-      { "name": "Vedran Runje", "value": 205 }
+      { "name": "Oguchi Onyewu", "value": 140 },
+      { "name": "Vedran Runje", "value": 168 }
     ],
     "difficulty": 5,
-    "status": "review",
+    "status": "approved", "checkedAt": "2026-11-05",
     "sources": [
       "https://en.wikipedia.org/wiki/List_of_Royal_Standard_de_Li%C3%A8ge_players"
     ],

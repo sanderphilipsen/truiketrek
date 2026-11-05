@@ -75,7 +75,7 @@ Lopende planning: [planning-2026-10-23.md](planning-2026-10-23.md) (week 44 t/m 
 | [049](049-vraagtype-tijdmachine.md) | Vraagtype "Tijdmachine": het voetbal van één dag | feature | concept | midden | M | niet gepland |
 | [050](050-vraagtype-groepschat.md) | Vraagtype "De Groepschat": welke ploeg is dit? | feature | concept | midden | M | niet gepland |
 | [051](051-vraagtype-curve.md) | Vraagtype "De Curve": welke ploeg is dit? | feature | concept | midden | M | niet gepland |
-| [052](052-vraagtype-weegschaal.md) | Vraagtype "De Weegschaal": welke kant weegt zwaarder? | feature | gedaan | midden | S | gecommit; inhoud: 3 van 9 maatstaven goedgekeurd, 6 na te kijken |
+| [052](052-vraagtype-weegschaal.md) | Vraagtype "De Weegschaal": welke kant weegt zwaarder? | feature | gedaan | midden | S | gecommit; alle 9 maatstaven goedgekeurd |
 | [053](053-vraagtype-cryptisch.md) | Vraagtype "Cryptisch": de voetbalcryptogram | feature | concept | midden | S | niet gepland |
 | [054](054-vraagtype-logicapuzzel.md) | Vraagtype "Logicapuzzel": wie speelt waar met welk nummer? | feature | concept | midden | L | niet gepland |
 | [055](055-doolhof.md) | Doolhof: kies je eigen route door de daily | feature | concept | midden | L | niet gepland |

@@ -1,7 +1,7 @@
 # 052 – Vraagtype "De Weegschaal": welke kant weegt zwaarder?
 
 - **Soort:** feature
-- **Status:** gedaan (gebouwd 2026-11-04, gecommit 2026-11-05 samen met Eindstand; inhoud: 3 van 9 maatstaven goedgekeurd)
+- **Status:** gedaan (gebouwd 2026-11-04, gecommit 2026-11-05 samen met Eindstand; inhoud: alle 9 maatstaven goedgekeurd op 2026-11-05)
 - **Prioriteit:** midden
 - **Moeite:** S–M (bouw S, inhoud S dankzij bestaande data)
 - **Aangemaakt:** 2026-11-04
@@ -67,3 +67,5 @@ Spelregels zoals gebouwd: 3 weegschalen per vraag, 12 s per weegschaal (100 → 
 - Goedgekeurd na correctie: Champions League-goals. De actieve spelers (Lewandowski, Mbappé, Haaland, Kane, Salah) zijn weggelaten, er blijven er 15. De peildatum is die van de bron (2026-11-03), omdat Neymar, Müller en Cavani nog actief zijn.
 - Niet goedgekeurd: transfergeld (omgerekende ponden, maar 8 harde bedragen), Club Brugge 2×, Anderlecht 2× en Standard. De clublijsten steunen op één Wikipedia-lijst uit 2017; bij Standard moet "Christian Pilot" "Christian Piot" zijn, en "officiële" wedstrijden zijn eigenlijk competitiewedstrijden.
 - Een dag met enkel De Weegschaal vraagt minstens 5 goedgekeurde maatstaven (nu 3). Tot dan gaat het type enkel in een mix. Premier League-goals van Belgen ontbreken nog (geen volledige bron gevonden).
+
+**2026-11-05: overige zes maatstaven goedgekeurd door de eigenaar,** ondanks het advies van de controleur. De gekende fouten zijn wel verbeterd: "Christian Pilot" is Christian Piot; Franky Van der Elst heeft 619 wedstrijden voor Club Brugge (was 622, Voetbalkrant 2026); de Standard-vraag gaat nu over competitiewedstrijden, met Onyewu 140 en Runje 168 (was hun totaal). Blijvend risico: de clublijsten (Club Brugge, Anderlecht, Standard) steunen op één Wikipedia-lijst zonder bronnen per rij, en de transfersommen zijn deels omgerekende ponden. Bij twijfel of een melding: eerst hier kijken. Met 9 maatstaven kan De Weegschaal nu ook een dag alleen vullen.
