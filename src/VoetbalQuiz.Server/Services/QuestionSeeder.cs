@@ -212,6 +212,21 @@ public class QuestionSeeder(QuizDbContext db, IWebHostEnvironment env, ILogger<Q
                         Players = d.Players.Select(p => p with { Name = p.Name?.Trim() ?? "" }).ToList(),
                     }))
                     : (null, ""),
+                // De Groepschat: enkel de chat zelf; moeilijkheid, status, bronnen en trefwoorden staan in Meta. Een gespeelde
+                // chat mag bijgewerkt worden: de picker legt niets vast, het antwoord is altijd de ploeg.
+                QuestionType.Groepschat => e.Deserialize<GroepschatData>(Json) is { Messages: not null } d
+                    ? (QuestionEngine.KeyFor(type, QuestionEngine.Serialize(d)), QuestionEngine.Serialize(d with
+                    {
+                        Answer = d.Answer?.Trim() ?? "",
+                        Aliases = (d.Aliases ?? []).Select(a => a?.Trim() ?? "").Where(a => a.Length > 0).ToList(),
+                        Messages = d.Messages.Select(m => m with
+                        {
+                            Sender = m.Sender?.Trim() ?? "",
+                            Who = string.IsNullOrWhiteSpace(m.Who) ? null : m.Who.Trim(),
+                            Nickname = string.IsNullOrWhiteSpace(m.Nickname) ? null : m.Nickname.Trim().ToLowerInvariant(),
+                        }).ToList(),
+                    }))
+                    : (null, ""),
                 _ => (null, ""),
             };
         }

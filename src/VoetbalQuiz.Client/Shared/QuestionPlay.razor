@@ -228,6 +228,10 @@
         {
             <EindstandTabel Stand="View?.Eindstand" />
         }
+        else if (Type == QuestionType.Groepschat)
+        {
+            <GroepsChat Chat="View?.Chat" Notice="@View?.Note" Typing="ChatTyping" />
+        }
         else if (Type == QuestionType.Counter)
         {
             <div class="counter-card">
@@ -322,6 +326,23 @@
     /// <summary>Hoeveel tijd er nog is. Op volgorde: vlak voor het einde gaat de aangetikte volgorde vanzelf weg.</summary>
     [Parameter] public double SecondsLeft { get; set; } = double.MaxValue;
 
+    /// <summary>
+    /// De Groepschat: vlak voor het volgende bericht (<see cref="QuestionRules.GroepschatTypingSeconds"/>) tonen we "... typt".
+    /// Enkel een gevoel van de klok: welk bericht komt en van wie, weet de client pas als de server het vrijgeeft.
+    /// </summary>
+    private bool ChatTyping
+    {
+        get
+        {
+            if (ReadOnly || View?.Chat is not { } chat || chat.Messages.Count >= QuestionRules.GroepschatMessages
+                || SecondsLeft == double.MaxValue) return false;
+            var limit = QuestionRules.GroepschatMessages * QuestionRules.GroepschatStepSeconds + QuestionRules.ExtraSeconds(QuestionType.Groepschat);
+            var nextAt = chat.Messages.Count * QuestionRules.GroepschatStepSeconds;
+            var elapsed = limit - SecondsLeft;
+            return elapsed >= nextAt - QuestionRules.GroepschatTypingSeconds && elapsed < nextAt + 1;
+        }
+    }
+
     /// <summary>Stuurt een poging (een naam, een optie "0".."3", een jaartal of een volgorde "2,0,3,1"); null als het mislukte.</summary>
     [Parameter, EditorRequired] public Func<string, Task<Feedback?>> Send { get; set; } = null!;
 
@@ -347,6 +368,7 @@
         QuestionType.Fiche => "Van wie is dit fiche?",
         QuestionType.Gat => "Welke club ontbreekt?",
         QuestionType.Eindstand => "Welke ploeg ontbreekt?",
+        QuestionType.Groepschat => "Welke ploeg is dit?",
         QuestionType.Counter => "Typ snel een naam…",
         _ => "Wie ben ik?",
     };
