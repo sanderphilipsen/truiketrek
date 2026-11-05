@@ -319,6 +319,29 @@
                             }
                             break;
 
+                        case QuestionType.Groepschat:
+                            var gchat = ParseChat(_lines);
+                            <p class="muted">
+                                Een chat als JSON: <code>group</code> (verraadt niets), <code>answer</code> en <code>aliases</code> (de ploeg),
+                                <code>season</code>, <code>reveal</code> (de groepsnaam na afloop) en precies @QuestionRules.GroepschatMessages
+                                <code>messages</code>, elk met <code>sender</code>, <code>text</code> (hoogstens @QuestionRules.GroepschatMaxText tekens)
+                                en <code>fact</code>. Bij een bijnaam ook <code>who</code> en <code>nickname</code>
+                                ("@QuestionRules.GroepschatVerzonnen", of "@QuestionRules.GroepschatEcht" vanaf bericht @QuestionRules.GroepschatEchtFrom).
+                                Optioneel: <code>replyTo</code> (het nummer van een eerder bericht, voor een citaat) en <code>reactions</code>
+                                (bv. <code>{"😂": 3}</code>, hoogstens @QuestionRules.GroepschatMaxReactionKinds soorten).
+                                De ploeg en de aliassen staan in geen enkel bericht.
+                            </p>
+                            <label>Chat (JSON) <textarea rows="24" style="font-family: var(--digits)" @bind="_lines" @bind:event="oninput" @bind:after="Touch"></textarea></label>
+                            @if (gchat is null)
+                            {
+                                @if (!string.IsNullOrWhiteSpace(_lines)) { <p class="error">Geen geldige JSON.</p> }
+                            }
+                            else
+                            {
+                                <GroepsChat Chat="ChatPreview(gchat)" Reveal="true" />
+                            }
+                            break;
+
                         case QuestionType.Lijst:
                             var lijst = ParseList(_lines);
                             <p class="muted">
@@ -624,6 +647,9 @@
             case QuestionType.Koppelen:
                 _lines = System.Text.Json.JsonSerializer.Serialize(System.Text.Json.JsonSerializer.Deserialize<KoppelenData>(data, Json)!, PrettyJson);
                 break;
+            case QuestionType.Groepschat:
+                _lines = System.Text.Json.JsonSerializer.Serialize(System.Text.Json.JsonSerializer.Deserialize<GroepschatData>(data, Json)!, PrettyJson);
+                break;
             case QuestionType.Kaart:
                 (_raw, _kaart) = (data, System.Text.Json.JsonSerializer.Deserialize<KaartData>(data, Json));
                 break;
@@ -669,6 +695,16 @@
         try { return System.Text.Json.JsonSerializer.Deserialize<KoppelenData>(json, Json) is { Pairs: not null } d ? d : null; }
         catch (System.Text.Json.JsonException) { return null; }
     }
+
+    /// <summary>De Groepschat: de chat uit het tekstvak, of null als het (nog) geen geldige JSON is.</summary>
+    private static GroepschatData? ParseChat(string json)
+    {
+        try { return System.Text.Json.JsonSerializer.Deserialize<GroepschatData>(json, Json) is { Messages: not null } d ? d : null; }
+        catch (System.Text.Json.JsonException) { return null; }
+    }
+
+    /// <summary>De Groepschat: de chat zoals na afloop (de server kiest de kleuren op dezelfde manier).</summary>
+    private static ChatView ChatPreview(GroepschatData d) => ChatWeergave.Build(d, 0, reveal: true);
 
     /// <summary>Eindstand: de volledige tabel zoals na afloop.</summary>
     private static EindstandView StandPreview(EindstandData d) =>
@@ -734,6 +770,7 @@
         QuestionType.Eindstand => ParseStand(_lines) is { } e ? Serialize(e) : _lines,
         QuestionType.Weegschaal => ParseScale(_lines) is { } w ? Serialize(w) : _lines,
         QuestionType.Koppelen => ParseThema(_lines) is { } k ? Serialize(k) : _lines,
+        QuestionType.Groepschat => ParseChat(_lines) is { } g ? Serialize(g) : _lines,
         _ => "{}",
     };
 
@@ -820,6 +857,9 @@
                 break;
             case QuestionType.Koppelen:
                 if (ParseThema(_lines) is null) missing.Add("Het thema is geen geldige JSON.");
+                break;
+            case QuestionType.Groepschat:
+                if (ParseChat(_lines) is null) missing.Add("De chat is geen geldige JSON.");
                 break;
         }
         return missing;

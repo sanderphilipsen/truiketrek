@@ -67,6 +67,11 @@ public sealed class NoLeakTests : IDisposable
         QuestionType.Weegschaal => [],
         // Koppelen: beide kolommen staan op het scherm; geheim is welke bij welke hoort. Leaks controleert de structuur.
         QuestionType.Koppelen => [],
+        // De Groepschat: de ploeg, de onthulde groepsnaam, de feiten en wie achter een bijnaam zit komen pas na afloop.
+        QuestionType.Groepschat => Data<GroepschatData>(q) is var g
+            ? [g.Answer, .. g.Aliases.Where(a => a.Length >= 4), g.Reveal, .. g.Messages.Select(m => m.Fact),
+               .. g.Messages.Select(m => m.Who ?? "")]
+            : [],
         _ => throw new InvalidOperationException($"Geen geheimen voor {q.Type}: voeg ze toe aan {nameof(NoLeakTests)}.{nameof(Secrets)}."),
     };
 
@@ -76,7 +81,9 @@ public sealed class NoLeakTests : IDisposable
         await new PlayerSeeder(_t.Db, ServerContent.Environment(), NullLogger<PlayerSeeder>.Instance).SeedAsync();
         await new QuestionSeeder(_t.Db, ServerContent.Environment(), NullLogger<QuestionSeeder>.Instance).SeedAsync();
         var players = await _t.Db.Players.Where(p => p.Status == PlayerStatus.Approved).OrderBy(p => p.Id).ToListAsync();
-        var items = await _t.Db.QuizItems.Where(i => i.Status == PlayerStatus.Approved).ToListAsync();
+        // De Groepschat staat nog volledig op review (de eigenaar leest ze eerst na); die chats controleren we ook al.
+        var items = await _t.Db.QuizItems.Where(i => i.Status == PlayerStatus.Approved
+            || (i.Type == QuestionType.Groepschat && i.Status == PlayerStatus.Review)).ToListAsync();
 
         var leaks = new List<string>();
         foreach (var info in QuestionTypes.All)

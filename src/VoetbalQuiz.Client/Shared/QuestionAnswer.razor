@@ -135,6 +135,11 @@
         <EindstandTabel Stand="Result.Eindstand" Reveal="true" Correct="Result.Correct" />
         break;
 
+    case QuestionType.Groepschat:
+        @* De hele chat met de echte ploeg, het feit onder elk bericht en wie achter elke bijnaam zit. *@
+        <GroepsChat Chat="Result.Chat" Reveal="true" />
+        break;
+
     case QuestionType.Weegschaal:
         @* Alle weegschalen gekanteld, met de getallen en jouw keuze. *@
         <p class="prompt">@View?.Prompt</p>

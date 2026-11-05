@@ -50,6 +50,7 @@ public static class QuestionEngine
         QuestionType.Koppelen => Koppelingen.Decode(q.Choices) is { Left.Count: > 0 } set
             ? Koppelingen.AnswerLine(set)
             : Data<KoppelenData>(q).Theme,
+        QuestionType.Groepschat => Data<GroepschatData>(q).Answer,
         _ => "",
     };
 
@@ -66,6 +67,8 @@ public static class QuestionEngine
             QuestionRules.RevealLimit(QuestionRules.RevealSteps),
         QuestionType.CloseUp => QuestionRules.RevealLimit(QuestionRules.RevealSteps, QuestionRules.CloseUpStepSeconds,
             QuestionRules.ExtraSeconds(QuestionType.CloseUp)),
+        QuestionType.Groepschat => QuestionRules.RevealLimit(QuestionRules.GroepschatMessages, QuestionRules.GroepschatStepSeconds,
+            QuestionRules.ExtraSeconds(QuestionType.Groepschat)),
         QuestionType.Counter => QuestionRules.CounterSeconds,
         QuestionType.Volgorde => QuestionRules.VolgordeSeconds,
         QuestionType.Krant => QuestionRules.KrantSeconds,
@@ -149,6 +152,14 @@ public static class QuestionEngine
                 var step = QuestionRules.RevealStep(elapsed, QuestionRules.RevealSteps, QuestionRules.CloseUpStepSeconds);
                 return ([], new QuestionView(CloseUpPrompt(q, d), Step: step, Steps: QuestionRules.RevealSteps,
                     Photo: CloseUpPhotos.Url(d.Photo, step)));
+            }
+            case QuestionType.Groepschat:
+            {
+                // Enkel de berichten die de klok vrijgaf, zonder feit en zonder wie achter een bijnaam zit.
+                var step = QuestionRules.RevealStep(elapsed, QuestionRules.GroepschatMessages, QuestionRules.GroepschatStepSeconds);
+                return ([], new QuestionView("Welke ploeg is dit?", Note: QuestionRules.GroepschatNotice,
+                    Step: step, Steps: QuestionRules.GroepschatMessages,
+                    Chat: Groepschatten.View(Data<GroepschatData>(q), step, reveal: false)));
             }
             case QuestionType.Kluts:
             {
@@ -764,6 +775,16 @@ public static class QuestionEngine
                     : new(false, false, 0, true);
             }
 
+            case QuestionType.Groepschat:
+            {
+                // De ploeg met haar aliassen ("Club", "Brugge"; "Rode Duivels"). 100 bij bericht 1, 10 minder per bericht.
+                var d = Data<GroepschatData>(q);
+                return AnswerMatcher.IsMatch(guess, d.Answer, d.Aliases)
+                    ? new(true, true, QuestionRules.RevealPointsAt(elapsed, QuestionRules.GroepschatMessages, a.WrongGuesses,
+                        QuestionRules.GroepschatStepSeconds), false)
+                    : new(false, false, 0, true);
+            }
+
             case QuestionType.Kluts:
                 return Typed(guess, q.Player!.Name, q.Player.Answers, elapsed, a);
 
@@ -1107,6 +1128,7 @@ public static class QuestionEngine
             // De peildatum staat op het fiche zelf (Note van het volledig open fiche), niet nog eens als uitleg.
             QuestionType.Fiche => baseResult with { AllHints = FicheVelden(Data<FicheData>(q)).Select(v => $"{v.Label}: {v.Value}").ToList() },
             QuestionType.Kluts => baseResult with { AllHints = q.Player!.Hints },
+            QuestionType.Groepschat => baseResult with { Chat = Groepschatten.View(Data<GroepschatData>(q), QuestionRules.GroepschatMessages, reveal: true) },
             QuestionType.Counter => baseResult with
             {
                 AllHints = q.CounterPlayers.Select((p, i) =>
@@ -1257,6 +1279,7 @@ public static class QuestionEngine
         QuestionType.Koppelen => Parse<KoppelenData>(data) is var d
             ? (d.Theme?.Trim() ?? "", $"{d.Pairs?.Count ?? 0} paren ({d.LeftLabel} ↔ {d.RightLabel})")
             : ("", ""),
+        QuestionType.Groepschat => Parse<GroepschatData>(data) is var d ? ($"{d.Group} · {d.Season}", d.Answer) : ("", ""),
         _ => ("", ""),
     };
 
@@ -1272,6 +1295,8 @@ public static class QuestionEngine
         // verandert niet meer van spelden of clubs (zie AdminService.SaveQuizItemAsync en QuestionSeeder): een gewijzigde kaart
         // krijgt een nieuwe sleutel (bv. een ander seizoen), en de oude verdwijnt dan uit de bestanden en gaat op afgewezen.
         QuestionType.Kaart => Parse<KaartData>(data) is var d ? $"{d.Land}|{d.Competition}|{d.Season}" : "",
+        // De Groepschat: één chat per ploeg en seizoen (of toernooi); de groepsnaam en de berichten mogen nog wijzigen.
+        QuestionType.Groepschat => Parse<GroepschatData>(data) is var g ? $"{g.Answer}|{g.Season}" : "",
         _ => Describe(type, data).Label,
     };
 
@@ -1371,6 +1396,7 @@ public static class QuestionEngine
                 QuestionType.Eindstand => Parse<EindstandData>(data) is var d ? Eindstanden.Problems(d) : [],
                 QuestionType.Weegschaal => Parse<WeegschaalData>(data) is var d ? Weegschalen.Problems(d) : [],
                 QuestionType.Koppelen => Parse<KoppelenData>(data) is var d ? Koppelingen.Problems(d) : [],
+                QuestionType.Groepschat => Parse<GroepschatData>(data) is var d ? Groepschatten.Problems(d) : [],
                 _ => ["Dit type hoort niet in de vragenbank."],
             };
         }

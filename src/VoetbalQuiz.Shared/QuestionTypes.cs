@@ -1,6 +1,6 @@
 namespace VoetbalQuiz.Shared;
 
-public enum QuestionType { WieBenIk, Snelvuur, Carriere, NietBij, Jaar, Emoji, Opstelling, Wissel, Rugnummer, Mannetje, Kluts, Counter, Volgorde, Krant, Detective, Kaart, Lijst, Fiche, Makelaar, CloseUp, Gat, Eindstand, Weegschaal, Koppelen }
+public enum QuestionType { WieBenIk, Snelvuur, Carriere, NietBij, Jaar, Emoji, Opstelling, Wissel, Rugnummer, Mannetje, Kluts, Counter, Volgorde, Krant, Detective, Kaart, Lijst, Fiche, Makelaar, CloseUp, Gat, Eindstand, Weegschaal, Koppelen, Groepschat }
 
 /// <summary>
 /// Vaste eigenschappen per vraagtype. Een dag is altijd maximaal 1000 punten waard.
@@ -71,6 +71,10 @@ public static class QuestionTypes
             $"om ze te koppelen. {QuestionRules.KoppelenPointsPerPair} punten per juiste koppeling, sneller = meer. " +
             $"Je hebt {(int)QuestionRules.KoppelenSeconds} seconden per ronde.",
             QuestionRules.KoppelenRounds, QuestionRules.KoppelenPairs * QuestionRules.KoppelenPointsPerPair, "koppelen", Alone: true),
+        new(QuestionType.Groepschat, "De Groepschat", "chat-circle",
+            $"Lees mee in de groepschat van een ploeg. Om de {(int)QuestionRules.GroepschatStepSeconds} seconden komt er een bericht bij. " +
+            "Welke ploeg is dit? Hoe sneller, hoe meer punten.",
+            10, 100, "groepschat"),
     ];
 
     public static QuestionTypeInfo Get(QuestionType type) => All.First(t => t.Type == type);
@@ -732,7 +736,7 @@ public static class QuestionRules
     /// </summary>
     public static bool AnswerIsSubject(QuestionType type) =>
         type is QuestionType.Emoji or QuestionType.Carriere or QuestionType.Wissel or QuestionType.Rugnummer or QuestionType.Mannetje
-            or QuestionType.Fiche or QuestionType.CloseUp or QuestionType.Gat;
+            or QuestionType.Fiche or QuestionType.CloseUp or QuestionType.Gat or QuestionType.Groepschat;
 
     /// <summary>Juist antwoord: 100 bij een bliksemsnel antwoord, 50 op de valreep.</summary>
     public static int SpeedPoints(double elapsed, double limit) =>
@@ -744,7 +748,34 @@ public static class QuestionRules
     /// </summary>
     public static bool Reveals(QuestionType type) =>
         type is QuestionType.Carriere or QuestionType.Wissel or QuestionType.Rugnummer or QuestionType.Mannetje or QuestionType.Kluts
-            or QuestionType.CloseUp;
+            or QuestionType.CloseUp or QuestionType.Groepschat;
+
+    /// <summary>De Groepschat: elke chat heeft precies zoveel berichten (zo is het puntenverloop voor elke chat gelijk).</summary>
+    public const int GroepschatMessages = 6;
+
+    /// <summary>De Groepschat: om de zoveel seconden een bericht erbij (8 voelde te traag, beslist op 05/11).</summary>
+    public const double GroepschatStepSeconds = 6;
+
+    /// <summary>De Groepschat: een bericht is hoogstens zoveel tekens lang (past in een bubbel op een gsm).</summary>
+    public const int GroepschatMaxText = 120;
+
+    /// <summary>De Groepschat: een echte, bekende bijnaam verraadt veel en mag pas vanaf dit bericht (1 = het eerste).</summary>
+    public const int GroepschatEchtFrom = 5;
+
+    /// <summary>De Groepschat: de soorten bijnamen (bij een rol zoals "Trainer" staat er geen).</summary>
+    public const string GroepschatEcht = "echt", GroepschatVerzonnen = "verzonnen";
+
+    /// <summary>De Groepschat: de vaste melding bovenaan elke chat.</summary>
+    public const string GroepschatNotice = "Gespeelde chat. De hints kloppen, de berichten zijn verzonnen.";
+
+    /// <summary>De Groepschat: hoogstens zoveel soorten emoji onder één bericht, elk door hoogstens zoveel leden.</summary>
+    public const int GroepschatMaxReactionKinds = 3, GroepschatMaxReactionCount = 25;
+
+    /// <summary>De Groepschat: een citaat bij een antwoord toont hoogstens zoveel tekens van het oorspronkelijke bericht.</summary>
+    public const int GroepschatQuoteLength = 48;
+
+    /// <summary>De Groepschat: zoveel seconden voor het volgende bericht toont de chat "... typt".</summary>
+    public const double GroepschatTypingSeconds = 2;
 
     /// <summary>
     /// Close-up: hoe wazig elke stap is, als sigma van de vervaging in verhouding tot de lange kant van de foto (0 = scherp).
@@ -796,6 +827,7 @@ public static class QuestionRules
     {
         QuestionType.Carriere or QuestionType.Fiche => CarriereClubSeconds,
         QuestionType.CloseUp => CloseUpStepSeconds,
+        QuestionType.Groepschat => GroepschatStepSeconds,
         _ => RevealStepSeconds,
     };
 
@@ -1120,6 +1152,40 @@ public record EindstandView(string Title, string? Note, List<EindstandRij> Rows,
 /// weegschalen mee samen (zie Weegschalen.Compose). Question: de vraag op het scherm ("Wie heeft samen de meeste
 /// interlands voor België?"); Unit: achter het getal ("interlands", "mln €").
 /// </summary>
+/// <summary>
+/// De Groepschat: een verzonnen chat van een ploeg (backlog 050). Answer en Aliases: de ploeg. Season: het seizoen of
+/// toernooi, Reveal: de groepsnaam na afloop ("🇧🇪 Rode Duivels – WK 2018"). Precies <see cref="QuestionRules.GroepschatMessages"/> berichten.
+/// </summary>
+public record GroepschatData(string Group, string Answer, List<string> Aliases, string Season, string Reveal, List<GroepschatBericht> Messages);
+
+/// <summary>
+/// De Groepschat: één bericht. Sender: een bijnaam of een rol. Who: wie achter een bijnaam zit (leeg bij een rol).
+/// Nickname: <see cref="QuestionRules.GroepschatEcht"/> of <see cref="QuestionRules.GroepschatVerzonnen"/> (null bij een rol).
+/// Fact: het feit achter het bericht, pas zichtbaar na afloop.
+/// ReplyTo: het bericht (1 = het eerste) waarop dit antwoordt, zoals "antwoorden" in een chat-app; altijd een eerder bericht.
+/// Reactions: emoji's onder het bericht met hoeveel leden ze gaven ({"😂": 3}); sfeer, nooit een hint.
+/// </summary>
+public record GroepschatBericht(string Sender, string? Who, string? Nickname, string Text, string Fact,
+    int? ReplyTo = null, Dictionary<string, int>? Reactions = null);
+
+/// <summary>
+/// De Groepschat zoals de speler ze ziet: de groepsnaam en de berichten tot nu. Na afloop ook de echte ploeg (Reveal),
+/// het feit bij elk bericht en wie achter elke bijnaam zit.
+/// </summary>
+public record ChatView(string Group, List<ChatBericht> Messages, string? Reveal = null);
+
+/// <summary>
+/// De Groepschat: een bericht op het scherm. Color: vaste kleur per afzender binnen de chat (0..5).
+/// Reply: het geciteerde eerdere bericht (afzender en tekst, die de speler al zag). Reactions: emoji en aantal.
+/// </summary>
+public record ChatBericht(string Sender, string Text, int Color, string? Who = null, string? Fact = null,
+    ChatCitaat? Reply = null, List<ChatReactie>? Reactions = null);
+
+/// <summary>De Groepschat: een citaat bij een antwoord, met de kleur van wie het oorspronkelijke bericht stuurde.</summary>
+public record ChatCitaat(string Sender, string Text, int Color);
+
+public record ChatReactie(string Emoji, int Count);
+
 public record WeegschaalData(string Question, string Unit, List<WeegschaalSpeler> Players);
 
 public record WeegschaalSpeler(string Name, double Value);

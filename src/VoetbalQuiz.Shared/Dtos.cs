@@ -147,7 +147,9 @@ public record QuestionView(
     // De Weegschaal: de gewogen weegschalen en de huidige (Prompt is de vraag van de maatstaf).
     WeegschaalView? Weegschaal = null,
     // Koppelen: de twee kolommen, zonder de koppeling (Prompt is de vraag van het thema).
-    KoppelenView? Koppelen = null);
+    KoppelenView? Koppelen = null,
+    // De Groepschat: de groepsnaam en de berichten die de klok al vrijgaf (Note: de vaste melding).
+    ChatView? Chat = null);
 
 /// <summary>
 /// Kaart: een speld zoals de speler ze ziet. Choices = hoeveel keuzelijsten (deel 1: één per club die er speelt; deel 2: één).
@@ -202,7 +204,9 @@ public record AnswerResult(
     // De Weegschaal: alle weegschalen gewogen, met jouw keuze en punten per weegschaal.
     WeegschaalView? Weegschaal = null,
     // Koppelen: de twee kolommen met jouw koppelingen en de juiste.
-    KoppelenView? Koppelen = null);
+    KoppelenView? Koppelen = null,
+    // De Groepschat: de hele chat met de echte ploeg, het feit bij elk bericht en wie achter elke bijnaam zit.
+    ChatView? Chat = null);
 
 // Leaderboard
 public record LeaderboardEntry(

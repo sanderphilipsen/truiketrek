@@ -1,0 +1,89 @@
+@* De Groepschat: een chat-app met de groepsnaam bovenaan en de berichten in bubbels, het nieuwste onderaan.
+   Een antwoord toont het bericht waarop het reageert (citaat), en onder een bericht kunnen emoji-reacties staan.
+   Tijdens het spelen (QuestionPlay) enkel de berichten die de server vrijgaf, met "... typt" vlak voor het volgende.
+   Na afloop (QuestionAnswer) wijzigt iemand de groepsnaam in de echte ploeg (een systeembericht onderaan), en staat onder
+   elk bericht het feit en wie achter de bijnaam zit. *@
+
+@if (Chat is { } chat)
+{
+    var revealed = Reveal && chat.Reveal is not null;
+    <div class="gchat @(Reveal ? "gchat-reveal" : "")" role="log" aria-label="Groepschat" aria-live="@(Reveal ? "off" : "polite")">
+        <div class="gchat-head">
+            <span class="gchat-avatar" aria-hidden="true"><Icon Name="users-three" /></span>
+            <div class="gchat-title">
+                <b>@(revealed ? chat.Reveal : chat.Group)</b>
+                <small>@(revealed ? $"was: {chat.Group}" : Members(chat))</small>
+            </div>
+        </div>
+        @if (Notice is not null)
+        {
+            <p class="gchat-notice">@Notice</p>
+        }
+        @* Tijdens het spelen staat het nieuwste bericht vooraan in de lijst en keert de CSS de volgorde om (column-reverse):
+           zo blijft een vak met een vaste hoogte onderaan gescrold, zoals in een chat-app, en blijft het invoerveld in beeld. *@
+        <ol class="gchat-messages @(Reveal ? "" : "gchat-live")">
+            @if (Typing && !Reveal)
+            {
+                <li class="gchat-typing" aria-label="Er komt een bericht aan"><span></span><span></span><span></span></li>
+            }
+            @foreach (var i in Reveal ? Enumerable.Range(0, chat.Messages.Count) : Enumerable.Range(0, chat.Messages.Count).Reverse())
+            {
+                var m = chat.Messages[i];
+                var newest = !Reveal && i == chat.Messages.Count - 1;
+                <li class="gchat-msg c@(m.Color) @(newest ? "newest" : "") @(m.Reactions is not null ? "has-reactions" : "")" @key="i">
+                    <span class="gchat-sender">@m.Sender</span>
+                    @if (m.Reply is { } reply)
+                    {
+                        <span class="gchat-quote c@(reply.Color)" aria-label="Antwoord op @reply.Sender: @reply.Text">
+                            <b>@reply.Sender</b>
+                            <span>@reply.Text</span>
+                        </span>
+                    }
+                    <span class="gchat-text">@m.Text</span>
+                    @if (Reveal)
+                    {
+                        @if (m.Who is not null)
+                        {
+                            <span class="gchat-who">@m.Sender = @m.Who</span>
+                        }
+                        @if (m.Fact is not null)
+                        {
+                            <span class="gchat-fact">@m.Fact</span>
+                        }
+                    }
+                    @if (m.Reactions is { } reactions)
+                    {
+                        <span class="gchat-reactions" aria-label="Reacties: @string.Join(", ", reactions.Select(r => $"{r.Emoji} {r.Count}"))">
+                            @foreach (var r in reactions)
+                            {
+                                <span class="gchat-reaction">@r.Emoji @(r.Count > 1 ? r.Count : null)</span>
+                            }
+                        </span>
+                    }
+                </li>
+            }
+            @if (revealed)
+            {
+                <li class="gchat-system">
+                    @(chat.Messages.LastOrDefault()?.Sender ?? "Iemand") heeft de groepsnaam gewijzigd in “@chat.Reveal”
+                </li>
+            }
+        </ol>
+    </div>
+}
+
+@code {
+    [Parameter] public ChatView? Chat { get; set; }
+
+    /// <summary>De vaste melding ("Gespeelde chat. ..."), enkel tijdens het spelen.</summary>
+    [Parameter] public string? Notice { get; set; }
+
+    /// <summary>Er komt zo een bericht bij: toon de drie bolletjes.</summary>
+    [Parameter] public bool Typing { get; set; }
+
+    [Parameter] public bool Reveal { get; set; }
+
+    /// <summary>Wie al iets zei, zoals een chat-app de leden van een groep toont.</summary>
+    private static string Members(ChatView chat) =>
+        string.Join(", ", chat.Messages.Select(m => m.Sender).Distinct());
+}

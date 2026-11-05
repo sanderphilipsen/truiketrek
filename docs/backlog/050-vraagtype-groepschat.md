@@ -28,7 +28,7 @@ De Groepschat is een nieuw lid van de familie "stap voor stap onthullen" (`Quest
 | Regel | Beslist | Bestaande regel |
 |---|---|---|
 | Berichten per chat | **6** (vast, zodat het puntenverloop voor elke chat gelijk is) | zoals de stappen bij de andere types |
-| Tijd per bericht | **8 s** (een bericht lezen duurt langer dan een clubnaam lezen) | `RevealStepSeconds` = 7 |
+| Tijd per bericht | **6 s** (eerst 8 s; na het testen sneller, beslist op 05/11) | `RevealStepSeconds` = 7 |
 | Na het laatste bericht | nog 10 s | `RevealExtraSeconds` |
 | Punten | 100 bij bericht 1, 10 minder per bericht, 50 bij bericht 6 | `RevealPoints` |
 | Fout antwoord | −5 per fout | `GameRules.WrongGuessPenalty` |
@@ -36,7 +36,7 @@ De Groepschat is een nieuw lid van de familie "stap voor stap onthullen" (`Quest
 | Per dag | 10 × 100 = 1000 | daglimiet |
 | Vrouwenvoetbal | Red Flames en vrouwenclubs mogen, hoogstens 1 per daily | `MaxVrouwenPerDay` |
 
-Een vraag duurt zo hoogstens 6 × 8 + 10 = 58 seconden.
+Een vraag duurt zo hoogstens 6 × 6 + 10 = 46 seconden.
 
 **Server-autoriteit:** de client krijgt bij de start enkel de melding en het eerste bericht. De volgende berichten komen pas binnen als de klok van de server ze vrijgeeft, zoals bij de onthullende types. Het antwoord, de feiten en wie achter een bijnaam zit, krijgt de client pas bij het resultaat.
 
@@ -139,16 +139,19 @@ De afzenders zijn de spelers en de staf van die ploeg, aangesproken met een **bi
 | 5 | Online? | **In fase 2.** Het type werkt zoals Carrièrepad, dus er is geen eigen flow nodig. |
 | 6 | Deelknop? | **Later**, als apart klein item. |
 | 7 | Juridisch en smaak? | De melding, alleen afgesloten seizoenen en de regels voor bijnamen. Elke chat gaat langs `inhoud-controleur`. |
-| 8 | Aantal berichten | **6** per chat, 8 seconden per bericht. |
+| 8 | Aantal berichten | **6** per chat, 6 seconden per bericht (eerst 8, versneld op 05/11). |
 | 9 | Startvoorraad | **150 chats** (verhoogd van 100 op 2026-11-05): 75 Belgische clubs (ook kleinere en historische), 38 Rode Duivels, Red Flames en Belgische vrouwenclubs, 37 buitenlandse clubs en nationale ploegen. |
 | 10 | Vrouwenvoetbal | **Ja**: Red Flames en vrouwenclubs, hoogstens 1 per daily. |
 | 11 | Afzenders | **Bijnamen** (echte en verzonnen), aangevuld met rollen voor de staf. |
+| 12 | Echte interactie (05/11, na het testen) | **6 berichten die op elkaar reageren**, geen beurten van meerdere berichten. Minstens 3 berichten antwoorden op een ander (`replyTo` geeft een citaat zoals in WhatsApp, of een `@vermelding`), minstens 2 krijgen emoji-`reactions` ({"😂": 4}, hoogstens 3 soorten). Een `@` naar een echte bijnaam mag pas vanaf bericht 5. |
+| 13 | Onthulling | Een **systeembericht** onderaan: "Rom heeft de groepsnaam gewijzigd in 🇧🇪 Rode Duivels – WK 2018". |
+| 14 | Variatie | De eerste versie was te eentonig (Kitman opende 111 van de 150 chats, bijna elk bericht draaide rond "Mijn ..."). Per 30 chats: Kitman hoogstens 3 keer, Trainer 8, Voorzitter 5, een andere rol 6; elke chat opent met een andere afzender dan de vorige; hoogstens één "mijn" per chat; elk soort grap één keer; wisselende vormen (vraag en antwoord, plagen, misverstand, weddenschap, peiling, verkeerde groep, spraakbericht). |
 
 ## Aanpak
 
 Volg de skill `nieuw-vraagtype`.
 
-- **Shared:** `QuestionType.Groepschat`, toevoegen aan `Reveals` en `AnswerIsSubject`, `GroepschatMessages` = 6, `GroepschatStepSeconds` = 8 en `GroepschatRealNicknameFrom` = 5 in `QuestionRules`, `GroepschatData` (group, answer, aliases, season, reveal, messages), een DTO per bericht (afzender, tekst) en een resultaat-DTO met de onthulling, de feiten en wie achter een bijnaam zit.
+- **Shared:** `QuestionType.Groepschat`, toevoegen aan `Reveals` en `AnswerIsSubject`, `GroepschatMessages` = 6, `GroepschatStepSeconds` = 6 en `GroepschatRealNicknameFrom` = 5 in `QuestionRules`, `GroepschatData` (group, answer, aliases, season, reveal, messages), een DTO per bericht (afzender, tekst) en een resultaat-DTO met de onthulling, de feiten en wie achter een bijnaam zit.
 - **Server:** seeder met validatie (6 berichten, `fact` verplicht, `who` bij een bijnaam, geen echte bijnaam vóór bericht 5, antwoord en aliassen in geen enkel bericht en niet in de groepsnaam), picker, berichten vrijgeven via de bestaande onthul-klok, beoordeling met aliassen, en velden in het admin-paneel.
 - **Client:** chatscherm met bubbels per afzender, "typt..."-indicator, automatisch scrollen, onthulling met feitregels en de namen achter de bijnamen (`ux-designer`, `animatie-bouwer`, en daarna `mobiel-tester` op 375 px).
 - **Inhoud:** `speler-redacteur` schrijft de 150 chats in batches, met een bron per bericht. `inhoud-controleur` controleert de feiten, de bijnamen en de huisregels, en `moeilijkheid-inschatter` zet de sterren. Pas in de mix zodra er minstens 30 goedgekeurd zijn, zodat er niet elke dag dezelfde chats terugkomen.
@@ -160,3 +163,4 @@ Volg de skill `nieuw-vraagtype`.
 - 2026-11-05: afgestemd met de eigenaar: 6 berichten, meteen in de mix, 100 chats om te starten, Red Flames mogen, en de afzenders krijgen bijnamen (echte en verzonnen, vriendelijk, op basis van een gewoonte of een uiterlijk kenmerk). Status naar `klaar`.
 - 2026-11-05: startvoorraad verhoogd naar 150. Alle 150 geschreven (verdeling: 75 Belgische clubs, 38 Belgische nationale ploegen en vrouwenclubs, 37 buitenland; 14 met vrouwen). Elke chat ging door `inhoud-controleur`; alle verbeterde berichten en de herschreven chats van de nationale ploegen gingen er een tweede keer door. Status `review` tot de eigenaar ze nagelezen heeft. Les uit de controle: bij nationale ploegen verraden tegenstanders in bericht 1–3 het land al, dus die staan pas vanaf bericht 4; clubbijnamen (zoals "Les Coalisés") horen bij de aliassen zodat de seeder ze tegenhoudt.
 - Raakvlak met [046](046-vraagtype-bijnaam.md) "Bijnaam": de echte bijnamen die we voor de chats verzamelen, kunnen ook daar dienen.
+- 2026-11-05: na het testen: berichten om de 6 s (was 8), en alle 150 chats herschreven tot echte gesprekken: 344 antwoorden met citaat, 200 berichten met een @vermelding, 347 met reacties, veel meer rollen en nieuwe kleedkamerbijnamen. De feiten bleven gelijk; drie controleurs lazen de nieuwe teksten na en vonden o.a. een fout totaal (Kortrijk), een omgedraaide uitslag (Cercle), een fout feit (Eto'o was geen topschutter), clichés (pasta bij Italië) en bijnamen over afkomst (Den Hollander, Den Duts, Pantera). Nieuwe controle in de seeder: ook de afzender mag de ploeg niet verraden ("Clubfotograaf" bij Club Brugge).
