@@ -1,7 +1,7 @@
 # 010 – Vraagtype "Verbindingsman"
 
 - **Soort:** feature
-- **Status:** idee
+- **Status:** geschrapt (2026-11-05: samengevoegd met [009 Raster](009-vraagtype-raster.md), dat dezelfde Wikidata-lijsten gebruikt)
 - **Prioriteit:** laag
 - **Moeite:** L
 - **Aangemaakt:** 2026-10-22
