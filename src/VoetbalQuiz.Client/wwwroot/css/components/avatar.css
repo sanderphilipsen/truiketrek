@@ -4,7 +4,15 @@
 .avatar { flex: none; border-radius: 50%; background: #fff; }
 .who { position: relative; flex: none; display: flex; align-items: center; justify-content: center; min-width: var(--tap); min-height: var(--tap); text-decoration: none; }
 /* Het level als bolletje op de hoek van de avatar; de donkere rand houdt het los van de avatar (≥ 3:1). */
+/* Op Home: een dun ringetje rond de avatar met je voortgang naar het volgende level (--xp in procent). */
+.who.has-xp::before {
+    content: ""; position: absolute; top: 50%; left: 50%; width: 48px; height: 48px; transform: translate(-50%, -50%);
+    border-radius: 50%; background: conic-gradient(var(--accent) var(--xp, 0%), rgba(255, 255, 255, .2) 0);
+    -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 3px), #000 calc(100% - 3px));
+    mask: radial-gradient(farthest-side, transparent calc(100% - 3px), #000 calc(100% - 3px));
+}
 .lvl-dot {
+    z-index: 1;
     position: absolute; right: -3px; bottom: 0;
     min-width: 18px; height: 18px; padding: 0 4px; border-radius: 9px;
     display: grid; place-items: center;

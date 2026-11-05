@@ -21,7 +21,8 @@
     </a>
     @if (Auth.User is { } me)
     {
-        <a href="profiel" class="who" aria-label="Jouw spelersfiche: @me.UserName, level @me.Level">
+        @* Rond de avatar een dun ringetje: hoever je bent naar het volgende level (zodra je profiel geladen is). *@
+        <a href="profiel" class="who @(_level is null ? "" : "has-xp")" style="@XpStyle" aria-label="@WhoLabel(me)">
             <Avatar Id="@me.AvatarId" User="@me.UserName" Size="40" Decorative="true" />
             <span class="lvl-dot" aria-hidden="true">@me.Level</span>
         </a>
@@ -31,39 +32,8 @@
 @* De uitreiking groot over Home, één keer per speler. Niet in een quiz, waar de klok loopt. *@
 <GoldenBallCeremony />
 
-@* Bovenaan: meldingen toelaten voor de daily-herinnering (enkel als dit toestel dat nog niet deed). *@
-<PushPrompt />
-
-@if (GoldenBall.Overview is { Announce: true, Holders.Count: > 0 } gb)
-{
-    @* De eerste dag van de maand: de Gouden Bal van vorige maand bovenaan, als compacte strook die openklapt. *@
-    var mine = gb.Holders.Any(h => h.IsMe);
-    <details class="gb-strip @(mine ? "me" : "")">
-        <summary>
-            <span class="gb-strip-ball" aria-hidden="true"><Icon Name="soccer-ball" /></span>
-            <span class="gb-strip-text">
-                <b>@gb.Holders[0].Title</b>
-                <small>@(mine ? "Jij wint de Gouden Bal!" : string.Join(" & ", gb.Holders.Select(h => h.UserName)))</small>
-            </span>
-            <span class="gb-strip-chevron" aria-hidden="true">›</span>
-        </summary>
-        <div class="gb-winners">
-            @foreach (var h in gb.Holders)
-            {
-                <a class="gb-winner" href="speler/@Uri.EscapeDataString(h.UserName)">
-                    <Avatar Id="@h.AvatarId" User="@h.UserName" Size="64" />
-                    <b>@(h.IsMe ? "Jij!" : h.UserName)</b>
-                    <small>@h.Points maandpunten · @StarsText(GoldenBall.StarsOf(h.UserName))</small>
-                </a>
-            }
-        </div>
-        @if (mine)
-        {
-            <p>Proficiat! Een ster op je shirt.</p>
-        }
-    </details>
-}
-
+@* Boven de daily staat hoogstens één melding: je lopende partijtjes, anders (voor nieuwe spelers) de uitleg.
+   De Gouden Bal-strook en de vraag om meldingen staan onder de daily. *@
 @foreach (var t in _myTables)
 {
     @* Je speelt mee in een partijtje: meteen terug naar je wachtkamer of je lopende wedstrijd. *@
@@ -83,7 +53,7 @@
     </a>
 }
 
-@if (ShowIntro)
+@if (ShowIntro && _myTables.Count == 0)
 {
     @* Nieuwe spelers: één regel uitleg; "Meer" klapt de details open, "Begrepen" haalt het blok weg. *@
     <details class="card home-intro">
@@ -133,6 +103,43 @@ else if (TopReady && ActiveSpecial is { } active && active.Id != HeroSpecial?.Id
 {
     @* Er loopt hooguit één special tegelijk: een kaart over de volle breedte, zonder eigen kop, meteen onder de daily. *@
     @SpecialCard(active, isNew: false)
+}
+
+@if (GoldenBall.Overview is { Announce: true, Holders.Count: > 0 } gb)
+{
+    @* De eerste dag van de maand: de Gouden Bal van vorige maand onder de daily (de uitreiking zelf kwam al groot in beeld),
+       als compacte strook die openklapt. *@
+    var mine = gb.Holders.Any(h => h.IsMe);
+    <details class="gb-strip @(mine ? "me" : "")">
+        <summary>
+            <span class="gb-strip-ball" aria-hidden="true"><Icon Name="soccer-ball" /></span>
+            <span class="gb-strip-text">
+                <b>@gb.Holders[0].Title</b>
+                <small>@(mine ? "Jij wint de Gouden Bal!" : string.Join(" & ", gb.Holders.Select(h => h.UserName)))</small>
+            </span>
+            <span class="gb-strip-chevron" aria-hidden="true">›</span>
+        </summary>
+        <div class="gb-winners">
+            @foreach (var h in gb.Holders)
+            {
+                <a class="gb-winner" href="speler/@Uri.EscapeDataString(h.UserName)">
+                    <Avatar Id="@h.AvatarId" User="@h.UserName" Size="64" />
+                    <b>@(h.IsMe ? "Jij!" : h.UserName)</b>
+                    <small>@h.Points maandpunten · @StarsText(GoldenBall.StarsOf(h.UserName))</small>
+                </a>
+            }
+        </div>
+        @if (mine)
+        {
+            <p>Proficiat! Een ster op je shirt.</p>
+        }
+    </details>
+}
+
+@if (DailyDone)
+{
+    @* Meldingen toelaten pas na een uitgespeelde daily: dan is "morgen een seintje?" een logische vraag. *@
+    <PushPrompt />
 }
 
 @* Onder de daily en de special: online spelen, zonder kop of uitleg. Open partijtjes (enkel als die er zijn) en de tegel
@@ -197,10 +204,20 @@ else if (TopReady && ActiveSpecial is { } active && active.Id != HeroSpecial?.Id
 </section>;
 
     private DailyRank? TodayRank => _rank is { } r && _daily is { } d && r.Date == d.Date ? r : null;
-    private string RankText => TodayRank is { Rank: { } p } r ? $"{p}{DutchDates.OrdinalSuffix(p)} van {r.Players}" : "nog geen plaats";
+    // Je plaats pas als je gespeeld hebt; daarvoor hoeveel anderen al meededen (of een uitnodiging om de eerste te zijn).
+    private string RankText => TodayRank switch
+    {
+        { Rank: { } p } r => $"{p}{DutchDates.OrdinalSuffix(p)} van {r.Players}",
+        { Players: 1 } => "1 speler speelde al",
+        { Players: > 1 and var n } => $"{n} spelers speelden al",
+        _ => "wees de eerste vandaag",
+    };
     private string RankLabel => TodayRank is { Rank: { } p } r
         ? $"Klassement: je staat {p}{DutchDates.OrdinalSuffix(p)} van {r.Players} vandaag"
-        : "Klassement: nog geen plaats vandaag";
+        : $"Klassement: {RankText}";
+
+    /// <summary>De daily van vandaag is volledig gespeeld.</summary>
+    private bool DailyDone => _daily is { Questions.Count: > 0 } d && d.Questions.All(q => q.Status == QuestionStatus.Answered);
 
     private int Streak => _rank?.Streak ?? 0;
 
@@ -216,9 +233,16 @@ else if (TopReady && ActiveSpecial is { } active && active.Id != HeroSpecial?.Id
 }
 
 @* Daaronder brede stroken, allemaal in dezelfde vorm: klassement, academie, prijzenkast. *@
-<a class="card sb-strip" href="klassement">
+@* Je dagplaats staat al in de daily; de strook toont je plaats in het maandklassement. *@
+<a class="card sb-strip" href="klassement" aria-label="@MonthLabel">
     <Icon Name="trophy" Class="sb-icon" />
-    <span class="sb-label">Klassement</span>
+    <span class="sb-strip-text" aria-hidden="true">
+        <span class="sb-label">Klassement</span>
+        @if (MonthText is { } month)
+        {
+            <small>@month</small>
+        }
+    </span>
     <span class="sb-go" aria-hidden="true">›</span>
 </a>
 <a class="card sb-strip" href="academie">
@@ -228,7 +252,13 @@ else if (TopReady && ActiveSpecial is { } active && active.Id != HeroSpecial?.Id
 </a>
 <a class="card sb-strip" href="badges" aria-label="@BadgesLabel">
     <Icon Name="medal" Class="sb-icon" />
-    <span class="sb-label" aria-hidden="true">Prijzenkast</span>
+    <span class="sb-strip-text" aria-hidden="true">
+        <span class="sb-label">Prijzenkast</span>
+        @if (_nearBadge is { } near)
+        {
+            <small>Bijna: @near.Name @near.Progress</small>
+        }
+    </span>
     <span class="sb-digits" aria-hidden="true">@(_badges is { } b ? $"{b.Earned}/{b.Total}" : "–")</span>
     <span class="sb-go" aria-hidden="true">›</span>
 </a>
@@ -297,6 +327,7 @@ else if (TopReady && ActiveSpecial is { } active && active.Id != HeroSpecial?.Id
             LoadSpecialsAsync(),
             LoadRankAsync(),
             LoadBadgesAsync(),
+            LoadMonthAsync(),
             LoadUnreadAsync(),
             LoadIntroAsync(),
             RefreshUserAsync(),
@@ -353,20 +384,75 @@ else if (TopReady && ActiveSpecial is { } active && active.Id != HeroSpecial?.Id
         StateHasChanged();
     }
 
-    // Verdiende en alle badges voor de strook onderaan; een extraatje (zonder getal blijft de strook gewoon klikbaar).
+    // Uit je profiel: verdiende en alle badges, de badge die je bijna hebt, en je XP voor het ringetje rond je avatar.
+    // Allemaal extraatjes: lukt het niet, dan blijven de strook en de avatar gewoon klikbaar.
     private (int Earned, int Total)? _badges;
+    private BadgeState? _nearBadge;
+    private LevelInfo? _level;
 
     private async Task LoadBadgesAsync()
     {
         if (Auth.User is not { } me) return;
         try
         {
-            var badges = (await Api.GetPlayerProfileAsync(me.UserName)).Badges;
-            _badges = (badges.Count(b => b.Earned), badges.Count);
+            var profile = await Api.GetPlayerProfileAsync(me.UserName);
+            _badges = (profile.Badges.Count(b => b.Earned), profile.Badges.Count);
+            _nearBadge = NearestBadge(profile.Badges);
+            _level = profile.Level;
         }
         catch (Exception ex) when (ex is ApiException or HttpRequestException) { _badges = null; }
         StateHasChanged();
     }
+
+    /// <summary>De nog niet verdiende badge die het dichtst bij is (voortgang als "x/y", minstens één stap gezet).</summary>
+    private static BadgeState? NearestBadge(IEnumerable<BadgeState> badges) => badges
+        .Where(b => !b.Earned)
+        .Select(b => (Badge: b, Share: Share(b.Progress, b.Start)))
+        .Where(x => x.Share is > 0 and < 1)
+        .OrderByDescending(x => x.Share)
+        .Select(x => x.Badge)
+        .FirstOrDefault();
+
+    /// <summary>
+    /// Hoever je bent, vanaf <paramref name="start"/> (zie <see cref="BadgeState.Start"/>): level 1 of een rating van
+    /// 1000 heeft iedereen, dus "1/10" voor Basisspeler is nog geen "bijna".
+    /// </summary>
+    private static double? Share(string? progress, int start) =>
+        progress?.Split('/') is [var a, var b] && int.TryParse(a, out var done) && int.TryParse(b, out var goal) && goal > start
+            ? (double)(done - start) / (goal - start) : null;
+
+    private string BadgesLabel => _badges is { } b
+        ? $"Prijzenkast: {b.Earned} van {b.Total} badges verdiend" + (_nearBadge is { } n ? $". Bijna: {n.Name}, {n.Progress}" : "")
+        : "Prijzenkast";
+
+    private string? XpStyle => _level is { XpForNextLevel: > 0 } l
+        ? FormattableString.Invariant($"--xp: {Math.Clamp(100.0 * l.XpIntoLevel / l.XpForNextLevel, 0, 100):0.#}%")
+        : null;
+
+    private string WhoLabel(UserInfo me) => _level is { } l
+        ? $"Jouw spelersfiche: {me.UserName}, level {me.Level}, nog {l.XpForNextLevel - l.XpIntoLevel} XP tot level {me.Level + 1}"
+        : $"Jouw spelersfiche: {me.UserName}, level {me.Level}";
+
+    // ---------- Maandklassement ----------
+
+    private MonthEntry? _monthMe;
+    private int _monthPlayers;
+
+    private async Task LoadMonthAsync()
+    {
+        var today = QuizDay.Today();
+        try
+        {
+            var month = await Api.GetMonthRankingAsync(today.Year, today.Month);
+            _monthMe = month.Entries.FirstOrDefault(e => e.IsMe);
+            _monthPlayers = month.Entries.Count;
+        }
+        catch (Exception ex) when (ex is ApiException or HttpRequestException) { _monthMe = null; }
+        StateHasChanged();
+    }
+
+    private string? MonthText => _monthMe is { } m ? $"{m.Rank}{DutchDates.OrdinalSuffix(m.Rank)} van {_monthPlayers} deze maand" : null;
+    private string MonthLabel => MonthText is { } t ? $"Klassement: {t}" : "Klassement";
 
     private async Task LoadUnreadAsync()
     {
@@ -375,7 +461,6 @@ else if (TopReady && ActiveSpecial is { } active && active.Id != HeroSpecial?.Id
         StateHasChanged();
     }
 
-    private string BadgesLabel => _badges is { } b ? $"Prijzenkast: {b.Earned} van {b.Total} badges verdiend" : "Prijzenkast";
 
     /// <summary>De plaats is een extraatje: lukt het niet, dan tonen we ze gewoon niet.</summary>
     private async Task LoadRankAsync()

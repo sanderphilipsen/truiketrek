@@ -19,8 +19,11 @@ public class ProgressService(QuizDbContext db, TimeProvider clock, ResultsServic
         int FullArticles, int CasesSolved, int PerfectCases, int FullClubMaps, int FullStadiumMaps, int StrongLists,
         int SoloTypesPlayed, int PartialAnswers, int BigCounters);
 
-    /// <summary>Icon is de naam van een lijnicoon in de client (Shared/Icon.razor), geen emoji.</summary>
-    private record BadgeDef(string Id, string Icon, string Name, string Description, BadgeTier Tier, Func<Facts, int> Value, int Goal);
+    /// <summary>
+    /// Icon is de naam van een lijnicoon in de client (Shared/Icon.razor), geen emoji. Start is waar iedereen begint
+    /// (level 1, online rating 1000): Home toont pas "bijna" bij voortgang daarboven.
+    /// </summary>
+    private record BadgeDef(string Id, string Icon, string Name, string Description, BadgeTier Tier, Func<Facts, int> Value, int Goal, int Start = 0);
 
     private static readonly BadgeDef[] Badges =
     [
@@ -41,8 +44,8 @@ public class ProgressService(QuizDbContext db, TimeProvider clock, ResultsServic
         new("feestganger", "sparkle", "Feestganger", "Speel een special", BadgeTier.Brons, f => f.SpecialsPlayed, 1),
         new("specialist", "confetti", "Specialist", "Win een special", BadgeTier.Goud, f => f.SpecialsWon, 1),
         new("seizoenskampioen", "soccer-ball", "Gouden Bal", "Win de Gouden Bal: word nummer 1 van een maand", BadgeTier.Goud, f => f.GoldenBalls, 1),
-        new("basisspeler", "star", "Basisspeler", "Bereik level 10", BadgeTier.Zilver, f => f.Level, 10),
-        new("rode-duivel", "star-four", "Rode Duivel", "Bereik level 20", BadgeTier.Goud, f => f.Level, 20),
+        new("basisspeler", "star", "Basisspeler", "Bereik level 10", BadgeTier.Zilver, f => f.Level, 10, Start: 1),
+        new("rode-duivel", "star-four", "Rode Duivel", "Bereik level 20", BadgeTier.Goud, f => f.Level, 20, Start: 1),
         new("nachtuil", "moon-stars", "Nachtuil", "Speel een vraag tussen middernacht en 5 uur", BadgeTier.Brons, f => f.NightOwl ? 1 : 0, 1),
         new("vroege-vogel", "bird", "Vroege vogel", "Speel een vraag tussen 5 en 7 uur 's ochtends", BadgeTier.Brons, f => f.EarlyBird ? 1 : 0, 1),
         new("gokker", "dice-five", "Gokker van dienst", "50 foute pogingen (gewaagd!)", BadgeTier.Brons, f => f.WrongGuesses, 50),
@@ -90,12 +93,12 @@ public class ProgressService(QuizDbContext db, TimeProvider clock, ResultsServic
         new("online-veteraan", "medal-military", "Online veteraan", "Speel 100 online wedstrijden", BadgeTier.Goud, f => f.MatchesPlayed, 100),
         new("tafelkoning", "crown-cross", "Partijtjeskoning", "Win 3 online wedstrijden op rij", BadgeTier.Goud, f => f.OnlineWinStreak, 3),
         new("volle-tafel", "users-three", "Vol partijtje", "Win een online wedstrijd tegen minstens 3 tegenstanders", BadgeTier.Zilver, f => f.BigTableWins, 1),
-        new("elo-meester", "chart-line-up", "Elo-meester", "Bereik een online rating van 1200", BadgeTier.Goud, f => f.Rating, 1200),
+        new("elo-meester", "chart-line-up", "Elo-meester", "Bereik een online rating van 1200", BadgeTier.Goud, f => f.Rating, 1200, Start: MatchRules.StartRating),
 
         // Lange adem
         new("eeuwfeest", "ticket", "Seizoenkaart", "Speel 365 dagen de daily", BadgeTier.Goud, f => f.DaysPlayed, 365),
         new("ijzeren-man", "barbell", "IJzeren man", "Speel 100 dagen op rij", BadgeTier.Goud, f => f.LongestStreak, 100),
-        new("legende", "mountains", "GOAT", "Bereik level 50", BadgeTier.Goud, f => f.Level, 50),
+        new("legende", "mountains", "GOAT", "Bereik level 50", BadgeTier.Goud, f => f.Level, 50, Start: 1),
         new("puntenmachine", "calculator", "Puntenmachine", "Verzamel 10.000 punten (daily en specials)", BadgeTier.Zilver, f => f.TotalPoints, 10_000),
         new("puntenkanon", "bomb", "Puntenkanon", "Verzamel 50.000 punten (daily en specials)", BadgeTier.Goud, f => f.TotalPoints, 50_000),
         new("scherpschutter", "target", "Scherpschutter", "100 juiste antwoorden", BadgeTier.Brons, f => f.CorrectTotal, 100),
@@ -139,7 +142,7 @@ public class ProgressService(QuizDbContext db, TimeProvider clock, ResultsServic
             var value = b.Value(facts);
             var earned = value >= b.Goal;
             return new BadgeState(b.Id, b.Icon, b.Name, b.Description, b.Tier, earned,
-                earned || b.Goal == 1 ? null : $"{Math.Min(value, b.Goal)}/{b.Goal}");
+                earned || b.Goal == 1 ? null : $"{Math.Min(value, b.Goal)}/{b.Goal}", b.Start);
         }).OrderByDescending(b => b.Earned).ThenByDescending(b => b.Tier).ToList();
         return (facts, badges, trophies, rating);
     }

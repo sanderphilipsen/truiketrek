@@ -300,7 +300,8 @@ public record SpecialSummary(
 
 public enum BadgeTier { Brons, Zilver, Goud }
 
-public record BadgeState(string Id, string Icon, string Name, string Description, BadgeTier Tier, bool Earned, string? Progress);
+/// <summary><paramref name="Start"/>: de beginwaarde van de voortgang voor iedereen (level 1, rating 1000), anders 0.</summary>
+public record BadgeState(string Id, string Icon, string Name, string Description, BadgeTier Tier, bool Earned, string? Progress, int Start = 0);
 
 /// <summary>Month = top 3 van het maandklassement (Daily/Online bleven voor oude gegevens); Special = een gewonnen special.</summary>
 public enum TrophyKind { Daily, Special, Month }
