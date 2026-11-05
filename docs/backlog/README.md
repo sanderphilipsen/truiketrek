@@ -73,7 +73,7 @@ Lopende planning: [planning-2026-10-23.md](planning-2026-10-23.md) (week 44 t/m 
 | [047](047-vraagtype-voetbalfamilie.md) | Vraagtype "Voetbalfamilie" | feature | concept | midden | M | niet gepland |
 | [048](048-vraagtype-koppelen.md) | Vraagtype "Koppelen": trek de juiste lijnen | feature | concept | midden | M | niet gepland |
 | [049](049-vraagtype-tijdmachine.md) | Vraagtype "Tijdmachine": het voetbal van één dag | feature | concept | midden | M | niet gepland |
-| [050](050-vraagtype-groepschat.md) | Vraagtype "De Groepschat": welke ploeg is dit? | feature | concept | midden | M | niet gepland |
+| [050](050-vraagtype-groepschat.md) | Vraagtype "De Groepschat": welke ploeg is dit? | feature | klaar | midden | M (inhoud L) | niet gepland |
 | [051](051-vraagtype-curve.md) | Vraagtype "De Curve": welke ploeg is dit? | feature | concept | midden | M | niet gepland |
 | [052](052-vraagtype-weegschaal.md) | Vraagtype "De Weegschaal": welke kant weegt zwaarder? | feature | gedaan | midden | S | gecommit; alle 9 maatstaven goedgekeurd |
 | [053](053-vraagtype-cryptisch.md) | Vraagtype "Cryptisch": de voetbalcryptogram | feature | concept | midden | S | niet gepland |
