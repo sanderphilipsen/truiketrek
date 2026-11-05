@@ -1,0 +1,66 @@
+@* De Weegschaal: één weegschaal met links en rechts een paar spelers. Ongewogen hangt de balk recht en is elke schaal een
+   knop; gewogen kantelt de balk naar de zwaarste kant, met per speler zijn getal en het totaal onder de schaal.
+   Gebruikt door WeegschaalBord (tijdens het spelen) en QuestionAnswer (na afloop). *@
+
+@if (Schaal is { } s)
+{
+    var weighed = s.Heavier is not null;
+    var tilt = s.Heavier switch { QuestionRules.WeegschaalLeft => "tilt-left", QuestionRules.WeegschaalRight => "tilt-right", _ => "" };
+    <div class="weeg @tilt @(Compact ? "compact" : "")">
+        <div class="weeg-frame" aria-hidden="true">
+            <div class="weeg-beam"><span class="weeg-hook left"></span><span class="weeg-hook right"></span></div>
+            <div class="weeg-post"></div>
+        </div>
+        <div class="weeg-pans">
+            @foreach (var side in new[] { QuestionRules.WeegschaalLeft, QuestionRules.WeegschaalRight })
+            {
+                var names = side == QuestionRules.WeegschaalLeft ? s.Left : s.Right;
+                var total = side == QuestionRules.WeegschaalLeft ? s.LeftTotal : s.RightTotal;
+                var css = PanCss(s, side);
+                @if (!weighed && OnPick.HasDelegate)
+                {
+                    <button class="weeg-pan @css" disabled="@Disabled" @onclick="() => OnPick.InvokeAsync(side)"
+                            aria-label="@($"{SideName(side)}: {string.Join(", ", names.Select(n => n.Name))}")">
+                        <PanNames Names="names" Unit="@Unit" Total="total" />
+                    </button>
+                }
+                else
+                {
+                    <div class="weeg-pan @css" aria-label="@PanLabel(s, side, names, total)" role="group">
+                        <PanNames Names="names" Unit="@Unit" Total="total" />
+                        @if (s.Pick == side) { <span class="weeg-mine">jouw keuze</span> }
+                    </div>
+                }
+            }
+        </div>
+    </div>
+}
+
+@code {
+    [Parameter] public WeegschaalSchaal? Schaal { get; set; }
+    [Parameter] public string Unit { get; set; } = "";
+
+    /// <summary>Tikt de speler een kant aan (<see cref="QuestionRules.WeegschaalLeft"/> of <see cref="QuestionRules.WeegschaalRight"/>).</summary>
+    [Parameter] public EventCallback<int> OnPick { get; set; }
+
+    [Parameter] public bool Disabled { get; set; }
+
+    /// <summary>Kleiner, voor het overzicht na afloop.</summary>
+    [Parameter] public bool Compact { get; set; }
+
+    private static string SideName(int side) => side == QuestionRules.WeegschaalLeft ? "Linkerschaal" : "Rechterschaal";
+
+    /// <summary>De zwaarste kant groen; jouw keuze rood als het de lichtste was.</summary>
+    private static string PanCss(WeegschaalSchaal s, int side) =>
+        (side == QuestionRules.WeegschaalLeft ? "left" : "right")
+        + (s.Heavier == side ? " heavy" : "")
+        + (s.Pick == side ? s.Heavier == side ? " mine ok" : " mine bad" : "");
+
+    private string PanLabel(WeegschaalSchaal s, int side, List<WeegschaalNaam> names, double? total) =>
+        $"{SideName(side)}: {string.Join(", ", names.Select(n => n.Value is { } v ? $"{n.Name} {Format(v)}" : n.Name))}"
+        + (total is { } t ? $", samen {Format(t)} {Unit}" : "")
+        + (s.Heavier == side ? ", weegt het zwaarst" : "")
+        + (s.Pick == side ? ", jouw keuze" : "");
+
+    public static string Format(double value) => value.ToString("#,0.#", System.Globalization.CultureInfo.GetCultureInfo("nl-BE"));
+}

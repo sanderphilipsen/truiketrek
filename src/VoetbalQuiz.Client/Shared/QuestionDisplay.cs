@@ -22,6 +22,7 @@ public static class QuestionDisplay
         QuestionType.Kaart => (view?.Pins?.Sum(p => p.Hits ?? 0) ?? 0).ToString(),
         QuestionType.Emoji => QuestionRules.EmojiPoints(elapsed, wrongGuesses).ToString(),
         QuestionType.Gat => QuestionRules.GatPoints(elapsed, wrongGuesses, view?.Gat?.Choices is not null).ToString(),
+        QuestionType.Eindstand => QuestionRules.EindstandPoints(elapsed, wrongGuesses, view?.Eindstand?.Choices is not null).ToString(),
         QuestionType.Snelvuur or QuestionType.NietBij => QuestionRules.SpeedPoints(elapsed, timeLimit).ToString(),
         QuestionType.Jaar => "100",
         QuestionType.Volgorde => QuestionTypes.Get(QuestionType.Volgorde).MaxPoints.ToString(),
@@ -29,6 +30,7 @@ public static class QuestionDisplay
         QuestionType.Krant or QuestionType.Lijst => $"{view?.Found ?? 0}/{view?.Total ?? 0}",
         QuestionType.Detective => (view?.Detective?.PointsNow ?? 0).ToString(),
         QuestionType.Makelaar => (view?.Makelaar?.PointsNow ?? 0).ToString(),
+        QuestionType.Weegschaal => (view?.Weegschaal?.PointsNow ?? 0).ToString(),
         _ => "",
     };
 
@@ -52,6 +54,7 @@ public static class QuestionDisplay
         QuestionType.Detective => "punten als je nu de dader aanwijst",
         QuestionType.Makelaar => $"punten, +{QuestionRules.MakelaarDealPoints} per deal en commissie op het einde",
         QuestionType.Volgorde => "punten bij de juiste volgorde",
+        QuestionType.Weegschaal => $"punten, tot {QuestionRules.WeegschaalScaleMax(0)} per weegschaal (sneller = meer)",
         QuestionType.Kaart => "juist geplaatst",
         QuestionType.Counter => $"spelers geraden (+{QuestionRules.CounterPointsPerPlayer} per speler)",
         QuestionType.WieBenIk or QuestionType.Emoji => "punten",

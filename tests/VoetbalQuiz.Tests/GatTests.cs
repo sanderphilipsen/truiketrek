@@ -95,6 +95,17 @@ public sealed class GatTests : IDisposable
     [InlineData("AGOVV Apeldoorn", "AGOVV")] // één opvallend woord
     [InlineData("Hamburger SV", "Hamburger")]
     [InlineData("Atlético Madrid", "Atletico")]
+    [InlineData("Sint-Truiden", "STVV")]
+    [InlineData("STVV", "Sint-Truiden")]
+    [InlineData("Sint-Truidense VV", "stvv")]
+    [InlineData("Anderlecht", "RSCA")]
+    [InlineData("KV Mechelen", "KVM")]
+    [InlineData("KV Oostende", "KVO")]
+    [InlineData("KV Kortrijk", "KVK")]
+    [InlineData("SV Zulte Waregem", "Essevee")]
+    [InlineData("Zulte Waregem", "SVZW")]
+    [InlineData("KRC Genk", "Racing Genk")]
+    [InlineData("Oud-Heverlee Leuven", "OHL")]
     public void A_club_is_recognised_by_its_usual_names(string club, string guess) =>
         Assert.True(HetGat.IsMatch(guess, club), $"{guess} zou {club} moeten zijn");
 

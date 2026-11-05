@@ -1,6 +1,6 @@
 namespace VoetbalQuiz.Shared;
 
-public enum QuestionType { WieBenIk, Snelvuur, Carriere, NietBij, Jaar, Emoji, Opstelling, Wissel, Rugnummer, Mannetje, Kluts, Counter, Volgorde, Krant, Detective, Kaart, Lijst, Fiche, Makelaar, CloseUp, Gat }
+public enum QuestionType { WieBenIk, Snelvuur, Carriere, NietBij, Jaar, Emoji, Opstelling, Wissel, Rugnummer, Mannetje, Kluts, Counter, Volgorde, Krant, Detective, Kaart, Lijst, Fiche, Makelaar, CloseUp, Gat, Eindstand, Weegschaal }
 
 /// <summary>
 /// Vaste eigenschappen per vraagtype. Een dag is altijd maximaal 1000 punten waard.
@@ -58,6 +58,14 @@ public static class QuestionTypes
             $"Een carrière met één gat. Typ de club die ontbreekt, of vraag {QuestionRules.GatChoices} keuzes voor de helft van de punten. " +
             $"Je hebt {(int)QuestionRules.GatSeconds} seconden.",
             10, 100, ""),
+        new(QuestionType.Eindstand, "Eindstand", "ranking",
+            $"Een eindklassement met één gat. Typ de ploeg die ontbreekt, of vraag {QuestionRules.GatChoices} keuzes voor de helft van de punten. " +
+            $"Je hebt {(int)QuestionRules.EindstandSeconds} seconden.",
+            10, 100, "eindstand"),
+        new(QuestionType.Weegschaal, "De Weegschaal", "scales",
+            $"{QuestionRules.WeegschaalScales} weegschalen met links en rechts een paar spelers. Tik de kant die samen het zwaarst weegt: " +
+            "de meeste interlands, goals, wedstrijden of de hoogste transfersom. Sneller = meer.",
+            10, 100, "weegschaal"),
     ];
 
     public static QuestionTypeInfo Get(QuestionType type) => All.First(t => t.Type == type);
@@ -76,6 +84,8 @@ public static class QuestionTypes
     {
         QuestionType.Counter => questions * QuestionRules.CounterPlayers,
         QuestionType.Kaart => (questions + QuestionRules.KaartParts - 1) / QuestionRules.KaartParts,
+        // De Weegschaal: een maatstaf geeft telkens andere weegschalen, dus hij mag meer dan één vraag dragen.
+        QuestionType.Weegschaal => (questions + QuestionRules.WeegschaalPerMaatstaf - 1) / QuestionRules.WeegschaalPerMaatstaf,
         _ => questions,
     };
 
@@ -302,7 +312,8 @@ public static class QuestionRules
     /// special-overzichten tonen een deelscore als "deels" in plaats van fout, en het dagklassement telt ze apart als deels juist.
     /// </summary>
     public static bool PartialScores(QuestionType type) =>
-        QuestionTypes.Get(type).Alone || type is QuestionType.Opstelling or QuestionType.Counter or QuestionType.Makelaar;
+        QuestionTypes.Get(type).Alone || type is QuestionType.Opstelling or QuestionType.Counter or QuestionType.Makelaar
+            or QuestionType.Weegschaal;
 
     /// <summary>Niet helemaal juist, maar wel punten bij een type met deelpunten (<see cref="PartialScores"/>): deels juist, geen fout.</summary>
     public static bool IsPartial(bool correct, int points, QuestionType type) => !correct && points > 0 && PartialScores(type);
@@ -426,6 +437,101 @@ public static class QuestionRules
         var points = Math.Max(0, SpeedPoints(elapsed, GatSeconds) - wrongGuesses * GameRules.WrongGuessPenalty);
         return choices ? points / 2 : points;
     }
+
+    /// <summary>Eindstand: één klok per vraag, zoals bij Het Gat. De hulplijn is dezelfde (<see cref="GatAskChoices"/>, <see cref="GatChoices"/>).</summary>
+    public const double EindstandSeconds = 30;
+
+    /// <summary>Eindstand: de soorten tabellen. Bij een kwalificatiegroep mag het gat enkel in de top <see cref="EindstandQualifierTop"/>.</summary>
+    public const string EindstandCompetitie = "competitie", EindstandEindronde = "eindronde", EindstandKwalificatie = "kwalificatie";
+
+    public const int EindstandQualifierTop = 3;
+
+    /// <summary>Eindstand: deze ploeg is nooit het gat (in een groep van België zou dat te makkelijk zijn).</summary>
+    public const string EindstandNeverGap = "België";
+
+    /// <summary>Eindstand: een competitie toont de top 6 (of de 4 play-offploegen), een groep alle ploegen (4 op een eindronde, 5–6 in de kwalificatie).</summary>
+    public const int EindstandMinRows = 4, EindstandMaxRows = 6;
+
+    /// <summary>
+    /// Eindstand: de moeilijkheid van de vraag is die van de tabel, een ster makkelijker als de kampioen ontbreekt en een
+    /// ster moeilijker vanaf de vijfde plaats.
+    /// </summary>
+    public static int EindstandDifficulty(int tableStars, int place) =>
+        Difficulty.Clamp(Difficulty.Clamp(tableStars) + (place == 1 ? -1 : place >= 5 ? 1 : 0));
+
+    /// <summary>Eindstand: dezelfde punten als Het Gat: 100 → 50 met de klok, min strafpunten, de helft met de keuzes.</summary>
+    public static int EindstandPoints(double elapsed, int wrongGuesses, bool choices)
+    {
+        var points = Math.Max(0, SpeedPoints(elapsed, EindstandSeconds) - wrongGuesses * GameRules.WrongGuessPenalty);
+        return choices ? points / 2 : points;
+    }
+
+    /// <summary>De Weegschaal: zoveel weegschalen in één vraag. Eén keuze uit twee is een gok; drie maken er een vraag van.</summary>
+    public const int WeegschaalScales = 3;
+
+    /// <summary>
+    /// De Weegschaal: elke weegschaal heeft zijn eigen snelheidsklok (100 → 50 % van zijn punten). Na een tik kantelt de
+    /// weegschaal en staan de getallen even op het scherm: die pauze telt niet mee voor de volgende weegschaal.
+    /// </summary>
+    public const double WeegschaalScaleSeconds = 12, WeegschaalRevealSeconds = 2.5;
+
+    /// <summary>De Weegschaal: één klok voor de hele vraag: elke weegschaal zijn tijd, plus de pauzes ertussen.</summary>
+    public const double WeegschaalSeconds = WeegschaalScales * WeegschaalScaleSeconds + (WeegschaalScales - 1) * WeegschaalRevealSeconds;
+
+    /// <summary>De Weegschaal: de twee kanten (de gok is "weegschaal:kant", zie <see cref="WeegschaalGuess"/>).</summary>
+    public const int WeegschaalLeft = 0, WeegschaalRight = 1;
+
+    /// <summary>
+    /// De Weegschaal: de totalen van de twee kanten liggen hoogstens zoveel uit elkaar (als deel van de zwaarste kant), en
+    /// zijn nooit gelijk. Zo is het spannend zonder een loterij te worden.
+    /// </summary>
+    public const double WeegschaalMaxGap = 0.15;
+
+    /// <summary>
+    /// De Weegschaal: de zwaarste kant weegt minstens zoveel meer (in de eenheid van de maatstaf: interlands, goals, mln €).
+    /// Een verschil van 1 of 2 is geen kennis meer maar een gok.
+    /// </summary>
+    public const double WeegschaalMinDifference = 25;
+
+    /// <summary>
+    /// De Weegschaal: het grootste toegelaten verschil bij deze zwaarste kant: <see cref="WeegschaalMaxGap"/> ervan, maar
+    /// nooit minder dan twee keer <see cref="WeegschaalMinDifference"/> (anders past er bij kleine totalen, zoals één
+    /// topper tegen drie spelers, niets meer tussen).
+    /// </summary>
+    public static double WeegschaalMaxDifference(double heavier) => Math.Max(WeegschaalMaxGap * heavier, 2 * WeegschaalMinDifference);
+
+    /// <summary>De Weegschaal: ligt het verschil tussen deze totalen binnen de regels (ruim genoeg, niet te groot)?</summary>
+    public static bool WeegschaalFair(double left, double right) =>
+        Math.Abs(left - right) is var diff && diff >= WeegschaalMinDifference && diff <= WeegschaalMaxDifference(Math.Max(left, right));
+
+    /// <summary>De Weegschaal: een maatstaf heeft minstens zoveel spelers (anders komen dezelfde namen steeds terug).</summary>
+    public const int WeegschaalMinPlayers = 12;
+
+    /// <summary>
+    /// De Weegschaal: een maatstaf mag hoogstens zoveel vragen van één reeks dragen (elk met andere weegschalen, liefst
+    /// met andere spelers). Liever verschillende maatstaven: die komen eerst.
+    /// </summary>
+    public const int WeegschaalPerMaatstaf = 2;
+
+    /// <summary>
+    /// De Weegschaal: hoeveel spelers per kant (de kleine kant eerst). Meestal 3 tegen 3; soms één topper of een duo tegen
+    /// een groepje: dat geeft de verrassing ("hij alleen weegt zwaarder?"). Een vorm die twee keer staat, komt vaker.
+    /// </summary>
+    public static readonly (int Small, int Big)[] WeegschaalShapes = [(3, 3), (3, 3), (1, 3), (2, 4)];
+
+    /// <summary>De Weegschaal: de gok voor weegschaal <paramref name="scale"/> (1 = de eerste) en kant <paramref name="side"/>.</summary>
+    public static string WeegschaalGuess(int scale, int side) => $"{scale}{KaartPinPrefix}{side}";
+
+    /// <summary>De Weegschaal: wat een weegschaal hoogstens waard is (34 + 33 + 33 = 100). <paramref name="scale"/> begint bij 0.</summary>
+    public static int WeegschaalScaleMax(int scale)
+    {
+        var max = QuestionTypes.Get(QuestionType.Weegschaal).MaxPoints;
+        return max / WeegschaalScales + (scale < max % WeegschaalScales ? 1 : 0);
+    }
+
+    /// <summary>De Weegschaal: de punten voor een juiste weegschaal, na <paramref name="seconds"/> op die weegschaal.</summary>
+    public static int WeegschaalPoints(int scale, double seconds) =>
+        (int)Math.Round(WeegschaalScaleMax(scale) * SpeedPoints(seconds, WeegschaalScaleSeconds) / 100.0, MidpointRounding.AwayFromZero);
 
     /// <summary>De Makelaar: één klok voor de hele ronde, van 23:58:30 tot middernacht.</summary>
     public const double MakelaarSeconds = 90;
@@ -774,6 +880,16 @@ public static class QuestionRules
 
 public record SnelvuurData(string Question, List<string> Options, int Correct);
 public record CarriereData(string Answer, List<string> Aliases, List<string> Clubs);
+
+/// <summary>
+/// Eindstand: een eindklassement van de eerste naar de laatste (een competitie: de top 6; een groep: alle ploegen).
+/// Kind: <see cref="QuestionRules.EindstandCompetitie"/>, <see cref="QuestionRules.EindstandEindronde"/> of
+/// <see cref="QuestionRules.EindstandKwalificatie"/>. Decoys: lokkers voor de hulplijn, nooit een ploeg uit de tabel.
+/// Note: wat bij de stand hoort ("na de play-offs"). Aliases van een ploeg: andere namen die ook goed zijn (de naam van nu na een fusie).
+/// </summary>
+public record EindstandData(string Competition, string Season, string Kind, List<EindstandPloeg> Rows, List<string> Decoys, string? Note = null);
+
+public record EindstandPloeg(string Team, int Points, List<string>? Aliases = null);
 public record NietBijData(string Prompt, List<string> Options, int Odd, string Explanation);
 public record JaarData(string Event, int Year);
 public record EmojiData(string Emojis, string Answer, List<string> Aliases, string Kind, string Explanation);
@@ -916,6 +1032,41 @@ public record GatStation(string? Club, string Years, bool Loan, bool IsGap);
 /// tot na afloop (die moet je raden) en zijn er nog maar zoveel stations als de klok vrijgaf.
 /// </summary>
 public record GatView(string? Player, List<GatStation> Stations, List<string>? Choices);
+
+/// <summary>Eindstand: een rij van de tabel. Team null = het gat (tot na afloop).</summary>
+public record EindstandRij(int Place, string? Team, int Points, bool IsGap);
+
+/// <summary>
+/// Eindstand tijdens het spelen: de titel (competitie en seizoen, of de groep), een korte noot (bv. "na de play-offs"),
+/// de rijen en, als de hulplijn gevraagd is, de keuzes. Choices null = nog niet gevraagd.
+/// </summary>
+public record EindstandView(string Title, string? Note, List<EindstandRij> Rows, List<string>? Choices);
+
+/// <summary>
+/// De Weegschaal: één maatstaf met per speler zijn getal (bv. interlands voor België). De server stelt er zelf de
+/// weegschalen mee samen (zie Weegschalen.Compose). Question: de vraag op het scherm ("Wie heeft samen de meeste
+/// interlands voor België?"); Unit: achter het getal ("interlands", "mln €").
+/// </summary>
+public record WeegschaalData(string Question, string Unit, List<WeegschaalSpeler> Players);
+
+public record WeegschaalSpeler(string Name, double Value);
+
+/// <summary>De Weegschaal: een speler op een schaal. Value null tot de weegschaal gewogen is.</summary>
+public record WeegschaalNaam(string Name, double? Value);
+
+/// <summary>
+/// De Weegschaal: één weegschaal. Totalen, de zwaarste kant (<see cref="QuestionRules.WeegschaalLeft"/> of
+/// <see cref="QuestionRules.WeegschaalRight"/>), jouw keuze en je punten pas zodra ze gewogen is. Pick null = niet aan toe gekomen.
+/// </summary>
+public record WeegschaalSchaal(List<WeegschaalNaam> Left, List<WeegschaalNaam> Right,
+    double? LeftTotal = null, double? RightTotal = null, int? Heavier = null, int? Pick = null, int? Points = null);
+
+/// <summary>
+/// De Weegschaal tijdens het spelen: de gewogen weegschalen (met getallen) en de huidige (enkel namen), nooit de volgende.
+/// Scale: de huidige (1..Scales). AsOf: de peildatum van de getallen, als er nog actieve spelers bij zijn.
+/// </summary>
+public record WeegschaalView(string Unit, int Scale, int Scales, List<WeegschaalSchaal> Done, WeegschaalSchaal? Current,
+    int PointsNow, string? AsOf);
 
 /// <summary>Een plaats in een opstelling zoals de speler hem ziet (Name null = nog in te vullen).</summary>
 public record LineupSlot(string Position, string? Name, bool IsBlank);

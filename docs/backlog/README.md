@@ -67,5 +67,20 @@ Lopende planning: [planning-2026-10-23.md](planning-2026-10-23.md) (week 44 t/m 
 | [039](039-spookhuis.md) | Het Spookhuis: vluchten of verder? (Halloween) | feature | concept | midden | L | niet gepland (Halloween 2026 gemist) |
 | [040](040-makelaar.md) | De Makelaar: deadline day aan de telefoon | feature | bezig | midden | M | niet gepland |
 | [042](042-vraagtype-close-up.md) | Vraagtype "Close-up": fotoronde met spelers en stadions | feature | bezig | midden | L | nu |
-| [043](043-vraagtype-tussenstation.md) | Vraagtype "Het Gat": de ontbrekende club | feature | bezig | midden | M | gebouwd, nog te committen |
+| [043](043-vraagtype-tussenstation.md) | Vraagtype "Het Gat": de ontbrekende club | feature | bezig | midden | M | gecommit (`c7d7c82`) |
+| [045](045-vraagtype-eindstand.md) | Vraagtype "Eindstand": wie ontbreekt? | feature | bezig | midden | M | gecommit; Belgische competitie nog aan te vullen |
+| [046](046-vraagtype-bijnaam.md) | Vraagtype "Bijnaam": wie zit erachter? | feature | concept | midden | S | niet gepland |
+| [047](047-vraagtype-voetbalfamilie.md) | Vraagtype "Voetbalfamilie" | feature | concept | midden | M | niet gepland |
+| [048](048-vraagtype-koppelen.md) | Vraagtype "Koppelen": trek de juiste lijnen | feature | concept | midden | M | niet gepland |
+| [049](049-vraagtype-tijdmachine.md) | Vraagtype "Tijdmachine": het voetbal van één dag | feature | concept | midden | M | niet gepland |
+| [050](050-vraagtype-groepschat.md) | Vraagtype "De Groepschat": welke ploeg is dit? | feature | concept | midden | M | niet gepland |
+| [051](051-vraagtype-curve.md) | Vraagtype "De Curve": welke ploeg is dit? | feature | concept | midden | M | niet gepland |
+| [052](052-vraagtype-weegschaal.md) | Vraagtype "De Weegschaal": welke kant weegt zwaarder? | feature | gedaan | midden | S | gecommit; inhoud: 3 van 9 maatstaven goedgekeurd, 6 na te kijken |
+| [053](053-vraagtype-cryptisch.md) | Vraagtype "Cryptisch": de voetbalcryptogram | feature | concept | midden | S | niet gepland |
+| [054](054-vraagtype-logicapuzzel.md) | Vraagtype "Logicapuzzel": wie speelt waar met welk nummer? | feature | concept | midden | L | niet gepland |
+| [055](055-doolhof.md) | Doolhof: kies je eigen route door de daily | feature | concept | midden | L | niet gepland |
+| [056](056-kantinebaas.md) | De Kantinebaas: speel tegen een personage | feature | concept | midden | M | niet gepland |
+| [057](057-feestteksten-sinterklaas-nieuwjaar.md) | Feestteksten: Sinterklaasgedicht en Nieuwjaarsbrief | feature | klaar (Sint) | hoog | S | daily van 6 dec 2026 (Sint), Nieuwjaar daarna |
+| [058](058-vraagtype-kraslot.md) | Vraagtype "Kraslot": kras je eigen tips vrij | feature | concept | midden | M | niet gepland |
+| [063](063-maandplanning-daily.md) | Maandplanning van de daily met automatische aanvulling (admin) | feature | idee | midden | M | niet gepland |
 Recent gedaan: [059](059-dagklassement-terugbladeren.md) dagklassement terugbladeren, [060](060-all-time-enkel-percentage.md) all-time enkel %, [061](061-prijzenkast-ballen-en-bekers.md) ballen en vaantjes, [062](062-spelersprofiel-minder-statistieken.md) drie grote statistieken; [002](002-herwerking-klassementen.md) fase 1 (`97fad5a`), [007](007-gemiste-daily-naspelen.md) Academie (`0e18e7b`), [011](011-vraagtype-op-volgorde.md) Op volgorde (`4803333`), [022](022-detectivedag.md) Detectivedag (`5471602`).

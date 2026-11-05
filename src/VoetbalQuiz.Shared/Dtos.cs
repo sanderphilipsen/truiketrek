@@ -141,7 +141,11 @@ public record QuestionView(
     // Close-up: het adres van de uitsnede van deze stap (ondertekend, zodat een latere stap niet te raden valt).
     string? Photo = null,
     // Het Gat: de carrière met het gat en (na de hulplijn) de keuzes.
-    GatView? Gat = null);
+    GatView? Gat = null,
+    // Eindstand: de tabel met het gat en (na de hulplijn) de keuzes.
+    EindstandView? Eindstand = null,
+    // De Weegschaal: de gewogen weegschalen en de huidige (Prompt is de vraag van de maatstaf).
+    WeegschaalView? Weegschaal = null);
 
 /// <summary>
 /// Kaart: een speld zoals de speler ze ziet. Choices = hoeveel keuzelijsten (deel 1: één per club die er speelt; deel 2: één).
@@ -190,7 +194,11 @@ public record AnswerResult(
     // Close-up: fotograaf, licentie en Commons-pagina van de foto.
     PhotoCredit? Credit = null,
     // Het Gat: de volledige carrière, met de club van het gat ingevuld.
-    GatView? Gat = null);
+    GatView? Gat = null,
+    // Eindstand: de volledige tabel, met de ploeg van het gat ingevuld.
+    EindstandView? Eindstand = null,
+    // De Weegschaal: alle weegschalen gewogen, met jouw keuze en punten per weegschaal.
+    WeegschaalView? Weegschaal = null);
 
 // Leaderboard
 public record LeaderboardEntry(
@@ -203,14 +211,6 @@ public record LeaderboardEntry(
     bool Replayed = false);
 public record Leaderboard(string Title, string? Note, List<LeaderboardEntry> Entries);
 
-// Statistieken
-public record StatsOverview(MyStats Me, List<StatCard> HallOfFame, List<HardQuestion> Hardest);
-
-public record MyStats(
-    int DaysPlayed, int DaysWon, int BestDay, int AverageDay, int CorrectPercent,
-    int FirstHintHits, int CurrentStreak, int LongestStreak);
-
-/// <summary>Eén record in de eregalerij, bv. "Meeste dagzeges".</summary>
 /// <summary>Een special die op een bepaalde dag liep: een keuzeknop onder de datum in het dagklassement (backlog 059).</summary>
 public record DaySpecial(int Id, string Name, string Icon);
 
@@ -220,6 +220,14 @@ public record DaySpecial(int Id, string Name, string Icon);
 /// </summary>
 public record DayBoard(DateOnly Date, DateOnly FirstDate, Leaderboard Board, List<DaySpecial> Specials);
 
+// Statistieken
+public record StatsOverview(MyStats Me, List<StatCard> HallOfFame, List<HardQuestion> Hardest);
+
+public record MyStats(
+    int DaysPlayed, int DaysWon, int BestDay, int AverageDay, int CorrectPercent,
+    int FirstHintHits, int CurrentStreak, int LongestStreak);
+
+/// <summary>Eén record in de eregalerij, bv. "Meeste dagzeges".</summary>
 public record StatCard(string Icon, string Title, string Caption, string UserName, string? AvatarId, string Value, bool IsMe);
 
 public record HardQuestion(string PlayerName, int CorrectPercent, int Attempts);

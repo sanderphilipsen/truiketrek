@@ -331,6 +331,13 @@ public class AdminService(QuizDbContext db, QuestionPicker picker, TimeProvider 
             && !QuestionEngine.MakelaarCast(round.Data).SequenceEqual(QuestionEngine.MakelaarCast(edit.Data)))
             throw new QuizException("Deze ronde zit al in een reeks: de portefeuille en de antwoorden kunnen niet meer wijzigen. Maak een nieuwe ronde.");
 
+        // Eindstand: het gat van een reeks is een plaats in de tabel. Een tabel in een reeks houdt dezelfde ploegen in dezelfde
+        // volgorde; punten, lokkers en noot mogen nog bijgewerkt worden.
+        if (edit.Type == QuestionType.Eindstand && edit.Id != 0 && await db.QuizItems.FindAsync(edit.Id) is { } stand
+            && (await db.DailyQuestions.AnyAsync(q => q.QuizItemId == edit.Id) || await db.MatchQuestions.AnyAsync(q => q.QuizItemId == edit.Id))
+            && !QuestionEngine.EindstandCast(stand.Data).SequenceEqual(QuestionEngine.EindstandCast(edit.Data)))
+            throw new QuizException("Deze eindstand zit al in een reeks: de ploegen en hun volgorde kunnen niet meer wijzigen. Maak een nieuwe tabel.");
+
         var key = unchanged ? existing!.Key : QuestionEngine.KeyFor(edit.Type, edit.Data);
         if (!unchanged && await db.QuizItems.AnyAsync(i => i.Type == edit.Type && i.Key == key && i.Id != edit.Id))
             throw new QuizException("Deze vraag bestaat al.");

@@ -36,6 +36,8 @@ public sealed class NoLeakTests : IDisposable
         QuestionType.Carriere => [Data<CarriereData>(q).Answer],
         // Het Gat: de naam van de speler staat op het scherm, de club van het gat niet.
         QuestionType.Gat => [HetGat.Parse(Data<CarriereData>(q).Clubs[q.Blanks[0]]).Club],
+        // Eindstand: de andere ploegen en de punten staan op het scherm, de ploeg van het gat niet.
+        QuestionType.Eindstand => Data<EindstandData>(q).Rows[q.Blanks[0]] is var r ? [r.Team, .. r.Aliases ?? []] : [],
         QuestionType.Jaar => [Data<JaarData>(q).Year.ToString()],
         QuestionType.Emoji => [Data<EmojiData>(q).Answer, Data<EmojiData>(q).Explanation],
         QuestionType.Wissel => [Data<WisselData>(q).Answer],
@@ -60,6 +62,9 @@ public sealed class NoLeakTests : IDisposable
             ? m.Calls.Skip(1).SelectMany(c => c.Eisen.Select(e => e.Text)).Except(m.Calls[0].Eisen.Select(e => e.Text))
                 .Concat(m.Calls.Select(c => c.Why ?? ""))
             : [],
+        // De Weegschaal: de namen staan op het scherm; de getallen zijn geheim. Als tekst zijn die niet te zoeken (een 3 staat
+        // ook in "scales":3), dus Leaks controleert de structuur: geen enkel getal of totaal vóór de tik.
+        QuestionType.Weegschaal => [],
         _ => throw new InvalidOperationException($"Geen geheimen voor {q.Type}: voeg ze toe aan {nameof(NoLeakTests)}.{nameof(Secrets)}."),
     };
 
@@ -118,6 +123,16 @@ public sealed class NoLeakTests : IDisposable
                 var gaps = HetGat.Gaps(QuestionEngine.Parse<CarriereData>(item.Data));
                 if (gaps.Count > 0) yield return new Question(item.Id, info.Type, QuizItem: item, Blanks: [gaps[item.Id % gaps.Count]]);
             }
+            else if (info.Type == QuestionType.Eindstand)
+            {
+                foreach (var gap in Eindstanden.Gaps(QuestionEngine.Parse<EindstandData>(item.Data)))
+                    yield return new Question(item.Id * 10 + gap, info.Type, QuizItem: item, Blanks: [gap]);
+            }
+            else if (info.Type == QuestionType.Weegschaal)
+            {
+                yield return new Question(item.Id, info.Type, QuizItem: item,
+                    Choices: Weegschalen.Compose(QuestionEngine.Parse<WeegschaalData>(item.Data), new Random(item.Id)));
+            }
             else if (info.Type == QuestionType.Kaart)
             {
                 yield return new Question(item.Id, info.Type, QuizItem: item, Part: QuestionRules.KaartClubsPart);
@@ -149,6 +164,10 @@ public sealed class NoLeakTests : IDisposable
             if (view.Article?.SelectMany(p => p).Any(p => p.Answer is not null) == true) yield return $"{where}: een gat toont zijn antwoord";
             if (view.Rows?.Any(r => r.Mine is not null) == true) yield return $"{where}: een rij toont wie ze vond";
             if (view.Fiche?.Skip(QuestionRules.FicheOpenFields(view.Step)).Any(v => v.Value is not null) == true) yield return $"{where}: een dicht veld van het fiche toont zijn waarde";
+            if (view.Weegschaal is { } w
+                && (w.Done.Count > 0 || w.Current is not { Heavier: null, LeftTotal: null, RightTotal: null }
+                    || w.Current.Left.Concat(w.Current.Right).Any(n => n.Value is not null)))
+                yield return $"{where}: een weegschaal toont getallen vóór de tik";
         }
     }
 
@@ -160,11 +179,11 @@ public sealed class NoLeakTests : IDisposable
 
     private sealed record Question(
         int Id, QuestionType Type, Player? Player = null, QuizItem? QuizItem = null, List<int>? Blanks = null,
-        List<Player>? CounterPlayers = null, int Part = 0) : IQuizQuestion
+        List<Player>? CounterPlayers = null, int Part = 0, List<string>? Choices = null) : IQuizQuestion
     {
         public int Number => 1;
         List<int> IQuizQuestion.Blanks => Blanks ?? [];
-        List<string> IQuizQuestion.Choices => [];
+        List<string> IQuizQuestion.Choices => Choices ?? [];
         List<Player> IQuizQuestion.CounterPlayers => CounterPlayers ?? [];
     }
 

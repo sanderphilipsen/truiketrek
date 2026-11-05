@@ -131,6 +131,35 @@
         <GatLijn Gat="Result.Gat" Reveal="true" Correct="Result.Correct" />
         break;
 
+    case QuestionType.Eindstand:
+        <EindstandTabel Stand="Result.Eindstand" Reveal="true" Correct="Result.Correct" />
+        break;
+
+    case QuestionType.Weegschaal:
+        @* Alle weegschalen gekanteld, met de getallen en jouw keuze. *@
+        <p class="prompt">@View?.Prompt</p>
+        @if (Result.Weegschaal is { } w)
+        {
+            @if (w.AsOf is { } asOf) { <p class="center light-text">@asOf</p> }
+            @if (Result.TimedOut) { <p class="center light-text">De tijd was om: de rest van de weegschalen telt als fout.</p> }
+            <div class="weeg-list">
+                @for (var i = 0; i < w.Done.Count; i++)
+                {
+                    var s = w.Done[i];
+                    <div class="weeg-item" @key="i">
+                        <div class="weeg-item-head">
+                            <span>Weegschaal @(i + 1)</span>
+                            <span class="@(s.Pick is null ? "light-text" : s.Pick == s.Heavier ? "ok" : "bad")">
+                                @(s.Pick is null ? "niet gewogen" : s.Pick == s.Heavier ? $"juist, +{s.Points}" : "fout")
+                            </span>
+                        </div>
+                        <Weegbalk Schaal="s" Unit="@w.Unit" Compact="true" />
+                    </div>
+                }
+            </div>
+        }
+        break;
+
     case QuestionType.Kaart:
         @* De volle kaart: elke speld groen, oranje (deels) of rood met de club(s), daaronder dezelfde lijst als tekst,
            met bij een fout wat jij koos. *@
@@ -169,6 +198,7 @@
         QuestionType.Kaart => r.Correct ? "Foutloze kaart!" : r.PlayerName,
         QuestionType.Lijst => r.Correct ? "De hele lijst!" : r.PlayerName,
         QuestionType.Makelaar => r.Correct ? "Supermakelaar: alle deals rond!" : r.PlayerName,
+        QuestionType.Weegschaal => r.Correct ? "Alles juist gewogen!" : r.Points > 0 ? "Deels juist gewogen" : "Scheefgewogen",
         _ => r.PlayerName,
     };
 }

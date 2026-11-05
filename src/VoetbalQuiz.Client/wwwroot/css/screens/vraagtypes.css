@@ -292,3 +292,110 @@
 .gat-stop.gap.gat-wrong .gat-club { border-style: solid; border-color: var(--fail); color: var(--fail-text); letter-spacing: 0; }
 .gat-stop.gap.gat-right .gat-club, .gat-stop.gap.gat-wrong .gat-club { animation: pop .35s; }
 @media (prefers-reduced-motion: reduce) { .gat-stop.gap .gat-club { animation: none; } }
+
+/* Eindstand: een klassement in dezelfde kaart als Het Gat, de lege rij met dezelfde gele stippellijn. */
+.stand {
+    background: var(--tile-bg); border: 1px solid var(--sb-line); border-radius: var(--radius);
+    padding: 12px 14px; margin: 6px 0 12px;
+}
+.stand-head { display: flex; align-items: center; gap: 12px; padding-bottom: 10px; border-bottom: 1px solid var(--divider); }
+.stand-title { font-size: 1.15rem; font-weight: 800; line-height: 1.2; overflow-wrap: anywhere; }
+.stand-note { color: var(--muted); font-size: .75rem; }
+.stand-table { width: 100%; border-collapse: collapse; margin-top: 6px; }
+.stand-table th {
+    color: var(--muted); font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em;
+    text-align: left; padding: 4px 6px;
+}
+.stand-table th:last-child, .stand-points { text-align: right; }
+.stand-table td { padding: 8px 6px; border-top: 1px solid var(--divider); }
+.stand-place { width: 2ch; color: var(--sb-digit); font-family: var(--digits); font-weight: 700; }
+.stand-team { font-weight: 700; overflow-wrap: anywhere; }
+.stand-points { width: 4ch; font-family: var(--digits); font-weight: 700; white-space: nowrap; }
+.stand-table tr.gap .stand-team span[aria-hidden] {
+    display: inline-block; padding: 4px 10px; border: 2px dashed var(--accent); border-radius: 8px;
+    color: var(--accent-text); letter-spacing: .1em; background: var(--warn-bg);
+}
+.stand-table tr.gat-right .stand-team { color: var(--ok-text); }
+.stand-table tr.gat-wrong .stand-team { color: var(--fail-text); }
+.stand-table tr.gat-right, .stand-table tr.gat-wrong { animation: pop .35s; }
+.stand-table tr.gat-right td { background: var(--success-bg); }
+.stand-table tr.gat-wrong td { background: var(--error-bg); }
+@media (prefers-reduced-motion: reduce) { .stand-table tr { animation: none; } }
+/* Met het toetsenbord open: dichter, zodat de hele tabel boven het invoerveld past. */
+html.kb-open .stand { padding: 8px 12px; margin: 2px 0 8px; }
+html.kb-open .stand-head { padding-bottom: 6px; }
+html.kb-open .stand .gat-icon { width: 32px; height: 32px; font-size: 1.1rem; }
+html.kb-open .stand-table td { padding: 4px 6px; }
+
+/* De Weegschaal: een balk op een paal met twee schalen. Ongewogen hangt hij recht; gewogen kantelt hij naar de zwaarste
+   kant (met een lichte doorschommeling) en zakt die schaal. Minder beweging: meteen in de eindstand. */
+.weegschaal { margin: 4px 0 12px; }
+.weeg-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin: 4px 2px 8px; font-size: .85rem; }
+.weeg-head b { color: var(--sb-digit); font-family: var(--digits); }
+.weeg {
+    --tilt: 0deg; --drop: 0px;
+    position: relative; background: var(--tile-bg); border: 1px solid var(--sb-line); border-radius: var(--radius);
+    padding: 12px 10px 12px;
+}
+.weeg.tilt-left { --tilt: -7deg; --drop: 14px; }
+.weeg.tilt-right { --tilt: 7deg; --drop: 14px; }
+.weeg-frame { position: relative; height: 34px; }
+.weeg-post {
+    position: absolute; left: 50%; top: 6px; bottom: -6px; width: 4px; margin-left: -2px; border-radius: 2px; background: var(--muted);
+}
+.weeg-post::before {
+    content: ""; position: absolute; left: 50%; top: -6px; width: 12px; height: 12px; margin-left: -6px;
+    border-radius: 50%; background: var(--accent);
+}
+.weeg-beam {
+    position: absolute; left: 12%; right: 12%; top: 6px; height: 4px; border-radius: 2px; background: var(--accent);
+    transform: rotate(var(--tilt)); transform-origin: 50% 50%;
+    transition: transform .9s cubic-bezier(.34, 1.56, .64, 1);
+}
+.weeg-hook { position: absolute; top: 2px; width: 2px; height: 22px; background: var(--muted); }
+.weeg-hook.left { left: 6%; }
+.weeg-hook.right { right: 6%; }
+.weeg-pans { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; align-items: start; }
+.weeg-pan {
+    display: flex; flex-direction: column; gap: 6px; min-height: var(--tap); min-width: 0; padding: 10px 10px 8px;
+    border: 2px solid var(--control-border); border-radius: 0 0 18px 18px; border-top-width: 4px;
+    background: var(--surface-soft); color: var(--text); text-align: left; font: inherit;
+    transition: transform .9s cubic-bezier(.34, 1.56, .64, 1), border-color .3s, background .3s;
+}
+button.weeg-pan { cursor: pointer; }
+button.weeg-pan:hover:not(:disabled), button.weeg-pan:focus-visible { border-color: var(--accent); background: var(--active-bg); }
+button.weeg-pan:active:not(:disabled) { transform: translateY(4px); }
+button.weeg-pan:disabled { opacity: .7; cursor: default; }
+/* De zware kant zakt, de lichte gaat omhoog. */
+.weeg.tilt-left .weeg-pan.left, .weeg.tilt-right .weeg-pan.right { transform: translateY(var(--drop)); }
+.weeg.tilt-left .weeg-pan.right, .weeg.tilt-right .weeg-pan.left { transform: translateY(calc(-1 * var(--drop))); }
+.weeg { margin-bottom: 14px; } /* ruimte voor de zakkende schaal */
+.weeg-pan.heavy { border-color: var(--ok); }
+.weeg-pan.mine.bad { border-color: var(--fail); background: var(--error-bg); }
+.weeg-pan.mine.ok { background: var(--success-bg); }
+.weeg-names { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.weeg-names li { display: flex; justify-content: space-between; gap: 6px; font-weight: 700; line-height: 1.25; }
+.weeg-name { min-width: 0; overflow-wrap: anywhere; }
+.weeg-value { color: var(--sb-digit); font-family: var(--digits); white-space: nowrap; animation: pop .35s; }
+.weeg-total { margin-top: 2px; padding-top: 6px; border-top: 1px solid var(--divider); font-size: .8rem; color: var(--muted); }
+.weeg-total b { color: var(--text); font-family: var(--digits); font-size: 1rem; }
+.weeg-pan.heavy .weeg-total b { color: var(--ok-text); }
+.weeg-mine { align-self: flex-start; font-size: .7rem; font-weight: 700; color: var(--muted); }
+.weeg-feedback { min-height: 44px; margin-top: 6px; }
+.weeg-stage { animation: weeg-in .3s ease-out; }
+@keyframes weeg-in { from { opacity: 0; transform: translateX(16px); } to { opacity: 1; transform: none; } }
+
+/* Na afloop: alle weegschalen onder elkaar, kleiner. */
+.weeg-list { display: grid; gap: 8px; margin: 8px 0 12px; }
+.weeg-item-head { display: flex; justify-content: space-between; font-size: .8rem; font-weight: 700; margin: 0 2px 4px; }
+.weeg-item-head .ok { color: var(--ok-text); }
+.weeg-item-head .bad { color: var(--fail-text); }
+.weeg.compact { padding: 8px; }
+.weeg.compact .weeg-frame { height: 24px; }
+.weeg.compact .weeg-pan { padding: 6px 8px; font-size: .85rem; }
+.weeg.compact .weeg-value { animation: none; }
+
+@media (prefers-reduced-motion: reduce) {
+    .weeg-beam, .weeg-pan { transition: none; }
+    .weeg-stage, .weeg-value { animation: none; }
+}

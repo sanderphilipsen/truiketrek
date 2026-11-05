@@ -1,0 +1,21 @@
+@* De Weegschaal: de spelers op één schaal, met (na het wegen) hun getal en het totaal. Zie Weegbalk. *@
+
+<ul class="weeg-names">
+    @foreach (var n in Names)
+    {
+        <li>
+            <span class="weeg-name">@n.Name</span>
+            @if (n.Value is { } v) { <span class="weeg-value">@Weegbalk.Format(v)</span> }
+        </li>
+    }
+</ul>
+@if (Total is { } total)
+{
+    <div class="weeg-total"><b>@Weegbalk.Format(total)</b> @Unit</div>
+}
+
+@code {
+    [Parameter, EditorRequired] public List<WeegschaalNaam> Names { get; set; } = [];
+    [Parameter] public string Unit { get; set; } = "";
+    [Parameter] public double? Total { get; set; }
+}

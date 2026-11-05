@@ -34,6 +34,11 @@ public class QuestionSeeder(QuizDbContext db, IWebHostEnvironment env, ILogger<Q
         var playedRounds = (await db.DailyQuestions.Where(q => q.Type == QuestionType.Makelaar && q.QuizItemId != null)
             .Select(q => q.QuizItemId!.Value).ToListAsync())
             .Concat(await db.MatchQuestions.Where(q => q.QuizItemId != null).Select(q => q.QuizItemId!.Value).ToListAsync()).ToHashSet();
+        // Eindstanden die al in een reeks zitten: het gat is een plaats, dus de ploegen en hun volgorde liggen vast.
+        var playedStands = (await db.DailyQuestions.Where(q => q.Type == QuestionType.Eindstand && q.QuizItemId != null)
+            .Select(q => q.QuizItemId!.Value).ToListAsync())
+            .Concat(await db.MatchQuestions.Where(q => q.Type == QuestionType.Eindstand && q.QuizItemId != null).Select(q => q.QuizItemId!.Value).ToListAsync())
+            .ToHashSet();
         int added = 0, updated = 0, kept = 0, skipped = 0, retired = 0;
         var seen = new HashSet<(QuestionType, string)>();
         var readTypes = new HashSet<QuestionType>();
@@ -89,6 +94,8 @@ public class QuestionSeeder(QuizDbContext db, IWebHostEnvironment env, ILogger<Q
                     logger.LogWarning("Artikel {Key} is al gespeeld: de nieuwe gaten worden niet overgenomen.", key);
                 else if (info.Type == QuestionType.Makelaar && playedRounds.Contains(item.Id) &&!QuestionEngine.MakelaarCast(item.Data).SequenceEqual(QuestionEngine.MakelaarCast(data)))
                     logger.LogWarning("Makelaarsronde {Key} is al gespeeld: een nieuwe portefeuille of nieuwe antwoorden worden niet overgenomen.", key);
+                else if (info.Type == QuestionType.Eindstand && playedStands.Contains(item.Id) && !QuestionEngine.EindstandCast(item.Data).SequenceEqual(QuestionEngine.EindstandCast(data)))
+                    logger.LogWarning("Eindstand {Key} is al gespeeld: andere ploegen of een andere volgorde worden niet overgenomen.", key);
                 else if (!playedMaps.Contains(item.Id) || QuestionEngine.KaartAnswers(item.Data).SequenceEqual(QuestionEngine.KaartAnswers(data))) item.Data = data;
                 else logger.LogWarning("Kaart {Key} is al gespeeld: de nieuwe spelden worden niet overgenomen. Een gewijzigde kaart heeft een nieuwe sleutel nodig (land, competitie en seizoen), bv. een ander seizoen.", key);
                 item.Difficulty = Difficulty.Clamp(meta.Difficulty);
@@ -184,6 +191,25 @@ public class QuestionSeeder(QuizDbContext db, IWebHostEnvironment env, ILogger<Q
                     {
                         Portfolio = d.Portfolio.Select(p => p?.Trim() ?? "").ToList(),
                         Calls = d.Calls.Select(c => c with { Answer = c.Answer?.Trim() ?? "", Decoy = c.Decoy?.Trim(), Eisen = c.Eisen ?? [] }).ToList(),
+                    }))
+                    : (null, ""),
+                // Eindstand: namen getrimd, zodat een lokker en een ploeg uit de tabel altijd te vergelijken zijn.
+                QuestionType.Eindstand => e.Deserialize<EindstandData>(Json) is { Rows: not null } d
+                    ? (QuestionEngine.KeyFor(type, QuestionEngine.Serialize(d)), QuestionEngine.Serialize(d with
+                    {
+                        Kind = d.Kind?.Trim().ToLowerInvariant() ?? QuestionRules.EindstandCompetitie,
+                        Rows = d.Rows.Select(r => r with { Team = r.Team?.Trim() ?? "", Aliases = r.Aliases ?? [] }).ToList(),
+                        Decoys = (d.Decoys ?? []).Select(x => x?.Trim() ?? "").ToList(),
+                    }))
+                    : (null, ""),
+                // De Weegschaal: vraag en namen getrimd. Gespeelde vragen dragen hun eigen namen en getallen mee (zie
+                // Weegschalen), dus bijwerken mag altijd.
+                QuestionType.Weegschaal => e.Deserialize<WeegschaalData>(Json) is { Players: not null } d
+                    ? (d.Question?.Trim(), QuestionEngine.Serialize(d with
+                    {
+                        Question = d.Question?.Trim() ?? "",
+                        Unit = d.Unit?.Trim() ?? "",
+                        Players = d.Players.Select(p => p with { Name = p.Name?.Trim() ?? "" }).ToList(),
                     }))
                     : (null, ""),
                 _ => (null, ""),

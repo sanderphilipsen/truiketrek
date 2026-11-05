@@ -1,0 +1,92 @@
+@* De Weegschaal tijdens het spelen: de vraag, welke weegschaal aan de beurt is en de weegschaal zelf. Na een tik kantelt
+   de weegschaal en staan de getallen even op het scherm (QuestionRules.WeegschaalRevealSeconds, die tijd telt de server
+   niet mee), daarna verschijnt de volgende. *@
+@implements IDisposable
+
+@if (View?.Weegschaal is { } w && (w.Current is not null || w.Done.Count > 0))
+{
+    var showing = Showing(w);
+    <div class="weegschaal">
+        <p class="prompt big">@View.Prompt</p>
+        <div class="weeg-head">
+            <span>Weegschaal <b>@(showing.Index + 1)</b>/@w.Scales</span>
+            @if (w.AsOf is { } asOf) { <span class="light-text">@asOf</span> }
+        </div>
+
+        <div class="weeg-stage" @key="showing.Index">
+            <Weegbalk Schaal="showing.Schaal" Unit="@w.Unit" Disabled="@(Busy || ReadOnly || _sent == showing.Index)"
+                      OnPick="@(ReadOnly || showing.Schaal.Heavier is not null ? default : EventCallback.Factory.Create<int>(this, side => PickAsync(showing.Index, side)))" />
+        </div>
+
+        <div class="weeg-feedback" role="status" aria-live="polite">
+            @if (showing.Schaal.Heavier is { } heavier)
+            {
+                var right = showing.Schaal.Pick == heavier;
+                <div class="makelaar-fb @(right ? "ok" : "bad")">
+                    <Icon Name="@(right ? "check-circle" : "x-circle")" />
+                    <span>@(right ? $"Juist! +{showing.Schaal.Points}" : "Mis!") @(heavier == QuestionRules.WeegschaalLeft ? "Links" : "Rechts") weegt
+                        @Weegbalk.Format(Math.Max(showing.Schaal.LeftTotal ?? 0, showing.Schaal.RightTotal ?? 0)) tegen
+                        @Weegbalk.Format(Math.Min(showing.Schaal.LeftTotal ?? 0, showing.Schaal.RightTotal ?? 0)) @w.Unit.</span>
+                </div>
+            }
+            else if (!ReadOnly)
+            {
+                <span class="light-text">Tik de kant die samen het zwaarst weegt.</span>
+            }
+        </div>
+    </div>
+}
+
+@code {
+    [Parameter] public QuestionView? View { get; set; }
+    [Parameter] public bool Busy { get; set; }
+    [Parameter] public bool ReadOnly { get; set; }
+
+    /// <summary>Stuurt "weegschaal:kant"; null als het mislukte.</summary>
+    [Parameter, EditorRequired] public Func<string, Task<QuestionPlay.Feedback?>> Send { get; set; } = null!;
+
+    /// <summary>Hoeveel gewogen weegschalen de speler al helemaal zag (de laatste blijft even staan, gekanteld).</summary>
+    private int _seen = -1;
+
+    /// <summary>Voor welke weegschaal (index) al een tik vertrok: een dubbele tik stuurt niets meer.</summary>
+    private int _sent = -1;
+
+    private CancellationTokenSource? _pause;
+
+    /// <summary>De weegschaal die nu in beeld staat: de net gewogen (tijdens de pauze), anders de huidige.</summary>
+    private (int Index, WeegschaalSchaal Schaal) Showing(WeegschaalView w) =>
+        w.Done.Count > _seen && w.Done.Count > 0 ? (w.Done.Count - 1, w.Done[^1])
+        : w.Current is { } current ? (w.Done.Count, current)
+        : (w.Done.Count - 1, w.Done[^1]);
+
+    protected override void OnParametersSet()
+    {
+        if (View?.Weegschaal is not { } w) return;
+        // Bij het openen (of terugkomen) van de vraag: geen pauze voor wat al gewogen was.
+        if (_seen < 0) { _seen = w.Done.Count; return; }
+        if (w.Done.Count > _seen && _pause is null) _ = PauseAsync(w.Done.Count);
+    }
+
+    /// <summary>Laat de gekantelde weegschaal even staan en toont dan de volgende.</summary>
+    private async Task PauseAsync(int done)
+    {
+        _pause = new CancellationTokenSource();
+        try
+        {
+            await Task.Delay(TimeSpan.FromSeconds(QuestionRules.WeegschaalRevealSeconds), _pause.Token);
+            _seen = done;
+        }
+        catch (TaskCanceledException) { return; }
+        finally { _pause = null; }
+        await InvokeAsync(StateHasChanged);
+    }
+
+    private async Task PickAsync(int index, int side)
+    {
+        if (Busy || _sent == index) return;
+        _sent = index;
+        if (await Send(QuestionRules.WeegschaalGuess(index + 1, side)) is null) _sent = -1;
+    }
+
+    public void Dispose() => _pause?.Cancel();
+}

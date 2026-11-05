@@ -102,6 +102,10 @@
         <MakelaarBoard View="View" Busy="Busy" ReadOnly="ReadOnly" SecondsLeft="SecondsLeft" Send="Send" />
         break;
 
+    case QuestionType.Weegschaal:
+        <WeegschaalBord View="View" Busy="Busy" ReadOnly="ReadOnly" Send="Send" />
+        break;
+
     case QuestionType.Kaart:
         @* Deel 1: bij elke speld de club(s) kiezen. Deel 2: de club staat bij de speld, kies het stadion. *@
         var stadiums = View?.Part == QuestionRules.KaartStadiumsPart;
@@ -220,6 +224,10 @@
         {
             <GatLijn Gat="View?.Gat" />
         }
+        else if (Type == QuestionType.Eindstand)
+        {
+            <EindstandTabel Stand="View?.Eindstand" />
+        }
         else if (Type == QuestionType.Counter)
         {
             <div class="counter-card">
@@ -228,7 +236,7 @@
             </div>
         }
 
-        @if (!ReadOnly && Type == QuestionType.Gat && View?.Gat?.Choices is { } gatChoices)
+        @if (!ReadOnly && (Type == QuestionType.Gat ? View?.Gat?.Choices : Type == QuestionType.Eindstand ? View?.Eindstand?.Choices : null) is { } gatChoices)
         {
             @* Na de hulplijn: tikken in plaats van typen. Een foute club is meteen het einde. *@
             <div class="choices">
@@ -251,7 +259,7 @@
             {
                 <button class="btn skip" @onclick="SkipAsync" disabled="@Busy">Doorspelen ⏭</button>
             }
-            @if (Type == QuestionType.Gat)
+            @if (Type is QuestionType.Gat or QuestionType.Eindstand)
             {
                 <button class="btn skip" @onclick="() => SendAsync(QuestionRules.GatAskChoices)" disabled="@Busy">
                     Toon @QuestionRules.GatChoices keuzes (½ punten)
@@ -338,6 +346,7 @@
         QuestionType.Kluts => "Ontwar de naam…",
         QuestionType.Fiche => "Van wie is dit fiche?",
         QuestionType.Gat => "Welke club ontbreekt?",
+        QuestionType.Eindstand => "Welke ploeg ontbreekt?",
         QuestionType.Counter => "Typ snel een naam…",
         _ => "Wie ben ik?",
     };

@@ -44,6 +44,8 @@ public static class QuestionEngine
         QuestionType.Makelaar => Data<MakelaarData>(q).Title,
         QuestionType.CloseUp => Data<CloseUpData>(q).Answer,
         QuestionType.Gat => GatAnswer(q),
+        QuestionType.Eindstand => EindstandGap(q).Team,
+        QuestionType.Weegschaal => Data<WeegschaalData>(q).Question,
         _ => "",
     };
 
@@ -69,6 +71,8 @@ public static class QuestionEngine
         QuestionType.Fiche => QuestionRules.FicheLimit,
         QuestionType.Makelaar => QuestionRules.MakelaarSeconds,
         QuestionType.Gat => QuestionRules.GatSeconds,
+        QuestionType.Eindstand => QuestionRules.EindstandSeconds,
+        QuestionType.Weegschaal => QuestionRules.WeegschaalSeconds,
         _ => GameRules.TimeLimitSeconds,
     };
 
@@ -234,6 +238,17 @@ public static class QuestionEngine
                 // Het gat zonder club; de keuzes pas als de speler de hulplijn vroeg (Choice staat dan op 1).
                 return ([], new QuestionView("Welke club ontbreekt?",
                     Gat: HetGat.View(Data<CarriereData>(q), GatIndex(q), GatChoicesAsked(a) ? q.Choices : null, reveal: false)));
+            case QuestionType.Eindstand:
+                // Net als Het Gat: de rij zonder ploeg, de keuzes pas na de hulplijn.
+                return ([], new QuestionView("Welke ploeg ontbreekt?",
+                    Eindstand: Eindstanden.View(Data<EindstandData>(q), EindstandIndex(q), GatChoicesAsked(a) ? q.Choices : null, reveal: false)));
+            case QuestionType.Weegschaal:
+            {
+                // De gewogen weegschalen met getallen, de huidige met enkel namen; nooit de volgende.
+                var d = Data<WeegschaalData>(q);
+                return ([], new QuestionView(d.Question,
+                    Weegschaal: Weegschalen.View(d, Weegschalen.Decode(q.Choices), a, q.QuizItem!.AsOf, reveal: false)));
+            }
             default:
                 return ([], new QuestionView());
         }
@@ -594,7 +609,23 @@ public static class QuestionEngine
     private static string GatAnswer(IQuizQuestion q) =>
         HetGat.Parse(Data<CarriereData>(q).Clubs.ElementAtOrDefault(GatIndex(q)) ?? "").Club;
 
-    /// <summary>Het Gat: vroeg de speler de keuzes? Dat staat in Choice (1 = ja).</summary>
+    /// <summary>Eindstand: welke plaats van de tabel ontbreekt (gekozen door de picker, zie <see cref="Eindstanden.PickGap(EindstandData, Random)"/>).</summary>
+    // Zonder gat (zou niet mogen) de eerste plaats die als gat kan: nooit stil de kampioen of België.
+    private static int EindstandIndex(IQuizQuestion q) =>
+        q.Blanks is [var gap, ..] ? gap : Eindstanden.Gaps(Data<EindstandData>(q)).FirstOrDefault();
+
+    /// <summary>
+    /// Eindstand: wat bij een gespeelde tabel vastligt: de ploegen in hun volgorde. Gat en keuzes van een reeks verwijzen
+    /// naar een plaats; punten, lokkers en noot mogen nog wijzigen.
+    /// </summary>
+    public static List<string> EindstandCast(string data) =>
+        [.. (Parse<EindstandData>(data).Rows ?? []).Select(r => (r.Team ?? "").Trim())];
+
+    /// <summary>Eindstand: de ploeg die in het gat hoort.</summary>
+    private static EindstandPloeg EindstandGap(IQuizQuestion q) =>
+        Data<EindstandData>(q).Rows.ElementAtOrDefault(EindstandIndex(q)) ?? new EindstandPloeg("", 0);
+
+    /// <summary>Het Gat en Eindstand: vroeg de speler de keuzes? Dat staat in Choice (1 = ja).</summary>
     private static bool GatChoicesAsked(AttemptState a) => a.Choice == 1;
 
     /// <summary>De Makelaar: de plaats in Portfolio van een naam, of -1.</summary>
@@ -739,6 +770,36 @@ public static class QuestionEngine
                 return HetGat.IsMatch(guess, GatAnswer(q))
                     ? new(true, true, QuestionRules.GatPoints(elapsed, a.WrongGuesses, choices), false)
                     : new(choices, false, 0, true);
+            }
+
+            case QuestionType.Eindstand:
+            {
+                // Dezelfde hulplijn als Het Gat: na de keuzes is een foute ploeg meteen het einde.
+                var choices = GatChoicesAsked(a);
+                if (guess == QuestionRules.GatAskChoices)
+                {
+                    if (choices || q.Choices.Count == 0) return new(false, false, 0, false, Ignored: true);
+                    a.Choice = 1;
+                    return new(false, false, 0, false);
+                }
+                return Eindstanden.IsMatch(guess, EindstandGap(q))
+                    ? new(true, true, QuestionRules.EindstandPoints(elapsed, a.WrongGuesses, choices), false)
+                    : new(choices, false, 0, true);
+            }
+
+            case QuestionType.Weegschaal:
+            {
+                // "weegschaal:kant". Een keuze is definitief; een tik voor een andere weegschaal dan de huidige (dubbele tik)
+                // of een ongeldige gok telt niet. Found: de gekozen kant per weegschaal; Skipped: het moment (tienden van seconden).
+                var scales = Weegschalen.Decode(q.Choices);
+                var points = Weegschalen.Points(scales, a);
+                if (a.Found.Count >= scales.Count) return new(true, Weegschalen.Right(scales, a) == scales.Count, points, false);
+                if (Weegschalen.ParseGuess(guess) is not { } g || g.Scale != a.Found.Count + 1)
+                    return new(false, false, points, false, Ignored: true);
+                a.Found = [.. a.Found, g.Side];
+                a.Skipped = [.. a.Skipped, (int)Math.Round(Math.Max(0, elapsed) * 10)];
+                var done = a.Found.Count == scales.Count;
+                return new(done, done && Weegschalen.Right(scales, a) == scales.Count, Weegschalen.Points(scales, a), false);
             }
 
             case QuestionType.Fiche:
@@ -969,6 +1030,8 @@ public static class QuestionEngine
         QuestionType.Makelaar => Data<MakelaarData>(q) is var d
             ? QuestionRules.MakelaarPoints(MakelaarRight(d, a), false, 0, a.Choice is not null)
             : 0,
+        // De weegschalen die je al juist woog, tellen.
+        QuestionType.Weegschaal => Weegschalen.Points(Weegschalen.Decode(q.Choices), a),
         _ => 0,
     };
 
@@ -992,6 +1055,11 @@ public static class QuestionEngine
             QuestionType.Gat => baseResult with
             {
                 Gat = HetGat.View(Data<CarriereData>(q), GatIndex(q), GatChoicesAsked(a) ? q.Choices : null, reveal: true),
+                Explanation = GatChoicesAsked(a) ? "Met de keuzes: de helft van de punten." : null,
+            },
+            QuestionType.Eindstand => baseResult with
+            {
+                Eindstand = Eindstanden.View(Data<EindstandData>(q), EindstandIndex(q), GatChoicesAsked(a) ? q.Choices : null, reveal: true),
                 Explanation = GatChoicesAsked(a) ? "Met de keuzes: de helft van de punten." : null,
             },
             QuestionType.Snelvuur => baseResult with { CorrectIndex = Data<SnelvuurData>(q).Correct, MyChoice = a.Choice },
@@ -1076,6 +1144,14 @@ public static class QuestionEngine
                     Explanation = $"{MakelaarRight(m, a)} van de {m.Calls.Count} deals rond" + (a.Choice is null ? "" : $", de scout kostte {QuestionRules.MakelaarScoutCost} punten"),
                 }
                 : baseResult,
+            QuestionType.Weegschaal => Data<WeegschaalData>(q) is var w && Weegschalen.Decode(q.Choices) is var scales
+                ? baseResult with
+                {
+                    AllHints = scales.Select((s, i) => Weegschalen.Line(s, i < a.Found.Count ? a.Found[i] : null, w.Unit)).ToList(),
+                    Explanation = $"{Weegschalen.Right(scales, a)} van de {scales.Count} weegschalen juist",
+                    Weegschaal = Weegschalen.View(w, scales, a, q.QuizItem!.AsOf, reveal: true),
+                }
+                : baseResult,
             _ => baseResult,
         };
     }
@@ -1136,6 +1212,13 @@ public static class QuestionEngine
         QuestionType.Lijst => Parse<LijstData>(data) is var d ? (d.Question, $"{d.Names?.Count ?? 0} namen, {d.Rows?.Count ?? 0} rijen") : ("", ""),
         QuestionType.Makelaar => Parse<MakelaarData>(data) is var d
             ? (d.Title, string.Join(", ", (d.Calls ?? []).Select(c => $"{c.Club}: {c.Answer}")))
+            : ("", ""),
+        QuestionType.Eindstand => Parse<EindstandData>(data) is var d
+            ? (Eindstanden.Title(d), string.Join(", ", (d.Rows ?? []).Select(r => r.Team)))
+            : ("", ""),
+        // De sleutel is de vraag: één maatstaf per vraag.
+        QuestionType.Weegschaal => Parse<WeegschaalData>(data) is var d
+            ? (d.Question, $"{d.Players?.Count ?? 0} spelers ({d.Unit})")
             : ("", ""),
         _ => ("", ""),
     };
@@ -1248,6 +1331,8 @@ public static class QuestionEngine
                 QuestionType.Kaart => Parse<KaartData>(data) is var d ? KaartProblems(d) : [],
                 QuestionType.Lijst => Parse<LijstData>(data) is var d ? LijstProblems(d) : [],
                 QuestionType.Makelaar => Parse<MakelaarData>(data) is var d ? MakelaarProblems(d) : [],
+                QuestionType.Eindstand => Parse<EindstandData>(data) is var d ? Eindstanden.Problems(d) : [],
+                QuestionType.Weegschaal => Parse<WeegschaalData>(data) is var d ? Weegschalen.Problems(d) : [],
                 _ => ["Dit type hoort niet in de vragenbank."],
             };
         }

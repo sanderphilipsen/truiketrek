@@ -102,6 +102,7 @@ public static class PlayerTags
         ("serie-a", "Serie A"),
         ("la-liga", "LaLiga"),
         ("bundesliga", "Bundesliga"),
+        ("eredivisie", "Eredivisie"),
     ];
 
     /// <summary>Een special kan meerdere thema's combineren, bv. "anderlecht,club-brugge" voor de topper.</summary>

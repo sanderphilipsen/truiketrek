@@ -212,6 +212,8 @@ public class QuestionPicker(QuizDbContext db, TimeProvider clock, ILogger<Questi
         }
 
         var items = await PickItemsAsync(type, count, tag, excludeItems, targets, vrouwenLeft, avoidNames);
+        if (type == QuestionType.Weegschaal && items.Count < count && items.Count >= QuestionTypes.ItemsFor(type, count))
+            return WeegschaalQuestions(items, count);
         if (items.Count < count) return null;
         var questions = items.OrderBy(i => i.Difficulty).ThenBy(_ => Random.Shared.Next())
             .Select(i => new DailyQuestion
@@ -223,7 +225,52 @@ public class QuestionPicker(QuizDbContext db, TimeProvider clock, ILogger<Questi
             })
             .ToList();
         if (type == QuestionType.Gat) await PlaceGatsAsync(questions, targets);
+        if (type == QuestionType.Eindstand) PlaceEindstanden(questions, targets);
+        // De Weegschaal: de weegschalen één keer samenstellen, met namen en getallen: zo krijgt iedereen dezelfde.
+        if (type == QuestionType.Weegschaal)
+            foreach (var q in questions)
+                q.Choices = Weegschalen.Compose(QuestionEngine.Parse<WeegschaalData>(q.QuizItem!.Data), Random.Shared);
         return questions;
+    }
+
+    /// <summary>
+    /// De Weegschaal met te weinig maatstaven voor één per vraag: elke maatstaf draagt er dan hoogstens
+    /// <see cref="QuestionRules.WeegschaalPerMaatstaf"/>, met telkens andere weegschalen (liefst zonder de spelers van zijn
+    /// vorige vraag). Van makkelijk naar moeilijk, zoals de andere types.
+    /// </summary>
+    private static List<DailyQuestion> WeegschaalQuestions(List<QuizItem> items, int count)
+    {
+        var shown = new Dictionary<int, HashSet<string>>();
+        return Enumerable.Range(0, count).Select(n => items[n % items.Count])
+            .OrderBy(i => i.Difficulty).ThenBy(i => i.Id)
+            .Select(i =>
+            {
+                var seen = shown.TryGetValue(i.Id, out var s) ? s : shown[i.Id] = [];
+                var choices = Weegschalen.Compose(QuestionEngine.Parse<WeegschaalData>(i.Data), Random.Shared, seen);
+                seen.UnionWith(Weegschalen.Decode(choices).SelectMany(x => x.Left.Concat(x.Right)).Select(p => p.Name));
+                return new DailyQuestion { Type = QuestionType.Weegschaal, QuizItemId = i.Id, QuizItem = i, Choices = choices };
+            })
+            .ToList();
+    }
+
+    /// <summary>
+    /// Eindstand: kiest per vraag het gat en de keuzes, één keer bij het samenstellen (zo krijgt iedereen hetzelfde). Met
+    /// een moeilijkheidsplan krijgt elke vraag de plaats die haar het dichtst bij haar doel brengt; online een willekeurige.
+    /// </summary>
+    private static void PlaceEindstanden(List<DailyQuestion> questions, List<int>? targets)
+    {
+        var goals = targets?.Order().ToList();
+        foreach (var (q, n) in questions.Select((q, n) => (q, n)))
+        {
+            var d = QuestionEngine.Parse<EindstandData>(q.QuizItem!.Data);
+            var table = q.QuizItem.Difficulty;
+            var gap = goals is not null && n < goals.Count
+                ? Eindstanden.PickGap(d, table, goals[n], Random.Shared)
+                : Eindstanden.PickGap(d, Random.Shared);
+            q.Blanks = [gap];
+            q.Choices = Eindstanden.PickChoices(d, gap, Random.Shared);
+            q.Difficulty = QuestionRules.EindstandDifficulty(table, gap + 1);
+        }
     }
 
     /// <summary>
@@ -329,6 +376,8 @@ public class QuestionPicker(QuizDbContext db, TimeProvider clock, ILogger<Questi
             .Where(i => exclude?.Contains(i.Id) != true)
             // Het Gat: enkel paden met een plaats die als gat kan (zie HetGat.Gaps).
             .Where(i => type != QuestionType.Gat || HetGat.Gaps(QuestionEngine.Parse<CarriereData>(i.Data)).Count > 0)
+            // Eindstand: enkel geldige tabellen (een gat en genoeg lokkers, zie Eindstanden.Problems).
+            .Where(i => type is not (QuestionType.Eindstand or QuestionType.Weegschaal) || QuestionEngine.Problems(type, i.Data).Count == 0)
             .OrderBy(i => PlayerTags.Any(i.Tags, tag) ? 0 : 1)
             .ThenBy(i => i.Status == PlayerStatus.Approved ? 0 : 1)
             .ThenBy(i => lastUsed.TryGetValue(i.Id, out var d) ? d : DateOnly.MinValue)
@@ -425,10 +474,12 @@ public class QuestionPicker(QuizDbContext db, TimeProvider clock, ILogger<Questi
     /// <summary>
     /// Een solo-type (<see cref="QuestionTypeInfo.Alone"/>: een artikel van De Zondag, een zaak, een kaart) enkel als het goedgekeurd is:
     /// het is een hele dag, een fout weegt dan te zwaar. Ook een makelaarsronde: die steunt op een gecontroleerde unieke toewijzing.
-    /// En een close-up: de licentie en de foto zelf moeten nagekeken zijn voor hij publiek in beeld komt.
+    /// En een close-up: de licentie en de foto zelf moeten nagekeken zijn voor hij publiek in beeld komt. En een eindstand:
+    /// een verkeerde volgorde of een vergeten ploeg maakt de vraag onoplosbaar, en de ploegen liggen vast zodra ze gespeeld is.
+    /// En een maatstaf van De Weegschaal: één fout getal kan een weegschaal omkeren.
     /// </summary>
     private static bool ApprovedOnly(QuestionType type) =>
-        QuestionTypes.Get(type).Alone || type is QuestionType.Makelaar or QuestionType.CloseUp;
+        QuestionTypes.Get(type).Alone || type is QuestionType.Makelaar or QuestionType.CloseUp or QuestionType.Eindstand or QuestionType.Weegschaal;
 
     /// <summary>
     /// Kiest per gewenste moeilijkheid uit <paramref name="targets"/> één kandidaat: eerst de laagste <paramref name="tier"/>

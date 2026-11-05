@@ -71,6 +71,14 @@ public static partial class HetGat
     private static readonly string[][] Aliases =
     [
         ["Standard", "Standard Luik", "Standard de Liège", "Standard Liège"],
+        ["Sint-Truiden", "STVV", "Sint-Truidense VV", "Sint-Truidense"],
+        ["Anderlecht", "RSCA"],
+        ["KRC Genk", "Racing Genk"],
+        ["KV Mechelen", "KVM", "Malinwa"],
+        ["KV Oostende", "KVO"],
+        ["KV Kortrijk", "KVK"],
+        ["Zulte Waregem", "SVZW", "Essevee"],
+        ["FCV Dender", "Dender EH"],
         ["RWDM", "RWD Molenbeek", "Molenbeek", "RWDM Brussels"],
         ["OH Leuven", "Oud-Heverlee Leuven", "OHL"],
         ["Union SG", "Union Sint-Gillis", "Union Saint-Gilloise", "Union"],

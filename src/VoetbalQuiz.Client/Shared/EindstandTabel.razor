@@ -1,0 +1,52 @@
+@* Eindstand: het klassement met één lege rij. Tijdens het spelen (QuestionPlay), na afloop (QuestionAnswer, dan met de
+   ploeg ingevuld, groen of rood) en als voorbeeld in het admin-paneel. *@
+
+@if (Stand is { } stand)
+{
+    <div class="stand" role="group" aria-label="Eindstand @stand.Title">
+        <div class="stand-head">
+            <span class="gat-icon" aria-hidden="true"><Icon Name="ranking" /></span>
+            <div class="gat-who">
+                <small>Eindstand</small>
+                <b class="stand-title">@stand.Title</b>
+                @if (!string.IsNullOrWhiteSpace(stand.Note))
+                {
+                    <small class="stand-note">@stand.Note</small>
+                }
+            </div>
+        </div>
+        <table class="stand-table">
+            <thead>
+                <tr><th scope="col"><span class="sr-only">Plaats</span>#</th><th scope="col">Ploeg</th><th scope="col">Ptn</th></tr>
+            </thead>
+            <tbody>
+                @foreach (var r in stand.Rows)
+                {
+                    <tr class="@(r.IsGap ? "gap" : "") @(r.IsGap && Reveal ? (Correct ? "gat-right" : "gat-wrong") : "")" @key="r.Place">
+                        <td class="stand-place">@r.Place</td>
+                        <td class="stand-team">
+                            @if (r.Team is null)
+                            {
+                                <span class="sr-only">Ontbrekende ploeg</span><span aria-hidden="true">? ? ?</span>
+                            }
+                            else
+                            {
+                                @r.Team
+                            }
+                        </td>
+                        <td class="stand-points">@r.Points</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+}
+
+@code {
+    [Parameter] public EindstandView? Stand { get; set; }
+
+    /// <summary>Na afloop: de lege rij is ingevuld en kleurt groen (juist) of rood (fout).</summary>
+    [Parameter] public bool Reveal { get; set; }
+
+    [Parameter] public bool Correct { get; set; }
+}

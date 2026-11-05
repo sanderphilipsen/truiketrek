@@ -252,6 +252,52 @@
                             }
                             break;
 
+                        case QuestionType.Eindstand:
+                            var stand = ParseStand(_lines);
+                            <p class="muted">
+                                Een eindstand als JSON: <code>competition</code> en <code>season</code> (bij een groep: "WK 2018" en "groep G"),
+                                <code>kind</code> (@QuestionRules.EindstandCompetitie, @QuestionRules.EindstandEindronde of @QuestionRules.EindstandKwalificatie),
+                                <code>rows</code> (@QuestionRules.EindstandMinRows tot @QuestionRules.EindstandMaxRows ploegen van de eerste naar de laatste,
+                                elk met <code>team</code>, <code>points</code> en eventueel <code>aliases</code>), <code>decoys</code> (minstens
+                                @(QuestionRules.GatChoices - 1) lokkers die niet in de tabel staan) en eventueel <code>note</code> ("na de play-offs").
+                                @QuestionRules.EindstandNeverGap is nooit het gat; bij een kwalificatiegroep enkel de top @QuestionRules.EindstandQualifierTop.
+                            </p>
+                            <label>Eindstand (JSON) <textarea rows="20" style="font-family: var(--digits)" @bind="_lines" @bind:event="oninput" @bind:after="Touch"></textarea></label>
+                            @if (stand is null)
+                            {
+                                @if (!string.IsNullOrWhiteSpace(_lines)) { <p class="error">Geen geldige JSON.</p> }
+                            }
+                            else
+                            {
+                                <EindstandTabel Stand="StandPreview(stand)" />
+                                <p class="muted">Lokkers: @string.Join(", ", stand.Decoys)</p>
+                            }
+                            break;
+
+                        case QuestionType.Weegschaal:
+                            var maat = ParseScale(_lines);
+                            <p class="muted">
+                                Een maatstaf als JSON: <code>question</code> ("Wie heeft samen de meeste interlands voor België?"),
+                                <code>unit</code> ("interlands", "goals", "mln €") en <code>players</code> (minstens @QuestionRules.WeegschaalMinPlayers,
+                                elk met <code>name</code> en <code>value</code>). De server stelt zelf de weegschalen samen: de zwaarste kant weegt
+                                minstens @QuestionRules.WeegschaalMinDifference meer, en hoogstens @((int)(QuestionRules.WeegschaalMaxGap * 100)) %
+                                (of @(2 * QuestionRules.WeegschaalMinDifference) bij kleine totalen). Een gespeelde vraag houdt haar
+                                eigen getallen, dus bijwerken mag altijd. Zet een peildatum als er nog actieve spelers bij zijn.
+                            </p>
+                            <label>Maatstaf (JSON) <textarea rows="20" style="font-family: var(--digits)" @bind="_lines" @bind:event="oninput" @bind:after="Touch"></textarea></label>
+                            @if (maat is null)
+                            {
+                                @if (!string.IsNullOrWhiteSpace(_lines)) { <p class="error">Geen geldige JSON.</p> }
+                            }
+                            else
+                            {
+                                <p class="muted">
+                                    @maat.Players.Count spelers, van @Weegbalk.Format(maat.Players.Select(p => p.Value).DefaultIfEmpty().Min())
+                                    tot @Weegbalk.Format(maat.Players.Select(p => p.Value).DefaultIfEmpty().Max()) @maat.Unit.
+                                </p>
+                            }
+                            break;
+
                         case QuestionType.Lijst:
                             var lijst = ParseList(_lines);
                             <p class="muted">
@@ -548,6 +594,12 @@
             case QuestionType.Makelaar:
                 _lines = System.Text.Json.JsonSerializer.Serialize(System.Text.Json.JsonSerializer.Deserialize<MakelaarData>(data, Json)!, PrettyJson);
                 break;
+            case QuestionType.Eindstand:
+                _lines = System.Text.Json.JsonSerializer.Serialize(System.Text.Json.JsonSerializer.Deserialize<EindstandData>(data, Json)!, PrettyJson);
+                break;
+            case QuestionType.Weegschaal:
+                _lines = System.Text.Json.JsonSerializer.Serialize(System.Text.Json.JsonSerializer.Deserialize<WeegschaalData>(data, Json)!, PrettyJson);
+                break;
             case QuestionType.Kaart:
                 (_raw, _kaart) = (data, System.Text.Json.JsonSerializer.Deserialize<KaartData>(data, Json));
                 break;
@@ -572,6 +624,24 @@
         try { return System.Text.Json.JsonSerializer.Deserialize<MakelaarData>(json, Json) is { Portfolio: not null, Calls: not null } d ? d : null; }
         catch (System.Text.Json.JsonException) { return null; }
     }
+
+    /// <summary>Eindstand: de tabel uit het tekstvak, of null als het (nog) geen geldige JSON is.</summary>
+    private static EindstandData? ParseStand(string json)
+    {
+        try { return System.Text.Json.JsonSerializer.Deserialize<EindstandData>(json, Json) is { Rows: not null, Decoys: not null } d ? d : null; }
+        catch (System.Text.Json.JsonException) { return null; }
+    }
+
+    /// <summary>De Weegschaal: de maatstaf uit het tekstvak, of null als het (nog) geen geldige JSON is.</summary>
+    private static WeegschaalData? ParseScale(string json)
+    {
+        try { return System.Text.Json.JsonSerializer.Deserialize<WeegschaalData>(json, Json) is { Players: not null } d ? d : null; }
+        catch (System.Text.Json.JsonException) { return null; }
+    }
+
+    /// <summary>Eindstand: de volledige tabel zoals na afloop.</summary>
+    private static EindstandView StandPreview(EindstandData d) =>
+        new($"{d.Competition} · {d.Season}", d.Note, d.Rows.Select((r, i) => new EindstandRij(i + 1, r.Team, r.Points, false)).ToList(), null);
 
     private static LijstData? ParseList(string json)
     {
@@ -630,6 +700,8 @@
         QuestionType.Kaart => _raw,
         QuestionType.Lijst => ParseList(_lines) is { } l ? Serialize(l) : _lines,
         QuestionType.Makelaar => ParseRound(_lines) is { } r ? Serialize(r) : _lines,
+        QuestionType.Eindstand => ParseStand(_lines) is { } e ? Serialize(e) : _lines,
+        QuestionType.Weegschaal => ParseScale(_lines) is { } w ? Serialize(w) : _lines,
         _ => "{}",
     };
 
@@ -707,6 +779,12 @@
                 break;
             case QuestionType.Makelaar:
                 if (ParseRound(_lines) is null) missing.Add("De ronde is geen geldige JSON.");
+                break;
+            case QuestionType.Eindstand:
+                if (ParseStand(_lines) is null) missing.Add("De eindstand is geen geldige JSON.");
+                break;
+            case QuestionType.Weegschaal:
+                if (ParseScale(_lines) is null) missing.Add("De maatstaf is geen geldige JSON.");
                 break;
         }
         return missing;

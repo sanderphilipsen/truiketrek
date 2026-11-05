@@ -135,7 +135,7 @@ else
         <div class="actions">
             <button class="linkish" @onclick="GiveUpAsync" disabled="@_busy">
                 @(_state.Type is QuestionType.Opstelling or QuestionType.Krant or QuestionType.Lijst ? "Ik ben klaar"
-                    : _state.Type is QuestionType.Counter or QuestionType.Makelaar ? "Ik stop" : _state.Type == QuestionType.Detective ? "Ik geef de zaak op" : "Ik pas")
+                    : _state.Type is QuestionType.Counter or QuestionType.Makelaar or QuestionType.Weegschaal ? "Ik stop" : _state.Type == QuestionType.Detective ? "Ik geef de zaak op" : "Ik pas")
             </button>
         </div>
     }
