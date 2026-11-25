@@ -16,10 +16,21 @@ namespace VoetbalQuiz.Server.Services;
 public sealed partial class CloseUpPhotos(IWebHostEnvironment env, IMemoryCache cache)
 {
     /// <summary>
-    /// De sleutel van de handtekening. Hij leeft zolang het proces: na een herstart geeft de server bij de volgende
-    /// toestand van de vraag gewoon nieuwe adressen. De app draait op één instantie.
+    /// De sleutel van de handtekening. Zonder geheim (in tests) is hij willekeurig per proces. De app roept bij het opstarten
+    /// <see cref="UseSecret"/> aan, zodat een adres een herstart of deploy overleeft en elke instantie het aanvaardt: anders
+    /// gaf een herstart midden in een vraag een 404 op de foto die de speler net kreeg.
     /// </summary>
-    private static readonly byte[] Key = RandomNumberGenerator.GetBytes(32);
+    private static byte[] Key = RandomNumberGenerator.GetBytes(32);
+
+    /// <summary>Leidt de sleutel af uit een vast geheim (CloseUp:SigningKey, anders de verbindingsstring met de database).</summary>
+    public static void UseSecret(string? secret)
+    {
+        if (!string.IsNullOrEmpty(secret)) Key = DeriveKey(secret);
+    }
+
+    /// <summary>Altijd dezelfde sleutel voor hetzelfde geheim; een eigen label, zodat hij niets anders met dat geheim deelt.</summary>
+    public static byte[] DeriveKey(string secret) =>
+        HKDF.DeriveKey(HashAlgorithmName.SHA256, Encoding.UTF8.GetBytes(secret), 32, info: "VoetbalQuiz close-up foto-adres"u8.ToArray());
 
     /// <summary>De scherpe foto is hoogstens zo breed of hoog: genoeg voor een gsm, ook met een scherm met hoge resolutie.</summary>
     public const int MaxOutputSize = 900;
@@ -56,6 +67,15 @@ public sealed partial class CloseUpPhotos(IWebHostEnvironment env, IMemoryCache 
 
     private string PathOf(string photo) => Path.Combine(env.ContentRootPath, "Data", "photos", photo + ".webp");
 
+    /// <summary>De id's van alle foto's in Data/photos.</summary>
+    public IEnumerable<string> All()
+    {
+        var dir = Path.Combine(env.ContentRootPath, "Data", "photos");
+        return Directory.Exists(dir)
+            ? Directory.EnumerateFiles(dir, "*.webp").Select(Path.GetFileNameWithoutExtension).OfType<string>().Where(IsValidId)
+            : [];
+    }
+
     public bool Exists(string photo) => IsValidId(photo) && File.Exists(PathOf(photo));
 
     /// <summary>Breedte en hoogte van de foto, of null als ze niet bestaat of niet te lezen valt.</summary>
@@ -66,11 +86,16 @@ public sealed partial class CloseUpPhotos(IWebHostEnvironment env, IMemoryCache 
         return codec is null ? null : (codec.Info.Width, codec.Info.Height);
     }
 
-    /// <summary>Stap <paramref name="step"/> als WebP (wazig, of scherp bij de laatste stap), of null als de foto niet bestaat. Blijft een uur in het geheugen.</summary>
+    /// <summary>
+    /// Stap <paramref name="step"/> als WebP (wazig, of scherp bij de laatste stap), of null als de foto niet bestaat.
+    /// Stap 1 is wat elke speler eerst ziet en is klein (hoogstens <see cref="MaxBlurredSize"/> px): die blijft in het geheugen,
+    /// zodat de eerste aanvraag nooit op het vervagen wacht (zie <see cref="CloseUpWarmup"/>). De andere stappen een uur.
+    /// </summary>
     public byte[]? Render(string photo, int step) =>
         !Exists(photo) ? null : cache.GetOrCreate($"closeup:{photo}:{step}", entry =>
         {
-            entry.SlidingExpiration = TimeSpan.FromHours(1);
+            if (step == 1) entry.Priority = CacheItemPriority.NeverRemove;
+            else entry.SlidingExpiration = TimeSpan.FromHours(1);
             using var source = SKBitmap.Decode(PathOf(photo));
             if (source is null)
             {

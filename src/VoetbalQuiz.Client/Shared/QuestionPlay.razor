@@ -199,9 +199,15 @@
         }
         else if (Type == QuestionType.CloseUp && View?.Photo is { } photo)
         {
-            @* De server geeft per stap een nieuwe uitsnede; de vorige blijft staan tot de nieuwe geladen is. *@
-            <div class="closeup step-@View.Step">
-                <img src="@photo" alt="Uitsnede @View.Step van @View.Steps" draggable="false" />
+            @* De server geeft per stap een nieuwe uitsnede; de vorige blijft staan tot de nieuwe geladen is. Voor de eerste
+               stap is er nog geen vorige: dan staat er "Foto laden…" in een vak van dezelfde grootte. *@
+            <div class="closeup step-@View.Step @(_photoShown ? "" : "loading")">
+                <img src="@PhotoSrc(photo)" alt="Uitsnede @View.Step van @View.Steps" draggable="false"
+                     @onload="PhotoLoaded" @onerror="PhotoFailedAsync" />
+                @if (!_photoShown)
+                {
+                    <span class="closeup-loading" role="status">Foto laden…</span>
+                }
             </div>
             <p class="center light-text">@View.Prompt</p>
         }
@@ -502,6 +508,42 @@
             _kaartChoices = new string[CurrentPin?.Choices ?? 0];
             Array.Fill(_kaartChoices, "");
         }
+        // Close-up: een nieuwe stap begint opnieuw aan zijn pogingen.
+        if (View?.Photo != _photo)
+        {
+            _photo = View?.Photo;
+            _photoTries = 0;
+        }
+    }
+
+    /// <summary>
+    /// Close-up: de foto van de huidige stap, met het nummer van de poging erbij als een vorige mislukte (een
+    /// mislukte aanvraag mag de browser niet uit zijn geheugen herhalen). De server negeert dat deel van het adres.
+    /// </summary>
+    private string? _photo;
+    private int _photoTries;
+
+    /// <summary>Close-up: er stond al een stap op het scherm. Tot dan staat er "Foto laden…" in het vak.</summary>
+    private bool _photoShown;
+
+    private const int MaxPhotoTries = 3;
+
+    private string PhotoSrc(string photo) => _photoTries == 0 ? photo : $"{photo}?poging={_photoTries}";
+
+    private void PhotoLoaded() => _photoShown = true;
+
+    /// <summary>
+    /// Close-up: laadde de foto niet (een herstart van de server, een haperend netwerk), dan proberen we het na een
+    /// seconde opnieuw, hoogstens <see cref="MaxPhotoTries"/> keer. Een nieuwe stap van de klok begint opnieuw.
+    /// </summary>
+    private async Task PhotoFailedAsync()
+    {
+        if (_photoTries >= MaxPhotoTries) return;
+        var failed = _photo;
+        await Task.Delay(TimeSpan.FromSeconds(1));
+        if (failed != _photo) return; // intussen kwam er al een volgende stap
+        _photoTries++;
+        StateHasChanged();
     }
 
     protected override async Task OnParametersSetAsync()

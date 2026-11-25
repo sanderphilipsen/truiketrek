@@ -121,11 +121,20 @@
     border-radius: var(--radius); user-select: none; -webkit-user-drag: none;
 }
 .closeup img { animation: pop .35s; }
+/* Zolang de eerste stap er niet is: een vak zo groot als de foto, met "Foto laden…" erin (de foto zelf is dan nog 0 px hoog). */
+.closeup { position: relative; }
+.closeup.loading { min-height: min(52vh, 75vw); background: var(--surface-soft); border-radius: var(--radius); }
+.closeup.loading img { position: absolute; inset: 0; opacity: 0; }
+.closeup-loading {
+    position: absolute; inset: 0; display: grid; place-items: center;
+    color: var(--muted); font-size: .9rem; animation: closeup-pulse 1.2s ease-in-out infinite alternate;
+}
+@keyframes closeup-pulse { from { opacity: .45; } to { opacity: 1; } }
 .closeup-full { flex-direction: column; align-items: center; gap: 6px; }
 .closeup-full img { max-height: 40vh; }
 .closeup-full figcaption { font-size: .72rem; color: var(--muted); text-align: center; overflow-wrap: anywhere; }
 .closeup-full figcaption a { color: inherit; }
-@media (prefers-reduced-motion: reduce) { .closeup img { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .closeup img, .closeup-loading { animation: none; } }
 
 .kluts { display: flex; flex-direction: column; align-items: center; gap: 8px; margin: 10px 0; }
 .kluts-word { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; }

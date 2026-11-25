@@ -106,6 +106,9 @@ builder.Services.AddScoped<PushService>();
 builder.Services.AddHostedService<DailyReminderService>();
 builder.Services.AddMemoryCache();
 builder.Services.AddSingleton<CloseUpPhotos>();
+builder.Services.AddHostedService<CloseUpWarmup>();
+// Het foto-adres van Close-up is ondertekend met een sleutel uit een vast geheim, zodat het een herstart of deploy overleeft.
+CloseUpPhotos.UseSecret(builder.Configuration["CloseUp:SigningKey"] ?? builder.Configuration.GetConnectionString("Quiz"));
 builder.Services.AddSignalR();
 builder.Services.AddScoped<PlayerSeeder>();
 builder.Services.AddScoped<QuestionSeeder>();

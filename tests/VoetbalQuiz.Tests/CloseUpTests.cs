@@ -175,6 +175,55 @@ public sealed class CloseUpTests : IDisposable
             Assert.InRange((int)sharp.GetPixel(sharp.Width / 2 - 8, sharp.Height / 2).Red, 0, 30);
 
             Assert.Null(photos.Render("zz9zz9zz9zz9", 1));
+
+            // De opwarmer kent de foto (en enkel geldige id's).
+            File.WriteAllBytes(Path.Combine(root, "Data", "photos", "De-Bruyne.webp"), [1, 2, 3]);
+            Assert.Equal(["q8w7e6r5t4y3"], photos.All());
+        }
+        finally
+        {
+            Directory.Delete(root, recursive: true);
+        }
+    }
+
+    /// <summary>
+    /// Regressie (melding 23/11: de eerste foto laadde niet, de klok liep wel): de sleutel van het foto-adres hangt af van
+    /// een vast geheim, zodat een herstart of een tweede instantie het adres dat de speler al kreeg nog aanvaardt.
+    /// </summary>
+    [Fact]
+    public void The_signing_key_survives_a_restart()
+    {
+        Assert.Equal(CloseUpPhotos.DeriveKey("Host=db;Password=x"), CloseUpPhotos.DeriveKey("Host=db;Password=x"));
+        Assert.NotEqual(CloseUpPhotos.DeriveKey("Host=db;Password=x"), CloseUpPhotos.DeriveKey("Host=db;Password=y"));
+        Assert.Equal(32, CloseUpPhotos.DeriveKey("geheim").Length);
+    }
+
+    /// <summary>De opwarmer zet stap 1 van elke foto klaar, zodat de eerste speler na een herstart niet op het vervagen wacht.</summary>
+    [Fact]
+    public async Task The_warmup_renders_step_one_of_every_photo()
+    {
+        var root = Directory.CreateTempSubdirectory("closeup-warmup").FullName;
+        try
+        {
+            Directory.CreateDirectory(Path.Combine(root, "Data", "photos"));
+            using (var bitmap = new SKBitmap(600, 400))
+            {
+                using var canvas = new SKCanvas(bitmap);
+                canvas.Clear(SKColors.SeaGreen);
+                using var image = SKImage.FromBitmap(bitmap);
+                using var webp = image.Encode(SKEncodedImageFormat.Webp, 80);
+                File.WriteAllBytes(Path.Combine(root, "Data", "photos", "a1b2c3d4e5f6.webp"), webp.ToArray());
+            }
+            var cache = new MemoryCache(new MemoryCacheOptions());
+            var photos = new CloseUpPhotos(ServerContent.Environment(root), cache);
+            var warmup = new CloseUpWarmup(photos, Microsoft.Extensions.Logging.Abstractions.NullLogger<CloseUpWarmup>.Instance);
+
+            await warmup.StartAsync(CancellationToken.None);
+            await warmup.ExecuteTask!;
+
+            Assert.True(cache.TryGetValue("closeup:a1b2c3d4e5f6:1", out byte[]? step1));
+            Assert.NotEmpty(step1!);
+            Assert.False(cache.TryGetValue("closeup:a1b2c3d4e5f6:2", out _));
         }
         finally
         {
