@@ -269,6 +269,9 @@ public static class QuestionTypes
 /// <summary>Timing en puntentelling van de nieuwe vraagtypes. "Wie ben ik?" gebruikt <see cref="GameRules"/>.</summary>
 public static class QuestionRules
 {
+    /// <summary>Langere gokken worden genegeerd: geen antwoord komt in de buurt, en zo blijft de database klein.</summary>
+    public const int MaxGuessLength = 1000;
+
     /// <summary>Geen enkele vraag geeft minder tijd dan dit.</summary>
     public const double MinSeconds = 20;
 

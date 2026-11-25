@@ -12,10 +12,14 @@ public static class AccountEndpoints
     public static void MapAccountEndpoints(this IEndpointRouteBuilder app)
     {
         var group = app.MapGroup("/api/account");
+        // Registreren en aanmelden: begrensd per IP tegen wachtwoorden raden en accounts blokkeren via de lockout.
+        var signInLimited = group.MapGroup("").RequireRateLimiting(RateLimits.SignIn);
 
-        group.MapPost("/register", async (RegisterRequest req, UserManager<AppUser> users, SignInManager<AppUser> signIn, ResultsService results,
+        signInLimited.MapPost("/register", async (RegisterRequest req, UserManager<AppUser> users, SignInManager<AppUser> signIn, ResultsService results,
             IConfiguration config, TimeProvider clock) =>
         {
+            if (!InviteCode.Accepts(config, req.InviteCode))
+                return Results.BadRequest(new ErrorResponse(InviteCode.Rejected));
             var userName = req.UserName?.Trim() ?? "";
             if (userName.Length is < 2 or > 20)
                 return Results.BadRequest(new ErrorResponse("Kies een gebruikersnaam van 2 tot 20 tekens."));
@@ -34,7 +38,7 @@ public static class AccountEndpoints
             return Results.Ok(await InfoAsync(user, results, config));
         });
 
-        group.MapPost("/login", async (LoginRequest req, HttpContext http, UserManager<AppUser> users, SignInManager<AppUser> signIn,
+        signInLimited.MapPost("/login", async (LoginRequest req, HttpContext http, UserManager<AppUser> users, SignInManager<AppUser> signIn,
             GoogleLoginService google, ResultsService results, IConfiguration config) =>
         {
             var key = req.UserNameOrEmail?.Trim() ?? "";
@@ -64,7 +68,7 @@ public static class AccountEndpoints
             return Results.Ok();
         });
 
-        group.MapGet("/options", (IConfiguration config) => new LoginOptions(GoogleLoginService.IsConfigured(config)));
+        group.MapGet("/options", (IConfiguration config) => new LoginOptions(GoogleLoginService.IsConfigured(config), InviteCode.IsRequired(config)));
 
         // Stap 1: naar Google. Google stuurt terug naar /signin-google, dat de gegevens in de externe cookie zet
         // en daarna doorgaat naar /google/klaar.
@@ -113,12 +117,14 @@ public static class AccountEndpoints
                 : Results.Ok(new GoogleSignupInfo(await google.SuggestUserNameAsync(info), GoogleLoginService.Email(info) ?? ""));
         });
 
-        group.MapPost("/google/nieuw", async (GoogleSignupRequest req, HttpContext http, SignInManager<AppUser> signIn,
+        signInLimited.MapPost("/google/nieuw", async (GoogleSignupRequest req, HttpContext http, SignInManager<AppUser> signIn,
             GoogleLoginService google, ResultsService results, IConfiguration config) =>
         {
             var info = await signIn.GetExternalLoginInfoAsync();
             if (info is null)
                 return Results.BadRequest(new ErrorResponse("Je aanmelding bij Google is verlopen. Probeer het opnieuw."));
+            if (!InviteCode.Accepts(config, req.InviteCode))
+                return Results.BadRequest(new ErrorResponse(InviteCode.Rejected));
 
             var userName = req.UserName?.Trim() ?? "";
             if (userName.Length is < 2 or > 20)

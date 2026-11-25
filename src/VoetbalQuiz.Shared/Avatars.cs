@@ -134,10 +134,14 @@ public static class Avatars
         CustomPrefix + string.Join('.', a.Skin, (int)a.Style, a.HairColor, (int)a.Facial, a.Shirt, a.Accent,
             a.Number, (int)a.Pattern, (int)a.Glasses, a.Headband, (int)a.Earring);
 
+    /// <summary>Langste avatarcode die aanvaard wordt (een echte is hooguit een veertigtal tekens).</summary>
+    public const int MaxIdLength = 64;
+
     public static bool TryParseCustom(string? id, out AvatarDef avatar)
     {
         avatar = Default;
-        if (id is null || !id.StartsWith(CustomPrefix)) return false;
+        // int.TryParse aanvaardt onbeperkt voorloopnullen: zonder deze grens was een code van megabytes geldig.
+        if (id is null || id.Length > MaxIdLength || !id.StartsWith(CustomPrefix)) return false;
 
         var parts = id[CustomPrefix.Length..].Split('.');
         // 10 onderdelen = oudere avatar zonder oorbel; 11 = met oorbel.

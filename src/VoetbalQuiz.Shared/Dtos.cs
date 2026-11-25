@@ -1,13 +1,16 @@
 namespace VoetbalQuiz.Shared;
 
 // Account
-public record RegisterRequest(string UserName, string Email, string Password);
+public record RegisterRequest(string UserName, string Email, string Password, string? InviteCode = null);
 public record LoginRequest(string UserNameOrEmail, string Password);
-/// <summary>Welke aanmeldmanieren de server aanbiedt (Google enkel als de sleutels ingesteld zijn).</summary>
-public record LoginOptions(bool Google);
+/// <summary>
+/// Welke aanmeldmanieren de server aanbiedt (Google enkel als de sleutels ingesteld zijn), en of een nieuw account
+/// een uitnodigingscode vraagt.
+/// </summary>
+public record LoginOptions(bool Google, bool InviteRequired = false);
 /// <summary>Na Google, voor een nieuwe speler: voorgestelde gebruikersnaam en het e-mailadres van Google.</summary>
 public record GoogleSignupInfo(string SuggestedUserName, string Email);
-public record GoogleSignupRequest(string UserName);
+public record GoogleSignupRequest(string UserName, string? InviteCode = null);
 public record UserInfo(string UserName, string Email, string? AvatarId, int Level, bool IsAdmin = false);
 public record ChangePasswordRequest(string CurrentPassword, string NewPassword);
 public record SetAvatarRequest(string AvatarId);

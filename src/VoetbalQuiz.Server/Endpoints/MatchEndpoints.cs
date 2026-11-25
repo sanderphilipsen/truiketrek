@@ -14,7 +14,7 @@ public static class MatchEndpoints
         // Enkel de types die aan staan kan je kiezen voor een partijtje.
         matches.MapGet("/types", (QuestionPicker picker) => picker.ActiveTypesAsync());
         matches.MapPost("/", async (CreateMatchRequest req, ClaimsPrincipal user, MatchService svc) =>
-            new { Id = await svc.CreateAsync(user.UserId(), user.Identity!.Name!, req) });
+            new { Id = await svc.CreateAsync(user.UserId(), user.Identity!.Name!, req) }).RequireRateLimiting(RateLimits.PerUser);
         matches.MapGet("/{id:int}", (int id, ClaimsPrincipal user, MatchService svc) => svc.GetStateAsync(user.UserId(), id));
         matches.MapPost("/{id:int}/join", async (int id, ClaimsPrincipal user, MatchService svc) =>
         {

@@ -61,6 +61,8 @@ builder.Services.ConfigureApplicationCookie(options =>
     options.Cookie.Name = "voetbalquiz";
     // Lax en niet Strict: na de terugsprong van Google moet de cookie meteen meegaan.
     options.Cookie.SameSite = SameSiteMode.Lax;
+    // Buiten development enkel over HTTPS (lokaal draait de app op http://localhost).
+    options.Cookie.SecurePolicy = builder.Environment.IsDevelopment() ? CookieSecurePolicy.SameAsRequest : CookieSecurePolicy.Always;
     options.ExpireTimeSpan = TimeSpan.FromDays(60);
     options.SlidingExpiration = true;
 });
@@ -110,6 +112,7 @@ builder.Services.AddHostedService<CloseUpWarmup>();
 // Het foto-adres van Close-up is ondertekend met een sleutel uit een vast geheim, zodat het een herstart of deploy overleeft.
 CloseUpPhotos.UseSecret(builder.Configuration["CloseUp:SigningKey"] ?? builder.Configuration.GetConnectionString("Quiz"));
 builder.Services.AddSignalR();
+builder.Services.AddQuizRateLimits();
 builder.Services.AddScoped<PlayerSeeder>();
 builder.Services.AddScoped<QuestionSeeder>();
 
@@ -147,8 +150,11 @@ if (app.Environment.IsDevelopment())
 
 // Azure zet HTTPS af vóór de app: zonder de doorgestuurde headers zou de terugkeer-URL voor Google http:// worden.
 app.UseForwardedHeaders();
+if (!app.Environment.IsDevelopment()) app.UseHsts();
 app.UseAuthentication();
 app.UseAuthorization();
+// Na de authenticatie: de limiet voor feedback en partijtjes telt per speler.
+app.UseRateLimiter();
 
 // "Laatst online" voor het admin-paneel: elk API-verzoek van een aangemelde speler telt (hooguit om de 5 minuten een schrijfactie).
 app.Use(async (ctx, next) =>

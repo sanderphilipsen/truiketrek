@@ -64,4 +64,12 @@ public class AvatarTests
         var tweaked = Avatars.Get("debruyne") with { Glasses = Glasses.Round };
         Assert.Equal(Glasses.Round, Avatars.Get(Avatars.Encode(tweaked)).Glasses);
     }
+
+    [Fact]
+    public void A_custom_avatar_padded_with_leading_zeros_is_rejected()
+    {
+        // Beveiliging: int.TryParse aanvaardt voorloopnullen, zo kon een code van megabytes in elk klassement belanden.
+        Assert.True(Avatars.IsValid("c1:1.0.0.0.0.0.7.0.0.-1.0"));
+        Assert.False(Avatars.IsValid("c1:" + new string('0', 1000) + "1.0.0.0.0.0.7.0.0.-1.0"));
+    }
 }

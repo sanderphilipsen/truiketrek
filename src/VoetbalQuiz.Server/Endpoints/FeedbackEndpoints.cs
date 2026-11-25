@@ -18,7 +18,7 @@ public static class FeedbackEndpoints
         {
             await feedback.AddAsync(user.UserId(), req);
             return Results.Ok();
-        });
+        }).RequireRateLimiting(RateLimits.PerUser);
 
         group.MapPut("/{id:int}", async (int id, FeedbackUpdate req, FeedbackService feedback) =>
                 await feedback.UpdateAsync(id, req) ? Results.Ok() : Results.NotFound())

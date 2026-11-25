@@ -50,7 +50,7 @@ public static class AttemptFlow
     public static string? GuessAt(IQuizQuestion question, AttemptState attempt, string? guess, DateTime now, double elapsed)
     {
         var trimmed = guess?.Trim();
-        if (attempt.AnsweredAt is not null || string.IsNullOrEmpty(trimmed)) return null;
+        if (attempt.AnsweredAt is not null || string.IsNullOrEmpty(trimmed) || trimmed.Length > QuestionRules.MaxGuessLength) return null;
 
         string? lastWrong = null;
         var outcome = QuestionEngine.Guess(question, attempt, trimmed, elapsed);

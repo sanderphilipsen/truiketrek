@@ -29,6 +29,12 @@
             <label>Gebruikersnaam
                 <input @bind="_userName" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" maxlength="20" required />
             </label>
+            @if (_inviteRequired)
+            {
+                <label>Uitnodigingscode
+                    <input @bind="_inviteCode" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" maxlength="64" required />
+                </label>
+            }
 
             @if (_error is not null)
             {
@@ -52,11 +58,16 @@
     private string _userName = "";
     private string? _error;
     private bool _busy;
+    private bool _inviteRequired;
+    private string _inviteCode = "";
 
     protected override async Task OnInitializedAsync()
     {
         try { _info = await Api.GetGoogleSignupAsync(); }
         catch { /* behandeld als verlopen */ }
+        // Zonder antwoord geen veld: is er toch een code nodig, dan zegt de server het bij het versturen.
+        try { _inviteRequired = (await Api.GetLoginOptionsAsync()).InviteRequired; }
+        catch { }
         _expired = _info is null;
         _userName = _info?.SuggestedUserName ?? "";
     }
@@ -67,7 +78,7 @@
         _error = null;
         try
         {
-            await Auth.GoogleSignupAsync(new GoogleSignupRequest(_userName));
+            await Auth.GoogleSignupAsync(new GoogleSignupRequest(_userName, _inviteCode));
             Nav.NavigateTo(ReturnPath.Safe(Terug));
         }
         catch (ApiException ex)

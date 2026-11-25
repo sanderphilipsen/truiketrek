@@ -1,5 +1,8 @@
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.SignalR;
+using Microsoft.EntityFrameworkCore;
+using VoetbalQuiz.Server.Data;
+using VoetbalQuiz.Shared;
 
 namespace VoetbalQuiz.Server.Services;
 
@@ -8,11 +11,20 @@ namespace VoetbalQuiz.Server.Services;
 /// als er iets verandert; de toestand zelf halen ze op via de API.
 /// </summary>
 [Authorize]
-public class MatchHub : Hub
+public class MatchHub(QuizDbContext db) : Hub
 {
     public Task WatchLobby() => Groups.AddToGroupAsync(Context.ConnectionId, "lobby");
     public Task UnwatchLobby() => Groups.RemoveFromGroupAsync(Context.ConnectionId, "lobby");
-    public Task WatchMatch(int id) => Groups.AddToGroupAsync(Context.ConnectionId, $"match-{id}");
+
+    /// <summary>Een partijtje in de lobby mag iedereen volgen; eens het loopt enkel wie meespeelt.</summary>
+    public async Task WatchMatch(int id)
+    {
+        var userId = Context.UserIdentifier;
+        var allowed = await db.Matches.AnyAsync(m => m.Id == id &&
+            (m.Status == MatchStatus.Lobby || m.Players.Any(p => p.UserId == userId)));
+        if (allowed) await Groups.AddToGroupAsync(Context.ConnectionId, $"match-{id}");
+    }
+
     public Task UnwatchMatch(int id) => Groups.RemoveFromGroupAsync(Context.ConnectionId, $"match-{id}");
 }
 

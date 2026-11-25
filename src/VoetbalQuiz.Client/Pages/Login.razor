@@ -29,6 +29,12 @@
             <label>E-mail
                 <input type="email" @bind="_email" autocomplete="email" required />
             </label>
+            @if (_inviteRequired)
+            {
+                <label>Uitnodigingscode
+                    <input @bind="_inviteCode" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" maxlength="64" required />
+                </label>
+            }
         }
         else
         {
@@ -83,6 +89,8 @@
     private bool _busy;
     private bool _forgot;
     private bool _google;
+    private bool _inviteRequired;
+    private string _inviteCode = "";
 
     /// <summary>Foutcode van de terugsprong na Google (zie AccountEndpoints).</summary>
     [SupplyParameterFromQuery(Name = "fout")] public string? Fout { get; set; }
@@ -98,7 +106,7 @@
             "onbevestigd" => "Je Google-account heeft geen bevestigd e-mailadres. Meld je aan met je gebruikersnaam en wachtwoord.",
             _ => null,
         };
-        try { _google = (await Api.GetLoginOptionsAsync()).Google; }
+        try { (_google, _inviteRequired) = await Api.GetLoginOptionsAsync(); }
         catch { /* zonder antwoord geen Google-knop; aanmelden met wachtwoord blijft werken */ }
     }
 
@@ -123,7 +131,7 @@
         _error = null;
         try
         {
-            if (_register) await Auth.RegisterAsync(new RegisterRequest(_userName, _email, _password));
+            if (_register) await Auth.RegisterAsync(new RegisterRequest(_userName, _email, _password, _inviteCode));
             else await Auth.LoginAsync(new LoginRequest(_userName, _password));
             Nav.NavigateTo(ReturnPath.Safe(Terug));
         }
