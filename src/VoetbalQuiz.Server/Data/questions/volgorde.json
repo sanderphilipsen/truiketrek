@@ -4322,5 +4322,1269 @@
     ],
     "tags": ["gouden-schoen", "belgie"],
     "checkedAt": "2026-10-22"
+  },
+  {
+    "question": "Van groot naar klein: zet deze stadions op capaciteit (bij benadering, stand 25 november 2026).",
+    "items": [
+      { "label": "Koning Boudewijnstadion (Brussel)", "value": "50.093 plaatsen" },
+      { "label": "Lotto Park (Anderlecht)", "value": "22.500 plaatsen" },
+      { "label": "Achter de Kazerne (KV Mechelen)", "value": "16.672 plaatsen" },
+      { "label": "Den Dreef (OH Leuven)", "value": "10.020 plaatsen" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_football_stadiums_in_Belgium"
+    ],
+    "tags": ["belgie", "jupiler-pro-league", "anderlecht"],
+    "asOf": "2026-11-25"
+  },
+  {
+    "question": "Van groot naar klein: zet deze stadions op capaciteit (bij benadering, stand 25 november 2026).",
+    "items": [
+      { "label": "Planet Group Arena (KAA Gent)", "value": "20.175 plaatsen" },
+      { "label": "Stade du Pays de Charleroi (Charleroi)", "value": "15.000 plaatsen" },
+      { "label": "Elindus Arena (Zulte Waregem)", "value": "12.414 plaatsen" },
+      { "label": "Het Kuipje (Westerlo)", "value": "8.035 plaatsen" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_football_stadiums_in_Belgium"
+    ],
+    "tags": ["belgie", "jupiler-pro-league"],
+    "asOf": "2026-11-25"
+  },
+  {
+    "question": "Van groot naar klein: zet deze verdwenen Belgische stadions op capaciteit (bij benadering).",
+    "items": [
+      { "label": "Stade Vélodrome de Rocourt (RFC Luik)", "value": "40.000 plaatsen" },
+      { "label": "Albert Dyserynckstadion (Club Brugge)", "value": "25.000 plaatsen" },
+      { "label": "De Noordlaan (Winterslag)", "value": "18.000 plaatsen" },
+      { "label": "Jules Ottenstadion (KAA Gent)", "value": "12.919 plaatsen" }
+    ],
+    "difficulty": 5,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_football_stadiums_in_Belgium"
+    ],
+    "tags": ["belgie", "curiosa", "club-brugge"]
+  },
+  {
+    "question": "Van veel naar weinig: aantal wedstrijden als bondscoach van de Rode Duivels (telling van Wikipedia).",
+    "items": [
+      { "label": "Roberto Martínez (2016-2022)", "value": "80 wedstrijden" },
+      { "label": "Marc Wilmots (2012-2016)", "value": "49 wedstrijden" },
+      { "label": "Paul Van Himst (1991-1996)", "value": "36 wedstrijden" },
+      { "label": "Rudi Garcia (2025-2026)", "value": "20 wedstrijden" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Belgium_national_football_team_managers"
+    ],
+    "tags": ["rode-duivels", "belgie"]
+  },
+  {
+    "question": "Van veel naar weinig: hoe vaak won deze speler de Gouden Schoen?",
+    "items": [
+      { "label": "Paul Van Himst", "value": "4 keer" },
+      { "label": "Hans Vanaken", "value": "3 keer" },
+      { "label": "Michel Preud'homme", "value": "2 keer" },
+      { "label": "Toby Alderweireld", "value": "1 keer" }
+    ],
+    "difficulty": 2,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belgian_Golden_Shoe"
+    ],
+    "tags": ["gouden-schoen", "belgie", "legende"]
+  },
+  {
+    "question": "Van veel naar weinig: doelpunten voor de Red Flames (stand 25 november 2026).",
+    "items": [
+      { "label": "Tessa Wullaert", "value": "105 doelpunten" },
+      { "label": "Janice Cayman", "value": "49 doelpunten" },
+      { "label": "Aline Zeler", "value": "29 doelpunten" },
+      { "label": "Kristel Verelst", "value": "18 doelpunten" }
+    ],
+    "difficulty": 4,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belgium_women%27s_national_football_team",
+      "https://en.wikipedia.org/wiki/Tessa_Wullaert"
+    ],
+    "tags": ["red-flames", "vrouwen", "belgie"],
+    "asOf": "2026-11-25"
+  },
+  {
+    "question": "Van veel naar weinig: interlands voor de Red Flames (stand 25 november 2026).",
+    "items": [
+      { "label": "Janice Cayman", "value": "178 interlands" },
+      { "label": "Davina Philtjens", "value": "128 interlands" },
+      { "label": "Aline Zeler", "value": "111 interlands" },
+      { "label": "Femke Maes", "value": "85 interlands" }
+    ],
+    "difficulty": 5,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belgium_women%27s_national_football_team",
+      "https://en.wikipedia.org/wiki/Janice_Cayman"
+    ],
+    "tags": ["red-flames", "vrouwen", "belgie"],
+    "asOf": "2026-11-25"
+  },
+  {
+    "question": "Van oud naar jong: welke Red Flame werd het eerst geboren?",
+    "items": [
+      { "label": "Janice Cayman", "value": "12 oktober 1988" },
+      { "label": "Justine Vanhaevermaet", "value": "29 april 1992" },
+      { "label": "Tine De Caigny", "value": "9 juni 1997" },
+      { "label": "Hannah Eurlings", "value": "1 januari 2003" }
+    ],
+    "difficulty": 4,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belgium_women%27s_national_football_team",
+      "https://en.wikipedia.org/wiki/Janice_Cayman"
+    ],
+    "tags": ["red-flames", "vrouwen", "belgie"]
+  },
+  {
+    "question": "Van oud naar jong: welke Rode Duivelsdoelman werd het eerst geboren?",
+    "items": [
+      { "label": "Michel Preud'homme", "value": "24 januari 1959" },
+      { "label": "Simon Mignolet", "value": "6 maart 1988" },
+      { "label": "Thibaut Courtois", "value": "11 mei 1992" },
+      { "label": "Senne Lammens", "value": "7 juli 2002" }
+    ],
+    "difficulty": 2,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Michel_Preud%27homme",
+      "https://en.wikipedia.org/wiki/Simon_Mignolet",
+      "https://en.wikipedia.org/wiki/Thibaut_Courtois",
+      "https://en.wikipedia.org/wiki/Senne_Lammens"
+    ],
+    "tags": ["rode-duivels", "belgie"]
+  },
+  {
+    "question": "Van oud naar jong: welke Belgische spits werd het eerst geboren?",
+    "items": [
+      { "label": "Christian Benteke", "value": "3 december 1990" },
+      { "label": "Romelu Lukaku", "value": "13 mei 1993" },
+      { "label": "Divock Origi", "value": "18 april 1995" },
+      { "label": "Loïs Openda", "value": "16 februari 2000" }
+    ],
+    "difficulty": 2,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Christian_Benteke",
+      "https://en.wikipedia.org/wiki/Romelu_Lukaku",
+      "https://en.wikipedia.org/wiki/Divock_Origi",
+      "https://en.wikipedia.org/wiki/Lo%C3%AFs_Openda"
+    ],
+    "tags": ["rode-duivels", "lukaku"]
+  },
+  {
+    "question": "Van oud naar jong: welke Belgische trainer werd het eerst geboren?",
+    "items": [
+      { "label": "Georges Leekens", "value": "18 mei 1949" },
+      { "label": "Eric Gerets", "value": "18 mei 1954" },
+      { "label": "Michel Preud'homme", "value": "24 januari 1959" },
+      { "label": "Marc Wilmots", "value": "22 februari 1969" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Georges_Leekens",
+      "https://en.wikipedia.org/wiki/Eric_Gerets",
+      "https://en.wikipedia.org/wiki/Michel_Preud%27homme",
+      "https://en.wikipedia.org/wiki/Marc_Wilmots"
+    ],
+    "tags": ["belgie", "legende"]
+  },
+  {
+    "question": "Van veel naar weinig: doelpunten voor de Rode Duivels (stand 25 november 2026).",
+    "items": [
+      { "label": "Kevin De Bruyne", "value": "41 doelpunten" },
+      { "label": "Eden Hazard", "value": "33 doelpunten" },
+      { "label": "Dries Mertens", "value": "21 doelpunten" },
+      { "label": "Youri Tielemans", "value": "15 doelpunten" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belgium_national_football_team_records_and_statistics"
+    ],
+    "tags": ["rode-duivels", "de-bruyne"],
+    "asOf": "2026-11-25"
+  },
+  {
+    "question": "Van veel naar weinig: trofeeën die Kevin De Bruyne bij Manchester City won.",
+    "items": [
+      { "label": "Premier League", "value": "6 keer" },
+      { "label": "League Cup", "value": "5 keer" },
+      { "label": "FA Cup", "value": "2 keer" },
+      { "label": "Champions League", "value": "1 keer" }
+    ],
+    "difficulty": 2,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kevin_De_Bruyne"
+    ],
+    "tags": ["de-bruyne", "rode-duivels", "champions-league"]
+  },
+  {
+    "question": "Van veel naar weinig: aantal seizoenen die Vincent Kompany als speler bij deze club of periode doorbracht.",
+    "items": [
+      { "label": "Manchester City (2008-2019)", "value": "11 seizoenen" },
+      { "label": "Anderlecht (2003-2006)", "value": "3 seizoenen" },
+      { "label": "Hamburger SV (2006-2008)", "value": "2 seizoenen" },
+      { "label": "Anderlecht als speler-trainer (2019-2020)", "value": "1 seizoen" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vincent_Kompany"
+    ],
+    "tags": ["rode-duivels", "anderlecht"]
+  },
+  {
+    "question": "Van veel naar weinig: competitiedoelpunten van Romelu Lukaku bij deze clubs.",
+    "items": [
+      { "label": "Everton (2013-2017, inclusief uitleenbeurt)", "value": "68 doelpunten" },
+      { "label": "Inter (2019-2021)", "value": "47 doelpunten" },
+      { "label": "Anderlecht (2009-2011)", "value": "33 doelpunten" },
+      { "label": "West Bromwich Albion (uitgeleend, 2012-2013)", "value": "17 doelpunten" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Romelu_Lukaku"
+    ],
+    "tags": ["lukaku", "rode-duivels", "anderlecht"]
+  },
+  {
+    "question": "Van duur naar goedkoop: transfers van Belgen (gerapporteerde bedragen).",
+    "items": [
+      { "label": "Eden Hazard van Chelsea naar Real Madrid (2019)", "value": "ongeveer 100 miljoen euro" },
+      { "label": "Kevin De Bruyne van Wolfsburg naar Manchester City (2015)", "value": "ongeveer 55 miljoen pond" },
+      { "label": "Thibaut Courtois van Chelsea naar Real Madrid (2018)", "value": "ongeveer 35 miljoen pond" },
+      { "label": "Romelu Lukaku van Anderlecht naar Chelsea (2011)", "value": "ongeveer 12 miljoen euro" }
+    ],
+    "difficulty": 2,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eden_Hazard",
+      "https://en.wikipedia.org/wiki/Kevin_De_Bruyne",
+      "https://en.wikipedia.org/wiki/Thibaut_Courtois",
+      "https://en.wikipedia.org/wiki/Romelu_Lukaku"
+    ],
+    "tags": ["rode-duivels", "de-bruyne", "lukaku"]
+  },
+  {
+    "question": "Van jong naar oud: hoe oud was deze Rode Duivel bij zijn debuut (in hele jaren)?",
+    "items": [
+      { "label": "Romelu Lukaku (3 maart 2010, tegen Kroatië)", "value": "16 jaar" },
+      { "label": "Vincent Kompany (18 februari 2004, tegen Frankrijk)", "value": "17 jaar" },
+      { "label": "Kevin De Bruyne (11 augustus 2010, tegen Finland)", "value": "19 jaar" },
+      { "label": "Jan Vertonghen (2 juni 2007, tegen Portugal)", "value": "20 jaar" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Romelu_Lukaku",
+      "https://rsssf.org/miscellaneous/rlukaku-intlg.html",
+      "https://en.wikipedia.org/wiki/Vincent_Kompany",
+      "https://en.wikipedia.org/wiki/Kevin_De_Bruyne",
+      "https://en.wikipedia.org/wiki/Jan_Vertonghen"
+    ],
+    "tags": ["rode-duivels", "lukaku", "de-bruyne"]
+  },
+  {
+    "question": "Van veel naar weinig: interlands voor de Rode Duivels van deze doelmannen (stand 25 november 2026).",
+    "items": [
+      { "label": "Thibaut Courtois", "value": "115 interlands" },
+      { "label": "Jean-Marie Pfaff", "value": "64 interlands" },
+      { "label": "Simon Mignolet", "value": "35 interlands" },
+      { "label": "Koen Casteels", "value": "20 interlands" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thibaut_Courtois",
+      "https://en.wikipedia.org/wiki/Jean-Marie_Pfaff",
+      "https://en.wikipedia.org/wiki/Simon_Mignolet",
+      "https://en.wikipedia.org/wiki/Koen_Casteels"
+    ],
+    "tags": ["rode-duivels", "pfaff"],
+    "asOf": "2026-11-25"
+  },
+  {
+    "question": "Van veel naar weinig: aantal seizoenen die Simon Mignolet bij deze club doorbracht.",
+    "items": [
+      { "label": "Club Brugge (2019-2026)", "value": "7 seizoenen" },
+      { "label": "Liverpool (2013-2019)", "value": "6 seizoenen" },
+      { "label": "Sint-Truiden (2006-2010)", "value": "4 seizoenen" },
+      { "label": "Sunderland (2010-2013)", "value": "3 seizoenen" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Simon_Mignolet"
+    ],
+    "tags": ["club-brugge", "rode-duivels", "jupiler-pro-league"]
+  },
+  {
+    "question": "Van veel naar weinig: aantal seizoenen die Christian Benteke bij deze club doorbracht.",
+    "items": [
+      { "label": "Crystal Palace (2016-2022)", "value": "6 seizoenen" },
+      { "label": "D.C. United (2022-2026)", "value": "4 seizoenen" },
+      { "label": "Aston Villa (2012-2015)", "value": "3 seizoenen" },
+      { "label": "Liverpool (2015-2016)", "value": "1 seizoen" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Christian_Benteke"
+    ],
+    "tags": ["rode-duivels", "belgie"]
+  },
+  {
+    "question": "Van oud naar jong: welke bondscoach van de Rode Duivels werd het eerst geboren?",
+    "items": [
+      { "label": "Rudi Garcia", "value": "20 februari 1964" },
+      { "label": "Marc Wilmots", "value": "22 februari 1969" },
+      { "label": "Roberto Martínez", "value": "13 juli 1973" },
+      { "label": "Domenico Tedesco", "value": "12 september 1985" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rudi_Garcia",
+      "https://en.wikipedia.org/wiki/Marc_Wilmots",
+      "https://en.wikipedia.org/wiki/Roberto_Mart%C3%ADnez",
+      "https://en.wikipedia.org/wiki/Domenico_Tedesco"
+    ],
+    "tags": ["rode-duivels", "belgie"]
+  },
+  {
+    "question": "Van oud naar jong: welke recente winnaar van de Gouden Schoen werd het eerst geboren?",
+    "items": [
+      { "label": "Lior Refaelov", "value": "26 april 1986" },
+      { "label": "Toby Alderweireld", "value": "2 maart 1989" },
+      { "label": "Hans Vanaken", "value": "24 augustus 1992" },
+      { "label": "Ardon Jashari", "value": "30 juli 2002" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lior_Refaelov",
+      "https://en.wikipedia.org/wiki/Toby_Alderweireld",
+      "https://en.wikipedia.org/wiki/Hans_Vanaken",
+      "https://en.wikipedia.org/wiki/Ardon_Jashari"
+    ],
+    "tags": ["gouden-schoen", "jupiler-pro-league", "club-brugge"]
+  },
+  {
+    "question": "Van veel naar weinig: doelpunten van deze topschutters van de Belgische hoogste klasse in hun topschutterseizoen.",
+    "items": [
+      { "label": "Josip Weber (Cercle Brugge, 1993-94)", "value": "31 doelpunten" },
+      { "label": "Jérémy Perbet (Bergen, 2011-12)", "value": "25 doelpunten" },
+      { "label": "Aleksandar Mitrović (Anderlecht, 2014-15)", "value": "20 doelpunten" },
+      { "label": "Rob Rensenbrink (Anderlecht, 1972-73)", "value": "16 doelpunten" }
+    ],
+    "difficulty": 5,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belgian_Pro_League_top_scorers"
+    ],
+    "tags": ["jupiler-pro-league", "anderlecht", "belgie"]
+  },
+  {
+    "question": "Van veel naar weinig: Belgische landstitels (stand na seizoen 2025-26).",
+    "items": [
+      { "label": "Standard", "value": "10 titels" },
+      { "label": "Racing Club de Bruxelles", "value": "6 titels" },
+      { "label": "KV Mechelen", "value": "4 titels" },
+      { "label": "KSK Beveren", "value": "2 titels" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belgian_First_Division_A"
+    ],
+    "tags": ["jupiler-pro-league", "standard", "belgie"],
+    "asOf": "2026-11-25"
+  },
+  {
+    "question": "Van veel naar weinig: competitiewedstrijden die Marc Wilmots bij deze club speelde.",
+    "items": [
+      { "label": "Standard (1991-1996)", "value": "136 wedstrijden" },
+      { "label": "Schalke 04 (eerste periode, 1996-2000)", "value": "104 wedstrijden" },
+      { "label": "Mechelen (1988-1991)", "value": "87 wedstrijden" },
+      { "label": "Bordeaux (2000-2001)", "value": "30 wedstrijden" }
+    ],
+    "difficulty": 4,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marc_Wilmots"
+    ],
+    "tags": ["rode-duivels", "standard", "legende"]
+  },
+  {
+    "question": "Van veel naar weinig: interlands voor de Rode Duivels van deze iconen.",
+    "items": [
+      { "label": "Jan Ceulemans", "value": "96 interlands" },
+      { "label": "Eric Gerets", "value": "86 interlands" },
+      { "label": "Marc Wilmots", "value": "70 interlands" },
+      { "label": "Michel Preud'homme", "value": "58 interlands" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belgium_national_football_team_records_and_statistics",
+      "https://en.wikipedia.org/wiki/Eric_Gerets",
+      "https://en.wikipedia.org/wiki/Marc_Wilmots",
+      "https://en.wikipedia.org/wiki/Michel_Preud%27homme"
+    ],
+    "tags": ["rode-duivels", "legende"]
+  },
+  {
+    "question": "Chronologisch: wanneer won een doelman de Gouden Schoen (editiejaar)?",
+    "items": [
+      { "label": "Jean-Marie Pfaff (Beveren)", "value": "1978" },
+      { "label": "Michel Preud'homme (Mechelen), eerste keer", "value": "1987" },
+      { "label": "Michel Preud'homme (Mechelen), tweede keer", "value": "1989" },
+      { "label": "Simon Mignolet (Club Brugge)", "value": "2022" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belgian_Golden_Shoe"
+    ],
+    "tags": ["gouden-schoen", "pfaff", "belgie"]
+  },
+  {
+    "question": "Chronologisch: wanneer won deze Rode Duivel de Gouden Schoen (editiejaar)?",
+    "items": [
+      { "label": "Vincent Kompany (Anderlecht)", "value": "2004" },
+      { "label": "Axel Witsel (Standard)", "value": "2008" },
+      { "label": "Thorgan Hazard (Zulte Waregem)", "value": "2013" },
+      { "label": "Toby Alderweireld (Antwerp)", "value": "2023" }
+    ],
+    "difficulty": 2,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belgian_Golden_Shoe"
+    ],
+    "tags": ["gouden-schoen", "rode-duivels", "belgie"]
+  },
+  {
+    "question": "Chronologisch: wanneer won deze speler van Antwerp de Gouden Schoen (editiejaar)?",
+    "items": [
+      { "label": "Vic Mees", "value": "1956" },
+      { "label": "Wilfried Van Moer", "value": "1966" },
+      { "label": "Lior Refaelov", "value": "2020" },
+      { "label": "Toby Alderweireld", "value": "2023" }
+    ],
+    "difficulty": 4,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belgian_Golden_Shoe"
+    ],
+    "tags": ["gouden-schoen", "jupiler-pro-league", "belgie"]
+  },
+  {
+    "question": "Chronologisch: wanneer won deze speler van Club Brugge voor het eerst de Gouden Schoen (editiejaar)?",
+    "items": [
+      { "label": "Jan Ceulemans", "value": "1980" },
+      { "label": "Franky Van der Elst", "value": "1990" },
+      { "label": "Paul Okon", "value": "1995" },
+      { "label": "Timmy Simons", "value": "2002" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belgian_Golden_Shoe"
+    ],
+    "tags": ["gouden-schoen", "club-brugge", "legende"]
+  },
+  {
+    "question": "Chronologisch: momenten van de Red Flames, van vroeg naar laat.",
+    "items": [
+      { "label": "Ives Serneels wordt bondscoach", "value": "2011" },
+      { "label": "Eerste deelname aan een EK", "value": "2017" },
+      { "label": "19-0 tegen Armenië in Leuven", "value": "2021" },
+      { "label": "Kwartfinale op het EK, verlies tegen Zweden", "value": "2022" }
+    ],
+    "difficulty": 4,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belgium_women%27s_national_football_team"
+    ],
+    "tags": ["red-flames", "vrouwen", "belgie"]
+  },
+  {
+    "question": "Chronologisch: zet deze WK-deelnames van de Rode Duivels in volgorde.",
+    "items": [
+      { "label": "WK in Uruguay", "value": "1930" },
+      { "label": "WK in Zwitserland", "value": "1954" },
+      { "label": "Eerste WK in Mexico, onder Goethals", "value": "1970" },
+      { "label": "WK in Spanje", "value": "1982" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belgium_at_the_FIFA_World_Cup"
+    ],
+    "tags": ["rode-duivels", "wk", "belgie"]
+  },
+  {
+    "question": "Chronologisch: de clubs van Simon Mignolet, van vroeg naar laat.",
+    "items": [
+      { "label": "Sint-Truiden (eerste elftal)", "value": "2006" },
+      { "label": "Transfer naar Sunderland", "value": "2010" },
+      { "label": "Transfer naar Liverpool", "value": "2013" },
+      { "label": "Transfer naar Club Brugge", "value": "2019" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Simon_Mignolet"
+    ],
+    "tags": ["rode-duivels", "club-brugge"]
+  },
+  {
+    "question": "Chronologisch: de clubs van Christian Benteke, van vroeg naar laat.",
+    "items": [
+      { "label": "Transfer naar Aston Villa", "value": "2012" },
+      { "label": "Transfer naar Liverpool", "value": "2015" },
+      { "label": "Transfer naar Crystal Palace", "value": "2016" },
+      { "label": "Transfer naar D.C. United", "value": "2022" }
+    ],
+    "difficulty": 2,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Christian_Benteke"
+    ],
+    "tags": ["rode-duivels", "belgie"]
+  },
+  {
+    "question": "Chronologisch: de carrière van doelman Koen Casteels, van vroeg naar laat.",
+    "items": [
+      { "label": "Transfer van Genk naar Hoffenheim", "value": "2011" },
+      { "label": "Transfer naar Wolfsburg", "value": "2015" },
+      { "label": "Debuut bij de Rode Duivels", "value": "2020" },
+      { "label": "Transfer naar Al-Qadsiah", "value": "2024" }
+    ],
+    "difficulty": 4,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Koen_Casteels"
+    ],
+    "tags": ["rode-duivels", "genk"]
+  },
+  {
+    "question": "Chronologisch: wanneer begon Eric Gerets als trainer bij deze club?",
+    "items": [
+      { "label": "Lierse", "value": "1994" },
+      { "label": "Club Brugge", "value": "1997" },
+      { "label": "Galatasaray", "value": "2005" },
+      { "label": "Marseille", "value": "2007" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eric_Gerets"
+    ],
+    "tags": ["legende", "club-brugge", "belgie"]
+  },
+  {
+    "question": "Chronologisch: wanneer begon Georges Leekens als trainer bij deze club of ploeg?",
+    "items": [
+      { "label": "Cercle Brugge (eerste periode)", "value": "1984" },
+      { "label": "Club Brugge (eerste periode)", "value": "1989" },
+      { "label": "KAA Gent", "value": "2004" },
+      { "label": "Rode Duivels (tweede periode)", "value": "2010" }
+    ],
+    "difficulty": 4,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Georges_Leekens"
+    ],
+    "tags": ["rode-duivels", "club-brugge", "belgie"]
+  },
+  {
+    "question": "Van veel naar weinig: aantal seizoenen die Jan Vertonghen bij deze club doorbracht.",
+    "items": [
+      { "label": "Tottenham (2012-2020)", "value": "8 seizoenen" },
+      { "label": "Ajax (2006-2012)", "value": "6 seizoenen" },
+      { "label": "Anderlecht (2022-2025)", "value": "3 seizoenen" },
+      { "label": "Benfica (2020-2022)", "value": "2 seizoenen" }
+    ],
+    "difficulty": 2,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jan_Vertonghen"
+    ],
+    "tags": ["rode-duivels", "anderlecht"]
+  },
+  {
+    "question": "Van veel naar weinig: aantal seizoenen die Toby Alderweireld bij deze club doorbracht.",
+    "items": [
+      { "label": "Tottenham (2015-2021)", "value": "6 seizoenen" },
+      { "label": "Ajax (2008-2013)", "value": "5 seizoenen" },
+      { "label": "Antwerp (2022-2025)", "value": "3 seizoenen" },
+      { "label": "Atlético Madrid (2013-2015, deels uitgeleend aan Southampton)", "value": "2 seizoenen" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Toby_Alderweireld"
+    ],
+    "tags": ["rode-duivels", "gouden-schoen"]
+  },
+  {
+    "question": "Chronologisch: de clubs van Red Flame Janice Cayman, van vroeg naar laat.",
+    "items": [
+      { "label": "Transfer naar het Franse Juvisy", "value": "2012" },
+      { "label": "Transfer naar Montpellier", "value": "2017" },
+      { "label": "Transfer naar Olympique Lyon", "value": "2019" },
+      { "label": "Transfer naar Leicester City", "value": "2023" }
+    ],
+    "difficulty": 5,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Janice_Cayman"
+    ],
+    "tags": ["red-flames", "vrouwen", "belgie"]
+  },
+  {
+    "question": "Van groot naar klein: capaciteit van deze Engelse stadions (bij benadering, stand 2026).",
+    "items": [
+      { "label": "Wembley Stadium", "value": "90.000" },
+      { "label": "London Stadium (West Ham United)", "value": "68.013" },
+      { "label": "Tottenham Hotspur Stadium", "value": "62.850" },
+      { "label": "St James' Park (Newcastle United)", "value": "52.719" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_European_stadiums_by_capacity"
+    ],
+    "tags": ["premier-league", "verenigd-koninkrijk"],
+    "asOf": "2026-11-25"
+  },
+  {
+    "question": "Van groot naar klein: capaciteit van deze stadions waar een WK-finale werd gespeeld (bij benadering, stand 2026).",
+    "items": [
+      { "label": "FNB Stadium in Johannesburg (WK-finale 2010)", "value": "94.736" },
+      { "label": "Lusail Stadium (WK-finale 2022)", "value": "88.966" },
+      { "label": "Santiago Bernabéu in Madrid (WK-finale 1982)", "value": "83.186" },
+      { "label": "Maracanã in Rio de Janeiro (WK-finales 1950 en 2014)", "value": "78.838" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_association_football_stadiums_by_capacity",
+      "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    ],
+    "tags": ["wk"],
+    "asOf": "2026-11-25"
+  },
+  {
+    "question": "Van groot naar klein: capaciteit van het stadion van deze Europese clubs (bij benadering, stand 2026).",
+    "items": [
+      { "label": "Benfica: Estádio da Luz", "value": "68.100" },
+      { "label": "Olympique Lyonnais: Parc Olympique Lyonnais", "value": "59.186" },
+      { "label": "Ajax: Johan Cruijff ArenA", "value": "55.445" },
+      { "label": "FC Porto: Estádio do Dragão", "value": "50.033" }
+    ],
+    "difficulty": 4,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_European_stadiums_by_capacity"
+    ],
+    "tags": ["portugal", "ligue-1", "eredivisie"],
+    "asOf": "2026-11-25"
+  },
+  {
+    "question": "Van duur naar goedkoop: transfers van spitsen (bedrag volgens Wikipedia, in miljoen euro).",
+    "items": [
+      { "label": "Alexander Isak: Newcastle United naar Liverpool (2025)", "value": "144,5 miljoen" },
+      { "label": "Harry Kane: Tottenham naar Bayern München (2023)", "value": "100 miljoen" },
+      { "label": "Gonzalo Higuaín: Napoli naar Juventus (2016)", "value": "90 miljoen" },
+      { "label": "Luis Suárez: Liverpool naar Barcelona (2014)", "value": "82,3 miljoen" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_most_expensive_association_football_transfers"
+    ],
+    "tags": ["premier-league"]
+  },
+  {
+    "question": "Van veel naar weinig: toeschouwers in de WK-finale.",
+    "items": [
+      { "label": "WK-finale 1986 (Estadio Azteca, Mexico-Stad)", "value": "114.600" },
+      { "label": "WK-finale 1966 (Wembley, Londen)", "value": "96.924" },
+      { "label": "WK-finale 2018 (Luzhniki, Moskou)", "value": "78.011" },
+      { "label": "WK-finale 1958 (Råsunda, Solna)", "value": "49.737" }
+    ],
+    "difficulty": 2,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    ],
+    "tags": ["wk"]
+  },
+  {
+    "question": "Van veel naar weinig: toeschouwers in de WK-finale (volgens Wikipedia).",
+    "items": [
+      { "label": "WK-finale 1994 (Rose Bowl, Pasadena)", "value": "94.194" },
+      { "label": "WK-finale 2010 (Soccer City, Johannesburg)", "value": "84.490" },
+      { "label": "WK-finale 1990 (Stadio Olimpico, Rome)", "value": "73.603" },
+      { "label": "WK-finale 1954 (Wankdorf, Bern)", "value": "62.500" }
+    ],
+    "difficulty": 4,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+    ],
+    "tags": ["wk"]
+  },
+  {
+    "question": "Van veel naar weinig: interlands van deze speelsters (oud-internationals bij de vrouwen).",
+    "items": [
+      { "label": "Kristine Lilly (Verenigde Staten)", "value": "354 interlands" },
+      { "label": "Christine Sinclair (Canada)", "value": "331 interlands" },
+      { "label": "Carli Lloyd (Verenigde Staten)", "value": "316 interlands" },
+      { "label": "Mia Hamm (Verenigde Staten)", "value": "276 interlands" }
+    ],
+    "difficulty": 4,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_women%27s_footballers_with_100_or_more_international_caps"
+    ],
+    "tags": ["vrouwen"]
+  },
+  {
+    "question": "Van veel naar weinig: interlands van deze doelmannen.",
+    "items": [
+      { "label": "Gianluigi Buffon (Italië)", "value": "176 interlands" },
+      { "label": "Iker Casillas (Spanje)", "value": "167 interlands" },
+      { "label": "Hugo Lloris (Frankrijk)", "value": "145 interlands" },
+      { "label": "Edwin van der Sar (Nederland)", "value": "130 interlands" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_men%27s_footballers_with_100_or_more_international_caps",
+      "https://en.wikipedia.org/wiki/Spain_national_football_team_records_and_statistics",
+      "https://en.wikipedia.org/wiki/France_national_football_team_records_and_statistics",
+      "https://en.wikipedia.org/wiki/Netherlands_national_football_team_records_and_statistics"
+    ],
+    "tags": ["legende"]
+  },
+  {
+    "question": "Van veel naar weinig: zeges in de UEFA Super Cup (stand na de editie van 2026).",
+    "items": [
+      { "label": "Real Madrid", "value": "6" },
+      { "label": "Liverpool", "value": "4" },
+      { "label": "Atlético Madrid", "value": "3" },
+      { "label": "Chelsea", "value": "2" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_UEFA_Super_Cup_winners"
+    ],
+    "tags": ["champions-league"],
+    "asOf": "2026-11-25"
+  },
+  {
+    "question": "Van veel naar weinig: Spaanse bekers (Copa del Rey) gewonnen (stand na de finale van 2026).",
+    "items": [
+      { "label": "FC Barcelona", "value": "32" },
+      { "label": "Real Madrid", "value": "20" },
+      { "label": "Atlético Madrid", "value": "10" },
+      { "label": "Valencia", "value": "8" }
+    ],
+    "difficulty": 2,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_del_Rey"
+    ],
+    "tags": ["la-liga", "spanje"],
+    "asOf": "2026-11-25"
+  },
+  {
+    "question": "Van veel naar weinig: Duitse bekers (DFB-Pokal) gewonnen (stand na de finale van 2026).",
+    "items": [
+      { "label": "Bayern München", "value": "21" },
+      { "label": "Werder Bremen", "value": "6" },
+      { "label": "Borussia Dortmund", "value": "5" },
+      { "label": "1. FC Köln", "value": "4" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/DFB-Pokal"
+    ],
+    "tags": ["bundesliga", "duitsland"],
+    "asOf": "2026-11-25"
+  },
+  {
+    "question": "Van veel naar weinig: Italiaanse bekers (Coppa Italia) gewonnen (stand na de finale van 2026).",
+    "items": [
+      { "label": "Juventus", "value": "15" },
+      { "label": "Inter", "value": "10" },
+      { "label": "Lazio", "value": "7" },
+      { "label": "Torino", "value": "5" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Coppa_Italia"
+    ],
+    "tags": ["serie-a", "italie"],
+    "asOf": "2026-11-25"
+  },
+  {
+    "question": "Van veel naar weinig: titels in de Champions League voor vrouwen (stand na seizoen 2025-26).",
+    "items": [
+      { "label": "Olympique Lyonnais", "value": "8" },
+      { "label": "FC Barcelona", "value": "4" },
+      { "label": "Arsenal", "value": "2" },
+      { "label": "Paris Saint-Germain", "value": "0 (twee verloren finales)" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Women%27s_Champions_League"
+    ],
+    "tags": ["vrouwen"],
+    "asOf": "2026-11-25"
+  },
+  {
+    "question": "Van weinig naar veel: met hoeveel landen werd de eindronde van de Afrika Cup gespeeld?",
+    "items": [
+      { "label": "Afrika Cup 1957 in Soedan", "value": "3 landen" },
+      { "label": "Afrika Cup 1963 in Ghana", "value": "6 landen" },
+      { "label": "Afrika Cup 1992 in Senegal", "value": "12 landen" },
+      { "label": "Afrika Cup 2019", "value": "24 landen" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Africa_Cup_of_Nations"
+    ],
+    "tags": []
+  },
+  {
+    "question": "Van veel naar weinig: doelpunten van de topschutter op dit WK.",
+    "items": [
+      { "label": "Just Fontaine (WK 1958)", "value": "13 doelpunten" },
+      { "label": "Gerd Müller (WK 1970)", "value": "10 doelpunten" },
+      { "label": "Ronaldo (WK 2002)", "value": "8 doelpunten" },
+      { "label": "Harry Kane (WK 2018)", "value": "6 doelpunten" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FIFA_World_Cup_records_and_statistics"
+    ],
+    "tags": ["wk"]
+  },
+  {
+    "question": "Van veel naar weinig: titels in de Copa Libertadores (stand na de finale van 2025).",
+    "items": [
+      { "label": "Independiente (Argentinië)", "value": "7" },
+      { "label": "Boca Juniors (Argentinië)", "value": "6" },
+      { "label": "Peñarol (Uruguay)", "value": "5" },
+      { "label": "Santos (Brazilië)", "value": "3" }
+    ],
+    "difficulty": 4,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Libertadores"
+    ],
+    "tags": [],
+    "asOf": "2026-11-25"
+  },
+  {
+    "question": "Van veel naar weinig: interlanddoelpunten voor Oranje van deze oud-spelers.",
+    "items": [
+      { "label": "Robin van Persie", "value": "50 doelpunten" },
+      { "label": "Klaas-Jan Huntelaar", "value": "42 doelpunten" },
+      { "label": "Dennis Bergkamp", "value": "37 doelpunten" },
+      { "label": "Wesley Sneijder", "value": "31 doelpunten" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Netherlands_national_football_team_records_and_statistics"
+    ],
+    "tags": ["oranje"]
+  },
+  {
+    "question": "Van veel naar weinig: interlands voor Frankrijk van deze oud-spelers.",
+    "items": [
+      { "label": "Lilian Thuram", "value": "142 interlands" },
+      { "label": "Thierry Henry", "value": "123 interlands" },
+      { "label": "Zinédine Zidane", "value": "108 interlands" },
+      { "label": "Didier Deschamps", "value": "103 interlands" }
+    ],
+    "difficulty": 2,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/France_national_football_team_records_and_statistics"
+    ],
+    "tags": ["frankrijk", "legende"]
+  },
+  {
+    "question": "Van oud naar jong: hoe oud was deze speler toen hij de Gouden Bal won (in jaren)?",
+    "items": [
+      { "label": "Stanley Matthews (1956)", "value": "41 jaar" },
+      { "label": "Luka Modrić (2018)", "value": "33 jaar" },
+      { "label": "Ousmane Dembélé (2025)", "value": "28 jaar" },
+      { "label": "Ronaldo, de Braziliaan (1997)", "value": "21 jaar" }
+    ],
+    "difficulty": 2,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ballon_d%27Or",
+      "https://en.wikipedia.org/wiki/Luka_Modri%C4%87",
+      "https://en.wikipedia.org/wiki/Ousmane_Demb%C3%A9l%C3%A9"
+    ],
+    "tags": ["ballon-dor"]
+  },
+  {
+    "question": "Van veel naar weinig: optredens in de Premier League (alle tijden, oud-spelers).",
+    "items": [
+      { "label": "Gareth Barry", "value": "653 optredens" },
+      { "label": "Frank Lampard", "value": "609 optredens" },
+      { "label": "Gary Speed", "value": "535 optredens" },
+      { "label": "Steven Gerrard", "value": "504 optredens" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_footballers_with_500_or_more_Premier_League_appearances"
+    ],
+    "tags": ["premier-league"]
+  },
+  {
+    "question": "Van veel naar weinig: doelpunten in de Premier League (alle tijden, oud-spelers).",
+    "items": [
+      { "label": "Alan Shearer", "value": "260 doelpunten" },
+      { "label": "Wayne Rooney", "value": "208 doelpunten" },
+      { "label": "Sergio Agüero", "value": "184 doelpunten" },
+      { "label": "Michael Owen", "value": "150 doelpunten" }
+    ],
+    "difficulty": 2,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Premier_League_players_with_100_or_more_goals"
+    ],
+    "tags": ["premier-league", "legende"]
+  },
+  {
+    "question": "Van veel naar weinig: toeschouwers in de finale van de Europacup I of Champions League.",
+    "items": [
+      { "label": "Finale 1960 (Hampden Park, Glasgow)", "value": "127.621" },
+      { "label": "Finale 1999 (Camp Nou, Barcelona)", "value": "90.245" },
+      { "label": "Finale 2018 (Olimpiyskiy, Kiev)", "value": "61.561" },
+      { "label": "Finale 2021 (Estádio do Dragão, Porto)", "value": "14.110" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_UEFA_Champions_League_finals"
+    ],
+    "tags": ["champions-league"]
+  },
+  {
+    "question": "Van veel naar weinig: toeschouwers in deze Champions League-finales (volgens Wikipedia).",
+    "items": [
+      { "label": "Finale 2011 (Wembley, Londen)", "value": "87.695" },
+      { "label": "Finale 2006 (Stade de France, Saint-Denis)", "value": "79.610" },
+      { "label": "Finale 2023 (Atatürk-stadion, Istanbul)", "value": "71.412" },
+      { "label": "Finale 2025 (Allianz Arena, München)", "value": "64.327" }
+    ],
+    "difficulty": 4,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_UEFA_Champions_League_finals"
+    ],
+    "tags": ["champions-league"]
+  },
+  {
+    "question": "Van veel naar weinig: interlands voor Engeland van deze oud-spelers.",
+    "items": [
+      { "label": "Peter Shilton", "value": "125 interlands" },
+      { "label": "David Beckham", "value": "115 interlands" },
+      { "label": "Bobby Moore", "value": "108 interlands" },
+      { "label": "Billy Wright", "value": "105 interlands" }
+    ],
+    "difficulty": 4,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_records_and_statistics"
+    ],
+    "tags": ["verenigd-koninkrijk", "legende"]
+  },
+  {
+    "question": "Van veel naar weinig: interlands voor Duitsland van deze oud-spelers.",
+    "items": [
+      { "label": "Lothar Matthäus", "value": "150 interlands" },
+      { "label": "Miroslav Klose", "value": "137 interlands" },
+      { "label": "Lukas Podolski", "value": "130 interlands" },
+      { "label": "Bastian Schweinsteiger", "value": "121 interlands" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Germany_national_football_team_records_and_statistics"
+    ],
+    "tags": ["duitsland"]
+  },
+  {
+    "question": "Van veel naar weinig: Europese titels (EK) per land (stand na EK 2024).",
+    "items": [
+      { "label": "Spanje", "value": "4" },
+      { "label": "Duitsland (met West-Duitsland)", "value": "3" },
+      { "label": "Italië", "value": "2" },
+      { "label": "Nederland", "value": "1" }
+    ],
+    "difficulty": 2,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_European_Championship"
+    ],
+    "tags": ["spanje", "duitsland", "italie", "oranje"],
+    "asOf": "2026-11-25"
+  },
+  {
+    "question": "Van veel naar weinig: totaal aantal toeschouwers op het WK voor vrouwen (volgens Wikipedia).",
+    "items": [
+      { "label": "WK 2023 in Australië en Nieuw-Zeeland", "value": "1.978.274" },
+      { "label": "WK 2015 in Canada", "value": "1.353.506" },
+      { "label": "WK 2011 in Duitsland", "value": "845.751" },
+      { "label": "WK 1995 in Zweden", "value": "112.213" }
+    ],
+    "difficulty": 4,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FIFA_Women%27s_World_Cup"
+    ],
+    "tags": ["vrouwen"]
+  },
+  {
+    "question": "Chronologisch: zet deze wijzigingen aan de spelregels in volgorde.",
+    "items": [
+      { "label": "De strafschop wordt ingevoerd", "value": "1891" },
+      { "label": "Buitenspel wordt versoepeld: twee tegenstanders volstaan", "value": "1925" },
+      { "label": "Voor het eerst een wissel toegestaan (bij blessure)", "value": "1958" },
+      { "label": "Een speler op gelijke hoogte met de voorlaatste tegenstander is niet meer buitenspel", "value": "1990" }
+    ],
+    "difficulty": 4,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
+    ],
+    "tags": ["curiosa"]
+  },
+  {
+    "question": "Chronologisch: zet deze wijzigingen aan de spelregels in volgorde.",
+    "items": [
+      { "label": "Gele en rode kaarten worden ingevoerd", "value": "1970" },
+      { "label": "De terugspeelregel voor de doelman", "value": "1992" },
+      { "label": "Doellijntechnologie wordt toegelaten", "value": "2012" },
+      { "label": "De videoref (VAR) wordt toegelaten", "value": "2018" }
+    ],
+    "difficulty": 2,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
+    ],
+    "tags": ["curiosa"]
+  },
+  {
+    "question": "Van klein naar groot: zet deze afmetingen uit de spelregels op volgorde (in meter).",
+    "items": [
+      { "label": "De straal van de cirkelboog in een hoek", "value": "0,91 m" },
+      { "label": "De hoogte van het doel", "value": "2,44 m" },
+      { "label": "De breedte van het doel", "value": "7,32 m" },
+      { "label": "De afstand van de strafschopstip tot het doel", "value": "10,97 m (12 yard)" }
+    ],
+    "difficulty": 1,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_pitch"
+    ],
+    "tags": ["curiosa"]
+  },
+  {
+    "question": "Van oud naar jong: in welk jaar werd dit stadion geopend?",
+    "items": [
+      { "label": "Anfield (Liverpool)", "value": "1884" },
+      { "label": "San Siro (Milan)", "value": "1926" },
+      { "label": "Santiago Bernabéu (Real Madrid)", "value": "1947" },
+      { "label": "Camp Nou (FC Barcelona)", "value": "1957" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_European_stadiums_by_capacity"
+    ],
+    "tags": []
+  },
+  {
+    "question": "Van oud naar jong: in welk jaar werd dit stadion geopend?",
+    "items": [
+      { "label": "Signal Iduna Park (Borussia Dortmund)", "value": "1974" },
+      { "label": "Johan Cruijff ArenA (Ajax)", "value": "1996" },
+      { "label": "Allianz Arena (Bayern München)", "value": "2005" },
+      { "label": "Tottenham Hotspur Stadium", "value": "2019" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_European_stadiums_by_capacity"
+    ],
+    "tags": ["bundesliga", "eredivisie", "premier-league"]
+  },
+  {
+    "question": "Van oud naar jong: in welk jaar werd deze club opgericht?",
+    "items": [
+      { "label": "Juventus", "value": "1897" },
+      { "label": "FC Barcelona", "value": "1899" },
+      { "label": "Bayern München", "value": "1900" },
+      { "label": "Real Madrid", "value": "1902" }
+    ],
+    "difficulty": 4,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Juventus_F.C.",
+      "https://en.wikipedia.org/wiki/FC_Barcelona",
+      "https://en.wikipedia.org/wiki/FC_Bayern_Munich",
+      "https://en.wikipedia.org/wiki/Real_Madrid_CF"
+    ],
+    "tags": ["serie-a", "la-liga", "bundesliga"]
+  },
+  {
+    "question": "Van oud naar jong: welke speelster werd het eerst geboren?",
+    "items": [
+      { "label": "Marta", "value": "19 februari 1986" },
+      { "label": "Alexia Putellas", "value": "4 februari 1994" },
+      { "label": "Ada Hegerberg", "value": "10 juli 1995" },
+      { "label": "Aitana Bonmatí", "value": "18 januari 1998" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marta_(footballer)",
+      "https://en.wikipedia.org/wiki/Alexia_Putellas",
+      "https://en.wikipedia.org/wiki/Ada_Hegerberg",
+      "https://en.wikipedia.org/wiki/Aitana_Bonmat%C3%AD"
+    ],
+    "tags": ["vrouwen"]
+  },
+  {
+    "question": "Van oud naar jong: welke doelman werd het eerst geboren?",
+    "items": [
+      { "label": "Gianluigi Buffon", "value": "28 januari 1978" },
+      { "label": "Manuel Neuer", "value": "27 maart 1986" },
+      { "label": "Alisson Becker", "value": "2 oktober 1992" },
+      { "label": "Gianluigi Donnarumma", "value": "25 februari 1999" }
+    ],
+    "difficulty": 2,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gianluigi_Buffon",
+      "https://en.wikipedia.org/wiki/Manuel_Neuer",
+      "https://en.wikipedia.org/wiki/Alisson_Becker",
+      "https://en.wikipedia.org/wiki/Gianluigi_Donnarumma"
+    ],
+    "tags": ["legende"]
+  },
+  {
+    "question": "Chronologisch: zet deze gastlanden van het WK voor vrouwen in volgorde.",
+    "items": [
+      { "label": "China", "value": "1991" },
+      { "label": "Zweden", "value": "1995" },
+      { "label": "Duitsland", "value": "2011" },
+      { "label": "Frankrijk", "value": "2019" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FIFA_Women%27s_World_Cup"
+    ],
+    "tags": ["vrouwen"]
+  },
+  {
+    "question": "Chronologisch: zet deze gastlanden van de Afrika Cup in volgorde.",
+    "items": [
+      { "label": "Ethiopië", "value": "1962" },
+      { "label": "Kameroen", "value": "1972" },
+      { "label": "Libië", "value": "1982" },
+      { "label": "Senegal", "value": "1992" }
+    ],
+    "difficulty": 4,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Africa_Cup_of_Nations"
+    ],
+    "tags": []
+  },
+  {
+    "question": "Chronologisch: wie won de UEFA Super Cup?",
+    "items": [
+      { "label": "Manchester United", "value": "1991" },
+      { "label": "FC Barcelona", "value": "1997" },
+      { "label": "Sevilla", "value": "2006" },
+      { "label": "Manchester City", "value": "2023" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_UEFA_Super_Cup_winners"
+    ],
+    "tags": ["champions-league"]
+  },
+  {
+    "question": "Van veel naar weinig: verloren finales van de UEFA Super Cup (stand na de editie van 2026).",
+    "items": [
+      { "label": "Sevilla", "value": "6" },
+      { "label": "FC Barcelona", "value": "4" },
+      { "label": "AC Milan", "value": "2" },
+      { "label": "Ajax", "value": "1" }
+    ],
+    "difficulty": 4,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_UEFA_Super_Cup_winners"
+    ],
+    "tags": ["champions-league"],
+    "asOf": "2026-11-25"
+  },
+  {
+    "question": "Chronologisch: in welk jaar won deze club voor het eerst de Champions League voor vrouwen (voorloper: UEFA Women's Cup)?",
+    "items": [
+      { "label": "Umeå IK", "value": "2003" },
+      { "label": "Arsenal", "value": "2007" },
+      { "label": "VfL Wolfsburg", "value": "2013" },
+      { "label": "FC Barcelona", "value": "2021" }
+    ],
+    "difficulty": 4,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Women%27s_Champions_League"
+    ],
+    "tags": ["vrouwen"]
   }
 ]

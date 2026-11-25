@@ -3477,5 +3477,1850 @@
     "sources": ["https://en.wikipedia.org/wiki/UEFA_Euro_2024_knockout_phase"],
     "tags": ["spanje"],
     "checkedAt": "2026-10-19"
+  },
+  {
+    "title": "Engeland – België, groepsfase WK 2018 (0-1)",
+    "team": "België",
+    "players": [
+      { "name": "Thibaut Courtois", "aliases": ["Courtois"], "position": "K" },
+      { "name": "Leander Dendoncker", "aliases": ["Dendoncker"], "position": "V" },
+      { "name": "Dedryck Boyata", "aliases": ["Boyata"], "position": "V" },
+      { "name": "Thomas Vermaelen", "aliases": ["Vermaelen"], "position": "V" },
+      { "name": "Nacer Chadli", "aliases": ["Chadli"], "position": "M" },
+      { "name": "Marouane Fellaini", "aliases": ["Fellaini"], "position": "M" },
+      { "name": "Mousa Dembélé", "aliases": ["Dembélé", "Dembele", "Mousa Dembele"], "position": "M" },
+      { "name": "Thorgan Hazard", "aliases": ["Hazard", "Thorgan"], "position": "M" },
+      { "name": "Adnan Januzaj", "aliases": ["Januzaj"], "position": "A" },
+      { "name": "Michy Batshuayi", "aliases": ["Batshuayi", "Michy"], "position": "A" },
+      { "name": "Youri Tielemans", "aliases": ["Tielemans"], "position": "A" }
+    ],
+    "difficulty": 2,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_Group_G"
+    ],
+    "tags": ["wk", "rode-duivels"]
+  },
+  {
+    "title": "Zuid-Korea – België, groepsfase WK 2014 (0-1)",
+    "team": "België",
+    "players": [
+      { "name": "Thibaut Courtois", "aliases": ["Courtois"], "position": "K" },
+      { "name": "Anthony Vanden Borre", "aliases": ["Vanden Borre", "Vandenborre"], "position": "V" },
+      { "name": "Daniel Van Buyten", "aliases": ["Van Buyten", "Vanbuyten"], "position": "V" },
+      { "name": "Nicolas Lombaerts", "aliases": ["Lombaerts"], "position": "V" },
+      { "name": "Jan Vertonghen", "aliases": ["Vertonghen"], "position": "V" },
+      { "name": "Steven Defour", "aliases": ["Defour"], "position": "M" },
+      { "name": "Mousa Dembélé", "aliases": ["Dembélé", "Dembele", "Mousa Dembele"], "position": "M" },
+      { "name": "Marouane Fellaini", "aliases": ["Fellaini"], "position": "M" },
+      { "name": "Dries Mertens", "aliases": ["Mertens"], "position": "A" },
+      { "name": "Adnan Januzaj", "aliases": ["Januzaj"], "position": "A" },
+      { "name": "Kevin Mirallas", "aliases": ["Mirallas"], "position": "A" }
+    ],
+    "difficulty": 2,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_H"
+    ],
+    "tags": ["wk", "rode-duivels"]
+  },
+  {
+    "title": "Denemarken – België, groepsfase EK 2020 (1-2)",
+    "team": "België",
+    "players": [
+      { "name": "Thibaut Courtois", "aliases": ["Courtois"], "position": "K" },
+      { "name": "Toby Alderweireld", "aliases": ["Alderweireld"], "position": "V" },
+      { "name": "Jason Denayer", "aliases": ["Denayer"], "position": "V" },
+      { "name": "Jan Vertonghen", "aliases": ["Vertonghen"], "position": "V" },
+      { "name": "Thomas Meunier", "aliases": ["Meunier"], "position": "M" },
+      { "name": "Youri Tielemans", "aliases": ["Tielemans"], "position": "M" },
+      { "name": "Leander Dendoncker", "aliases": ["Dendoncker"], "position": "M" },
+      { "name": "Yannick Carrasco", "aliases": ["Carrasco", "Yannick Ferreira Carrasco"], "position": "M" },
+      { "name": "Thorgan Hazard", "aliases": ["Hazard", "Thorgan"], "position": "A" },
+      { "name": "Dries Mertens", "aliases": ["Mertens"], "position": "A" },
+      { "name": "Romelu Lukaku", "aliases": ["Lukaku"], "position": "A" }
+    ],
+    "difficulty": 2,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2020_Group_B"
+    ],
+    "tags": ["rode-duivels", "lukaku"]
+  },
+  {
+    "title": "Zweden – België, groepsfase EK 2016 (0-1)",
+    "team": "België",
+    "players": [
+      { "name": "Thibaut Courtois", "aliases": ["Courtois"], "position": "K" },
+      { "name": "Thomas Meunier", "aliases": ["Meunier"], "position": "V" },
+      { "name": "Toby Alderweireld", "aliases": ["Alderweireld"], "position": "V" },
+      { "name": "Thomas Vermaelen", "aliases": ["Vermaelen"], "position": "V" },
+      { "name": "Jan Vertonghen", "aliases": ["Vertonghen"], "position": "V" },
+      { "name": "Radja Nainggolan", "aliases": ["Nainggolan"], "position": "M" },
+      { "name": "Axel Witsel", "aliases": ["Witsel"], "position": "M" },
+      { "name": "Kevin De Bruyne", "aliases": ["De Bruyne", "Debruyne", "KDB"], "position": "M" },
+      { "name": "Yannick Carrasco", "aliases": ["Carrasco", "Yannick Ferreira Carrasco"], "position": "M" },
+      { "name": "Eden Hazard", "aliases": ["Hazard"], "position": "A" },
+      { "name": "Romelu Lukaku", "aliases": ["Lukaku"], "position": "A" }
+    ],
+    "difficulty": 2,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2016_Group_E"
+    ],
+    "tags": ["rode-duivels", "lukaku", "de-bruyne"]
+  },
+  {
+    "title": "Frankrijk – België, achtste finale EK 2024 (1-0)",
+    "team": "België",
+    "players": [
+      { "name": "Koen Casteels", "aliases": ["Casteels"], "position": "K" },
+      { "name": "Timothy Castagne", "aliases": ["Castagne"], "position": "V" },
+      { "name": "Wout Faes", "aliases": ["Faes"], "position": "V" },
+      { "name": "Jan Vertonghen", "aliases": ["Vertonghen"], "position": "V" },
+      { "name": "Arthur Theate", "aliases": ["Theate"], "position": "V" },
+      { "name": "Kevin De Bruyne", "aliases": ["De Bruyne", "Debruyne", "KDB"], "position": "M" },
+      { "name": "Amadou Onana", "aliases": ["Onana"], "position": "M" },
+      { "name": "Yannick Carrasco", "aliases": ["Carrasco", "Yannick Ferreira Carrasco"], "position": "M" },
+      { "name": "Loïs Openda", "aliases": ["Openda", "Lois Openda"], "position": "A" },
+      { "name": "Romelu Lukaku", "aliases": ["Lukaku"], "position": "A" },
+      { "name": "Jérémy Doku", "aliases": ["Doku", "Jeremy Doku"], "position": "A" }
+    ],
+    "difficulty": 1,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2024_knockout_stage",
+      "https://ca.sports.yahoo.com/news/mbapp-starts-france-belgium-name-150100035.html"
+    ],
+    "tags": ["rode-duivels", "lukaku", "de-bruyne"]
+  },
+  {
+    "title": "België – Frankrijk, halve finale Nations League 2021 (2-3)",
+    "team": "België",
+    "players": [
+      { "name": "Thibaut Courtois", "aliases": ["Courtois"], "position": "K" },
+      { "name": "Toby Alderweireld", "aliases": ["Alderweireld"], "position": "V" },
+      { "name": "Jason Denayer", "aliases": ["Denayer"], "position": "V" },
+      { "name": "Jan Vertonghen", "aliases": ["Vertonghen"], "position": "V" },
+      { "name": "Timothy Castagne", "aliases": ["Castagne"], "position": "M" },
+      { "name": "Axel Witsel", "aliases": ["Witsel"], "position": "M" },
+      { "name": "Youri Tielemans", "aliases": ["Tielemans"], "position": "M" },
+      { "name": "Yannick Carrasco", "aliases": ["Carrasco", "Yannick Ferreira Carrasco"], "position": "M" },
+      { "name": "Kevin De Bruyne", "aliases": ["De Bruyne", "Debruyne", "KDB"], "position": "A" },
+      { "name": "Romelu Lukaku", "aliases": ["Lukaku"], "position": "A" },
+      { "name": "Eden Hazard", "aliases": ["Hazard"], "position": "A" }
+    ],
+    "difficulty": 2,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021_UEFA_Nations_League_Finals"
+    ],
+    "tags": ["rode-duivels", "lukaku", "de-bruyne"]
+  },
+  {
+    "title": "Italië – België, troostfinale Nations League 2021 (2-1)",
+    "team": "België",
+    "players": [
+      { "name": "Thibaut Courtois", "aliases": ["Courtois"], "position": "K" },
+      { "name": "Toby Alderweireld", "aliases": ["Alderweireld"], "position": "V" },
+      { "name": "Jason Denayer", "aliases": ["Denayer"], "position": "V" },
+      { "name": "Jan Vertonghen", "aliases": ["Vertonghen"], "position": "V" },
+      { "name": "Timothy Castagne", "aliases": ["Castagne"], "position": "M" },
+      { "name": "Axel Witsel", "aliases": ["Witsel"], "position": "M" },
+      { "name": "Youri Tielemans", "aliases": ["Tielemans"], "position": "M" },
+      { "name": "Alexis Saelemaekers", "aliases": ["Saelemaekers"], "position": "M" },
+      { "name": "Hans Vanaken", "aliases": ["Vanaken"], "position": "A" },
+      { "name": "Michy Batshuayi", "aliases": ["Batshuayi", "Michy"], "position": "A" },
+      { "name": "Yannick Carrasco", "aliases": ["Carrasco", "Yannick Ferreira Carrasco"], "position": "A" }
+    ],
+    "difficulty": 2,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021_UEFA_Nations_League_Finals"
+    ],
+    "tags": ["rode-duivels"]
+  },
+  {
+    "title": "België – Italië, groepsfase EK 2000 (0-2)",
+    "team": "België",
+    "players": [
+      { "name": "Filip De Wilde", "aliases": ["De Wilde", "Dewilde"], "position": "K" },
+      { "name": "Lorenzo Staelens", "aliases": ["Staelens"], "position": "V" },
+      { "name": "Eric Deflandre", "aliases": ["Deflandre", "Éric Deflandre"], "position": "V" },
+      { "name": "Joos Valgaeren", "aliases": ["Valgaeren"], "position": "V" },
+      { "name": "Nico Van Kerckhoven", "aliases": ["Van Kerckhoven", "Vankerckhoven"], "position": "V" },
+      { "name": "Yves Vanderhaeghe", "aliases": ["Vanderhaeghe"], "position": "M" },
+      { "name": "Gert Verheyen", "aliases": ["Verheyen"], "position": "M" },
+      { "name": "Bart Goor", "aliases": ["Goor"], "position": "M" },
+      { "name": "Marc Wilmots", "aliases": ["Wilmots"], "position": "M" },
+      { "name": "Émile Mpenza", "aliases": ["Mpenza", "Emile Mpenza"], "position": "A" },
+      { "name": "Branko Strupar", "aliases": ["Strupar"], "position": "A" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2000_Group_B"
+    ],
+    "tags": ["rode-duivels"]
+  },
+  {
+    "title": "Nederland – België, groepsfase WK 1998 (0-0)",
+    "team": "België",
+    "players": [
+      { "name": "Filip De Wilde", "aliases": ["De Wilde", "Dewilde"], "position": "K" },
+      { "name": "Bertrand Crasson", "aliases": ["Crasson"], "position": "V" },
+      { "name": "Lorenzo Staelens", "aliases": ["Staelens"], "position": "V" },
+      { "name": "Mike Verstraeten", "aliases": ["Verstraeten"], "position": "V" },
+      { "name": "Vital Borkelmans", "aliases": ["Borkelmans"], "position": "V" },
+      { "name": "Franky Van der Elst", "aliases": ["Van der Elst", "Vanderelst"], "position": "M" },
+      { "name": "Philippe Clement", "aliases": ["Clement"], "position": "M" },
+      { "name": "Marc Wilmots", "aliases": ["Wilmots"], "position": "M" },
+      { "name": "Danny Boffin", "aliases": ["Boffin"], "position": "M" },
+      { "name": "Luís Oliveira", "aliases": ["Oliveira", "Luis Oliveira"], "position": "A" },
+      { "name": "Luc Nilis", "aliases": ["Nilis"], "position": "A" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_Group_E"
+    ],
+    "tags": ["wk", "rode-duivels"]
+  },
+  {
+    "title": "Tunesië – België, groepsfase WK 2002 (1-1)",
+    "team": "België",
+    "players": [
+      { "name": "Geert De Vlieger", "aliases": ["De Vlieger", "Devlieger"], "position": "K" },
+      { "name": "Eric Deflandre", "aliases": ["Deflandre", "Éric Deflandre"], "position": "V" },
+      { "name": "Glen De Boeck", "aliases": ["De Boeck", "Deboeck"], "position": "V" },
+      { "name": "Daniel Van Buyten", "aliases": ["Van Buyten", "Vanbuyten"], "position": "V" },
+      { "name": "Peter Van Der Heyden", "aliases": ["Van der Heyden", "Vanderheyden"], "position": "V" },
+      { "name": "Gert Verheyen", "aliases": ["Verheyen"], "position": "M" },
+      { "name": "Yves Vanderhaeghe", "aliases": ["Vanderhaeghe"], "position": "M" },
+      { "name": "Timmy Simons", "aliases": ["Simons"], "position": "M" },
+      { "name": "Bart Goor", "aliases": ["Goor"], "position": "M" },
+      { "name": "Marc Wilmots", "aliases": ["Wilmots"], "position": "A" },
+      { "name": "Branko Strupar", "aliases": ["Strupar"], "position": "A" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_FIFA_World_Cup_Group_H"
+    ],
+    "tags": ["wk", "rode-duivels"]
+  },
+  {
+    "title": "België – Spanje, groepsfase WK 1990 (1-2)",
+    "team": "België",
+    "players": [
+      { "name": "Michel Preud'homme", "aliases": ["Preud'homme", "Preudhomme", "Preud homme"], "position": "K" },
+      { "name": "Philippe Albert", "aliases": ["Albert"], "position": "V" },
+      { "name": "Stéphane Demol", "aliases": ["Demol", "Stephane Demol"], "position": "V" },
+      { "name": "Michel De Wolf", "aliases": ["De Wolf", "Dewolf"], "position": "V" },
+      { "name": "Patrick Vervoort", "aliases": ["Vervoort"], "position": "V" },
+      { "name": "Marc Emmers", "aliases": ["Emmers"], "position": "M" },
+      { "name": "Franky Van der Elst", "aliases": ["Van der Elst", "Vanderelst"], "position": "M" },
+      { "name": "Enzo Scifo", "aliases": ["Scifo"], "position": "M" },
+      { "name": "Lorenzo Staelens", "aliases": ["Staelens"], "position": "M" },
+      { "name": "Marc Degryse", "aliases": ["Degryse"], "position": "A" },
+      { "name": "Jan Ceulemans", "aliases": ["Ceulemans"], "position": "A" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_Group_E"
+    ],
+    "tags": ["wk", "rode-duivels"]
+  },
+  {
+    "title": "Duitsland – België, achtste finale WK 1994 (3-2)",
+    "team": "België",
+    "players": [
+      { "name": "Michel Preud'homme", "aliases": ["Preud'homme", "Preudhomme", "Preud homme"], "position": "K" },
+      { "name": "Philippe Albert", "aliases": ["Albert"], "position": "V" },
+      { "name": "Georges Grün", "aliases": ["Grün", "Grun", "Georges Grun"], "position": "V" },
+      { "name": "Michel De Wolf", "aliases": ["De Wolf", "Dewolf"], "position": "V" },
+      { "name": "Rudi Smidts", "aliases": ["Smidts"], "position": "V" },
+      { "name": "Lorenzo Staelens", "aliases": ["Staelens"], "position": "M" },
+      { "name": "Franky Van der Elst", "aliases": ["Van der Elst", "Vanderelst"], "position": "M" },
+      { "name": "Enzo Scifo", "aliases": ["Scifo"], "position": "M" },
+      { "name": "Marc Emmers", "aliases": ["Emmers"], "position": "M" },
+      { "name": "Luc Nilis", "aliases": ["Nilis"], "position": "A" },
+      { "name": "Josip Weber", "aliases": ["Weber"], "position": "A" }
+    ],
+    "difficulty": 4,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_knockout_stage"
+    ],
+    "tags": ["wk", "rode-duivels"]
+  },
+  {
+    "title": "België – IJsland, groepsfase EK vrouwen 2022 (1-1)",
+    "team": "België",
+    "players": [
+      { "name": "Nicky Evrard", "aliases": ["Evrard"], "position": "K" },
+      { "name": "Jody Vangheluwe", "aliases": ["Vangheluwe"], "position": "V" },
+      { "name": "Sari Kees", "aliases": ["Kees"], "position": "V" },
+      { "name": "Laura De Neve", "aliases": ["De Neve", "Deneve"], "position": "V" },
+      { "name": "Davina Philtjens", "aliases": ["Philtjens"], "position": "V" },
+      { "name": "Justine Vanhaevermaet", "aliases": ["Vanhaevermaet"], "position": "M" },
+      { "name": "Julie Biesmans", "aliases": ["Biesmans"], "position": "M" },
+      { "name": "Tine De Caigny", "aliases": ["De Caigny", "Decaigny"], "position": "M" },
+      { "name": "Elena Dhont", "aliases": ["Dhont"], "position": "M" },
+      { "name": "Janice Cayman", "aliases": ["Cayman"], "position": "A" },
+      { "name": "Tessa Wullaert", "aliases": ["Wullaert"], "position": "A" }
+    ],
+    "difficulty": 4,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Women%27s_Euro_2022_Group_D"
+    ],
+    "tags": ["red-flames", "vrouwen"]
+  },
+  {
+    "title": "Italië – België, groepsfase EK vrouwen 2022 (0-1)",
+    "team": "België",
+    "players": [
+      { "name": "Nicky Evrard", "aliases": ["Evrard"], "position": "K" },
+      { "name": "Jody Vangheluwe", "aliases": ["Vangheluwe"], "position": "V" },
+      { "name": "Sari Kees", "aliases": ["Kees"], "position": "V" },
+      { "name": "Davina Philtjens", "aliases": ["Philtjens"], "position": "V" },
+      { "name": "Julie Biesmans", "aliases": ["Biesmans"], "position": "M" },
+      { "name": "Janice Cayman", "aliases": ["Cayman"], "position": "M" },
+      { "name": "Justine Vanhaevermaet", "aliases": ["Vanhaevermaet"], "position": "M" },
+      { "name": "Tine De Caigny", "aliases": ["De Caigny", "Decaigny"], "position": "M" },
+      { "name": "Elena Dhont", "aliases": ["Dhont"], "position": "M" },
+      { "name": "Hannah Eurlings", "aliases": ["Eurlings"], "position": "A" },
+      { "name": "Tessa Wullaert", "aliases": ["Wullaert"], "position": "A" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Women%27s_Euro_2022_Group_D"
+    ],
+    "tags": ["red-flames", "vrouwen"]
+  },
+  {
+    "title": "Portugal – België, groepsfase EK vrouwen 2025 (1-2)",
+    "team": "België",
+    "players": [
+      { "name": "Lisa Lichtfus", "aliases": ["Lichtfus"], "position": "K" },
+      { "name": "Amber Tysiak", "aliases": ["Tysiak"], "position": "V" },
+      { "name": "Sari Kees", "aliases": ["Kees"], "position": "V" },
+      { "name": "Jill Janssens", "aliases": ["Janssens"], "position": "V" },
+      { "name": "Janice Cayman", "aliases": ["Cayman"], "position": "M" },
+      { "name": "Laura Deloose", "aliases": ["Deloose"], "position": "M" },
+      { "name": "Mariam Toloba", "aliases": ["Toloba"], "position": "M" },
+      { "name": "Justine Vanhaevermaet", "aliases": ["Vanhaevermaet"], "position": "M" },
+      { "name": "Jarne Teulings", "aliases": ["Teulings"], "position": "M" },
+      { "name": "Tessa Wullaert", "aliases": ["Wullaert"], "position": "A" },
+      { "name": "Jassina Blom", "aliases": ["Blom"], "position": "A" }
+    ],
+    "difficulty": 4,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Women%27s_Euro_2025_Group_B"
+    ],
+    "tags": ["red-flames", "vrouwen"]
+  },
+  {
+    "title": "Bekerfinale 2017: Oostende – Zulte Waregem (3-3, 2-4 n.s.)",
+    "team": "Zulte Waregem",
+    "players": [
+      { "name": "Sammy Bossut", "aliases": ["Bossut"], "position": "K" },
+      { "name": "Henrik Dalsgaard", "aliases": ["Dalsgaard"], "position": "V" },
+      { "name": "Timothy Derijck", "aliases": ["Derijck", "Derijk"], "position": "V" },
+      { "name": "Marvin Baudry", "aliases": ["Baudry"], "position": "V" },
+      { "name": "Brian Hämäläinen", "aliases": ["Hämäläinen", "Hamalainen"], "position": "V" },
+      { "name": "Lukas Lerager", "aliases": ["Lerager"], "position": "M" },
+      { "name": "Christophe Lepoint", "aliases": ["Lepoint"], "position": "M" },
+      { "name": "Soualiho Meïté", "aliases": ["Meïté", "Meite"], "position": "M" },
+      { "name": "Alessandro Cordaro", "aliases": ["Cordaro"], "position": "A" },
+      { "name": "Mbaye Leye", "aliases": ["Leye"], "position": "A" },
+      { "name": "Onur Kaya", "aliases": ["Kaya"], "position": "A" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2017_Belgian_Cup_final"
+    ],
+    "tags": ["beker-van-belgie", "belgie"]
+  },
+  {
+    "title": "Bekerfinale 2014: Lokeren – Zulte Waregem (1-0)",
+    "team": "Lokeren",
+    "players": [
+      { "name": "Boubacar Barry", "aliases": ["Barry", "Copa"], "position": "K" },
+      { "name": "Georgios Galitsios", "aliases": ["Galitsios"], "position": "V" },
+      { "name": "Mijat Marić", "aliases": ["Marić", "Maric"], "position": "V" },
+      { "name": "Alexander Scholz", "aliases": ["Scholz"], "position": "V" },
+      { "name": "Denis Odoi", "aliases": ["Odoi"], "position": "V" },
+      { "name": "Nill De Pauw", "aliases": ["De Pauw", "Depauw"], "position": "M" },
+      { "name": "Koen Persoons", "aliases": ["Persoons"], "position": "M" },
+      { "name": "Hans Vanaken", "aliases": ["Vanaken"], "position": "M" },
+      { "name": "Killian Overmeire", "aliases": ["Overmeire"], "position": "M" },
+      { "name": "Junior Dutra", "aliases": ["Dutra"], "position": "A" },
+      { "name": "Hamdi Harbaoui", "aliases": ["Harbaoui"], "position": "A" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_Belgian_Cup_final"
+    ],
+    "tags": ["beker-van-belgie", "belgie"]
+  },
+  {
+    "title": "Bekerfinale 2013: Cercle Brugge – Genk (0-2)",
+    "team": "Cercle Brugge",
+    "players": [
+      { "name": "Bram Verbist", "aliases": ["Verbist"], "position": "K" },
+      { "name": "Hans Cornelis", "aliases": ["Cornelis"], "position": "V" },
+      { "name": "Stef Wils", "aliases": ["Wils"], "position": "V" },
+      { "name": "Gregory Mertens", "aliases": ["Mertens"], "position": "V" },
+      { "name": "Kristof D'haene", "aliases": ["D'haene", "Dhaene"], "position": "V" },
+      { "name": "Arnar Viðarsson", "aliases": ["Viðarsson", "Vidarsson", "Arnar Vidarsson"], "position": "V" },
+      { "name": "Tim Smolders", "aliases": ["Smolders"], "position": "M" },
+      { "name": "William Carvalho", "aliases": ["Carvalho", "William"], "position": "M" },
+      { "name": "Frederik Boi", "aliases": ["Boi"], "position": "M" },
+      { "name": "Michael Uchebo", "aliases": ["Uchebo"], "position": "A" },
+      { "name": "Rudy", "aliases": ["Rudy"], "position": "A" }
+    ],
+    "difficulty": 5,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2013_Belgian_Cup_final",
+      "https://www.voetbalkrant.com/nieuws/2021-04-24/retro--2013-de-voorlopig-laatste-bekertriomf-van-krc-genk"
+    ],
+    "tags": ["beker-van-belgie", "belgie"]
+  },
+  {
+    "title": "Bekerfinale 2012: Lokeren – Kortrijk (1-0)",
+    "team": "KV Kortrijk",
+    "players": [
+      { "name": "Darren Keet", "aliases": ["Keet"], "position": "K" },
+      { "name": "Baptiste Martin", "aliases": ["Martin"], "position": "V" },
+      { "name": "Ervin Zukanović", "aliases": ["Zukanović", "Zukanovic"], "position": "V" },
+      { "name": "Brecht Capon", "aliases": ["Capon"], "position": "V" },
+      { "name": "Mustapha Oussalah", "aliases": ["Oussalah"], "position": "V" },
+      { "name": "Nebojša Pavlović", "aliases": ["Pavlović", "Pavlovic"], "position": "M" },
+      { "name": "Gertjan De Mets", "aliases": ["De Mets", "Demets"], "position": "M" },
+      { "name": "Ernest Nfor", "aliases": ["Nfor"], "position": "M" },
+      { "name": "Mohamed Messoudi", "aliases": ["Messoudi"], "position": "A" },
+      { "name": "Pablo Chavarría", "aliases": ["Chavarría", "Chavarria"], "position": "A" },
+      { "name": "Dalibor Veselinović", "aliases": ["Veselinović", "Veselinovic"], "position": "A" }
+    ],
+    "difficulty": 5,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2012_Belgian_Cup_final"
+    ],
+    "tags": ["beker-van-belgie", "belgie"]
+  },
+  {
+    "title": "Bekerfinale 2011: Westerlo – Standard (0-2)",
+    "team": "Standard Luik",
+    "players": [
+      { "name": "Sinan Bolat", "aliases": ["Bolat"], "position": "K" },
+      { "name": "Daniel Opare", "aliases": ["Opare"], "position": "V" },
+      { "name": "Eliaquim Mangala", "aliases": ["Mangala"], "position": "V" },
+      { "name": "Kanu", "aliases": ["Kanu"], "position": "V" },
+      { "name": "Réginal Goreux", "aliases": ["Goreux", "Reginal Goreux"], "position": "V" },
+      { "name": "Abdelfettah Boukhriss", "aliases": ["Boukhriss"], "position": "M" },
+      { "name": "Steven Defour", "aliases": ["Defour"], "position": "M" },
+      { "name": "Axel Witsel", "aliases": ["Witsel"], "position": "M" },
+      { "name": "Pape Abdou Camara", "aliases": ["Camara"], "position": "M" },
+      { "name": "Jelle Van Damme", "aliases": ["Van Damme", "Vandamme"], "position": "M" },
+      { "name": "Mohammed Tchité", "aliases": ["Tchité", "Tchite"], "position": "A" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2011_Belgian_Cup_final"
+    ],
+    "tags": ["beker-van-belgie", "belgie", "standard"]
+  },
+  {
+    "title": "Bekerfinale 2010: Gent – Cercle Brugge (3-0)",
+    "team": "KAA Gent",
+    "players": [
+      { "name": "Bojan Jorgačević", "aliases": ["Jorgačević", "Jorgacevic"], "position": "K" },
+      { "name": "Roberto Rosales", "aliases": ["Rosales"], "position": "V" },
+      { "name": "Marko Šuler", "aliases": ["Šuler", "Suler"], "position": "V" },
+      { "name": "Stef Wils", "aliases": ["Wils"], "position": "V" },
+      { "name": "Kenny Thompson", "aliases": ["Thompson"], "position": "V" },
+      { "name": "Bernd Thijs", "aliases": ["Thijs"], "position": "M" },
+      { "name": "Christophe Lepoint", "aliases": ["Lepoint"], "position": "M" },
+      { "name": "Yassine El Ghanassy", "aliases": ["El Ghanassy", "Ghanassy"], "position": "M" },
+      { "name": "Randall Azofeifa", "aliases": ["Azofeifa"], "position": "M" },
+      { "name": "Elimane Coulibaly", "aliases": ["Coulibaly"], "position": "A" },
+      { "name": "Mbaye Leye", "aliases": ["Leye"], "position": "A" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010_Belgian_Cup_final",
+      "https://www.uefa.com/news/0254-0d7cd632fac2-1bf9b8c3b0f9-1000--gent-grasp-hold-of-belgian-cup/"
+    ],
+    "tags": ["beker-van-belgie", "belgie"]
+  },
+  {
+    "title": "Bekerfinale 2009: Genk – KV Mechelen (2-0)",
+    "team": "KV Mechelen",
+    "players": [
+      { "name": "Olivier Renard", "aliases": ["Renard"], "position": "K" },
+      { "name": "Xavier Chen", "aliases": ["Chen"], "position": "V" },
+      { "name": "Jonas Ivens", "aliases": ["Ivens"], "position": "V" },
+      { "name": "Jeroen Mellemans", "aliases": ["Mellemans"], "position": "V" },
+      { "name": "Nana Asare", "aliases": ["Asare"], "position": "V" },
+      { "name": "Joachim Mununga", "aliases": ["Mununga"], "position": "M" },
+      { "name": "Wouter Vrancken", "aliases": ["Vrancken"], "position": "M" },
+      { "name": "Koen Persoons", "aliases": ["Persoons"], "position": "M" },
+      { "name": "Kristof Imschoot", "aliases": ["Imschoot"], "position": "M" },
+      { "name": "Julien Gorius", "aliases": ["Gorius"], "position": "A" },
+      { "name": "Bjorn Vleminckx", "aliases": ["Vleminckx"], "position": "A" }
+    ],
+    "difficulty": 4,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2009_Belgian_Cup_final"
+    ],
+    "tags": ["beker-van-belgie", "belgie"]
+  },
+  {
+    "title": "Bekerfinale 2007: Club Brugge – Standard (1-0)",
+    "team": "Club Brugge",
+    "players": [
+      { "name": "Stijn Stijnen", "aliases": ["Stijnen"], "position": "K" },
+      { "name": "Brian Priske", "aliases": ["Priske"], "position": "V" },
+      { "name": "Birger Maertens", "aliases": ["Maertens"], "position": "V" },
+      { "name": "Joos Valgaeren", "aliases": ["Valgaeren"], "position": "V" },
+      { "name": "Michael Klukowski", "aliases": ["Klukowski"], "position": "V" },
+      { "name": "Gaëtan Englebert", "aliases": ["Englebert", "Gaetan Englebert"], "position": "M" },
+      { "name": "Philippe Clement", "aliases": ["Clement"], "position": "M" },
+      { "name": "Jonathan Blondel", "aliases": ["Blondel"], "position": "M" },
+      { "name": "Ivan Leko", "aliases": ["Leko"], "position": "M" },
+      { "name": "Manasseh Ishiaku", "aliases": ["Ishiaku"], "position": "A" },
+      { "name": "Boško Balaban", "aliases": ["Balaban", "Bosko Balaban"], "position": "A" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Belgian_Cup_final"
+    ],
+    "tags": ["beker-van-belgie", "belgie", "club-brugge", "stijnen"]
+  },
+  {
+    "title": "Bekerfinale 2005: Club Brugge – Germinal Beerschot (1-2)",
+    "team": "Club Brugge",
+    "players": [
+      { "name": "Tomislav Butina", "aliases": ["Butina"], "position": "K" },
+      { "name": "Hans Cornelis", "aliases": ["Cornelis"], "position": "V" },
+      { "name": "Birger Maertens", "aliases": ["Maertens"], "position": "V" },
+      { "name": "Philippe Clement", "aliases": ["Clement"], "position": "V" },
+      { "name": "Michael Klukowski", "aliases": ["Klukowski"], "position": "V" },
+      { "name": "Gaëtan Englebert", "aliases": ["Englebert", "Gaetan Englebert"], "position": "M" },
+      { "name": "Timmy Simons", "aliases": ["Simons"], "position": "M" },
+      { "name": "Nastja Čeh", "aliases": ["Čeh", "Ceh"], "position": "M" },
+      { "name": "Gert Verheyen", "aliases": ["Verheyen"], "position": "A" },
+      { "name": "Rune Lange", "aliases": ["Lange"], "position": "A" },
+      { "name": "Manasseh Ishiaku", "aliases": ["Ishiaku"], "position": "A" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_Belgian_Cup_final"
+    ],
+    "tags": ["beker-van-belgie", "belgie", "club-brugge"]
+  },
+  {
+    "title": "Bekerfinale 2004: Beveren – Club Brugge (2-4)",
+    "team": "KSK Beveren",
+    "players": [
+      { "name": "Boubacar Barry", "aliases": ["Barry", "Copa"], "position": "K" },
+      { "name": "Arthur Boka", "aliases": ["Boka"], "position": "V" },
+      { "name": "Igors Stepanovs", "aliases": ["Stepanovs"], "position": "V" },
+      { "name": "Emmanuel Eboué", "aliases": ["Eboué", "Eboue"], "position": "V" },
+      { "name": "Igor Lolo", "aliases": ["Lolo"], "position": "V" },
+      { "name": "Seydou Badjan Kanté", "aliases": ["Kanté", "Kante"], "position": "M" },
+      { "name": "Armand Mahan", "aliases": ["Mahan"], "position": "M" },
+      { "name": "Marco Né", "aliases": ["Né", "Ne"], "position": "M" },
+      { "name": "Romaric", "aliases": ["Romaric"], "position": "M" },
+      { "name": "Abdoulaye Djire", "aliases": ["Djire"], "position": "A" },
+      { "name": "Moussa Sanogo", "aliases": ["Sanogo"], "position": "A" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Belgian_Cup_final"
+    ],
+    "tags": ["beker-van-belgie", "belgie"]
+  },
+  {
+    "title": "Bekerfinale 2002: Club Brugge – Mouscron (3-1)",
+    "team": "Club Brugge",
+    "players": [
+      { "name": "Dany Verlinden", "aliases": ["Verlinden"], "position": "K" },
+      { "name": "Hans Cornelis", "aliases": ["Cornelis"], "position": "V" },
+      { "name": "Birger Maertens", "aliases": ["Maertens"], "position": "V" },
+      { "name": "Philippe Clement", "aliases": ["Clement"], "position": "V" },
+      { "name": "Peter Van Der Heyden", "aliases": ["Van der Heyden", "Vanderheyden"], "position": "V" },
+      { "name": "Gaëtan Englebert", "aliases": ["Englebert", "Gaetan Englebert"], "position": "M" },
+      { "name": "Timmy Simons", "aliases": ["Simons"], "position": "M" },
+      { "name": "Sandy Martens", "aliases": ["Sandy"], "position": "M" },
+      { "name": "Gert Verheyen", "aliases": ["Verheyen"], "position": "A" },
+      { "name": "Rune Lange", "aliases": ["Lange"], "position": "A" },
+      { "name": "Andrés Mendoza", "aliases": ["Mendoza", "Andres Mendoza"], "position": "A" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Belgian_Cup_final"
+    ],
+    "tags": ["beker-van-belgie", "belgie", "club-brugge"]
+  },
+  {
+    "title": "Bekerfinale 2000: Genk – Standard (4-1)",
+    "team": "KRC Genk",
+    "players": [
+      { "name": "István Brockhauser", "aliases": ["Brockhauser", "Istvan Brockhauser"], "position": "K" },
+      { "name": "Wilfried Delbroek", "aliases": ["Delbroek"], "position": "V" },
+      { "name": "Daniel Kimoni", "aliases": ["Kimoni"], "position": "V" },
+      { "name": "Marc Vangronsveld", "aliases": ["Vangronsveld"], "position": "V" },
+      { "name": "Marc Hendrikx", "aliases": ["Hendrikx"], "position": "V" },
+      { "name": "Mike Origi", "aliases": ["Origi"], "position": "M" },
+      { "name": "Þórður Guðjónsson", "aliases": ["Guðjónsson", "Gudjonsson", "Thordur Gudjonsson"], "position": "M" },
+      { "name": "Besnik Hasi", "aliases": ["Hasi"], "position": "M" },
+      { "name": "Josip Skoko", "aliases": ["Skoko"], "position": "M" },
+      { "name": "Koen Daerden", "aliases": ["Daerden"], "position": "M" },
+      { "name": "Zoran Ban", "aliases": ["Ban"], "position": "A" }
+    ],
+    "difficulty": 4,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2000_Belgian_Cup_final"
+    ],
+    "tags": ["beker-van-belgie", "belgie", "genk"]
+  },
+  {
+    "title": "Bekerfinale 1998: Genk – Club Brugge (4-0)",
+    "team": "Club Brugge",
+    "players": [
+      { "name": "Dany Verlinden", "aliases": ["Verlinden"], "position": "K" },
+      { "name": "Lorenzo Staelens", "aliases": ["Staelens"], "position": "V" },
+      { "name": "Tjörven De Brul", "aliases": ["De Brul", "Debrul", "Tjorven De Brul"], "position": "V" },
+      { "name": "Milan Lešnjak", "aliases": ["Lešnjak", "Lesnjak"], "position": "V" },
+      { "name": "Aleksandar Ilić", "aliases": ["Ilić", "Ilic"], "position": "V" },
+      { "name": "Eric Addo", "aliases": ["Addo"], "position": "M" },
+      { "name": "Franky Van der Elst", "aliases": ["Van der Elst", "Vanderelst"], "position": "M" },
+      { "name": "Khalilou Fadiga", "aliases": ["Fadiga"], "position": "M" },
+      { "name": "Gert Verheyen", "aliases": ["Verheyen"], "position": "A" },
+      { "name": "Darko Anić", "aliases": ["Anić", "Anic"], "position": "A" },
+      { "name": "Edgaras Jankauskas", "aliases": ["Jankauskas"], "position": "A" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1998_Belgian_Cup_final"
+    ],
+    "tags": ["beker-van-belgie", "belgie", "club-brugge"]
+  },
+  {
+    "title": "Bekerfinale 1996: Club Brugge – Cercle Brugge (2-1)",
+    "team": "Club Brugge",
+    "players": [
+      { "name": "Dany Verlinden", "aliases": ["Verlinden"], "position": "K" },
+      { "name": "Gunter Verjans", "aliases": ["Verjans"], "position": "V" },
+      { "name": "Dirk Medved", "aliases": ["Medved"], "position": "V" },
+      { "name": "Pascal Renier", "aliases": ["Renier"], "position": "V" },
+      { "name": "Vital Borkelmans", "aliases": ["Borkelmans"], "position": "V" },
+      { "name": "Sven Vermant", "aliases": ["Vermant"], "position": "M" },
+      { "name": "Franky Van der Elst", "aliases": ["Van der Elst", "Vanderelst"], "position": "M" },
+      { "name": "Lorenzo Staelens", "aliases": ["Staelens"], "position": "M" },
+      { "name": "Gert Claessens", "aliases": ["Claessens"], "position": "M" },
+      { "name": "Gert Verheyen", "aliases": ["Verheyen"], "position": "A" },
+      { "name": "Mario Stanić", "aliases": ["Stanić", "Stanic"], "position": "A" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1996_Belgian_Cup_final"
+    ],
+    "tags": ["beker-van-belgie", "belgie", "club-brugge"]
+  },
+  {
+    "title": "Bekerfinale 1995: Club Brugge – Germinal Ekeren (3-1)",
+    "team": "Germinal Ekeren",
+    "players": [
+      { "name": "Philippe Vande Walle", "aliases": ["Vande Walle", "Vandewalle"], "position": "K" },
+      { "name": "Rudy Janssens", "aliases": ["Janssens"], "position": "V" },
+      { "name": "Mike Verstraeten", "aliases": ["Verstraeten"], "position": "V" },
+      { "name": "Ervin Kovács", "aliases": ["Kovács", "Kovacs"], "position": "V" },
+      { "name": "Didier Dheedene", "aliases": ["Dheedene"], "position": "V" },
+      { "name": "Nick Descamps", "aliases": ["Descamps"], "position": "V" },
+      { "name": "Gunther Hofmans", "aliases": ["Hofmans"], "position": "M" },
+      { "name": "Karim M'Ghoghi", "aliases": ["M'Ghoghi", "Mghoghi"], "position": "M" },
+      { "name": "Simon Tahamata", "aliases": ["Tahamata"], "position": "M" },
+      { "name": "Jean-Marie Abeels", "aliases": ["Abeels"], "position": "A" },
+      { "name": "Tomasz Radzinski", "aliases": ["Radzinski"], "position": "A" }
+    ],
+    "difficulty": 5,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1995_Belgian_Cup_final"
+    ],
+    "tags": ["beker-van-belgie", "belgie"]
+  },
+  {
+    "title": "Bekerfinale 1994: Anderlecht – Club Brugge (2-0)",
+    "team": "Anderlecht",
+    "players": [
+      { "name": "Filip De Wilde", "aliases": ["De Wilde", "Dewilde"], "position": "K" },
+      { "name": "Philip Haagdoren", "aliases": ["Haagdoren"], "position": "V" },
+      { "name": "Graeme Rutjes", "aliases": ["Rutjes"], "position": "V" },
+      { "name": "Philippe Albert", "aliases": ["Albert"], "position": "V" },
+      { "name": "Michel De Wolf", "aliases": ["De Wolf", "Dewolf"], "position": "V" },
+      { "name": "Marc Emmers", "aliases": ["Emmers"], "position": "M" },
+      { "name": "Bruno Versavel", "aliases": ["Versavel"], "position": "M" },
+      { "name": "Johan Walem", "aliases": ["Walem"], "position": "M" },
+      { "name": "Danny Boffin", "aliases": ["Boffin"], "position": "M" },
+      { "name": "John Bosman", "aliases": ["Bosman"], "position": "A" },
+      { "name": "Luc Nilis", "aliases": ["Nilis"], "position": "A" }
+    ],
+    "difficulty": 4,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_Belgian_Cup_final"
+    ],
+    "tags": ["beker-van-belgie", "belgie", "anderlecht"]
+  },
+  {
+    "title": "Bekerfinale 1997: Germinal Ekeren – Anderlecht (4-2 n.v.)",
+    "team": "Anderlecht",
+    "players": [
+      { "name": "Geert De Vlieger", "aliases": ["De Vlieger", "Devlieger"], "position": "K" },
+      { "name": "Olivier Doll", "aliases": ["Doll"], "position": "V" },
+      { "name": "Suvad Katana", "aliases": ["Katana"], "position": "V" },
+      { "name": "Samuel Johnson", "aliases": ["Johnson"], "position": "V" },
+      { "name": "Celestine Babayaro", "aliases": ["Babayaro"], "position": "V" },
+      { "name": "Danny Boffin", "aliases": ["Boffin"], "position": "M" },
+      { "name": "Pär Zetterberg", "aliases": ["Zetterberg", "Par Zetterberg"], "position": "M" },
+      { "name": "Johan Walem", "aliases": ["Walem"], "position": "M" },
+      { "name": "Tibor Selymes", "aliases": ["Selymes"], "position": "M" },
+      { "name": "Oleg Iachtchouk", "aliases": ["Iachtchouk", "Yachtchouk", "Iachtchuk"], "position": "A" },
+      { "name": "Bruno Versavel", "aliases": ["Versavel"], "position": "A" }
+    ],
+    "difficulty": 4,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1997_Belgian_Cup_final"
+    ],
+    "tags": ["beker-van-belgie", "belgie", "anderlecht"]
+  },
+  {
+    "title": "Bekerfinale 2001: Westerlo – Lommel (1-0)",
+    "team": "KVC Westerlo",
+    "players": [
+      { "name": "Bart Deelkens", "aliases": ["Deelkens"], "position": "K" },
+      { "name": "Sidney Lammens", "aliases": ["Lammens"], "position": "V" },
+      { "name": "Sadio Ba", "aliases": ["Ba"], "position": "V" },
+      { "name": "Frank Machiels", "aliases": ["Machiels"], "position": "V" },
+      { "name": "Björn De Coninck", "aliases": ["De Coninck", "Deconinck", "Bjorn De Coninck"], "position": "V" },
+      { "name": "Marc Schaessens", "aliases": ["Schaessens"], "position": "M" },
+      { "name": "Rudy Janssens", "aliases": ["Janssens"], "position": "M" },
+      { "name": "Bart Willemsen", "aliases": ["Willemsen"], "position": "M" },
+      { "name": "Lukáš Zelenka", "aliases": ["Zelenka", "Lukas Zelenka"], "position": "M" },
+      { "name": "Jef Delen", "aliases": ["Delen"], "position": "M" },
+      { "name": "Vedran Pelić", "aliases": ["Pelić", "Pelic"], "position": "A" }
+    ],
+    "difficulty": 5,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_Belgian_Cup_final"
+    ],
+    "tags": ["beker-van-belgie", "belgie"]
+  },
+  {
+    "title": "Bekerfinale 2003: La Louvière – Sint-Truiden (3-1)",
+    "team": "RAA Louviéroise",
+    "players": [
+      { "name": "Jan Van Steenberghe", "aliases": ["Van Steenberghe", "Vansteenberghe"], "position": "K" },
+      { "name": "Didier Ernst", "aliases": ["Ernst"], "position": "V" },
+      { "name": "Thierry Siquet", "aliases": ["Siquet"], "position": "V" },
+      { "name": "Domenico Olivieri", "aliases": ["Olivieri"], "position": "V" },
+      { "name": "Michael Klukowski", "aliases": ["Klukowski"], "position": "V" },
+      { "name": "Davy Cooreman", "aliases": ["Cooreman"], "position": "M" },
+      { "name": "Georges Arts", "aliases": ["Arts"], "position": "M" },
+      { "name": "Alan Haydock", "aliases": ["Haydock"], "position": "M" },
+      { "name": "Rachid Belabed", "aliases": ["Belabed"], "position": "M" },
+      { "name": "Peter Odemwingie", "aliases": ["Odemwingie"], "position": "A" },
+      { "name": "Manasseh Ishiaku", "aliases": ["Ishiaku"], "position": "A" }
+    ],
+    "difficulty": 5,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_Belgian_Cup_final"
+    ],
+    "tags": ["beker-van-belgie", "belgie"]
+  },
+  {
+    "title": "Anderlecht – Bayern München, terugmatch Europese Supercup 1976 (4-1)",
+    "team": "Anderlecht",
+    "players": [
+      { "name": "Jan Ruiter", "aliases": ["Ruiter"], "position": "K" },
+      { "name": "Hugo Broos", "aliases": ["Broos"], "position": "V" },
+      { "name": "Erwin Vandendaele", "aliases": ["Vandendaele", "Van den Daele", "Vandendale"], "position": "V" },
+      { "name": "Jean Dockx", "aliases": ["Dockx"], "position": "V" },
+      { "name": "Arie Haan", "aliases": ["Haan"], "position": "M" },
+      { "name": "Franky Vercauteren", "aliases": ["Vercauteren"], "position": "M" },
+      { "name": "Ludo Coeck", "aliases": ["Coeck"], "position": "M" },
+      { "name": "Peter Ressel", "aliases": ["Ressel"], "position": "M" },
+      { "name": "François Van der Elst", "aliases": ["Van der Elst", "Vanderelst", "Francois Van der Elst"], "position": "A" },
+      { "name": "Duncan McKenzie", "aliases": ["McKenzie", "Mckenzie"], "position": "A" },
+      { "name": "Rob Rensenbrink", "aliases": ["Rensenbrink", "Robbie Rensenbrink"], "position": "A" }
+    ],
+    "difficulty": 4,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_European_Super_Cup",
+      "https://datencenter.dfb.de/datencenter/supercup/1976/0/rsc-anderlecht-bayern-muenchen-2206359"
+    ],
+    "tags": ["anderlecht", "belgie", "legende"]
+  },
+  {
+    "title": "Anderlecht – Liverpool, heenmatch Europese Supercup 1978 (3-1)",
+    "team": "Anderlecht",
+    "players": [
+      { "name": "Nico de Bree", "aliases": ["De Bree", "Debree"], "position": "K" },
+      { "name": "François Van der Elst", "aliases": ["Van der Elst", "Vanderelst", "Francois Van der Elst"], "position": "V" },
+      { "name": "Hugo Broos", "aliases": ["Broos"], "position": "V" },
+      { "name": "Johnny Dusbaba", "aliases": ["Dusbaba"], "position": "V" },
+      { "name": "Jean Thissen", "aliases": ["Thissen"], "position": "V" },
+      { "name": "Franky Vercauteren", "aliases": ["Vercauteren"], "position": "M" },
+      { "name": "Benny Nielsen", "aliases": ["Nielsen"], "position": "M" },
+      { "name": "Arie Haan", "aliases": ["Haan"], "position": "M" },
+      { "name": "Ludo Coeck", "aliases": ["Coeck"], "position": "M" },
+      { "name": "Ruud Geels", "aliases": ["Geels"], "position": "A" },
+      { "name": "Rob Rensenbrink", "aliases": ["Rensenbrink", "Robbie Rensenbrink"], "position": "A" }
+    ],
+    "difficulty": 4,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978_European_Super_Cup"
+    ],
+    "tags": ["anderlecht", "belgie", "legende"]
+  },
+  {
+    "title": "Benfica – Anderlecht, terugmatch finale UEFA Cup 1983 (1-1)",
+    "team": "Anderlecht",
+    "players": [
+      { "name": "Jacky Munaron", "aliases": ["Munaron"], "position": "K" },
+      { "name": "Luka Peruzović", "aliases": ["Peruzović", "Peruzovic"], "position": "V" },
+      { "name": "Per Frimann", "aliases": ["Frimann"], "position": "V" },
+      { "name": "Juan Lozano", "aliases": ["Lozano"], "position": "V" },
+      { "name": "Michel De Groote", "aliases": ["De Groote", "Degroote"], "position": "V" },
+      { "name": "Franky Vercauteren", "aliases": ["Vercauteren"], "position": "M" },
+      { "name": "Morten Olsen", "aliases": ["Olsen"], "position": "M" },
+      { "name": "Walter De Greef", "aliases": ["De Greef", "Degreef"], "position": "M" },
+      { "name": "Ludo Coeck", "aliases": ["Coeck"], "position": "M" },
+      { "name": "Erwin Vandenbergh", "aliases": ["Vandenbergh"], "position": "A" },
+      { "name": "Hugo Broos", "aliases": ["Broos"], "position": "A" }
+    ],
+    "difficulty": 4,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1983_UEFA_Cup_final"
+    ],
+    "tags": ["anderlecht", "belgie", "legende"]
+  },
+  {
+    "title": "Anderlecht – Tottenham Hotspur, heenmatch finale UEFA Cup 1984 (1-1)",
+    "team": "Anderlecht",
+    "players": [
+      { "name": "Jacky Munaron", "aliases": ["Munaron"], "position": "K" },
+      { "name": "Georges Grün", "aliases": ["Grün", "Grun", "Georges Grun"], "position": "V" },
+      { "name": "Walter De Greef", "aliases": ["De Greef", "Degreef"], "position": "V" },
+      { "name": "Morten Olsen", "aliases": ["Olsen"], "position": "V" },
+      { "name": "Michel De Groote", "aliases": ["De Groote", "Degroote"], "position": "V" },
+      { "name": "Wim Hofkens", "aliases": ["Hofkens"], "position": "M" },
+      { "name": "Enzo Scifo", "aliases": ["Scifo"], "position": "M" },
+      { "name": "René Vandereycken", "aliases": ["Vandereycken", "Rene Vandereycken"], "position": "M" },
+      { "name": "Kenneth Brylle", "aliases": ["Brylle"], "position": "A" },
+      { "name": "Erwin Vandenbergh", "aliases": ["Vandenbergh"], "position": "A" },
+      { "name": "Alexandre Czerniatynski", "aliases": ["Czerniatynski", "Czerniatinski"], "position": "A" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1984_UEFA_Cup_final"
+    ],
+    "tags": ["anderlecht", "belgie", "legende"]
+  },
+  {
+    "title": "KV Mechelen – PSV, heenmatch Europese Supercup 1988 (3-0)",
+    "team": "KV Mechelen",
+    "players": [
+      { "name": "Michel Preud'homme", "aliases": ["Preud'homme", "Preudhomme", "Preud homme"], "position": "K" },
+      { "name": "Koen Sanders", "aliases": ["Sanders"], "position": "V" },
+      { "name": "Marc Emmers", "aliases": ["Emmers"], "position": "V" },
+      { "name": "Graeme Rutjes", "aliases": ["Rutjes"], "position": "V" },
+      { "name": "Bruno Versavel", "aliases": ["Versavel"], "position": "V" },
+      { "name": "Wim Hofkens", "aliases": ["Hofkens"], "position": "M" },
+      { "name": "Erwin Koeman", "aliases": ["Koeman"], "position": "M" },
+      { "name": "Pascal De Wilde", "aliases": ["De Wilde", "Dewilde"], "position": "M" },
+      { "name": "Paul De Mesmaeker", "aliases": ["De Mesmaeker", "Demesmaeker"], "position": "A" },
+      { "name": "John Bosman", "aliases": ["Bosman"], "position": "A" },
+      { "name": "Piet den Boer", "aliases": ["Den Boer", "Denboer"], "position": "A" }
+    ],
+    "difficulty": 4,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_European_Super_Cup"
+    ],
+    "tags": ["belgie", "legende"]
+  },
+  {
+    "title": "Bekerfinale 2006: Zulte Waregem – Mouscron (2-1)",
+    "team": "Zulte Waregem",
+    "players": [
+      { "name": "Pieter Merlier", "aliases": ["Merlier"], "position": "K" },
+      { "name": "Stijn Minne", "aliases": ["Minne"], "position": "V" },
+      { "name": "Tjörven De Brul", "aliases": ["De Brul", "Debrul", "Tjorven De Brul"], "position": "V" },
+      { "name": "Stefan Leleu", "aliases": ["Leleu"], "position": "V" },
+      { "name": "Frédéric Dupré", "aliases": ["Dupré", "Dupre"], "position": "V" },
+      { "name": "Matthieu Verschuere", "aliases": ["Verschuere"], "position": "M" },
+      { "name": "Ludwin Van Nieuwenhuyze", "aliases": ["Van Nieuwenhuyze", "Vannieuwenhuyze"], "position": "M" },
+      { "name": "Tony Sergeant", "aliases": ["Sergeant"], "position": "M" },
+      { "name": "Stijn Meert", "aliases": ["Meert"], "position": "M" },
+      { "name": "Tim Matthys", "aliases": ["Matthys"], "position": "A" },
+      { "name": "Ibrahim Salou", "aliases": ["Salou"], "position": "A" }
+    ],
+    "difficulty": 5,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_Belgian_Cup_final"
+    ],
+    "tags": ["beker-van-belgie", "belgie"]
+  },
+  {
+    "title": "Argentinië – West-Duitsland, finale WK 1986 (3-2)",
+    "team": "Argentinië",
+    "players": [
+      { "name": "Nery Pumpido", "aliases": ["Pumpido"], "position": "K" },
+      { "name": "José Luis Brown", "aliases": ["Brown", "Jose Luis Brown"], "position": "V" },
+      { "name": "José Luis Cuciuffo", "aliases": ["Cuciuffo", "Jose Luis Cuciuffo"], "position": "V" },
+      { "name": "Oscar Ruggeri", "aliases": ["Ruggeri"], "position": "V" },
+      { "name": "Ricardo Giusti", "aliases": ["Giusti"], "position": "V" },
+      { "name": "Julio Olarticoechea", "aliases": ["Olarticoechea"], "position": "V" },
+      { "name": "Sergio Batista", "aliases": ["Batista"], "position": "M" },
+      { "name": "Jorge Burruchaga", "aliases": ["Burruchaga"], "position": "M" },
+      { "name": "Héctor Enrique", "aliases": ["Enrique", "Hector Enrique"], "position": "M" },
+      { "name": "Diego Maradona", "aliases": ["Maradona"], "position": "A" },
+      { "name": "Jorge Valdano", "aliases": ["Valdano"], "position": "A" }
+    ],
+    "difficulty": 2,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_final"
+    ],
+    "tags": ["wk", "maradona"]
+  },
+  {
+    "title": "Brazilië – Italië, finale WK 1994 (0-0, 3-2 n.s.)",
+    "team": "Brazilië",
+    "players": [
+      { "name": "Cláudio Taffarel", "aliases": ["Taffarel", "Claudio Taffarel"], "position": "K" },
+      { "name": "Jorginho", "aliases": [], "position": "V" },
+      { "name": "Aldair", "aliases": [], "position": "V" },
+      { "name": "Márcio Santos", "aliases": ["Marcio Santos", "Santos"], "position": "V" },
+      { "name": "Branco", "aliases": [], "position": "V" },
+      { "name": "Mazinho", "aliases": [], "position": "M" },
+      { "name": "Mauro Silva", "aliases": ["Silva"], "position": "M" },
+      { "name": "Dunga", "aliases": [], "position": "M" },
+      { "name": "Zinho", "aliases": [], "position": "M" },
+      { "name": "Bebeto", "aliases": [], "position": "A" },
+      { "name": "Romário", "aliases": ["Romario"], "position": "A" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_final"
+    ],
+    "tags": ["wk"]
+  },
+  {
+    "title": "Argentinië – Nederland, finale WK 1978 (3-1 n.v.)",
+    "team": "Nederland",
+    "players": [
+      { "name": "Jan Jongbloed", "aliases": ["Jongbloed"], "position": "K" },
+      { "name": "Ruud Krol", "aliases": ["Krol"], "position": "V" },
+      { "name": "Wim Jansen", "aliases": ["Jansen"], "position": "V" },
+      { "name": "Ernie Brandts", "aliases": ["Brandts"], "position": "V" },
+      { "name": "Jan Poortvliet", "aliases": ["Poortvliet"], "position": "V" },
+      { "name": "Johan Neeskens", "aliases": ["Neeskens"], "position": "M" },
+      { "name": "Arie Haan", "aliases": ["Haan"], "position": "M" },
+      { "name": "Willy van de Kerkhof", "aliases": ["Willy"], "position": "M" },
+      { "name": "René van de Kerkhof", "aliases": ["René", "Rene"], "position": "A" },
+      { "name": "Johnny Rep", "aliases": ["Rep"], "position": "A" },
+      { "name": "Rob Rensenbrink", "aliases": ["Rensenbrink"], "position": "A" }
+    ],
+    "difficulty": 4,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978_FIFA_World_Cup_final"
+    ],
+    "tags": ["wk", "oranje"]
+  },
+  {
+    "title": "Denemarken – Duitsland, finale EK 1992 (2-0)",
+    "team": "Denemarken",
+    "players": [
+      { "name": "Peter Schmeichel", "aliases": ["Schmeichel"], "position": "K" },
+      { "name": "John Sivebæk", "aliases": ["Sivebaek", "Sivebæk"], "position": "V" },
+      { "name": "Lars Olsen", "aliases": ["Olsen"], "position": "V" },
+      { "name": "Torben Piechnik", "aliases": ["Piechnik"], "position": "V" },
+      { "name": "Kent Nielsen", "aliases": ["Nielsen"], "position": "V" },
+      { "name": "Kim Christofte", "aliases": ["Christofte"], "position": "V" },
+      { "name": "John Jensen", "aliases": ["Jensen"], "position": "M" },
+      { "name": "Kim Vilfort", "aliases": ["Vilfort"], "position": "M" },
+      { "name": "Henrik Larsen", "aliases": ["Larsen"], "position": "M" },
+      { "name": "Brian Laudrup", "aliases": ["Laudrup"], "position": "A" },
+      { "name": "Flemming Povlsen", "aliases": ["Povlsen"], "position": "A" }
+    ],
+    "difficulty": 4,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1992_final"
+    ],
+    "tags": ["curiosa"]
+  },
+  {
+    "title": "Portugal – Griekenland, finale EK 2004 (0-1)",
+    "team": "Griekenland",
+    "players": [
+      { "name": "Antonios Nikopolidis", "aliases": ["Nikopolidis"], "position": "K" },
+      { "name": "Giourkas Seitaridis", "aliases": ["Seitaridis"], "position": "V" },
+      { "name": "Michalis Kapsis", "aliases": ["Kapsis"], "position": "V" },
+      { "name": "Traianos Dellas", "aliases": ["Dellas"], "position": "V" },
+      { "name": "Takis Fyssas", "aliases": ["Fyssas"], "position": "V" },
+      { "name": "Kostas Katsouranis", "aliases": ["Katsouranis"], "position": "M" },
+      { "name": "Theodoros Zagorakis", "aliases": ["Zagorakis"], "position": "M" },
+      { "name": "Angelos Basinas", "aliases": ["Basinas"], "position": "M" },
+      { "name": "Angelos Charisteas", "aliases": ["Charisteas"], "position": "A" },
+      { "name": "Stelios Giannakopoulos", "aliases": ["Giannakopoulos"], "position": "A" },
+      { "name": "Zisis Vryzas", "aliases": ["Vryzas"], "position": "A" }
+    ],
+    "difficulty": 4,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final"
+    ],
+    "tags": ["curiosa"]
+  },
+  {
+    "title": "Tsjecho-Slowakije – West-Duitsland, finale EK 1976 (2-2, 5-3 n.s.)",
+    "team": "Tsjecho-Slowakije",
+    "players": [
+      { "name": "Ivo Viktor", "aliases": ["Viktor"], "position": "K" },
+      { "name": "Anton Ondruš", "aliases": ["Ondrus", "Ondruš"], "position": "V" },
+      { "name": "Ján Pivarník", "aliases": ["Pivarnik", "Pivarník"], "position": "V" },
+      { "name": "Koloman Gögh", "aliases": ["Gogh", "Gögh"], "position": "V" },
+      { "name": "Jozef Čapkovič", "aliases": ["Capkovic", "Čapkovič"], "position": "V" },
+      { "name": "Karol Dobiaš", "aliases": ["Dobias", "Dobiaš"], "position": "M" },
+      { "name": "Jozef Móder", "aliases": ["Moder", "Móder"], "position": "M" },
+      { "name": "Antonín Panenka", "aliases": ["Panenka"], "position": "M" },
+      { "name": "Marián Masný", "aliases": ["Masny", "Masný"], "position": "A" },
+      { "name": "Zdeněk Nehoda", "aliases": ["Nehoda"], "position": "A" },
+      { "name": "Ján Švehlík", "aliases": ["Svehlik", "Švehlík"], "position": "A" }
+    ],
+    "difficulty": 5,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1976_final"
+    ],
+    "tags": ["curiosa"]
+  },
+  {
+    "title": "Real Madrid – Valencia, finale Champions League 2000 (3-0)",
+    "team": "Valencia",
+    "players": [
+      { "name": "Santiago Cañizares", "aliases": ["Canizares", "Cañizares"], "position": "K" },
+      { "name": "Jocelyn Angloma", "aliases": ["Angloma"], "position": "V" },
+      { "name": "Miroslav Đukić", "aliases": ["Djukic", "Dukic", "Đukić"], "position": "V" },
+      { "name": "Mauricio Pellegrino", "aliases": ["Pellegrino"], "position": "V" },
+      { "name": "Gerardo", "aliases": ["Gerardo Garcia"], "position": "V" },
+      { "name": "Javier Farinós", "aliases": ["Farinos", "Farinós"], "position": "M" },
+      { "name": "Gaizka Mendieta", "aliases": ["Mendieta"], "position": "M" },
+      { "name": "Gerard López", "aliases": ["Gerard", "Gerard Lopez"], "position": "M" },
+      { "name": "Kily González", "aliases": ["Kily", "Kily Gonzalez", "Gonzalez"], "position": "M" },
+      { "name": "Miguel Ángel Angulo", "aliases": ["Angulo", "Miguel Angel Angulo"], "position": "A" },
+      { "name": "Claudio López", "aliases": ["Claudio", "Claudio Lopez"], "position": "A" }
+    ],
+    "difficulty": 4,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2000_UEFA_Champions_League_final"
+    ],
+    "tags": ["champions-league", "la-liga"]
+  },
+  {
+    "title": "Bayern München – Valencia, finale Champions League 2001 (1-1, 5-4 n.s.)",
+    "team": "Bayern München",
+    "players": [
+      { "name": "Oliver Kahn", "aliases": ["Kahn"], "position": "K" },
+      { "name": "Samuel Kuffour", "aliases": ["Kuffour"], "position": "V" },
+      { "name": "Patrik Andersson", "aliases": ["Andersson"], "position": "V" },
+      { "name": "Thomas Linke", "aliases": ["Linke"], "position": "V" },
+      { "name": "Willy Sagnol", "aliases": ["Sagnol"], "position": "V" },
+      { "name": "Bixente Lizarazu", "aliases": ["Lizarazu"], "position": "V" },
+      { "name": "Owen Hargreaves", "aliases": ["Hargreaves"], "position": "M" },
+      { "name": "Mehmet Scholl", "aliases": ["Scholl"], "position": "M" },
+      { "name": "Stefan Effenberg", "aliases": ["Effenberg"], "position": "M" },
+      { "name": "Hasan Salihamidžić", "aliases": ["Salihamidzic", "Salihamidžić", "Brazzo"], "position": "A" },
+      { "name": "Giovane Élber", "aliases": ["Elber", "Élber"], "position": "A" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_UEFA_Champions_League_final"
+    ],
+    "tags": ["champions-league", "bundesliga"]
+  },
+  {
+    "title": "Bayer Leverkusen – Real Madrid, finale Champions League 2002 (1-2)",
+    "team": "Real Madrid",
+    "players": [
+      { "name": "César", "aliases": ["Cesar"], "position": "K" },
+      { "name": "Míchel Salgado", "aliases": ["Salgado", "Michel Salgado"], "position": "V" },
+      { "name": "Fernando Hierro", "aliases": ["Hierro"], "position": "V" },
+      { "name": "Iván Helguera", "aliases": ["Helguera", "Ivan Helguera"], "position": "V" },
+      { "name": "Roberto Carlos", "aliases": [], "position": "V" },
+      { "name": "Claude Makélélé", "aliases": ["Makelele", "Makélélé"], "position": "M" },
+      { "name": "Luís Figo", "aliases": ["Figo", "Luis Figo"], "position": "M" },
+      { "name": "Santiago Solari", "aliases": ["Solari"], "position": "M" },
+      { "name": "Zinedine Zidane", "aliases": ["Zidane", "Zizou"], "position": "M" },
+      { "name": "Raúl", "aliases": ["Raul"], "position": "A" },
+      { "name": "Fernando Morientes", "aliases": ["Morientes"], "position": "A" }
+    ],
+    "difficulty": 2,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_UEFA_Champions_League_final"
+    ],
+    "tags": ["champions-league", "la-liga"]
+  },
+  {
+    "title": "Juventus – AC Milan, finale Champions League 2003 (0-0, 2-3 n.s.)",
+    "team": "Juventus",
+    "players": [
+      { "name": "Gianluigi Buffon", "aliases": ["Buffon", "Gigi Buffon"], "position": "K" },
+      { "name": "Lilian Thuram", "aliases": ["Thuram"], "position": "V" },
+      { "name": "Ciro Ferrara", "aliases": ["Ferrara"], "position": "V" },
+      { "name": "Igor Tudor", "aliases": ["Tudor"], "position": "V" },
+      { "name": "Paolo Montero", "aliases": ["Montero"], "position": "V" },
+      { "name": "Mauro Camoranesi", "aliases": ["Camoranesi"], "position": "M" },
+      { "name": "Alessio Tacchinardi", "aliases": ["Tacchinardi"], "position": "M" },
+      { "name": "Edgar Davids", "aliases": ["Davids"], "position": "M" },
+      { "name": "Gianluca Zambrotta", "aliases": ["Zambrotta"], "position": "M" },
+      { "name": "David Trezeguet", "aliases": ["Trezeguet"], "position": "A" },
+      { "name": "Alessandro Del Piero", "aliases": ["Del Piero", "Delpiero"], "position": "A" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_UEFA_Champions_League_final"
+    ],
+    "tags": ["champions-league", "serie-a"]
+  },
+  {
+    "title": "FC Barcelona – Arsenal, finale Champions League 2006 (2-1)",
+    "team": "Arsenal",
+    "players": [
+      { "name": "Jens Lehmann", "aliases": ["Lehmann"], "position": "K" },
+      { "name": "Emmanuel Eboué", "aliases": ["Eboue", "Eboué"], "position": "V" },
+      { "name": "Kolo Touré", "aliases": ["Kolo Toure", "Touré", "Toure"], "position": "V" },
+      { "name": "Sol Campbell", "aliases": ["Campbell"], "position": "V" },
+      { "name": "Ashley Cole", "aliases": ["Cole"], "position": "V" },
+      { "name": "Robert Pires", "aliases": ["Pires", "Pirès"], "position": "M" },
+      { "name": "Gilberto Silva", "aliases": ["Gilberto", "Silva"], "position": "M" },
+      { "name": "Cesc Fàbregas", "aliases": ["Fabregas", "Fàbregas", "Cesc"], "position": "M" },
+      { "name": "Alexander Hleb", "aliases": ["Hleb"], "position": "M" },
+      { "name": "Freddie Ljungberg", "aliases": ["Ljungberg"], "position": "A" },
+      { "name": "Thierry Henry", "aliases": ["Henry"], "position": "A" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_UEFA_Champions_League_final"
+    ],
+    "tags": ["champions-league", "premier-league", "verenigd-koninkrijk"]
+  },
+  {
+    "title": "AC Milan – Liverpool, finale Champions League 2007 (2-1)",
+    "team": "AC Milan",
+    "players": [
+      { "name": "Dida", "aliases": [], "position": "K" },
+      { "name": "Massimo Oddo", "aliases": ["Oddo"], "position": "V" },
+      { "name": "Alessandro Nesta", "aliases": ["Nesta"], "position": "V" },
+      { "name": "Paolo Maldini", "aliases": ["Maldini"], "position": "V" },
+      { "name": "Marek Jankulovski", "aliases": ["Jankulovski"], "position": "V" },
+      { "name": "Gennaro Gattuso", "aliases": ["Gattuso", "Rino Gattuso"], "position": "M" },
+      { "name": "Andrea Pirlo", "aliases": ["Pirlo"], "position": "M" },
+      { "name": "Massimo Ambrosini", "aliases": ["Ambrosini"], "position": "M" },
+      { "name": "Clarence Seedorf", "aliases": ["Seedorf"], "position": "M" },
+      { "name": "Kaká", "aliases": ["Kaka"], "position": "A" },
+      { "name": "Filippo Inzaghi", "aliases": ["Inzaghi", "Pippo Inzaghi"], "position": "A" }
+    ],
+    "difficulty": 2,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_UEFA_Champions_League_final"
+    ],
+    "tags": ["champions-league", "serie-a", "italie"]
+  },
+  {
+    "title": "Real Madrid – Atlético Madrid, finale Champions League 2016 (1-1, 5-3 n.s.)",
+    "team": "Atlético Madrid",
+    "players": [
+      { "name": "Jan Oblak", "aliases": ["Oblak"], "position": "K" },
+      { "name": "Juanfran", "aliases": [], "position": "V" },
+      { "name": "Stefan Savić", "aliases": ["Savic", "Savić"], "position": "V" },
+      { "name": "Diego Godín", "aliases": ["Godin", "Godín"], "position": "V" },
+      { "name": "Filipe Luís", "aliases": ["Filipe Luis", "Filipe"], "position": "V" },
+      { "name": "Saúl Ñíguez", "aliases": ["Saul", "Saúl", "Niguez"], "position": "M" },
+      { "name": "Gabi", "aliases": [], "position": "M" },
+      { "name": "Augusto Fernández", "aliases": ["Augusto", "Augusto Fernandez"], "position": "M" },
+      { "name": "Koke", "aliases": [], "position": "M" },
+      { "name": "Antoine Griezmann", "aliases": ["Griezmann"], "position": "A" },
+      { "name": "Fernando Torres", "aliases": ["Torres", "El Niño"], "position": "A" }
+    ],
+    "difficulty": 2,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2016_UEFA_Champions_League_final"
+    ],
+    "tags": ["champions-league", "la-liga"]
+  },
+  {
+    "title": "Malmö FF – Nottingham Forest, finale Europacup I 1979 (0-1)",
+    "team": "Nottingham Forest",
+    "players": [
+      { "name": "Peter Shilton", "aliases": ["Shilton"], "position": "K" },
+      { "name": "Viv Anderson", "aliases": ["Anderson"], "position": "V" },
+      { "name": "Larry Lloyd", "aliases": ["Lloyd"], "position": "V" },
+      { "name": "Kenny Burns", "aliases": ["Burns"], "position": "V" },
+      { "name": "Frank Clark", "aliases": ["Clark"], "position": "V" },
+      { "name": "Trevor Francis", "aliases": ["Francis"], "position": "M" },
+      { "name": "John McGovern", "aliases": ["McGovern"], "position": "M" },
+      { "name": "Ian Bowyer", "aliases": ["Bowyer"], "position": "M" },
+      { "name": "John Robertson", "aliases": ["Robertson"], "position": "M" },
+      { "name": "Garry Birtles", "aliases": ["Birtles"], "position": "A" },
+      { "name": "Tony Woodcock", "aliases": ["Woodcock"], "position": "A" }
+    ],
+    "difficulty": 5,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979_European_Cup_final"
+    ],
+    "tags": ["verenigd-koninkrijk"]
+  },
+  {
+    "title": "Bayern München – Aston Villa, finale Europacup I 1982 (0-1)",
+    "team": "Aston Villa",
+    "players": [
+      { "name": "Jimmy Rimmer", "aliases": ["Rimmer"], "position": "K" },
+      { "name": "Kenny Swain", "aliases": ["Swain"], "position": "V" },
+      { "name": "Ken McNaught", "aliases": ["McNaught"], "position": "V" },
+      { "name": "Allan Evans", "aliases": ["Evans"], "position": "V" },
+      { "name": "Gary Williams", "aliases": ["Williams"], "position": "V" },
+      { "name": "Dennis Mortimer", "aliases": ["Mortimer"], "position": "M" },
+      { "name": "Gordon Cowans", "aliases": ["Cowans"], "position": "M" },
+      { "name": "Des Bremner", "aliases": ["Bremner"], "position": "M" },
+      { "name": "Gary Shaw", "aliases": ["Shaw"], "position": "A" },
+      { "name": "Peter Withe", "aliases": ["Withe"], "position": "A" },
+      { "name": "Tony Morley", "aliases": ["Morley"], "position": "A" }
+    ],
+    "difficulty": 5,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1982_European_Cup_final"
+    ],
+    "tags": ["verenigd-koninkrijk"]
+  },
+  {
+    "title": "Liverpool – AS Roma, finale Europacup I 1984 (1-1, 4-2 n.s.)",
+    "team": "Liverpool",
+    "players": [
+      { "name": "Bruce Grobbelaar", "aliases": ["Grobbelaar"], "position": "K" },
+      { "name": "Phil Neal", "aliases": ["Neal"], "position": "V" },
+      { "name": "Mark Lawrenson", "aliases": ["Lawrenson"], "position": "V" },
+      { "name": "Alan Hansen", "aliases": ["Hansen"], "position": "V" },
+      { "name": "Alan Kennedy", "aliases": ["Kennedy"], "position": "V" },
+      { "name": "Sammy Lee", "aliases": ["Lee"], "position": "M" },
+      { "name": "Craig Johnston", "aliases": ["Johnston"], "position": "M" },
+      { "name": "Graeme Souness", "aliases": ["Souness"], "position": "M" },
+      { "name": "Ronnie Whelan", "aliases": ["Whelan"], "position": "M" },
+      { "name": "Kenny Dalglish", "aliases": ["Dalglish"], "position": "A" },
+      { "name": "Ian Rush", "aliases": ["Rush"], "position": "A" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1984_European_Cup_final"
+    ],
+    "tags": ["verenigd-koninkrijk", "premier-league"]
+  },
+  {
+    "title": "Steaua Boekarest – FC Barcelona, finale Europacup I 1986 (0-0, 2-0 n.s.)",
+    "team": "Steaua Boekarest",
+    "players": [
+      { "name": "Helmut Duckadam", "aliases": ["Duckadam"], "position": "K" },
+      { "name": "Ștefan Iovan", "aliases": ["Iovan", "Stefan Iovan"], "position": "V" },
+      { "name": "Ilie Bărbulescu", "aliases": ["Barbulescu", "Bărbulescu"], "position": "V" },
+      { "name": "Adrian Bumbescu", "aliases": ["Bumbescu"], "position": "V" },
+      { "name": "Miodrag Belodedici", "aliases": ["Belodedici"], "position": "V" },
+      { "name": "Lucian Bălan", "aliases": ["Balan", "Bălan"], "position": "M" },
+      { "name": "Mihail Majearu", "aliases": ["Majearu"], "position": "M" },
+      { "name": "Gabi Balint", "aliases": ["Balint"], "position": "M" },
+      { "name": "László Bölöni", "aliases": ["Boloni", "Bölöni", "Laszlo Boloni"], "position": "M" },
+      { "name": "Marius Lăcătuș", "aliases": ["Lacatus", "Lăcătuș"], "position": "A" },
+      { "name": "Victor Pițurcă", "aliases": ["Piturca", "Pițurcă"], "position": "A" }
+    ],
+    "difficulty": 5,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1986_European_Cup_final"
+    ],
+    "tags": ["curiosa"]
+  },
+  {
+    "title": "PSV – Benfica, finale Europacup I 1988 (0-0, 6-5 n.s.)",
+    "team": "PSV",
+    "players": [
+      { "name": "Hans van Breukelen", "aliases": ["Van Breukelen", "Breukelen"], "position": "K" },
+      { "name": "Eric Gerets", "aliases": ["Gerets"], "position": "V" },
+      { "name": "Ivan Nielsen", "aliases": ["Nielsen"], "position": "V" },
+      { "name": "Ronald Koeman", "aliases": ["Koeman"], "position": "V" },
+      { "name": "Jan Heintze", "aliases": ["Heintze"], "position": "V" },
+      { "name": "Søren Lerby", "aliases": ["Lerby", "Soren Lerby"], "position": "M" },
+      { "name": "Berry van Aerle", "aliases": ["Van Aerle", "Aerle"], "position": "M" },
+      { "name": "Gerald Vanenburg", "aliases": ["Vanenburg"], "position": "M" },
+      { "name": "Edward Linskens", "aliases": ["Linskens"], "position": "M" },
+      { "name": "Wim Kieft", "aliases": ["Kieft"], "position": "A" },
+      { "name": "Hans Gillhaus", "aliases": ["Gillhaus"], "position": "A" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_European_Cup_final"
+    ],
+    "tags": ["eredivisie"]
+  },
+  {
+    "title": "Steaua Boekarest – AC Milan, finale Europacup I 1989 (0-4)",
+    "team": "AC Milan",
+    "players": [
+      { "name": "Giovanni Galli", "aliases": ["Galli"], "position": "K" },
+      { "name": "Mauro Tassotti", "aliases": ["Tassotti"], "position": "V" },
+      { "name": "Paolo Maldini", "aliases": ["Maldini"], "position": "V" },
+      { "name": "Alessandro Costacurta", "aliases": ["Costacurta", "Billy Costacurta"], "position": "V" },
+      { "name": "Franco Baresi", "aliases": ["Baresi"], "position": "V" },
+      { "name": "Angelo Colombo", "aliases": ["Colombo"], "position": "M" },
+      { "name": "Roberto Donadoni", "aliases": ["Donadoni"], "position": "M" },
+      { "name": "Frank Rijkaard", "aliases": ["Rijkaard"], "position": "M" },
+      { "name": "Carlo Ancelotti", "aliases": ["Ancelotti"], "position": "M" },
+      { "name": "Ruud Gullit", "aliases": ["Gullit"], "position": "A" },
+      { "name": "Marco van Basten", "aliases": ["Van Basten", "Basten"], "position": "A" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1989_European_Cup_final"
+    ],
+    "tags": ["serie-a", "italie"]
+  },
+  {
+    "title": "Rode Ster Belgrado – Olympique Marseille, finale Europacup I 1991 (0-0, 5-3 n.s.)",
+    "team": "Rode Ster Belgrado",
+    "players": [
+      { "name": "Stevan Stojanović", "aliases": ["Stojanovic", "Stojanović"], "position": "K" },
+      { "name": "Refik Šabanadžović", "aliases": ["Sabanadzovic", "Šabanadžović"], "position": "V" },
+      { "name": "Ilija Najdoski", "aliases": ["Najdoski"], "position": "V" },
+      { "name": "Siniša Mihajlović", "aliases": ["Mihajlovic", "Mihajlović", "Sinisa Mihajlovic"], "position": "V" },
+      { "name": "Slobodan Marović", "aliases": ["Marovic", "Marović"], "position": "V" },
+      { "name": "Miodrag Belodedici", "aliases": ["Belodedici"], "position": "M" },
+      { "name": "Dragiša Binić", "aliases": ["Binic", "Binić"], "position": "M" },
+      { "name": "Robert Prosinečki", "aliases": ["Prosinecki", "Prosinečki"], "position": "M" },
+      { "name": "Dejan Savićević", "aliases": ["Savicevic", "Savićević"], "position": "M" },
+      { "name": "Vladimir Jugović", "aliases": ["Jugovic", "Jugović"], "position": "M" },
+      { "name": "Darko Pančev", "aliases": ["Pancev", "Pančev"], "position": "A" }
+    ],
+    "difficulty": 4,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1991_European_Cup_final"
+    ],
+    "tags": ["curiosa"]
+  },
+  {
+    "title": "FC Barcelona – Sampdoria, finale Europacup I 1992 (1-0 n.v.)",
+    "team": "FC Barcelona",
+    "players": [
+      { "name": "Andoni Zubizarreta", "aliases": ["Zubizarreta", "Zubi"], "position": "K" },
+      { "name": "Ronald Koeman", "aliases": ["Koeman"], "position": "V" },
+      { "name": "Albert Ferrer", "aliases": ["Ferrer"], "position": "V" },
+      { "name": "Nando", "aliases": [], "position": "V" },
+      { "name": "Juan Carlos", "aliases": [], "position": "V" },
+      { "name": "Pep Guardiola", "aliases": ["Guardiola", "Pep"], "position": "M" },
+      { "name": "Eusebio Sacristán", "aliases": ["Eusebio", "Sacristan"], "position": "M" },
+      { "name": "José Mari Bakero", "aliases": ["Bakero", "Jose Mari Bakero"], "position": "M" },
+      { "name": "Michael Laudrup", "aliases": ["Laudrup"], "position": "M" },
+      { "name": "Hristo Stoichkov", "aliases": ["Stoichkov", "Stoitchkov"], "position": "A" },
+      { "name": "Julio Salinas", "aliases": ["Salinas"], "position": "A" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1992_European_Cup_final"
+    ],
+    "tags": ["la-liga", "spanje"]
+  },
+  {
+    "title": "Ajax – Juventus, finale Champions League 1996 (1-1, 2-4 n.s.)",
+    "team": "Juventus",
+    "players": [
+      { "name": "Angelo Peruzzi", "aliases": ["Peruzzi"], "position": "K" },
+      { "name": "Moreno Torricelli", "aliases": ["Torricelli"], "position": "V" },
+      { "name": "Ciro Ferrara", "aliases": ["Ferrara"], "position": "V" },
+      { "name": "Pietro Vierchowod", "aliases": ["Vierchowod"], "position": "V" },
+      { "name": "Gianluca Pessotto", "aliases": ["Pessotto"], "position": "V" },
+      { "name": "Didier Deschamps", "aliases": ["Deschamps"], "position": "M" },
+      { "name": "Paulo Sousa", "aliases": ["Sousa"], "position": "M" },
+      { "name": "Antonio Conte", "aliases": ["Conte"], "position": "M" },
+      { "name": "Fabrizio Ravanelli", "aliases": ["Ravanelli"], "position": "A" },
+      { "name": "Gianluca Vialli", "aliases": ["Vialli"], "position": "A" },
+      { "name": "Alessandro Del Piero", "aliases": ["Del Piero", "Delpiero"], "position": "A" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1996_UEFA_Champions_League_final"
+    ],
+    "tags": ["champions-league", "serie-a"]
+  },
+  {
+    "title": "Juventus – Real Madrid, finale Champions League 1998 (0-1)",
+    "team": "Real Madrid",
+    "players": [
+      { "name": "Bodo Illgner", "aliases": ["Illgner"], "position": "K" },
+      { "name": "Christian Panucci", "aliases": ["Panucci"], "position": "V" },
+      { "name": "Manolo Sanchís", "aliases": ["Sanchis", "Sanchís"], "position": "V" },
+      { "name": "Fernando Hierro", "aliases": ["Hierro"], "position": "V" },
+      { "name": "Roberto Carlos", "aliases": [], "position": "V" },
+      { "name": "Christian Karembeu", "aliases": ["Karembeu"], "position": "M" },
+      { "name": "Fernando Redondo", "aliases": ["Redondo"], "position": "M" },
+      { "name": "Clarence Seedorf", "aliases": ["Seedorf"], "position": "M" },
+      { "name": "Fernando Morientes", "aliases": ["Morientes"], "position": "A" },
+      { "name": "Predrag Mijatović", "aliases": ["Mijatovic", "Mijatović"], "position": "A" },
+      { "name": "Raúl", "aliases": ["Raul"], "position": "A" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1998_UEFA_Champions_League_final"
+    ],
+    "tags": ["champions-league", "la-liga"]
+  },
+  {
+    "title": "Chelsea – Arsenal, finale Europa League 2019 (4-1)",
+    "team": "Chelsea",
+    "players": [
+      { "name": "Kepa Arrizabalaga", "aliases": ["Kepa", "Arrizabalaga"], "position": "K" },
+      { "name": "César Azpilicueta", "aliases": ["Azpilicueta", "Azpi", "Cesar Azpilicueta"], "position": "V" },
+      { "name": "Andreas Christensen", "aliases": ["Christensen"], "position": "V" },
+      { "name": "David Luiz", "aliases": ["Luiz"], "position": "V" },
+      { "name": "Emerson Palmieri", "aliases": ["Emerson", "Palmieri"], "position": "V" },
+      { "name": "N'Golo Kanté", "aliases": ["Kante", "Kanté", "N'Golo Kante"], "position": "M" },
+      { "name": "Jorginho", "aliases": [], "position": "M" },
+      { "name": "Mateo Kovačić", "aliases": ["Kovacic", "Kovačić"], "position": "M" },
+      { "name": "Pedro", "aliases": [], "position": "A" },
+      { "name": "Olivier Giroud", "aliases": ["Giroud"], "position": "A" },
+      { "name": "Eden Hazard", "aliases": ["Hazard"], "position": "A" }
+    ],
+    "difficulty": 2,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019_UEFA_Europa_League_final"
+    ],
+    "tags": ["premier-league", "verenigd-koninkrijk"]
+  },
+  {
+    "title": "Villarreal – Manchester United, finale Europa League 2021 (1-1, 11-10 n.s.)",
+    "team": "Manchester United",
+    "players": [
+      { "name": "David de Gea", "aliases": ["De Gea", "Degea"], "position": "K" },
+      { "name": "Aaron Wan-Bissaka", "aliases": ["Wan-Bissaka", "Wan Bissaka"], "position": "V" },
+      { "name": "Victor Lindelöf", "aliases": ["Lindelof", "Lindelöf"], "position": "V" },
+      { "name": "Eric Bailly", "aliases": ["Bailly"], "position": "V" },
+      { "name": "Luke Shaw", "aliases": ["Shaw"], "position": "V" },
+      { "name": "Paul Pogba", "aliases": ["Pogba"], "position": "M" },
+      { "name": "Scott McTominay", "aliases": ["McTominay"], "position": "M" },
+      { "name": "Bruno Fernandes", "aliases": ["Fernandes"], "position": "M" },
+      { "name": "Mason Greenwood", "aliases": ["Greenwood"], "position": "A" },
+      { "name": "Marcus Rashford", "aliases": ["Rashford"], "position": "A" },
+      { "name": "Edinson Cavani", "aliases": ["Cavani"], "position": "A" }
+    ],
+    "difficulty": 2,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021_UEFA_Europa_League_final"
+    ],
+    "tags": ["premier-league", "verenigd-koninkrijk"]
+  },
+  {
+    "title": "Sevilla – AS Roma, finale Europa League 2023 (1-1, 4-1 n.s.)",
+    "team": "Sevilla",
+    "players": [
+      { "name": "Yassine Bounou", "aliases": ["Bounou", "Bono"], "position": "K" },
+      { "name": "Jesús Navas", "aliases": ["Navas", "Jesus Navas"], "position": "V" },
+      { "name": "Loïc Badé", "aliases": ["Bade", "Badé", "Loic Bade"], "position": "V" },
+      { "name": "Nemanja Gudelj", "aliases": ["Gudelj"], "position": "V" },
+      { "name": "Alex Telles", "aliases": ["Telles"], "position": "V" },
+      { "name": "Fernando", "aliases": [], "position": "M" },
+      { "name": "Ivan Rakitić", "aliases": ["Rakitic", "Rakitić"], "position": "M" },
+      { "name": "Óliver Torres", "aliases": ["Oliver Torres", "Torres"], "position": "M" },
+      { "name": "Lucas Ocampos", "aliases": ["Ocampos"], "position": "A" },
+      { "name": "Bryan Gil", "aliases": ["Gil"], "position": "A" },
+      { "name": "Youssef En-Nesyri", "aliases": ["En-Nesyri", "En Nesyri", "Nesyri"], "position": "A" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_UEFA_Europa_League_final"
+    ],
+    "tags": ["la-liga", "spanje"]
+  },
+  {
+    "title": "Galatasaray – Arsenal, finale UEFA Cup 2000 (0-0, 4-1 n.s.)",
+    "team": "Galatasaray",
+    "players": [
+      { "name": "Cláudio Taffarel", "aliases": ["Taffarel", "Claudio Taffarel"], "position": "K" },
+      { "name": "Capone", "aliases": [], "position": "V" },
+      { "name": "Gheorghe Popescu", "aliases": ["Popescu"], "position": "V" },
+      { "name": "Bülent Korkmaz", "aliases": ["Korkmaz", "Bulent Korkmaz"], "position": "V" },
+      { "name": "Ergün Penbe", "aliases": ["Penbe", "Ergun Penbe"], "position": "V" },
+      { "name": "Suat Kaya", "aliases": ["Suat"], "position": "M" },
+      { "name": "Okan Buruk", "aliases": ["Buruk"], "position": "M" },
+      { "name": "Ümit Davala", "aliases": ["Davala", "Umit Davala"], "position": "M" },
+      { "name": "Gheorghe Hagi", "aliases": ["Hagi"], "position": "M" },
+      { "name": "Arif Erdem", "aliases": ["Erdem"], "position": "A" },
+      { "name": "Hakan Şükür", "aliases": ["Sukur", "Şükür", "Hakan Sukur", "Sükür"], "position": "A" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2000_UEFA_Cup_final"
+    ],
+    "tags": ["turkije"]
+  },
+  {
+    "title": "Feyenoord – Borussia Dortmund, finale UEFA Cup 2002 (3-2)",
+    "team": "Feyenoord",
+    "players": [
+      { "name": "Edwin Zoetebier", "aliases": ["Zoetebier"], "position": "K" },
+      { "name": "Christian Gyan", "aliases": ["Gyan"], "position": "V" },
+      { "name": "Kees van Wonderen", "aliases": ["Van Wonderen", "Wonderen"], "position": "V" },
+      { "name": "Patrick Paauwe", "aliases": ["Paauwe"], "position": "V" },
+      { "name": "Tomasz Rząsa", "aliases": ["Rzasa", "Rząsa"], "position": "V" },
+      { "name": "Paul Bosvelt", "aliases": ["Bosvelt"], "position": "M" },
+      { "name": "Jon Dahl Tomasson", "aliases": ["Tomasson"], "position": "M" },
+      { "name": "Shinji Ono", "aliases": ["Ono"], "position": "M" },
+      { "name": "Bonaventure Kalou", "aliases": ["Kalou"], "position": "A" },
+      { "name": "Pierre van Hooijdonk", "aliases": ["Van Hooijdonk", "Hooijdonk"], "position": "A" },
+      { "name": "Robin van Persie", "aliases": ["Van Persie", "Persie"], "position": "A" }
+    ],
+    "difficulty": 4,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_UEFA_Cup_final"
+    ],
+    "tags": ["eredivisie"]
+  },
+  {
+    "title": "Liverpool – Alavés, finale UEFA Cup 2001 (5-4 golden goal)",
+    "team": "Liverpool",
+    "players": [
+      { "name": "Sander Westerveld", "aliases": ["Westerveld"], "position": "K" },
+      { "name": "Markus Babbel", "aliases": ["Babbel"], "position": "V" },
+      { "name": "Stéphane Henchoz", "aliases": ["Henchoz", "Stephane Henchoz"], "position": "V" },
+      { "name": "Sami Hyypiä", "aliases": ["Hyypia", "Hyypiä"], "position": "V" },
+      { "name": "Jamie Carragher", "aliases": ["Carragher"], "position": "V" },
+      { "name": "Steven Gerrard", "aliases": ["Gerrard"], "position": "M" },
+      { "name": "Dietmar Hamann", "aliases": ["Hamann"], "position": "M" },
+      { "name": "Gary McAllister", "aliases": ["McAllister"], "position": "M" },
+      { "name": "Danny Murphy", "aliases": ["Murphy"], "position": "M" },
+      { "name": "Michael Owen", "aliases": ["Owen"], "position": "A" },
+      { "name": "Emile Heskey", "aliases": ["Heskey"], "position": "A" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_UEFA_Cup_final"
+    ],
+    "tags": ["premier-league", "verenigd-koninkrijk"]
+  },
+  {
+    "title": "Arsenal – Parma, finale Europacup II 1994 (1-0)",
+    "team": "Arsenal",
+    "players": [
+      { "name": "David Seaman", "aliases": ["Seaman"], "position": "K" },
+      { "name": "Lee Dixon", "aliases": ["Dixon"], "position": "V" },
+      { "name": "Tony Adams", "aliases": ["Adams"], "position": "V" },
+      { "name": "Steve Bould", "aliases": ["Bould"], "position": "V" },
+      { "name": "Nigel Winterburn", "aliases": ["Winterburn"], "position": "V" },
+      { "name": "Steve Morrow", "aliases": ["Morrow"], "position": "M" },
+      { "name": "Paul Davis", "aliases": ["Davis"], "position": "M" },
+      { "name": "Ian Selley", "aliases": ["Selley"], "position": "M" },
+      { "name": "Paul Merson", "aliases": ["Merson"], "position": "M" },
+      { "name": "Kevin Campbell", "aliases": ["Campbell"], "position": "A" },
+      { "name": "Alan Smith", "aliases": ["Smith"], "position": "A" }
+    ],
+    "difficulty": 5,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_European_Cup_Winners%27_Cup_final"
+    ],
+    "tags": ["premier-league", "verenigd-koninkrijk"]
+  },
+  {
+    "title": "Aberdeen – Real Madrid, finale Europacup II 1983 (2-1 n.v.)",
+    "team": "Aberdeen",
+    "players": [
+      { "name": "Jim Leighton", "aliases": ["Leighton"], "position": "K" },
+      { "name": "Doug Rougvie", "aliases": ["Rougvie"], "position": "V" },
+      { "name": "Alex McLeish", "aliases": ["McLeish"], "position": "V" },
+      { "name": "Willie Miller", "aliases": ["Miller"], "position": "V" },
+      { "name": "John McMaster", "aliases": ["McMaster"], "position": "V" },
+      { "name": "Neale Cooper", "aliases": ["Cooper"], "position": "M" },
+      { "name": "Gordon Strachan", "aliases": ["Strachan"], "position": "M" },
+      { "name": "Neil Simpson", "aliases": ["Simpson"], "position": "M" },
+      { "name": "Peter Weir", "aliases": ["Weir"], "position": "M" },
+      { "name": "Eric Black", "aliases": ["Black"], "position": "A" },
+      { "name": "Mark McGhee", "aliases": ["McGhee"], "position": "A" }
+    ],
+    "difficulty": 5,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1983_European_Cup_Winners%27_Cup_final"
+    ],
+    "tags": ["verenigd-koninkrijk"]
+  },
+  {
+    "title": "Paris Saint-Germain – Rapid Wenen, finale Europacup II 1996 (1-0)",
+    "team": "Paris Saint-Germain",
+    "players": [
+      { "name": "Bernard Lama", "aliases": ["Lama"], "position": "K" },
+      { "name": "Patrick Colleter", "aliases": ["Colleter", "Colléter"], "position": "V" },
+      { "name": "Bruno N'Gotty", "aliases": ["N'Gotty", "Ngotty"], "position": "V" },
+      { "name": "Paul Le Guen", "aliases": ["Le Guen", "Leguen"], "position": "V" },
+      { "name": "Alain Roche", "aliases": ["Roche"], "position": "V" },
+      { "name": "Laurent Fournier", "aliases": ["Fournier"], "position": "M" },
+      { "name": "Daniel Bravo", "aliases": ["Bravo"], "position": "M" },
+      { "name": "Vincent Guérin", "aliases": ["Guerin", "Guérin"], "position": "M" },
+      { "name": "Raí", "aliases": ["Rai"], "position": "M" },
+      { "name": "Youri Djorkaeff", "aliases": ["Djorkaeff"], "position": "A" },
+      { "name": "Patrice Loko", "aliases": ["Loko"], "position": "A" }
+    ],
+    "difficulty": 4,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1996_UEFA_Cup_Winners%27_Cup_final",
+      "https://en.psg.fr/teams/club/content/25-years-agoeurope-belongs-to-paris-saint-germain-sk-rapid-vienne-1995-1996"
+    ],
+    "tags": ["ligue-1", "frankrijk"]
+  },
+  {
+    "title": "Celtic – FC Porto, finale UEFA Cup 2003 (2-3 n.v.)",
+    "team": "FC Porto",
+    "players": [
+      { "name": "Vítor Baía", "aliases": ["Baia", "Baía", "Vitor Baia"], "position": "K" },
+      { "name": "Paulo Ferreira", "aliases": ["Ferreira"], "position": "V" },
+      { "name": "Jorge Costa", "aliases": ["Costa"], "position": "V" },
+      { "name": "Ricardo Carvalho", "aliases": ["Carvalho"], "position": "V" },
+      { "name": "Nuno Valente", "aliases": ["Valente"], "position": "V" },
+      { "name": "Costinha", "aliases": [], "position": "M" },
+      { "name": "Dmitri Alenichev", "aliases": ["Alenichev", "Alenitchev"], "position": "M" },
+      { "name": "Maniche", "aliases": [], "position": "M" },
+      { "name": "Deco", "aliases": [], "position": "M" },
+      { "name": "Capucho", "aliases": [], "position": "A" },
+      { "name": "Derlei", "aliases": [], "position": "A" }
+    ],
+    "difficulty": 4,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_UEFA_Cup_final"
+    ],
+    "tags": ["portugal"]
+  },
+  {
+    "title": "Real Madrid – FC Barcelona, finale Copa del Rey 2014 (2-1)",
+    "team": "Real Madrid",
+    "players": [
+      { "name": "Iker Casillas", "aliases": ["Casillas"], "position": "K" },
+      { "name": "Dani Carvajal", "aliases": ["Carvajal"], "position": "V" },
+      { "name": "Pepe", "aliases": [], "position": "V" },
+      { "name": "Sergio Ramos", "aliases": ["Ramos"], "position": "V" },
+      { "name": "Fábio Coentrão", "aliases": ["Coentrao", "Coentrão", "Fabio Coentrao"], "position": "V" },
+      { "name": "Xabi Alonso", "aliases": ["Alonso"], "position": "M" },
+      { "name": "Luka Modrić", "aliases": ["Modric", "Modrić"], "position": "M" },
+      { "name": "Isco", "aliases": [], "position": "M" },
+      { "name": "Ángel Di María", "aliases": ["Di Maria", "Di María", "Angel Di Maria"], "position": "A" },
+      { "name": "Gareth Bale", "aliases": ["Bale"], "position": "A" },
+      { "name": "Karim Benzema", "aliases": ["Benzema"], "position": "A" }
+    ],
+    "difficulty": 2,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2014_Copa_del_Rey_final"
+    ],
+    "tags": ["la-liga", "spanje"]
+  },
+  {
+    "title": "Santos – FC Barcelona, finale WK voor clubs 2011 (0-4)",
+    "team": "FC Barcelona",
+    "players": [
+      { "name": "Víctor Valdés", "aliases": ["Valdes", "Valdés", "Victor Valdes"], "position": "K" },
+      { "name": "Dani Alves", "aliases": ["Alves"], "position": "V" },
+      { "name": "Carles Puyol", "aliases": ["Puyol"], "position": "V" },
+      { "name": "Gerard Piqué", "aliases": ["Pique", "Piqué"], "position": "V" },
+      { "name": "Eric Abidal", "aliases": ["Abidal"], "position": "V" },
+      { "name": "Sergio Busquets", "aliases": ["Busquets"], "position": "M" },
+      { "name": "Xavi", "aliases": ["Xavi Hernandez", "Hernández"], "position": "M" },
+      { "name": "Thiago Alcântara", "aliases": ["Thiago", "Thiago Alcantara"], "position": "M" },
+      { "name": "Cesc Fàbregas", "aliases": ["Fabregas", "Fàbregas", "Cesc"], "position": "M" },
+      { "name": "Andrés Iniesta", "aliases": ["Iniesta", "Andres Iniesta"], "position": "M" },
+      { "name": "Lionel Messi", "aliases": ["Messi"], "position": "A" }
+    ],
+    "difficulty": 2,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2011_FIFA_Club_World_Cup_final"
+    ],
+    "tags": ["messi", "la-liga", "spanje"]
+  },
+  {
+    "title": "Arsenal – Manchester United, FA Cup-finale 2005 (0-0, 5-4 n.s.)",
+    "team": "Arsenal",
+    "players": [
+      { "name": "Jens Lehmann", "aliases": ["Lehmann"], "position": "K" },
+      { "name": "Lauren", "aliases": [], "position": "V" },
+      { "name": "Kolo Touré", "aliases": ["Kolo Toure", "Touré", "Toure"], "position": "V" },
+      { "name": "Philippe Senderos", "aliases": ["Senderos"], "position": "V" },
+      { "name": "Ashley Cole", "aliases": ["Cole"], "position": "V" },
+      { "name": "Cesc Fàbregas", "aliases": ["Fabregas", "Fàbregas", "Cesc"], "position": "M" },
+      { "name": "Patrick Vieira", "aliases": ["Vieira"], "position": "M" },
+      { "name": "Gilberto Silva", "aliases": ["Gilberto", "Silva"], "position": "M" },
+      { "name": "Robert Pires", "aliases": ["Pires", "Pirès"], "position": "M" },
+      { "name": "José Antonio Reyes", "aliases": ["Reyes", "Jose Antonio Reyes"], "position": "A" },
+      { "name": "Dennis Bergkamp", "aliases": ["Bergkamp"], "position": "A" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_FA_Cup_final"
+    ],
+    "tags": ["premier-league", "verenigd-koninkrijk"]
+  },
+  {
+    "title": "Liverpool – West Ham United, FA Cup-finale 2006 (3-3, 3-1 n.s.)",
+    "team": "Liverpool",
+    "players": [
+      { "name": "Pepe Reina", "aliases": ["Reina"], "position": "K" },
+      { "name": "Steve Finnan", "aliases": ["Finnan"], "position": "V" },
+      { "name": "Jamie Carragher", "aliases": ["Carragher"], "position": "V" },
+      { "name": "Sami Hyypiä", "aliases": ["Hyypia", "Hyypiä"], "position": "V" },
+      { "name": "John Arne Riise", "aliases": ["Riise"], "position": "V" },
+      { "name": "Steven Gerrard", "aliases": ["Gerrard"], "position": "M" },
+      { "name": "Xabi Alonso", "aliases": ["Alonso"], "position": "M" },
+      { "name": "Mohamed Sissoko", "aliases": ["Sissoko"], "position": "M" },
+      { "name": "Harry Kewell", "aliases": ["Kewell"], "position": "M" },
+      { "name": "Peter Crouch", "aliases": ["Crouch"], "position": "A" },
+      { "name": "Djibril Cissé", "aliases": ["Cisse", "Cissé"], "position": "A" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_FA_Cup_final"
+    ],
+    "tags": ["premier-league", "verenigd-koninkrijk"]
+  },
+  {
+    "title": "Manchester United – Palmeiras, Intercontinental Cup 1999 (1-0)",
+    "team": "Manchester United",
+    "players": [
+      { "name": "Mark Bosnich", "aliases": ["Bosnich"], "position": "K" },
+      { "name": "Gary Neville", "aliases": ["Neville"], "position": "V" },
+      { "name": "Jaap Stam", "aliases": ["Stam"], "position": "V" },
+      { "name": "Mikaël Silvestre", "aliases": ["Silvestre", "Mikael Silvestre"], "position": "V" },
+      { "name": "Denis Irwin", "aliases": ["Irwin"], "position": "V" },
+      { "name": "Roy Keane", "aliases": ["Keane"], "position": "M" },
+      { "name": "David Beckham", "aliases": ["Beckham"], "position": "M" },
+      { "name": "Nicky Butt", "aliases": ["Butt"], "position": "M" },
+      { "name": "Paul Scholes", "aliases": ["Scholes"], "position": "M" },
+      { "name": "Ryan Giggs", "aliases": ["Giggs"], "position": "M" },
+      { "name": "Ole Gunnar Solskjær", "aliases": ["Solskjaer", "Solskjær", "Ole Gunnar Solskjaer"], "position": "A" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Intercontinental_Cup"
+    ],
+    "tags": ["premier-league", "verenigd-koninkrijk"]
+  },
+  {
+    "title": "Lazio – Inter, finale UEFA Cup 1998 (0-3)",
+    "team": "Inter",
+    "players": [
+      { "name": "Gianluca Pagliuca", "aliases": ["Pagliuca"], "position": "K" },
+      { "name": "Salvatore Fresi", "aliases": ["Fresi"], "position": "V" },
+      { "name": "Francesco Colonnese", "aliases": ["Colonnese"], "position": "V" },
+      { "name": "Taribo West", "aliases": ["West"], "position": "V" },
+      { "name": "Javier Zanetti", "aliases": ["Zanetti"], "position": "V" },
+      { "name": "Aron Winter", "aliases": ["Winter"], "position": "M" },
+      { "name": "Zé Elias", "aliases": ["Ze Elias", "Elias"], "position": "M" },
+      { "name": "Diego Simeone", "aliases": ["Simeone"], "position": "M" },
+      { "name": "Youri Djorkaeff", "aliases": ["Djorkaeff"], "position": "M" },
+      { "name": "Iván Zamorano", "aliases": ["Zamorano", "Ivan Zamorano"], "position": "A" },
+      { "name": "Ronaldo", "aliases": [], "position": "A" }
+    ],
+    "difficulty": 3,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1998_UEFA_Cup_final"
+    ],
+    "tags": ["serie-a", "italie"]
+  },
+  {
+    "title": "West-Duitsland – Sovjet-Unie, finale EK 1972 (3-0)",
+    "team": "West-Duitsland",
+    "players": [
+      { "name": "Sepp Maier", "aliases": ["Maier"], "position": "K" },
+      { "name": "Horst-Dieter Höttges", "aliases": ["Höttges", "Hottges", "Hoettges"], "position": "V" },
+      { "name": "Franz Beckenbauer", "aliases": ["Beckenbauer", "Kaiser"], "position": "V" },
+      { "name": "Hans-Georg Schwarzenbeck", "aliases": ["Schwarzenbeck"], "position": "V" },
+      { "name": "Paul Breitner", "aliases": ["Breitner"], "position": "V" },
+      { "name": "Herbert Wimmer", "aliases": ["Wimmer"], "position": "M" },
+      { "name": "Uli Hoeneß", "aliases": ["Hoeness", "Hoeneß"], "position": "M" },
+      { "name": "Günter Netzer", "aliases": ["Netzer", "Gunter Netzer"], "position": "M" },
+      { "name": "Jupp Heynckes", "aliases": ["Heynckes"], "position": "A" },
+      { "name": "Erwin Kremers", "aliases": ["Kremers"], "position": "A" },
+      { "name": "Gerd Müller", "aliases": ["Müller", "Muller", "Mueller", "Der Bomber"], "position": "A" }
+    ],
+    "difficulty": 4,
+    "status": "review",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1972_final"
+    ],
+    "tags": ["duitsland"]
   }
 ]
