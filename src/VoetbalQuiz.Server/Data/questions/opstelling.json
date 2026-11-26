@@ -3495,11 +3495,12 @@
       { "name": "Youri Tielemans", "aliases": ["Tielemans"], "position": "A" }
     ],
     "difficulty": 2,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_Group_G"
     ],
-    "tags": ["wk", "rode-duivels"]
+    "tags": ["wk", "rode-duivels"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Zuid-Korea – België, groepsfase WK 2014 (0-1)",
@@ -3518,11 +3519,12 @@
       { "name": "Kevin Mirallas", "aliases": ["Mirallas"], "position": "A" }
     ],
     "difficulty": 2,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_H"
     ],
-    "tags": ["wk", "rode-duivels"]
+    "tags": ["wk", "rode-duivels"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Denemarken – België, groepsfase EK 2020 (1-2)",
@@ -3541,11 +3543,12 @@
       { "name": "Romelu Lukaku", "aliases": ["Lukaku"], "position": "A" }
     ],
     "difficulty": 2,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/UEFA_Euro_2020_Group_B"
     ],
-    "tags": ["rode-duivels", "lukaku"]
+    "tags": ["rode-duivels", "lukaku"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Zweden – België, groepsfase EK 2016 (0-1)",
@@ -3564,11 +3567,12 @@
       { "name": "Romelu Lukaku", "aliases": ["Lukaku"], "position": "A" }
     ],
     "difficulty": 2,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/UEFA_Euro_2016_Group_E"
     ],
-    "tags": ["rode-duivels", "lukaku", "de-bruyne"]
+    "tags": ["rode-duivels", "lukaku", "de-bruyne"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Frankrijk – België, achtste finale EK 2024 (1-0)",
@@ -3586,13 +3590,14 @@
       { "name": "Romelu Lukaku", "aliases": ["Lukaku"], "position": "A" },
       { "name": "Jérémy Doku", "aliases": ["Doku", "Jeremy Doku"], "position": "A" }
     ],
-    "difficulty": 1,
-    "status": "review",
+    "difficulty": 2,
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/UEFA_Euro_2024_knockout_stage",
       "https://ca.sports.yahoo.com/news/mbapp-starts-france-belgium-name-150100035.html"
     ],
-    "tags": ["rode-duivels", "lukaku", "de-bruyne"]
+    "tags": ["rode-duivels", "lukaku", "de-bruyne"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "België – Frankrijk, halve finale Nations League 2021 (2-3)",
@@ -3611,11 +3616,12 @@
       { "name": "Eden Hazard", "aliases": ["Hazard"], "position": "A" }
     ],
     "difficulty": 2,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/2021_UEFA_Nations_League_Finals"
     ],
-    "tags": ["rode-duivels", "lukaku", "de-bruyne"]
+    "tags": ["rode-duivels", "lukaku", "de-bruyne"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Italië – België, troostfinale Nations League 2021 (2-1)",
@@ -3633,12 +3639,13 @@
       { "name": "Michy Batshuayi", "aliases": ["Batshuayi", "Michy"], "position": "A" },
       { "name": "Yannick Carrasco", "aliases": ["Carrasco", "Yannick Ferreira Carrasco"], "position": "A" }
     ],
-    "difficulty": 2,
-    "status": "review",
+    "difficulty": 3,
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/2021_UEFA_Nations_League_Finals"
     ],
-    "tags": ["rode-duivels"]
+    "tags": ["rode-duivels"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "België – Italië, groepsfase EK 2000 (0-2)",
@@ -3657,11 +3664,12 @@
       { "name": "Branko Strupar", "aliases": ["Strupar"], "position": "A" }
     ],
     "difficulty": 3,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/UEFA_Euro_2000_Group_B"
     ],
-    "tags": ["rode-duivels"]
+    "tags": ["rode-duivels"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Nederland – België, groepsfase WK 1998 (0-0)",
@@ -3679,12 +3687,13 @@
       { "name": "Luís Oliveira", "aliases": ["Oliveira", "Luis Oliveira"], "position": "A" },
       { "name": "Luc Nilis", "aliases": ["Nilis"], "position": "A" }
     ],
-    "difficulty": 3,
-    "status": "review",
+    "difficulty": 4,
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_Group_E"
     ],
-    "tags": ["wk", "rode-duivels"]
+    "tags": ["wk", "rode-duivels"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Tunesië – België, groepsfase WK 2002 (1-1)",
@@ -3703,11 +3712,12 @@
       { "name": "Branko Strupar", "aliases": ["Strupar"], "position": "A" }
     ],
     "difficulty": 3,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/2002_FIFA_World_Cup_Group_H"
     ],
-    "tags": ["wk", "rode-duivels"]
+    "tags": ["wk", "rode-duivels"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "België – Spanje, groepsfase WK 1990 (1-2)",
@@ -3725,12 +3735,13 @@
       { "name": "Marc Degryse", "aliases": ["Degryse"], "position": "A" },
       { "name": "Jan Ceulemans", "aliases": ["Ceulemans"], "position": "A" }
     ],
-    "difficulty": 3,
-    "status": "review",
+    "difficulty": 4,
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_Group_E"
     ],
-    "tags": ["wk", "rode-duivels"]
+    "tags": ["wk", "rode-duivels"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Duitsland – België, achtste finale WK 1994 (3-2)",
@@ -3749,11 +3760,12 @@
       { "name": "Josip Weber", "aliases": ["Weber"], "position": "A" }
     ],
     "difficulty": 4,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_knockout_stage"
     ],
-    "tags": ["wk", "rode-duivels"]
+    "tags": ["wk", "rode-duivels"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "België – IJsland, groepsfase EK vrouwen 2022 (1-1)",
@@ -3772,11 +3784,12 @@
       { "name": "Tessa Wullaert", "aliases": ["Wullaert"], "position": "A" }
     ],
     "difficulty": 4,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/UEFA_Women%27s_Euro_2022_Group_D"
     ],
-    "tags": ["red-flames", "vrouwen"]
+    "tags": ["red-flames", "vrouwen"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Italië – België, groepsfase EK vrouwen 2022 (0-1)",
@@ -3786,7 +3799,7 @@
       { "name": "Jody Vangheluwe", "aliases": ["Vangheluwe"], "position": "V" },
       { "name": "Sari Kees", "aliases": ["Kees"], "position": "V" },
       { "name": "Davina Philtjens", "aliases": ["Philtjens"], "position": "V" },
-      { "name": "Julie Biesmans", "aliases": ["Biesmans"], "position": "M" },
+      { "name": "Julie Biesmans", "aliases": ["Biesmans"], "position": "V" },
       { "name": "Janice Cayman", "aliases": ["Cayman"], "position": "M" },
       { "name": "Justine Vanhaevermaet", "aliases": ["Vanhaevermaet"], "position": "M" },
       { "name": "Tine De Caigny", "aliases": ["De Caigny", "Decaigny"], "position": "M" },
@@ -3794,12 +3807,13 @@
       { "name": "Hannah Eurlings", "aliases": ["Eurlings"], "position": "A" },
       { "name": "Tessa Wullaert", "aliases": ["Wullaert"], "position": "A" }
     ],
-    "difficulty": 3,
-    "status": "review",
+    "difficulty": 4,
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/UEFA_Women%27s_Euro_2022_Group_D"
     ],
-    "tags": ["red-flames", "vrouwen"]
+    "tags": ["red-flames", "vrouwen"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Portugal – België, groepsfase EK vrouwen 2025 (1-2)",
@@ -3817,12 +3831,13 @@
       { "name": "Tessa Wullaert", "aliases": ["Wullaert"], "position": "A" },
       { "name": "Jassina Blom", "aliases": ["Blom"], "position": "A" }
     ],
-    "difficulty": 4,
-    "status": "review",
+    "difficulty": 5,
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/UEFA_Women%27s_Euro_2025_Group_B"
     ],
-    "tags": ["red-flames", "vrouwen"]
+    "tags": ["red-flames", "vrouwen"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Bekerfinale 2017: Oostende – Zulte Waregem (3-3, 2-4 n.s.)",
@@ -3841,11 +3856,12 @@
       { "name": "Onur Kaya", "aliases": ["Kaya"], "position": "A" }
     ],
     "difficulty": 3,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/2017_Belgian_Cup_final"
     ],
-    "tags": ["beker-van-belgie", "belgie"]
+    "tags": ["beker-van-belgie", "belgie"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Bekerfinale 2014: Lokeren – Zulte Waregem (1-0)",
@@ -3864,11 +3880,12 @@
       { "name": "Hamdi Harbaoui", "aliases": ["Harbaoui"], "position": "A" }
     ],
     "difficulty": 3,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/2014_Belgian_Cup_final"
     ],
-    "tags": ["beker-van-belgie", "belgie"]
+    "tags": ["beker-van-belgie", "belgie"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Bekerfinale 2013: Cercle Brugge – Genk (0-2)",
@@ -3887,12 +3904,13 @@
       { "name": "Rudy", "aliases": ["Rudy"], "position": "A" }
     ],
     "difficulty": 5,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/2013_Belgian_Cup_final",
       "https://www.voetbalkrant.com/nieuws/2021-04-24/retro--2013-de-voorlopig-laatste-bekertriomf-van-krc-genk"
     ],
-    "tags": ["beker-van-belgie", "belgie"]
+    "tags": ["beker-van-belgie", "belgie"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Bekerfinale 2012: Lokeren – Kortrijk (1-0)",
@@ -3911,11 +3929,12 @@
       { "name": "Dalibor Veselinović", "aliases": ["Veselinović", "Veselinovic"], "position": "A" }
     ],
     "difficulty": 5,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/2012_Belgian_Cup_final"
     ],
-    "tags": ["beker-van-belgie", "belgie"]
+    "tags": ["beker-van-belgie", "belgie"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Bekerfinale 2011: Westerlo – Standard (0-2)",
@@ -3934,11 +3953,12 @@
       { "name": "Mohammed Tchité", "aliases": ["Tchité", "Tchite"], "position": "A" }
     ],
     "difficulty": 3,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/2011_Belgian_Cup_final"
     ],
-    "tags": ["beker-van-belgie", "belgie", "standard"]
+    "tags": ["beker-van-belgie", "belgie", "standard"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Bekerfinale 2010: Gent – Cercle Brugge (3-0)",
@@ -3957,12 +3977,13 @@
       { "name": "Mbaye Leye", "aliases": ["Leye"], "position": "A" }
     ],
     "difficulty": 3,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/2010_Belgian_Cup_final",
       "https://www.uefa.com/news/0254-0d7cd632fac2-1bf9b8c3b0f9-1000--gent-grasp-hold-of-belgian-cup/"
     ],
-    "tags": ["beker-van-belgie", "belgie"]
+    "tags": ["beker-van-belgie", "belgie"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Bekerfinale 2009: Genk – KV Mechelen (2-0)",
@@ -3981,11 +4002,12 @@
       { "name": "Bjorn Vleminckx", "aliases": ["Vleminckx"], "position": "A" }
     ],
     "difficulty": 4,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/2009_Belgian_Cup_final"
     ],
-    "tags": ["beker-van-belgie", "belgie"]
+    "tags": ["beker-van-belgie", "belgie"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Bekerfinale 2007: Club Brugge – Standard (1-0)",
@@ -4004,11 +4026,12 @@
       { "name": "Boško Balaban", "aliases": ["Balaban", "Bosko Balaban"], "position": "A" }
     ],
     "difficulty": 3,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/2007_Belgian_Cup_final"
     ],
-    "tags": ["beker-van-belgie", "belgie", "club-brugge", "stijnen"]
+    "tags": ["beker-van-belgie", "belgie", "club-brugge", "stijnen"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Bekerfinale 2005: Club Brugge – Germinal Beerschot (1-2)",
@@ -4027,11 +4050,12 @@
       { "name": "Manasseh Ishiaku", "aliases": ["Ishiaku"], "position": "A" }
     ],
     "difficulty": 3,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/2005_Belgian_Cup_final"
     ],
-    "tags": ["beker-van-belgie", "belgie", "club-brugge"]
+    "tags": ["beker-van-belgie", "belgie", "club-brugge"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Bekerfinale 2004: Beveren – Club Brugge (2-4)",
@@ -4049,12 +4073,13 @@
       { "name": "Abdoulaye Djire", "aliases": ["Djire"], "position": "A" },
       { "name": "Moussa Sanogo", "aliases": ["Sanogo"], "position": "A" }
     ],
-    "difficulty": 3,
-    "status": "review",
+    "difficulty": 4,
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/2004_Belgian_Cup_final"
     ],
-    "tags": ["beker-van-belgie", "belgie"]
+    "tags": ["beker-van-belgie", "belgie"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Bekerfinale 2002: Club Brugge – Mouscron (3-1)",
@@ -4073,11 +4098,12 @@
       { "name": "Andrés Mendoza", "aliases": ["Mendoza", "Andres Mendoza"], "position": "A" }
     ],
     "difficulty": 3,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/2002_Belgian_Cup_final"
     ],
-    "tags": ["beker-van-belgie", "belgie", "club-brugge"]
+    "tags": ["beker-van-belgie", "belgie", "club-brugge"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Bekerfinale 2000: Genk – Standard (4-1)",
@@ -4096,11 +4122,12 @@
       { "name": "Zoran Ban", "aliases": ["Ban"], "position": "A" }
     ],
     "difficulty": 4,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/2000_Belgian_Cup_final"
     ],
-    "tags": ["beker-van-belgie", "belgie", "genk"]
+    "tags": ["beker-van-belgie", "belgie", "genk"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Bekerfinale 1998: Genk – Club Brugge (4-0)",
@@ -4119,11 +4146,12 @@
       { "name": "Edgaras Jankauskas", "aliases": ["Jankauskas"], "position": "A" }
     ],
     "difficulty": 3,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/1998_Belgian_Cup_final"
     ],
-    "tags": ["beker-van-belgie", "belgie", "club-brugge"]
+    "tags": ["beker-van-belgie", "belgie", "club-brugge"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Bekerfinale 1996: Club Brugge – Cercle Brugge (2-1)",
@@ -4141,12 +4169,13 @@
       { "name": "Gert Verheyen", "aliases": ["Verheyen"], "position": "A" },
       { "name": "Mario Stanić", "aliases": ["Stanić", "Stanic"], "position": "A" }
     ],
-    "difficulty": 3,
-    "status": "review",
+    "difficulty": 4,
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/1996_Belgian_Cup_final"
     ],
-    "tags": ["beker-van-belgie", "belgie", "club-brugge"]
+    "tags": ["beker-van-belgie", "belgie", "club-brugge"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Bekerfinale 1995: Club Brugge – Germinal Ekeren (3-1)",
@@ -4165,11 +4194,12 @@
       { "name": "Tomasz Radzinski", "aliases": ["Radzinski"], "position": "A" }
     ],
     "difficulty": 5,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/1995_Belgian_Cup_final"
     ],
-    "tags": ["beker-van-belgie", "belgie"]
+    "tags": ["beker-van-belgie", "belgie"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Bekerfinale 1994: Anderlecht – Club Brugge (2-0)",
@@ -4188,11 +4218,12 @@
       { "name": "Luc Nilis", "aliases": ["Nilis"], "position": "A" }
     ],
     "difficulty": 4,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/1994_Belgian_Cup_final"
     ],
-    "tags": ["beker-van-belgie", "belgie", "anderlecht"]
+    "tags": ["beker-van-belgie", "belgie", "anderlecht"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Bekerfinale 1997: Germinal Ekeren – Anderlecht (4-2 n.v.)",
@@ -4211,11 +4242,12 @@
       { "name": "Bruno Versavel", "aliases": ["Versavel"], "position": "A" }
     ],
     "difficulty": 4,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/1997_Belgian_Cup_final"
     ],
-    "tags": ["beker-van-belgie", "belgie", "anderlecht"]
+    "tags": ["beker-van-belgie", "belgie", "anderlecht"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Bekerfinale 2001: Westerlo – Lommel (1-0)",
@@ -4234,11 +4266,12 @@
       { "name": "Vedran Pelić", "aliases": ["Pelić", "Pelic"], "position": "A" }
     ],
     "difficulty": 5,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/2001_Belgian_Cup_final"
     ],
-    "tags": ["beker-van-belgie", "belgie"]
+    "tags": ["beker-van-belgie", "belgie"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Bekerfinale 2003: La Louvière – Sint-Truiden (3-1)",
@@ -4257,11 +4290,12 @@
       { "name": "Manasseh Ishiaku", "aliases": ["Ishiaku"], "position": "A" }
     ],
     "difficulty": 5,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/2003_Belgian_Cup_final"
     ],
-    "tags": ["beker-van-belgie", "belgie"]
+    "tags": ["beker-van-belgie", "belgie"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Anderlecht – Bayern München, terugmatch Europese Supercup 1976 (4-1)",
@@ -4280,12 +4314,13 @@
       { "name": "Rob Rensenbrink", "aliases": ["Rensenbrink", "Robbie Rensenbrink"], "position": "A" }
     ],
     "difficulty": 4,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/1976_European_Super_Cup",
       "https://datencenter.dfb.de/datencenter/supercup/1976/0/rsc-anderlecht-bayern-muenchen-2206359"
     ],
-    "tags": ["anderlecht", "belgie", "legende"]
+    "tags": ["anderlecht", "belgie", "legende"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Anderlecht – Liverpool, heenmatch Europese Supercup 1978 (3-1)",
@@ -4304,11 +4339,12 @@
       { "name": "Rob Rensenbrink", "aliases": ["Rensenbrink", "Robbie Rensenbrink"], "position": "A" }
     ],
     "difficulty": 4,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/1978_European_Super_Cup"
     ],
-    "tags": ["anderlecht", "belgie", "legende"]
+    "tags": ["anderlecht", "belgie", "legende"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Benfica – Anderlecht, terugmatch finale UEFA Cup 1983 (1-1)",
@@ -4316,22 +4352,23 @@
     "players": [
       { "name": "Jacky Munaron", "aliases": ["Munaron"], "position": "K" },
       { "name": "Luka Peruzović", "aliases": ["Peruzović", "Peruzovic"], "position": "V" },
-      { "name": "Per Frimann", "aliases": ["Frimann"], "position": "V" },
-      { "name": "Juan Lozano", "aliases": ["Lozano"], "position": "V" },
       { "name": "Michel De Groote", "aliases": ["De Groote", "Degroote"], "position": "V" },
+      { "name": "Morten Olsen", "aliases": ["Olsen"], "position": "V" },
+      { "name": "Hugo Broos", "aliases": ["Broos"], "position": "V" },
+      { "name": "Per Frimann", "aliases": ["Frimann"], "position": "M" },
       { "name": "Franky Vercauteren", "aliases": ["Vercauteren"], "position": "M" },
-      { "name": "Morten Olsen", "aliases": ["Olsen"], "position": "M" },
       { "name": "Walter De Greef", "aliases": ["De Greef", "Degreef"], "position": "M" },
       { "name": "Ludo Coeck", "aliases": ["Coeck"], "position": "M" },
-      { "name": "Erwin Vandenbergh", "aliases": ["Vandenbergh"], "position": "A" },
-      { "name": "Hugo Broos", "aliases": ["Broos"], "position": "A" }
+      { "name": "Juan Lozano", "aliases": ["Lozano"], "position": "A" },
+      { "name": "Erwin Vandenbergh", "aliases": ["Vandenbergh"], "position": "A" }
     ],
     "difficulty": 4,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/1983_UEFA_Cup_final"
     ],
-    "tags": ["anderlecht", "belgie", "legende"]
+    "tags": ["anderlecht", "belgie", "legende"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Anderlecht – Tottenham Hotspur, heenmatch finale UEFA Cup 1984 (1-1)",
@@ -4349,12 +4386,13 @@
       { "name": "Erwin Vandenbergh", "aliases": ["Vandenbergh"], "position": "A" },
       { "name": "Alexandre Czerniatynski", "aliases": ["Czerniatynski", "Czerniatinski"], "position": "A" }
     ],
-    "difficulty": 3,
-    "status": "review",
+    "difficulty": 4,
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/1984_UEFA_Cup_final"
     ],
-    "tags": ["anderlecht", "belgie", "legende"]
+    "tags": ["anderlecht", "belgie", "legende"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "KV Mechelen – PSV, heenmatch Europese Supercup 1988 (3-0)",
@@ -4373,11 +4411,12 @@
       { "name": "Piet den Boer", "aliases": ["Den Boer", "Denboer"], "position": "A" }
     ],
     "difficulty": 4,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/1988_European_Super_Cup"
     ],
-    "tags": ["belgie", "legende"]
+    "tags": ["belgie", "legende"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Bekerfinale 2006: Zulte Waregem – Mouscron (2-1)",
@@ -4396,11 +4435,12 @@
       { "name": "Ibrahim Salou", "aliases": ["Salou"], "position": "A" }
     ],
     "difficulty": 5,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/2006_Belgian_Cup_final"
     ],
-    "tags": ["beker-van-belgie", "belgie"]
+    "tags": ["beker-van-belgie", "belgie"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Argentinië – West-Duitsland, finale WK 1986 (3-2)",
@@ -4418,12 +4458,13 @@
       { "name": "Diego Maradona", "aliases": ["Maradona"], "position": "A" },
       { "name": "Jorge Valdano", "aliases": ["Valdano"], "position": "A" }
     ],
-    "difficulty": 2,
-    "status": "review",
+    "difficulty": 3,
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_final"
     ],
-    "tags": ["wk", "maradona"]
+    "tags": ["wk", "maradona"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Brazilië – Italië, finale WK 1994 (0-0, 3-2 n.s.)",
@@ -4442,11 +4483,12 @@
       { "name": "Romário", "aliases": ["Romario"], "position": "A" }
     ],
     "difficulty": 3,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_final"
     ],
-    "tags": ["wk"]
+    "tags": ["wk"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Argentinië – Nederland, finale WK 1978 (3-1 n.v.)",
@@ -4465,11 +4507,12 @@
       { "name": "Rob Rensenbrink", "aliases": ["Rensenbrink"], "position": "A" }
     ],
     "difficulty": 4,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/1978_FIFA_World_Cup_final"
     ],
-    "tags": ["wk", "oranje"]
+    "tags": ["wk", "oranje"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Denemarken – Duitsland, finale EK 1992 (2-0)",
@@ -4488,11 +4531,12 @@
       { "name": "Flemming Povlsen", "aliases": ["Povlsen"], "position": "A" }
     ],
     "difficulty": 4,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/UEFA_Euro_1992_final"
     ],
-    "tags": ["curiosa"]
+    "tags": ["curiosa"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Portugal – Griekenland, finale EK 2004 (0-1)",
@@ -4511,11 +4555,12 @@
       { "name": "Zisis Vryzas", "aliases": ["Vryzas"], "position": "A" }
     ],
     "difficulty": 4,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final"
     ],
-    "tags": ["curiosa"]
+    "tags": ["curiosa"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Tsjecho-Slowakije – West-Duitsland, finale EK 1976 (2-2, 5-3 n.s.)",
@@ -4534,11 +4579,12 @@
       { "name": "Ján Švehlík", "aliases": ["Svehlik", "Švehlík"], "position": "A" }
     ],
     "difficulty": 5,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/UEFA_Euro_1976_final"
     ],
-    "tags": ["curiosa"]
+    "tags": ["curiosa"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Real Madrid – Valencia, finale Champions League 2000 (3-0)",
@@ -4557,11 +4603,12 @@
       { "name": "Claudio López", "aliases": ["Claudio", "Claudio Lopez"], "position": "A" }
     ],
     "difficulty": 4,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/2000_UEFA_Champions_League_final"
     ],
-    "tags": ["champions-league", "la-liga"]
+    "tags": ["champions-league", "la-liga"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Bayern München – Valencia, finale Champions League 2001 (1-1, 5-4 n.s.)",
@@ -4580,11 +4627,12 @@
       { "name": "Giovane Élber", "aliases": ["Elber", "Élber"], "position": "A" }
     ],
     "difficulty": 3,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/2001_UEFA_Champions_League_final"
     ],
-    "tags": ["champions-league", "bundesliga"]
+    "tags": ["champions-league", "bundesliga"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Bayer Leverkusen – Real Madrid, finale Champions League 2002 (1-2)",
@@ -4603,11 +4651,12 @@
       { "name": "Fernando Morientes", "aliases": ["Morientes"], "position": "A" }
     ],
     "difficulty": 2,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/2002_UEFA_Champions_League_final"
     ],
-    "tags": ["champions-league", "la-liga"]
+    "tags": ["champions-league", "la-liga"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Juventus – AC Milan, finale Champions League 2003 (0-0, 2-3 n.s.)",
@@ -4626,11 +4675,12 @@
       { "name": "Alessandro Del Piero", "aliases": ["Del Piero", "Delpiero"], "position": "A" }
     ],
     "difficulty": 3,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/2003_UEFA_Champions_League_final"
     ],
-    "tags": ["champions-league", "serie-a"]
+    "tags": ["champions-league", "serie-a"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "FC Barcelona – Arsenal, finale Champions League 2006 (2-1)",
@@ -4649,11 +4699,12 @@
       { "name": "Thierry Henry", "aliases": ["Henry"], "position": "A" }
     ],
     "difficulty": 3,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/2006_UEFA_Champions_League_final"
     ],
-    "tags": ["champions-league", "premier-league", "verenigd-koninkrijk"]
+    "tags": ["champions-league", "premier-league", "verenigd-koninkrijk"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "AC Milan – Liverpool, finale Champions League 2007 (2-1)",
@@ -4672,11 +4723,12 @@
       { "name": "Filippo Inzaghi", "aliases": ["Inzaghi", "Pippo Inzaghi"], "position": "A" }
     ],
     "difficulty": 2,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/2007_UEFA_Champions_League_final"
     ],
-    "tags": ["champions-league", "serie-a", "italie"]
+    "tags": ["champions-league", "serie-a", "italie"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Real Madrid – Atlético Madrid, finale Champions League 2016 (1-1, 5-3 n.s.)",
@@ -4695,11 +4747,12 @@
       { "name": "Fernando Torres", "aliases": ["Torres", "El Niño"], "position": "A" }
     ],
     "difficulty": 2,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/2016_UEFA_Champions_League_final"
     ],
-    "tags": ["champions-league", "la-liga"]
+    "tags": ["champions-league", "la-liga"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Malmö FF – Nottingham Forest, finale Europacup I 1979 (0-1)",
@@ -4718,11 +4771,12 @@
       { "name": "Tony Woodcock", "aliases": ["Woodcock"], "position": "A" }
     ],
     "difficulty": 5,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/1979_European_Cup_final"
     ],
-    "tags": ["verenigd-koninkrijk"]
+    "tags": ["verenigd-koninkrijk"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Bayern München – Aston Villa, finale Europacup I 1982 (0-1)",
@@ -4741,11 +4795,12 @@
       { "name": "Tony Morley", "aliases": ["Morley"], "position": "A" }
     ],
     "difficulty": 5,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/1982_European_Cup_final"
     ],
-    "tags": ["verenigd-koninkrijk"]
+    "tags": ["verenigd-koninkrijk"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Liverpool – AS Roma, finale Europacup I 1984 (1-1, 4-2 n.s.)",
@@ -4763,12 +4818,13 @@
       { "name": "Kenny Dalglish", "aliases": ["Dalglish"], "position": "A" },
       { "name": "Ian Rush", "aliases": ["Rush"], "position": "A" }
     ],
-    "difficulty": 3,
-    "status": "review",
+    "difficulty": 4,
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/1984_European_Cup_final"
     ],
-    "tags": ["verenigd-koninkrijk", "premier-league"]
+    "tags": ["verenigd-koninkrijk", "premier-league"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Steaua Boekarest – FC Barcelona, finale Europacup I 1986 (0-0, 2-0 n.s.)",
@@ -4787,11 +4843,12 @@
       { "name": "Victor Pițurcă", "aliases": ["Piturca", "Pițurcă"], "position": "A" }
     ],
     "difficulty": 5,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/1986_European_Cup_final"
     ],
-    "tags": ["curiosa"]
+    "tags": ["curiosa"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "PSV – Benfica, finale Europacup I 1988 (0-0, 6-5 n.s.)",
@@ -4810,11 +4867,12 @@
       { "name": "Hans Gillhaus", "aliases": ["Gillhaus"], "position": "A" }
     ],
     "difficulty": 3,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/1988_European_Cup_final"
     ],
-    "tags": ["eredivisie"]
+    "tags": ["eredivisie"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Steaua Boekarest – AC Milan, finale Europacup I 1989 (0-4)",
@@ -4833,11 +4891,12 @@
       { "name": "Marco van Basten", "aliases": ["Van Basten", "Basten"], "position": "A" }
     ],
     "difficulty": 3,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/1989_European_Cup_final"
     ],
-    "tags": ["serie-a", "italie"]
+    "tags": ["serie-a", "italie"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Rode Ster Belgrado – Olympique Marseille, finale Europacup I 1991 (0-0, 5-3 n.s.)",
@@ -4856,11 +4915,12 @@
       { "name": "Darko Pančev", "aliases": ["Pancev", "Pančev"], "position": "A" }
     ],
     "difficulty": 4,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/1991_European_Cup_final"
     ],
-    "tags": ["curiosa"]
+    "tags": ["curiosa"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "FC Barcelona – Sampdoria, finale Europacup I 1992 (1-0 n.v.)",
@@ -4879,11 +4939,12 @@
       { "name": "Julio Salinas", "aliases": ["Salinas"], "position": "A" }
     ],
     "difficulty": 3,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/1992_European_Cup_final"
     ],
-    "tags": ["la-liga", "spanje"]
+    "tags": ["la-liga", "spanje"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Ajax – Juventus, finale Champions League 1996 (1-1, 2-4 n.s.)",
@@ -4902,11 +4963,12 @@
       { "name": "Alessandro Del Piero", "aliases": ["Del Piero", "Delpiero"], "position": "A" }
     ],
     "difficulty": 3,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/1996_UEFA_Champions_League_final"
     ],
-    "tags": ["champions-league", "serie-a"]
+    "tags": ["champions-league", "serie-a"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Juventus – Real Madrid, finale Champions League 1998 (0-1)",
@@ -4925,11 +4987,12 @@
       { "name": "Raúl", "aliases": ["Raul"], "position": "A" }
     ],
     "difficulty": 3,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/1998_UEFA_Champions_League_final"
     ],
-    "tags": ["champions-league", "la-liga"]
+    "tags": ["champions-league", "la-liga"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Chelsea – Arsenal, finale Europa League 2019 (4-1)",
@@ -4948,11 +5011,12 @@
       { "name": "Eden Hazard", "aliases": ["Hazard"], "position": "A" }
     ],
     "difficulty": 2,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/2019_UEFA_Europa_League_final"
     ],
-    "tags": ["premier-league", "verenigd-koninkrijk"]
+    "tags": ["premier-league", "verenigd-koninkrijk"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Villarreal – Manchester United, finale Europa League 2021 (1-1, 11-10 n.s.)",
@@ -4971,11 +5035,12 @@
       { "name": "Edinson Cavani", "aliases": ["Cavani"], "position": "A" }
     ],
     "difficulty": 2,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/2021_UEFA_Europa_League_final"
     ],
-    "tags": ["premier-league", "verenigd-koninkrijk"]
+    "tags": ["premier-league", "verenigd-koninkrijk"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Sevilla – AS Roma, finale Europa League 2023 (1-1, 4-1 n.s.)",
@@ -4994,11 +5059,12 @@
       { "name": "Youssef En-Nesyri", "aliases": ["En-Nesyri", "En Nesyri", "Nesyri"], "position": "A" }
     ],
     "difficulty": 3,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/2023_UEFA_Europa_League_final"
     ],
-    "tags": ["la-liga", "spanje"]
+    "tags": ["la-liga", "spanje"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Galatasaray – Arsenal, finale UEFA Cup 2000 (0-0, 4-1 n.s.)",
@@ -5016,12 +5082,13 @@
       { "name": "Arif Erdem", "aliases": ["Erdem"], "position": "A" },
       { "name": "Hakan Şükür", "aliases": ["Sukur", "Şükür", "Hakan Sukur", "Sükür"], "position": "A" }
     ],
-    "difficulty": 3,
-    "status": "review",
+    "difficulty": 4,
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/2000_UEFA_Cup_final"
     ],
-    "tags": ["turkije"]
+    "tags": ["turkije"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Feyenoord – Borussia Dortmund, finale UEFA Cup 2002 (3-2)",
@@ -5040,11 +5107,12 @@
       { "name": "Robin van Persie", "aliases": ["Van Persie", "Persie"], "position": "A" }
     ],
     "difficulty": 4,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/2002_UEFA_Cup_final"
     ],
-    "tags": ["eredivisie"]
+    "tags": ["eredivisie"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Liverpool – Alavés, finale UEFA Cup 2001 (5-4 golden goal)",
@@ -5063,11 +5131,12 @@
       { "name": "Emile Heskey", "aliases": ["Heskey"], "position": "A" }
     ],
     "difficulty": 3,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/2001_UEFA_Cup_final"
     ],
-    "tags": ["premier-league", "verenigd-koninkrijk"]
+    "tags": ["premier-league", "verenigd-koninkrijk"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Arsenal – Parma, finale Europacup II 1994 (1-0)",
@@ -5085,12 +5154,13 @@
       { "name": "Kevin Campbell", "aliases": ["Campbell"], "position": "A" },
       { "name": "Alan Smith", "aliases": ["Smith"], "position": "A" }
     ],
-    "difficulty": 5,
-    "status": "review",
+    "difficulty": 4,
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/1994_European_Cup_Winners%27_Cup_final"
     ],
-    "tags": ["premier-league", "verenigd-koninkrijk"]
+    "tags": ["premier-league", "verenigd-koninkrijk"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Aberdeen – Real Madrid, finale Europacup II 1983 (2-1 n.v.)",
@@ -5109,11 +5179,12 @@
       { "name": "Mark McGhee", "aliases": ["McGhee"], "position": "A" }
     ],
     "difficulty": 5,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/1983_European_Cup_Winners%27_Cup_final"
     ],
-    "tags": ["verenigd-koninkrijk"]
+    "tags": ["verenigd-koninkrijk"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Paris Saint-Germain – Rapid Wenen, finale Europacup II 1996 (1-0)",
@@ -5132,12 +5203,13 @@
       { "name": "Patrice Loko", "aliases": ["Loko"], "position": "A" }
     ],
     "difficulty": 4,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/1996_UEFA_Cup_Winners%27_Cup_final",
       "https://en.psg.fr/teams/club/content/25-years-agoeurope-belongs-to-paris-saint-germain-sk-rapid-vienne-1995-1996"
     ],
-    "tags": ["ligue-1", "frankrijk"]
+    "tags": ["ligue-1", "frankrijk"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Celtic – FC Porto, finale UEFA Cup 2003 (2-3 n.v.)",
@@ -5155,12 +5227,13 @@
       { "name": "Capucho", "aliases": [], "position": "A" },
       { "name": "Derlei", "aliases": [], "position": "A" }
     ],
-    "difficulty": 4,
-    "status": "review",
+    "difficulty": 3,
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/2003_UEFA_Cup_final"
     ],
-    "tags": ["portugal"]
+    "tags": ["portugal"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Real Madrid – FC Barcelona, finale Copa del Rey 2014 (2-1)",
@@ -5179,11 +5252,12 @@
       { "name": "Karim Benzema", "aliases": ["Benzema"], "position": "A" }
     ],
     "difficulty": 2,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/2014_Copa_del_Rey_final"
     ],
-    "tags": ["la-liga", "spanje"]
+    "tags": ["la-liga", "spanje"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Santos – FC Barcelona, finale WK voor clubs 2011 (0-4)",
@@ -5202,11 +5276,12 @@
       { "name": "Lionel Messi", "aliases": ["Messi"], "position": "A" }
     ],
     "difficulty": 2,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/2011_FIFA_Club_World_Cup_final"
     ],
-    "tags": ["messi", "la-liga", "spanje"]
+    "tags": ["messi", "la-liga", "spanje"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Arsenal – Manchester United, FA Cup-finale 2005 (0-0, 5-4 n.s.)",
@@ -5225,11 +5300,12 @@
       { "name": "Dennis Bergkamp", "aliases": ["Bergkamp"], "position": "A" }
     ],
     "difficulty": 3,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/2005_FA_Cup_final"
     ],
-    "tags": ["premier-league", "verenigd-koninkrijk"]
+    "tags": ["premier-league", "verenigd-koninkrijk"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Liverpool – West Ham United, FA Cup-finale 2006 (3-3, 3-1 n.s.)",
@@ -5248,11 +5324,12 @@
       { "name": "Djibril Cissé", "aliases": ["Cisse", "Cissé"], "position": "A" }
     ],
     "difficulty": 3,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/2006_FA_Cup_final"
     ],
-    "tags": ["premier-league", "verenigd-koninkrijk"]
+    "tags": ["premier-league", "verenigd-koninkrijk"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Manchester United – Palmeiras, Intercontinental Cup 1999 (1-0)",
@@ -5271,11 +5348,12 @@
       { "name": "Ole Gunnar Solskjær", "aliases": ["Solskjaer", "Solskjær", "Ole Gunnar Solskjaer"], "position": "A" }
     ],
     "difficulty": 3,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/1999_Intercontinental_Cup"
     ],
-    "tags": ["premier-league", "verenigd-koninkrijk"]
+    "tags": ["premier-league", "verenigd-koninkrijk"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "Lazio – Inter, finale UEFA Cup 1998 (0-3)",
@@ -5294,11 +5372,12 @@
       { "name": "Ronaldo", "aliases": [], "position": "A" }
     ],
     "difficulty": 3,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/1998_UEFA_Cup_final"
     ],
-    "tags": ["serie-a", "italie"]
+    "tags": ["serie-a", "italie"],
+    "checkedAt": "2026-11-25"
   },
   {
     "title": "West-Duitsland – Sovjet-Unie, finale EK 1972 (3-0)",
@@ -5317,10 +5396,11 @@
       { "name": "Gerd Müller", "aliases": ["Müller", "Muller", "Mueller", "Der Bomber"], "position": "A" }
     ],
     "difficulty": 4,
-    "status": "review",
+    "status": "approved",
     "sources": [
       "https://en.wikipedia.org/wiki/UEFA_Euro_1972_final"
     ],
-    "tags": ["duitsland"]
+    "tags": ["duitsland"],
+    "checkedAt": "2026-11-25"
   }
 ]
