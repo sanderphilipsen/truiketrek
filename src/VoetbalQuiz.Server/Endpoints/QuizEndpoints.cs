@@ -18,6 +18,14 @@ public static class QuizEndpoints
         daily.MapPost("/questions/{number:int}/guess", (int number, AnswerRequest req, ClaimsPrincipal user, QuizService quiz) => quiz.GuessAsync(user.UserId(), number, req.Guess));
         daily.MapPost("/questions/{number:int}/giveup", (int number, ClaimsPrincipal user, QuizService quiz) => quiz.GiveUpAsync(user.UserId(), number));
 
+        // VAR-correcties die je nog niet zag (Home toont ze in een popup), en ze wegklikken.
+        daily.MapGet("/var", (ClaimsPrincipal user, ScoreCorrectionService svc) => svc.PendingAsync(user.UserId()));
+        daily.MapPost("/var/seen", async (VarSeenRequest req, ClaimsPrincipal user, ScoreCorrectionService svc) =>
+        {
+            await svc.MarkSeenAsync(user.UserId(), req.Ids ?? []);
+            return Results.Ok();
+        });
+
         // Specials: dezelfde vragenflow, met een eigen reeks en klassement.
         var specials = app.MapGroup("/api/specials").RequireAuthorization().AddEndpointFilter(EndpointFilters.HandleQuizErrors);
         specials.MapGet("/", (ClaimsPrincipal user, QuizService quiz) => quiz.GetSpecialsAsync(user.UserId()));

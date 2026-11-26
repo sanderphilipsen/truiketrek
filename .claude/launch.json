@@ -2,6 +2,12 @@
   "version": "0.0.1",
   "configurations": [
     {
+      "name": "voetbalquiz-var",
+      "runtimeExecutable": "pwsh",
+      "runtimeArgs": ["-NoProfile", "-Command", "$env:ASPNETCORE_ENVIRONMENT='Development'; $env:ASPNETCORE_URLS='http://localhost:5201'; $env:Admins__0='varadmin'; $env:ConnectionStrings__Quiz=((Get-Content src/VoetbalQuiz.Server/appsettings.Development.json | ConvertFrom-Json).ConnectionStrings.Quiz -replace 'Database=voetbalquiz;','Database=voetbalquiz_var;'); dotnet run --project src/VoetbalQuiz.Server --artifacts-path artifacts/var-run --no-launch-profile"],
+      "port": 5201
+    },
+    {
       "name": "voetbalquiz",
       "runtimeExecutable": "dotnet",
       "runtimeArgs": ["run", "--project", "src/VoetbalQuiz.Server", "--launch-profile", "http", "--no-launch-browser"],

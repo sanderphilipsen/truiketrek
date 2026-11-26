@@ -101,8 +101,24 @@ public static class AdminEndpoints
             return Results.Ok();
         });
 
+        // VAR-correcties: punten achteraf toekennen op de daily van een dag (bv. na een bug); de speler krijgt een VAR-popup.
+        admin.MapGet("/users/{userName}/corrections", async (string userName, ScoreCorrectionService svc) =>
+            await svc.ListAsync(userName) is { } list ? Results.Ok(list) : Results.NotFound(new ErrorResponse("Er bestaat geen speler met die naam.")));
+        admin.MapPost("/corrections", async (ScoreCorrectionRequest req, ClaimsPrincipal user, ScoreCorrectionService svc,
+            ILogger<ScoreCorrectionService> log) =>
+        {
+            var granted = await svc.GrantAsync(req, user.Identity!.Name!);
+            log.LogInformation("VAR-correctie: {Points} punten voor {User} op {Date} door {Admin}", granted.Points, req.UserName, req.Date, user.Identity!.Name);
+            return Results.Ok(granted);
+        });
+        admin.MapDelete("/corrections/{id:int}", async (int id, ScoreCorrectionService svc) =>
+        {
+            await svc.RevokeAsync(id);
+            return Results.Ok();
+        });
+
         // Specials
-        admin.MapGet("/specials", (AdminService svc) => svc.SpecialsAsync());
+        admin.MapGet("/specials",(AdminService svc) => svc.SpecialsAsync());
         admin.MapGet("/specials/{id:int}", (int id, AdminService svc) => svc.GetSpecialAsync(id));
         admin.MapPost("/specials", async (SpecialEdit edit, AdminService svc) => new { Id = await svc.SaveSpecialAsync(edit) });
         admin.MapDelete("/specials/{id:int}", async (int id, AdminService svc) =>

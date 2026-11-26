@@ -108,6 +108,16 @@ public class ApiClient(HttpClient http)
         await EnsureOkAsync(await http.PostAsJsonAsync("api/admin/users/edit", new EditUserRequest(userName, newUserName, email)));
     public async Task DeleteUserAsync(string userName) =>
         await EnsureOkAsync(await http.PostAsJsonAsync("api/admin/users/delete", new DeleteUserRequest(userName)));
+
+    // VAR-correcties: de admin kent punten toe, de speler ziet ze in een popup op Home.
+    public Task<List<AdminScoreCorrection>> GetCorrectionsAsync(string userName) =>
+        GetAsync<List<AdminScoreCorrection>>($"api/admin/users/{Uri.EscapeDataString(userName)}/corrections");
+    public Task<AdminScoreCorrection> GrantCorrectionAsync(ScoreCorrectionRequest req) =>
+        PostAsync<AdminScoreCorrection>("api/admin/corrections", req);
+    public async Task RevokeCorrectionAsync(int id) => await EnsureOkAsync(await http.DeleteAsync($"api/admin/corrections/{id}"));
+    public Task<VarReview> GetVarReviewAsync() => GetAsync<VarReview>("api/daily/var");
+    public async Task MarkVarSeenAsync(List<int> ids) =>
+        await EnsureOkAsync(await http.PostAsJsonAsync("api/daily/var/seen", new VarSeenRequest(ids)));
     public Task<PlayerCounts> GetPlayerCountsAsync() => GetAsync<PlayerCounts>("api/admin/players/counts");
     public Task<List<PlayerListItem>> GetAdminPlayersAsync(PlayerStatus? status, string? search, string? tag)
     {

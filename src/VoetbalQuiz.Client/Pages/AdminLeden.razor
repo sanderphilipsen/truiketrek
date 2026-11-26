@@ -98,6 +98,56 @@
                                         </div>
                                     </form>
                                 }
+                                else if (_var)
+                                {
+                                    @* VAR-correctie: punten achteraf toekennen op de daily van een dag; de speler krijgt bij zijn volgende bezoek een VAR-popup. *@
+                                    var today = DateOnly.FromDateTime(DateTime.Now);
+                                    <form class="stack member-edit" @onsubmit="() => GrantAsync(u)">
+                                        <p class="muted">Punten bovenop de daily van een dag, bv. na een bug. Telt mee in de dagscore, het maandklassement en XP (nooit boven @QuestionTypes.DayMaxPoints per dag). Een dag die al voorbij is, houdt zijn dagwinnaar en podium.</p>
+                                        <label>Dag
+                                            <input type="date" @bind="_varDate" min="@(new DateOnly(today.Year, today.Month, 1).ToString("yyyy-MM-dd"))" max="@today.ToString("yyyy-MM-dd")" required />
+                                        </label>
+                                        <label>Punten
+                                            <input type="number" @bind="_varPoints" min="1" max="@QuestionTypes.DayMaxPoints" required />
+                                        </label>
+                                        <label>Reden <small class="muted">(optioneel, de speler ziet ze in de popup)</small>
+                                            <input @bind="_varReason" maxlength="@ScoreCorrectionRules.MaxReasonLength" placeholder="Vraag 4: de foto laadde niet" autocomplete="off" />
+                                        </label>
+                                        @if (_actionError is not null) { <p class="error" role="alert">@_actionError</p> }
+                                        @if (_granted is not null)
+                                        {
+                                            <p class="success" role="status">
+                                                @_granted.Points punten toegekend op @DutchDates.DayMonth(_granted.Date).@(_granted.Points < _requested ? $" (afgetopt: de dag kan niet boven {QuestionTypes.DayMaxPoints})" : "")
+                                            </p>
+                                        }
+                                        <div class="member-actions">
+                                            <button class="btn small primary" disabled="@_busy">Punten toekennen</button>
+                                            <button type="button" class="btn small" @onclick="() => _var = false">Sluiten</button>
+                                        </div>
+                                    </form>
+
+                                    @if (_corrections is { Count: > 0 })
+                                    {
+                                        <ul class="var-admin-list" aria-label="Eerdere VAR-correcties">
+                                            @foreach (var c in _corrections)
+                                            {
+                                                <li>
+                                                    <div>
+                                                        <b>+@c.Points</b> op @DutchDates.DayMonth(c.Date)
+                                                        @if (c.Reason is { } reason) { <small>@reason</small> }
+                                                        <small class="muted">
+                                                            door @c.CreatedBy · @(c.SeenAt is { } seen ? $"gezien op {Moment(seen)}" : "nog niet gezien")
+                                                        </small>
+                                                    </div>
+                                                    @if (c.SeenAt is null)
+                                                    {
+                                                        <button type="button" class="btn small danger" @onclick="() => RevokeAsync(u, c)" disabled="@_busy">Intrekken</button>
+                                                    }
+                                                </li>
+                                            }
+                                        </ul>
+                                    }
+                                }
                                 else
                                 {
                                 <dl>
@@ -127,6 +177,7 @@
                                     <a class="btn small" href="speler/@Uri.EscapeDataString(u.UserName)">Profiel</a>
                                     <button class="btn small" @onclick="() => StartEdit(u)" disabled="@_busy">Naam of e-mail aanpassen</button>
                                     <button class="btn small" @onclick="() => ResetAsync(u)" disabled="@_busy">Wachtwoord resetten</button>
+                                    <button class="btn small" @onclick="() => StartVarAsync(u)" disabled="@_busy">VAR-correctie</button>
                                     @if (!u.IsAdmin)
                                     {
                                         <button class="btn small danger" @onclick="() => DeleteAsync(u.UserName)" disabled="@_busy">Verwijderen</button>
@@ -148,8 +199,15 @@
     private string? _error, _actionError, _open, _deleted;
     private string _search = "", _editName = "", _editEmail = "";
     private ResetPasswordResult? _reset;
-    private bool _busy, _copied, _copyFailed, _editing, _saved;
+    private bool _busy, _copied, _copyFailed, _editing, _saved, _var;
     private ConfirmSheet _confirm = null!;
+
+    // VAR-correctie
+    private DateOnly _varDate = DateOnly.FromDateTime(DateTime.Now);
+    private int _varPoints = ScoreCorrectionRules.DefaultPoints, _requested;
+    private string _varReason = "";
+    private AdminScoreCorrection? _granted;
+    private List<AdminScoreCorrection>? _corrections;
 
     private IEnumerable<AdminUserItem> Filtered() =>
         string.IsNullOrWhiteSpace(_search)
@@ -160,13 +218,56 @@
     private void Toggle(string userName)
     {
         _open = _open == userName ? null : userName;
-        (_actionError, _deleted, _editing, _saved) = (null, null, false, false);
+        (_actionError, _deleted, _editing, _saved, _var) = (null, null, false, false, false);
         if (_reset?.UserName != _open) _reset = null;
+    }
+
+    private async Task StartVarAsync(AdminUserItem u)
+    {
+        (_var, _editing, _saved, _actionError, _reset, _granted, _corrections) = (true, false, false, null, null, null, null);
+        (_varDate, _varPoints, _varReason) = (DateOnly.FromDateTime(DateTime.Now), ScoreCorrectionRules.DefaultPoints, "");
+        try { _corrections = await Api.GetCorrectionsAsync(u.UserName); }
+        catch (ApiException ex) { _actionError = ex.Message; }
+    }
+
+    private async Task GrantAsync(AdminUserItem u)
+    {
+        if (!await _confirm.AskAsync($"{_varPoints} punten voor {u.UserName}?",
+                $"Op de daily van {DutchDates.DayMonth(_varDate)}. {u.UserName} ziet ze bij het volgende bezoek in een VAR-popup.",
+                "Punten toekennen", danger: false))
+            return;
+
+        (_busy, _actionError, _granted, _requested) = (true, null, null, _varPoints);
+        try
+        {
+            _granted = await Api.GrantCorrectionAsync(new ScoreCorrectionRequest(u.UserName, _varDate,
+                _varPoints, string.IsNullOrWhiteSpace(_varReason) ? null : _varReason.Trim()));
+            _corrections = await Api.GetCorrectionsAsync(u.UserName);
+            _varReason = "";
+        }
+        catch (ApiException ex) { _actionError = ex.Message; }
+        finally { _busy = false; }
+    }
+
+    private async Task RevokeAsync(AdminUserItem u, AdminScoreCorrection c)
+    {
+        if (!await _confirm.AskAsync($"Correctie van {c.Points} punten intrekken?",
+                $"{u.UserName} zag ze nog niet; de punten verdwijnen weer uit de dagscore van {DutchDates.DayMonth(c.Date)}.", "Intrekken"))
+            return;
+
+        (_busy, _actionError, _granted) = (true, null, null);
+        try
+        {
+            await Api.RevokeCorrectionAsync(c.Id);
+            _corrections = await Api.GetCorrectionsAsync(u.UserName);
+        }
+        catch (ApiException ex) { _actionError = ex.Message; }
+        finally { _busy = false; }
     }
 
     private void StartEdit(AdminUserItem u)
     {
-        (_editing, _saved, _actionError, _reset) = (true, false, null, null);
+        (_editing, _saved, _actionError, _reset, _var) = (true, false, null, null, false);
         (_editName, _editEmail) = (u.UserName, u.Email ?? "");
     }
 

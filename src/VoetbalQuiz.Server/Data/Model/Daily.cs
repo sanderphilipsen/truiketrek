@@ -114,6 +114,37 @@ public class DailyScheduleDay
     public string? KaartCountry { get; set; }
 }
 
+// ---------- VAR-correcties ----------
+
+/// <summary>
+/// Punten die een admin achteraf toekent op de daily van een dag, bv. omdat een bug een vraag onspeelbaar maakte
+/// (zie ScoreCorrectionService). Ze tellen mee in de dagscore, het maandklassement en XP; de speler ziet ze bij zijn volgende
+/// bezoek in een VAR-popup. Een dag die al afgesloten was, krijgt er geen andere dagwinnaar of ander podium door.
+/// </summary>
+public class ScoreCorrection
+{
+    public int Id { get; set; }
+    public required string UserId { get; set; }
+    public AppUser User { get; set; } = null!;
+
+    /// <summary>De gewone daily van die dag (geen special).</summary>
+    public int DailyChallengeId { get; set; }
+    public DailyChallenge DailyChallenge { get; set; } = null!;
+
+    /// <summary>De toegekende punten, al afgetopt zodat de dag niet boven <see cref="QuestionTypes.DayMaxPoints"/> uitkomt.</summary>
+    public int Points { get; set; }
+
+    /// <summary>Wat er misliep, zoals de speler het in de popup leest (optioneel).</summary>
+    public string? Reason { get; set; }
+
+    /// <summary>De naam van de admin die de correctie toekende.</summary>
+    public required string CreatedBy { get; set; }
+    public DateTime CreatedAt { get; set; }
+
+    /// <summary>Wanneer de speler de VAR-popup wegklikte; null = nog niet gezien.</summary>
+    public DateTime? SeenAt { get; set; }
+}
+
 /// <summary>Een vraagtype dat de admin (tijdelijk) uitgeschakeld heeft. Het komt niet in dailies of specials.</summary>
 public class DisabledQuestionType
 {
@@ -141,5 +172,9 @@ internal static class DailyModel
         builder.Entity<DailyQuestion>().HasIndex(q => new { q.DailyChallengeId, q.Number }).IsUnique();
         builder.Entity<Attempt>().HasIndex(a => new { a.UserId, a.DailyQuestionId }).IsUnique();
         builder.Entity<Attempt>().Property(a => a.Guesses).IsConcurrencyToken();
+        builder.Entity<ScoreCorrection>().HasIndex(c => new { c.UserId, c.SeenAt });
+        builder.Entity<ScoreCorrection>().HasIndex(c => c.DailyChallengeId);
+        builder.Entity<ScoreCorrection>().Property(c => c.Reason).HasMaxLength(ScoreCorrectionRules.MaxReasonLength);
+        builder.Entity<ScoreCorrection>().Property(c => c.CreatedBy).HasMaxLength(256);
     }
 }

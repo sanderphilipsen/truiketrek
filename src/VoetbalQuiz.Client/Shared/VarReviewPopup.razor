@@ -1,0 +1,97 @@
+@* De VAR-popup: een admin kende punten toe op een daily (VAR-correctie, zie ScoreCorrectionRules). Eerst een tv-scherm "VAR-check…",
+   dan "Beslissing herzien" met de punten. De server onthoudt wanneer de speler ze wegklikt, ook voor andere toestellen.
+   Wacht op de uitreiking van de Gouden Bal: nooit twee popups over elkaar. Met "minder beweging" meteen het eindbeeld (zie var.css). *@
+@implements IDisposable
+@inject ApiClient Api
+@inject GoldenBallState GoldenBall
+
+@if (_review is { Decisions.Count: > 0 } r && GoldenBall.Overview?.Ceremony is null)
+{
+    var single = r.Decisions.Count == 1 ? r.Decisions[0] : null;
+    <div class="reward-backdrop var-backdrop">
+        <div class="reward-card var-card" role="dialog" aria-modal="true" aria-labelledby="var-title" aria-describedby="var-desc"
+             @onkeydown="OnKeyDown">
+            <div class="var-screen" aria-hidden="true">
+                <div class="var-tv">
+                    <span class="var-tv-label">VAR</span>
+                    <span class="var-tv-rec"></span>
+                    <span class="var-tv-scan"></span>
+                    <span class="var-tv-text">VAR-check<i>.</i><i>.</i><i>.</i></span>
+                    <small class="var-tv-sub">De beelden worden bekeken</small>
+                </div>
+            </div>
+
+            <div class="var-verdict">
+                <div class="reward-kicker">VAR · beslissing</div>
+                <span class="var-check" aria-hidden="true"><Icon Name="check-circle" /></span>
+                <h2 id="var-title" class="var-title">Beslissing herzien</h2>
+                <div class="reward-xp var-points"><span class="sb-digits">+@r.Total</span> <small>punten</small></div>
+
+                <div id="var-desc">
+                    @if (single is not null)
+                    {
+                        <p class="var-reason">@(single.Reason ?? "Er liep iets mis tijdens je daily. De punten die je misliep, krijg je alsnog.")</p>
+                        <p class="var-day">Je score op @DutchDates.DayMonth(single.Date): <b class="sb-digits">@single.DayPoints</b></p>
+                    }
+                    else
+                    {
+                        <ul class="reward-parts var-list">
+                            @foreach (var d in r.Decisions)
+                            {
+                                <li>
+                                    <span>@DutchDates.DayMonth(d.Date)@if (d.Reason is { } reason) { <small>@reason</small> }</span>
+                                    <b>+@d.Points</b>
+                                </li>
+                            }
+                        </ul>
+                    }
+                    <p class="var-sorry">Excuses van de scheidsrechter.</p>
+                </div>
+
+                <button class="btn big" @ref="_button" @onclick="CloseAsync" disabled="@_closing">Top!</button>
+            </div>
+        </div>
+    </div>
+}
+
+@code {
+    private VarReview? _review;
+    private ElementReference _button;
+    private bool _focused, _closing;
+
+    protected override async Task OnInitializedAsync()
+    {
+        GoldenBall.Changed += Redraw;
+        // Geen popup als dit mislukt: de correctie blijft staan en verschijnt bij het volgende bezoek.
+        try { _review = await Api.GetVarReviewAsync(); }
+        catch (Exception ex) when (ex is ApiException or HttpRequestException) { _review = null; }
+    }
+
+    // Zodra de popup verschijnt, krijgt de knop de focus: zo weten toetsenbord en schermlezer waar ze zijn.
+    protected override async Task OnAfterRenderAsync(bool firstRender)
+    {
+        if (_focused || _review is not { Decisions.Count: > 0 } || GoldenBall.Overview?.Ceremony is not null) return;
+        _focused = true;
+        try { await _button.FocusAsync(); } catch (InvalidOperationException) { }
+    }
+
+    private async Task OnKeyDown(KeyboardEventArgs e)
+    {
+        if (e.Key == "Escape") await CloseAsync();
+    }
+
+    private async Task CloseAsync()
+    {
+        if (_review is null || _closing) return;
+        _closing = true;
+        var ids = _review.Decisions.Select(d => d.Id).ToList();
+        _review = null; // meteen weg; lukt het bewaren niet, dan komt ze bij een volgend bezoek terug
+        try { await Api.MarkVarSeenAsync(ids); }
+        catch (Exception ex) when (ex is ApiException or HttpRequestException) { }
+        _closing = false;
+    }
+
+    private void Redraw() => InvokeAsync(StateHasChanged);
+
+    public void Dispose() => GoldenBall.Changed -= Redraw;
+}

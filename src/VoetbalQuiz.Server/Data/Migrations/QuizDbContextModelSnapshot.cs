@@ -18,7 +18,7 @@ namespace VoetbalQuiz.Server.Data.Migrations
         {
 #pragma warning disable 612, 618
             modelBuilder
-                .HasAnnotation("ProductVersion", "10.0.13")
+                .HasAnnotation("ProductVersion", "10.0.15")
                 .HasAnnotation("Relational:MaxIdentifierLength", 63);
 
             NpgsqlModelBuilderExtensions.UseIdentityByDefaultColumns(modelBuilder);
@@ -1131,6 +1131,48 @@ namespace VoetbalQuiz.Server.Data.Migrations
                     b.ToTable("QuizItems");
                 });
 
+            modelBuilder.Entity("VoetbalQuiz.Server.Data.ScoreCorrection", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("integer");
+
+                    NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("Id"));
+
+                    b.Property<DateTime>("CreatedAt")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.Property<string>("CreatedBy")
+                        .IsRequired()
+                        .HasMaxLength(256)
+                        .HasColumnType("character varying(256)");
+
+                    b.Property<int>("DailyChallengeId")
+                        .HasColumnType("integer");
+
+                    b.Property<int>("Points")
+                        .HasColumnType("integer");
+
+                    b.Property<string>("Reason")
+                        .HasMaxLength(140)
+                        .HasColumnType("character varying(140)");
+
+                    b.Property<DateTime?>("SeenAt")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.Property<string>("UserId")
+                        .IsRequired()
+                        .HasColumnType("text");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("DailyChallengeId");
+
+                    b.HasIndex("UserId", "SeenAt");
+
+                    b.ToTable("ScoreCorrections");
+                });
+
             modelBuilder.Entity("VoetbalQuiz.Server.Data.SpecialEvent", b =>
                 {
                     b.Property<int>("Id")
@@ -1506,6 +1548,25 @@ namespace VoetbalQuiz.Server.Data.Migrations
                         .HasForeignKey("UserId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
+
+                    b.Navigation("User");
+                });
+
+            modelBuilder.Entity("VoetbalQuiz.Server.Data.ScoreCorrection", b =>
+                {
+                    b.HasOne("VoetbalQuiz.Server.Data.DailyChallenge", "DailyChallenge")
+                        .WithMany()
+                        .HasForeignKey("DailyChallengeId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("VoetbalQuiz.Server.Data.AppUser", "User")
+                        .WithMany()
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("DailyChallenge");
 
                     b.Navigation("User");
                 });

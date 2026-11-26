@@ -10,6 +10,7 @@ public class QuizDbContext(DbContextOptions<QuizDbContext> options) : IdentityDb
     public DbSet<DailyChallenge> DailyChallenges => Set<DailyChallenge>();
     public DbSet<DailyQuestion> DailyQuestions => Set<DailyQuestion>();
     public DbSet<Attempt> Attempts => Set<Attempt>();
+    public DbSet<ScoreCorrection> ScoreCorrections => Set<ScoreCorrection>();
     public DbSet<TrainingRun> TrainingRuns => Set<TrainingRun>();
     public DbSet<TrainingAttempt> TrainingAttempts => Set<TrainingAttempt>();
     public DbSet<Feedback> Feedback => Set<Feedback>();

@@ -74,6 +74,7 @@ public sealed class TestDb : IDisposable
     private FeedbackService? _feedback;
     private NotificationService? _notifications;
     private StockAlertService? _stockAlerts;
+    private ScoreCorrectionService? _corrections;
 
     /// <summary>De serverconfiguratie: "admin" is de enige admin.</summary>
     public IConfiguration Config { get; } = new ConfigurationBuilder()
@@ -92,6 +93,7 @@ public sealed class TestDb : IDisposable
     public FeedbackService Feedback => _feedback ??= new FeedbackService(Db, Clock, Notifications);
     public NotificationService Notifications => _notifications ??= new NotificationService(Db, Clock, Config);
     public StockAlertService StockAlerts => _stockAlerts ??= new StockAlertService(Db, Picker, Notifications, NullLogger<StockAlertService>.Instance);
+    public ScoreCorrectionService Corrections => _corrections ??= new ScoreCorrectionService(Db, Clock, Results);
 
     /// <summary>Online wedstrijden zonder SignalR; <paramref name="random"/> legt de wapens van een derby vast.</summary>
     public MatchService Matches(Random? random = null) => new(Db, Clock, Results, Picker, new DerbyService(Db, Clock, Picker), new NoNotifier(), random);

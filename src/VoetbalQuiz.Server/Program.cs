@@ -93,6 +93,7 @@ builder.Services.AddScoped<AllTimeService>();
 builder.Services.AddScoped<AdminService>();
 builder.Services.AddScoped<PasswordResetService>();
 builder.Services.AddScoped<MemberEditService>();
+builder.Services.AddScoped<ScoreCorrectionService>();
 builder.Services.AddScoped<AccountDeletionService>();
 builder.Services.AddScoped<ProgressService>();
 builder.Services.AddScoped<FeedbackService>();

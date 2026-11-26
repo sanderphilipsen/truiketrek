@@ -10,6 +10,9 @@ namespace VoetbalQuiz.Server.Services;
 /// </summary>
 public class MonthRankingService(QuizDbContext db, TimeProvider clock, ResultsService results)
 {
+    /// <summary>Punten op een reeks: een beantwoorde vraag, of een VAR-correctie (<see cref="ScoreCorrection"/>).</summary>
+    private record Scored(string UserId, int DailyChallengeId, bool IsSpecial, int Points, bool Correction);
+
     private DateOnly Today => QuizClock.Today(clock);
 
     public async Task<MonthRanking> GetAsync(string userId, int year, int month)
@@ -68,14 +71,13 @@ public class MonthRankingService(QuizDbContext db, TimeProvider clock, ResultsSe
         var played = await db.Attempts
             .Where(a => a.AnsweredAt != null && a.AnsweredAt < untilUtc
                         && a.DailyQuestion.DailyChallenge.Date >= from && a.DailyQuestion.DailyChallenge.Date < to)
-            .Select(a => new
-            {
-                a.UserId,
-                a.DailyQuestion.DailyChallengeId,
-                IsSpecial = a.DailyQuestion.DailyChallenge.SpecialEventId != null,
-                a.Points,
-            })
+            .Select(a => new Scored(a.UserId, a.DailyQuestion.DailyChallengeId, a.DailyQuestion.DailyChallenge.SpecialEventId != null, a.Points, false))
             .ToListAsync();
+        // VAR-correcties (enkel op de gewone daily) tellen mee vanaf het moment dat ze toegekend werden.
+        played.AddRange(await db.ScoreCorrections
+            .Where(c => c.CreatedAt < untilUtc && c.DailyChallenge.Date >= from && c.DailyChallenge.Date < to)
+            .Select(c => new Scored(c.UserId, c.DailyChallengeId, false, c.Points, true))
+            .ToListAsync());
 
         // Podiumbonussen voor afgelopen dailies en specials.
         var bonus = new Dictionary<string, (int Points, int Podiums, int Wins)>();
@@ -101,7 +103,9 @@ public class MonthRankingService(QuizDbContext db, TimeProvider clock, ResultsSe
                 var specials = mine.Where(p => p.IsSpecial).ToList();
                 var b = bonus.GetValueOrDefault(id);
                 var o = online.GetValueOrDefault(id);
-                var dailyPoints = daily.Sum(p => p.Points);
+                // Een dag met een VAR-correctie komt nooit boven het maximum van een dag (zie ResultsService.DayTotals).
+                var dailyPoints = daily.GroupBy(p => p.DailyChallengeId)
+                    .Sum(g => g.Any(p => p.Correction) ? Math.Min(g.Sum(p => p.Points), QuestionTypes.DayMaxPoints) : g.Sum(p => p.Points));
                 var specialPoints = specials.Sum(p => p.Points);
                 return new MonthEntry(0, id, null, 1, false,
                     dailyPoints + specialPoints + o.Points + b.Points,

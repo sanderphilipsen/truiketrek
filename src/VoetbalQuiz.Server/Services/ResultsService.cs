@@ -11,10 +11,14 @@ public class ResultsService(QuizDbContext db, TimeProvider clock, IMemoryCache c
 {
     private DateOnly Today => QuizClock.Today(clock);
 
-    /// <summary>Eén beantwoorde vraag, plat gemaakt voor berekeningen.</summary>
+    /// <summary>
+    /// Eén beantwoorde vraag, plat gemaakt voor berekeningen. Correction: een VAR-correctie (<see cref="ScoreCorrection"/>),
+    /// geen echte vraag: telt enkel mee voor de punten, niet als gespeelde, juiste of halfjuiste vraag.
+    /// </summary>
     private record Row(
         string UserId, string UserName, int ChallengeId, DateOnly Date, string? PlayerName,
-        int Points, bool Correct, int WrongGuesses, DateTime StartedAt, DateTime AnsweredAt, QuestionType Type, bool Guessed);
+        int Points, bool Correct, int WrongGuesses, DateTime StartedAt, DateTime AnsweredAt, QuestionType Type, bool Guessed,
+        bool Correction = false);
 
     /// <summary>Totaal van één gebruiker op één dag.</summary>
     private record DayTotal(
@@ -33,11 +37,38 @@ public class ResultsService(QuizDbContext db, TimeProvider clock, IMemoryCache c
                 a.DailyQuestion.Type, a.LastGuess != null))
             .ToListAsync();
 
+    /// <summary>
+    /// Beantwoorde vragen plus de VAR-correcties op dezelfde reeksen. Correcties bestaan enkel op de gewone daily.
+    /// <paramref name="corrections"/> kiest welke correcties meetellen (bv. enkel die van vóór de dag afgesloten werd).
+    /// </summary>
+    private async Task<List<Row>> RowsAsync(Expression<Func<Attempt, bool>> filter,
+        Expression<Func<ScoreCorrection, bool>> corrections, bool includeSpecials = false)
+    {
+        var rows = await RowsAsync(filter, includeSpecials);
+        rows.AddRange(await db.ScoreCorrections
+            .Where(corrections)
+            .Select(c => new Row(
+                c.UserId, c.User.UserName!, c.DailyChallengeId, c.DailyChallenge.Date, null,
+                c.Points, false, 0, c.CreatedAt, c.CreatedAt, QuestionType.WieBenIk, false, true))
+            .ToListAsync());
+        return rows;
+    }
+
+    /// <summary>
+    /// Een dag is nooit meer dan <see cref="QuestionTypes.DayMaxPoints"/> waard, ook niet met een VAR-correctie erbij (bv. als
+    /// iemand na de correctie nog verder speelde). Wie klaar was, bepalen de echte antwoorden; de correctie zelf niet.
+    /// </summary>
     private static IEnumerable<DayTotal> DayTotals(IEnumerable<Row> rows) =>
-        rows.GroupBy(r => (r.UserId, r.ChallengeId)).Select(g => new DayTotal(
-            g.Key.UserId, g.First().UserName, g.Key.ChallengeId, g.First().Date,
-            g.Sum(r => r.Points), g.Count(r => r.Correct), g.Sum(r => r.WrongGuesses), g.Max(r => r.AnsweredAt),
-            g.Count(r => QuestionRules.IsPartial(r.Correct, r.Points, r.Type))));
+        rows.GroupBy(r => (r.UserId, r.ChallengeId)).Select(g =>
+        {
+            var played = g.Where(r => !r.Correction).ToList();
+            return new DayTotal(
+                g.Key.UserId, g.First().UserName, g.Key.ChallengeId, g.First().Date,
+                Math.Min(g.Sum(r => r.Points), played.Count < g.Count() ? QuestionTypes.DayMaxPoints : int.MaxValue),
+                played.Count(r => r.Correct), played.Sum(r => r.WrongGuesses),
+                played.Count > 0 ? played.Max(r => r.AnsweredAt) : g.Max(r => r.AnsweredAt),
+                played.Count(r => QuestionRules.IsPartial(r.Correct, r.Points, r.Type)));
+        });
 
     /// <summary>
     /// Volgorde van een dag (zie <see cref="DayScore"/>): punten, dan meer juist, dan minder fout,
@@ -54,7 +85,8 @@ public class ResultsService(QuizDbContext db, TimeProvider clock, IMemoryCache c
     /// <summary>Het klassement van elk van deze reeksen (daily of special; zelfde volgorde als het dagklassement), per reeks.</summary>
     public async Task<Dictionary<int, List<DayStanding>>> DayStandingsAsync(ICollection<int> challengeIds)
     {
-        var rows = await RowsAsync(a => challengeIds.Contains(a.DailyQuestion.DailyChallengeId), includeSpecials: true);
+        var rows = await RowsAsync(a => challengeIds.Contains(a.DailyQuestion.DailyChallengeId),
+            c => challengeIds.Contains(c.DailyChallengeId), includeSpecials: true);
         return DayTotals(rows).GroupBy(t => t.ChallengeId).ToDictionary(g => g.Key,
             g => RankDay(g).Select(t => new DayStanding(t.UserId, t.Points, t.Correct, t.Wrong)).ToList());
     }
@@ -125,7 +157,7 @@ public class ResultsService(QuizDbContext db, TimeProvider clock, IMemoryCache c
     public async Task<Dictionary<string, XpInput>> XpInputsAsync()
     {
         await SettleFinishedDaysAsync();
-        var rows = await RowsAsync(a => true, includeSpecials: true); // ook specials leveren XP op
+        var rows = await RowsAsync(a => true, c => true, includeSpecials: true); // ook specials en VAR-correcties leveren XP op
         var wins = await db.DailyChallenges
             .Where(c => c.WinnerUserId != null && c.SpecialEventId == null)
             .GroupBy(c => c.WinnerUserId!)
@@ -160,10 +192,10 @@ public class ResultsService(QuizDbContext db, TimeProvider clock, IMemoryCache c
                 // als een volle dag vragen (QuestionTypes.PlayedWeight). Juiste antwoorden, plus de deelpunten van types die zelden
                 // helemaal juist zijn (QuestionRules.PartialScores: de solo-types, opstelling en counter); anders levert zo'n dag
                 // amper XP op.
-                // Overgeslagen vragen tellen niet als gespeeld (Levels.Tried).
+                // Overgeslagen vragen tellen niet als gespeeld (Levels.Tried). Een VAR-correctie levert enkel haar punten op.
                 (int)Math.Round(mine.Where(Tried).Sum(r => QuestionTypes.PlayedWeight(r.Type))),
-                mine.Where(r => r.Correct || QuestionRules.PartialScores(r.Type)).Sum(r => r.Points),
-                days.Count(d => Levels.CompletedDay(d.Count(), d.Count(Tried), sizes.GetValueOrDefault(d.Key))),
+                mine.Where(r => r.Correction || r.Correct || QuestionRules.PartialScores(r.Type)).Sum(r => r.Points),
+                days.Count(d => Levels.CompletedDay(d.Count(r => !r.Correction), d.Count(Tried), sizes.GetValueOrDefault(d.Key))),
                 days.Count(d => d.Count(r => r.Correct) == sizes.GetValueOrDefault(d.Key)),
                 wins.GetValueOrDefault(id),
                 online?.Played ?? 0,
@@ -171,7 +203,7 @@ public class ResultsService(QuizDbContext db, TimeProvider clock, IMemoryCache c
         });
     }
 
-    private static bool Tried(Row r) => Levels.Tried(r.Correct, r.Points, r.Guessed);
+    private static bool Tried(Row r) => !r.Correction && Levels.Tried(r.Correct, r.Points, r.Guessed);
 
     /// <summary>Hoeveel vragen elke reeks heeft (een opstellingsdag of mix heeft er minder dan 10).</summary>
     public Task<Dictionary<int, int>> ChallengeSizesAsync() =>
@@ -210,7 +242,8 @@ public class ResultsService(QuizDbContext db, TimeProvider clock, IMemoryCache c
 
     /// <summary>
     /// Top 3 van elke afgelopen daily en special waarvan de datum in de periode valt,
-    /// met dezelfde volgorde-regels als de dagwinnaar.
+    /// met dezelfde volgorde-regels als de dagwinnaar. Een VAR-correctie van na het afsluiten van de dag telt hier niet:
+    /// zo blijft het podium dat van de dagwinnaar, en verliest niemand achteraf zijn bonus.
     /// </summary>
     public async Task<List<Podium>> PodiumsAsync(DateOnly from, DateOnly to)
     {
@@ -220,7 +253,8 @@ public class ResultsService(QuizDbContext db, TimeProvider clock, IMemoryCache c
             .Select(c => new { c.Id, IsSpecial = c.SpecialEventId != null })
             .ToListAsync();
         var ids = settled.Select(c => c.Id).ToList();
-        var totals = DayTotals(await RowsAsync(a => ids.Contains(a.DailyQuestion.DailyChallengeId), includeSpecials: true))
+        var totals = DayTotals(await RowsAsync(a => ids.Contains(a.DailyQuestion.DailyChallengeId),
+                c => ids.Contains(c.DailyChallengeId) && c.CreatedAt < c.DailyChallenge.SettledAt, includeSpecials: true))
             .ToLookup(t => t.ChallengeId);
 
         return settled.Select(c => new Podium(c.Id, c.IsSpecial,
@@ -297,7 +331,9 @@ public class ResultsService(QuizDbContext db, TimeProvider clock, IMemoryCache c
         if (open.Count == 0) return;
 
         var ids = open.Select(c => c.Id).ToList();
-        var totals = DayTotals(await RowsAsync(a => ids.Contains(a.DailyQuestion.DailyChallengeId), includeSpecials: true))
+        // VAR-correcties van vóór het afsluiten tellen mee (zoals in PodiumsAsync); latere veranderen de winnaar niet meer.
+        var totals = DayTotals(await RowsAsync(a => ids.Contains(a.DailyQuestion.DailyChallengeId),
+                c => ids.Contains(c.DailyChallengeId), includeSpecials: true))
             .ToLookup(t => t.ChallengeId);
 
         foreach (var challenge in open)
@@ -329,7 +365,7 @@ public class ResultsService(QuizDbContext db, TimeProvider clock, IMemoryCache c
     public async Task<Leaderboard> GetDailyLeaderboardAsync(string userId)
     {
         var today = Today;
-        var ranked = RankDay(DayTotals(await RowsAsync(a => a.DailyQuestion.DailyChallenge.Date == today)));
+        var ranked = RankDay(DayTotals(await RowsAsync(a => a.DailyQuestion.DailyChallenge.Date == today, c => c.DailyChallenge.Date == today)));
         return new Leaderboard("Vandaag", $"Top 3 van de dag krijgt +{MonthRules.PodiumBonus[0]} / +{MonthRules.PodiumBonus[1]} / +{MonthRules.PodiumBonus[2]} in het maandklassement.",
             await EntriesAsync(ranked, [], userId));
     }
@@ -384,7 +420,7 @@ public class ResultsService(QuizDbContext db, TimeProvider clock, IMemoryCache c
     /// <summary>Het klassement van een voorbije daily (vanuit de academie), met wie haar naspeelde erbij.</summary>
     public async Task<Leaderboard> GetPastDayLeaderboardAsync(string userId, int challengeId)
     {
-        var ranked = RankDay(DayTotals(await RowsAsync(a => a.DailyQuestion.DailyChallengeId == challengeId)));
+        var ranked = RankDay(DayTotals(await RowsAsync(a => a.DailyQuestion.DailyChallengeId == challengeId, c => c.DailyChallengeId == challengeId)));
         var replays = (await ReplaysAsync([challengeId])).GetValueOrDefault(challengeId) ?? [];
         return new Leaderboard("Klassement", "Nagespeelde scores staan erbij, maar tellen niet voor de dagwinnaar, het maandklassement of XP.",
             await EntriesAsync(ranked, replays, userId));
@@ -398,7 +434,7 @@ public class ResultsService(QuizDbContext db, TimeProvider clock, IMemoryCache c
     public async Task<DailyRank> VisitDailyRankAsync(string userId)
     {
         var today = Today;
-        var ranked = RankDay(DayTotals(await RowsAsync(a => a.DailyQuestion.DailyChallenge.Date == today)));
+        var ranked = RankDay(DayTotals(await RowsAsync(a => a.DailyQuestion.DailyChallenge.Date == today, c => c.DailyChallenge.Date == today)));
         var index = ranked.FindIndex(t => t.UserId == userId);
         int? rank = index < 0 ? null : index + 1;
 

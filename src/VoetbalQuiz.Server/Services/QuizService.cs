@@ -111,7 +111,11 @@ public class QuizService(QuizDbContext db, TimeProvider clock, ResultsService re
         await SaveAsync();
         var lastWinner = specialId is null ? await results.GetLastWinnerAsync(userId) : null;
         var types = challenge.Questions.Select(q => q.Type).Distinct().Order().ToList();
-        return new DailyOverview(challenge.Date, attempts.Values.Sum(a => a.Points), questions, lastWinner,
+        // Een VAR-correctie op deze daily telt mee in je dagscore (nooit boven het maximum van een dag).
+        var corrected = await db.ScoreCorrections.Where(c => c.UserId == userId && c.DailyChallengeId == challenge.Id).SumAsync(c => c.Points);
+        var total = attempts.Values.Sum(a => a.Points);
+        if (corrected > 0) total = Math.Min(total + corrected, QuestionTypes.DayMaxPoints);
+        return new DailyOverview(challenge.Date, total, questions, lastWinner,
             types.Count == 1 ? types[0] : QuestionType.WieBenIk,
             challenge.Questions.Sum(q => QuestionTypes.Get(q.Type).MaxPoints), types, DifficultyOf(challenge));
     }
