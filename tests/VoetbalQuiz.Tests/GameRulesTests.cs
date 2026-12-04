@@ -80,6 +80,17 @@ public class AnswerMatcherTests
     public void Surname_always_counts_even_when_ambiguous(string guess, string name, string alias) =>
         Assert.True(AnswerMatcher.IsMatch(guess, name, [alias]));
 
+    [Theory]
+    [InlineData("Gillet", "Jean-François Gillet")]
+    [InlineData("gilet", "Jean-François Gillet")]
+    [InlineData("Aubameyang", "Pierre-Emerick Aubameyang")]
+    public void Surname_after_hyphenated_first_name(string guess, string name) =>
+        Assert.True(AnswerMatcher.IsMatch(guess, name, []));
+
+    [Fact]
+    public void Surname_keeps_particles() =>
+        Assert.Equal("de bruyne", AnswerMatcher.Surname("Kevin De Bruyne"));
+
     [Fact]
     public void Ignores_accents() =>
         Assert.True(AnswerMatcher.IsMatch("Sergio Aguero", "Sergio Agüero", []));

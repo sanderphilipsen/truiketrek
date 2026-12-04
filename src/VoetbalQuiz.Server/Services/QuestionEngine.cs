@@ -1011,7 +1011,7 @@ public static class QuestionEngine
                 var d = Data<LijstData>(q);
                 var typed = AnswerMatcher.Normalize(guess);
                 var exact = d.Names.FindIndex(n => n.Aliases.Prepend(n.Name).Any(x => AnswerMatcher.Normalize(x) == typed));
-                var surnames = d.Names.Select(n => AnswerMatcher.Surname(AnswerMatcher.Normalize(n.Name))).ToList();
+                var surnames = d.Names.Select(n => AnswerMatcher.Surname(n.Name)).ToList();
                 var hit = exact >= 0
                     ? a.Found.Contains(exact) ? -1 : exact
                     : Enumerable.Range(0, d.Names.Count).Where(i => !a.Found.Contains(i))

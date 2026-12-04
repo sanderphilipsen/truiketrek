@@ -17,7 +17,7 @@ public static partial class AnswerMatcher
         if (g.Length < 2) return false;
 
         var candidates = alternatives.Prepend(name).Select(Normalize).Where(c => c.Length > 0).ToList();
-        if (surname && Surname(Normalize(name)) is { } last) candidates.Add(last);
+        if (surname && Surname(name) is { } last) candidates.Add(last);
 
         // 1. Zoals geschreven, met een paar tikfouten speling.
         if (candidates.Any(c => g == c || Levenshtein(g, c) <= AllowedTypos(c.Length))) return true;
@@ -31,11 +31,22 @@ public static partial class AnswerMatcher
     /// <summary>
     /// De achternaam telt altijd, ook zonder alias en ook als ze dubbelzinnig is
     /// ("Onana" voor Amadou Onana, "De Bruyne" voor Kevin De Bruyne, "Hazard" voor Eden én Thorgan).
+    /// Werkt op de naam zoals geschreven (genormaliseerd teruggegeven): een samengestelde voornaam met streepje
+    /// blijft zo één voornaam ("Gillet" voor Jean-François Gillet, niet "François Gillet").
+    /// Zonder spatie telt het streepje wel als scheiding ("stadion" voor AFAS-stadion).
     /// </summary>
     public static string? Surname(string name)
     {
-        var space = name.IndexOf(' ');
-        return space < 0 ? null : name[(space + 1)..];
+        var trimmed = name.Trim();
+        var space = trimmed.IndexOfAny([' ', '\t']);
+        var rest = space >= 0 ? Normalize(trimmed[(space + 1)..]) : AfterFirstSpace(Normalize(trimmed));
+        return string.IsNullOrEmpty(rest) ? null : rest;
+    }
+
+    private static string? AfterFirstSpace(string normalized)
+    {
+        var space = normalized.IndexOf(' ');
+        return space < 0 ? null : normalized[(space + 1)..];
     }
 
     private static int AllowedTypos(int length) => length switch

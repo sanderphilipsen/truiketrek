@@ -631,7 +631,7 @@
       { "name": "Javier Zanetti", "aliases": ["Zanetti"], "position": "M" },
       { "name": "Esteban Cambiasso", "aliases": ["Cambiasso"], "position": "M" },
       { "name": "Wesley Sneijder", "aliases": ["Sneijder"], "position": "M" },
-      { "name": "Samuel Eto'o", "aliases": ["Eto'o", "Etoo", "Samuel Etoo"], "position": "A" },
+      { "name": "Samuel Eto'o", "aliases": ["Eto'o", "Etoo", "Eto", "Samuel Etoo"], "position": "A" },
       { "name": "Diego Milito", "aliases": ["Milito"], "position": "A" },
       { "name": "Goran Pandev", "aliases": ["Pandev"], "position": "A" }
     ],
@@ -1633,7 +1633,7 @@
       { "name": "Deco", "aliases": ["Anderson Luís de Souza"], "position": "M" },
       { "name": "Ronaldinho", "aliases": ["Ronaldinho Gaúcho", "Dinho"], "position": "A" },
       { "name": "Lionel Messi", "aliases": ["Messi", "Leo Messi"], "position": "A" },
-      { "name": "Samuel Eto'o", "aliases": ["Eto'o", "Etoo", "Eto o"], "position": "A" }
+      { "name": "Samuel Eto'o", "aliases": ["Eto'o", "Etoo", "Eto", "Eto o"], "position": "A" }
     ],
     "difficulty": 3, "status": "approved",
     "sources": ["https://www.fcbarcelona.es/es/noticias/1899174/15-anos-de-un-clasico-historico", "https://www.footmercato.net/live/276278081405223733-real-madrid-vs-barcelone"],
@@ -1712,7 +1712,7 @@
       { "name": "Thiago Motta", "aliases": ["Motta"], "position": "M" },
       { "name": "Wesley Sneijder", "aliases": ["Sneijder"], "position": "M" },
       { "name": "Mario Balotelli", "aliases": ["Balotelli", "Super Mario"], "position": "A" },
-      { "name": "Samuel Eto'o", "aliases": ["Eto'o", "Etoo"], "position": "A" },
+      { "name": "Samuel Eto'o", "aliases": ["Eto'o", "Etoo", "Eto"], "position": "A" },
       { "name": "Diego Milito", "aliases": ["Milito", "El Principe", "Principe"], "position": "A" }
     ],
     "difficulty": 3, "status": "approved",
@@ -2044,7 +2044,7 @@
       { "name": "Andrés Iniesta", "aliases": ["Iniesta", "Andres Iniesta"], "position": "M" },
       { "name": "Lionel Messi", "aliases": ["Messi", "Leo Messi"], "position": "A" },
       { "name": "Thierry Henry", "aliases": ["Henry"], "position": "A" },
-      { "name": "Samuel Eto'o", "aliases": ["Eto'o", "Etoo", "Samuel Etoo"], "position": "A" }
+      { "name": "Samuel Eto'o", "aliases": ["Eto'o", "Etoo", "Eto", "Samuel Etoo"], "position": "A" }
     ],
     "difficulty": 3, "status": "approved",
     "sources": ["https://en.wikipedia.org/wiki/2009_UEFA_Champions_League_final"],

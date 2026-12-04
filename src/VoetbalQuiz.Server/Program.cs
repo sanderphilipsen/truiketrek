@@ -116,6 +116,7 @@ builder.Services.AddSignalR();
 builder.Services.AddQuizRateLimits();
 builder.Services.AddScoped<PlayerSeeder>();
 builder.Services.AddScoped<QuestionSeeder>();
+builder.Services.AddScoped<Herbeoordeling>();
 
 var app = builder.Build();
 
@@ -125,6 +126,17 @@ using (var scope = app.Services.CreateScope())
     await db.Database.MigrateAsync();
     await scope.ServiceProvider.GetRequiredService<PlayerSeeder>().SeedAsync();
     await scope.ServiceProvider.GetRequiredService<QuestionSeeder>().SeedAsync();
+
+    // Eenmalig (doet niets meer na de eerste keer of na december 2026): "Eto" en "Gillet" werden op 4/12 ten onrechte fout gerekend.
+    try
+    {
+        await scope.ServiceProvider.GetRequiredService<Herbeoordeling>().RunAsync(new DateOnly(2026, 12, 4),
+            "\"Eto\" en \"Gillet\" waren ook goed: de punten van die vraag alsnog.");
+    }
+    catch (Exception ex)
+    {
+        app.Logger.LogError(ex, "Herbeoordeling van 4/12 mislukt");
+    }
 
     // Releasenota die het deployscript meegaf: als "Wat is er nieuw" naar alle spelers. Een fout hierin mag de app niet tegenhouden.
     var releaseNote = Path.Combine(app.Environment.ContentRootPath, "release-note.json");
