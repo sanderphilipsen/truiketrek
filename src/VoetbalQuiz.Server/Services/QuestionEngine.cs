@@ -12,7 +12,7 @@ public static class QuestionEngine
 {
     private static readonly JsonSerializerOptions Json = new(JsonSerializerDefaults.Web);
 
-    private static T Data<T>(IQuizQuestion q) => JsonSerializer.Deserialize<T>(q.QuizItem!.Data, Json)!;
+    internal static T Data<T>(IQuizQuestion q) => JsonSerializer.Deserialize<T>(q.QuizItem!.Data, Json)!;
 
     public static T Parse<T>(string data) => JsonSerializer.Deserialize<T>(data, Json)!;
 
