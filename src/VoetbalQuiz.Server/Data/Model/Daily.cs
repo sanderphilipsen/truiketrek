@@ -114,6 +114,20 @@ public class DailyScheduleDay
     public string? KaartCountry { get; set; }
 }
 
+/// <summary>
+/// Een vraag die de admin vastzette als daily van een datum (zie <see cref="QuestionRules.CanPin"/>: voorlopig een lijst).
+/// Die dag gaat ze boven de weekplanning. Zodra de daily van die dag aangemaakt is, ligt ze vast.
+/// </summary>
+public class DailyPin
+{
+    public int Id { get; set; }
+    public DateOnly Date { get; set; }
+    public int QuizItemId { get; set; }
+    public QuizItem QuizItem { get; set; } = null!;
+    public required string CreatedBy { get; set; }
+    public DateTime CreatedAt { get; set; }
+}
+
 // ---------- VAR-correcties ----------
 
 /// <summary>
@@ -160,6 +174,9 @@ internal static class DailyModel
         builder.Entity<DailyQuestion>().Property(q => q.Type).HasConversion<string>();
         builder.Entity<DailyScheduleDay>().Property(d => d.Type).HasConversion<string>();
         builder.Entity<DailyScheduleDay>().HasIndex(d => d.Day).IsUnique();
+        builder.Entity<DailyPin>().HasIndex(p => p.Date).IsUnique();
+        builder.Entity<DailyPin>().Property(p => p.CreatedBy).HasMaxLength(256);
+        builder.Entity<DailyPin>().HasOne(p => p.QuizItem).WithMany().HasForeignKey(p => p.QuizItemId).OnDelete(DeleteBehavior.Cascade);
         builder.Entity<DisabledQuestionType>().Property(d => d.Type).HasConversion<string>();
         builder.Entity<DisabledQuestionType>().HasIndex(d => d.Type).IsUnique();
         // Eén gewone daily per dag; specials hebben elk hun eigen reeks.

@@ -86,7 +86,8 @@ public sealed class LijstTests : IDisposable
     {
         var id = await SpecialAsync();
         var start = await _quiz.StartAsync(_me, 1, id);
-        Assert.Equal(QuestionRules.LijstSeconds, start.TimeLimit);
+        // Vier namen: een korte lijst, met de korte klok.
+        Assert.Equal(QuestionRules.LijstShortSeconds, start.TimeLimit);
         Assert.Equal((0, 4), (start.View!.Found, start.View.Total));
         var rows = start.View.Rows!;
         Assert.Equal(["2016", "2017", "2018", "2019", "2020", "2021", "2022"], rows.Select(r => r.Label));
@@ -178,7 +179,7 @@ public sealed class LijstTests : IDisposable
         var id = await SpecialAsync();
         await _quiz.StartAsync(_me, 1, id);
         await _quiz.GuessAsync(_me, 1, "Messi", id);
-        _clock.Advance(TimeSpan.FromSeconds(QuestionRules.LijstSeconds + 1));
+        _clock.Advance(TimeSpan.FromSeconds(QuestionRules.LijstShortSeconds + 1));
         var end = await _quiz.GetStateAsync(_me, 1, id);
         Assert.Equal(QuestionRules.LijstPoints(1, 4), end.Result!.Points);
         Assert.False(end.Result.Correct);

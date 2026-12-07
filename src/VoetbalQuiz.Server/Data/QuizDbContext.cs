@@ -20,6 +20,7 @@ public class QuizDbContext(DbContextOptions<QuizDbContext> options) : IdentityDb
     public DbSet<SpecialEvent> SpecialEvents => Set<SpecialEvent>();
     public DbSet<QuizItem> QuizItems => Set<QuizItem>();
     public DbSet<DailyScheduleDay> DailySchedule => Set<DailyScheduleDay>();
+    public DbSet<DailyPin> DailyPins => Set<DailyPin>();
     public DbSet<DisabledQuestionType> DisabledQuestionTypes => Set<DisabledQuestionType>();
     public DbSet<Match> Matches => Set<Match>();
     public DbSet<MatchPlayer> MatchPlayers => Set<MatchPlayer>();

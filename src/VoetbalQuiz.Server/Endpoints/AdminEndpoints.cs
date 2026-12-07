@@ -42,6 +42,18 @@ public static class AdminEndpoints
             return Results.Ok();
         });
 
+        // Vastgezette dailies: een lijst op een datum, boven de weekplanning.
+        admin.MapPost("/schedule/pins", async (DailyPinRequest req, ClaimsPrincipal user, AdminService svc) =>
+        {
+            await svc.PinAsync(req, user.Identity!.Name!);
+            return Results.Ok();
+        });
+        admin.MapDelete("/schedule/pins/{date}", async (DateOnly date, AdminService svc) =>
+        {
+            await svc.UnpinAsync(date);
+            return Results.Ok();
+        });
+
         // Vragenbank
         admin.MapGet("/questions", (QuestionType? type, PlayerStatus? status, string? search, AdminService svc) => svc.QuizItemsAsync(type, status, search));
         admin.MapGet("/questions/{id:int}", (int id, AdminService svc) => svc.QuizItemAsync(id));

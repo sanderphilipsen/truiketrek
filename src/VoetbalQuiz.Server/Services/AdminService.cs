@@ -198,7 +198,64 @@ public class AdminService(QuizDbContext db, QuestionPicker picker, TimeProvider 
             return new TypeStock(info.Type, approved, review, neverUsed, perWeek == 0 ? 0 : neverUsed / perWeek, perWeek);
         }).ToList();
 
-        return new ScheduleOverview(days, stock, [.. disabled.Order()], await KaartMapsAsync());
+        return new ScheduleOverview(days, stock, [.. disabled.Order()], await KaartMapsAsync(), await PinsAsync());
+    }
+
+    // ---------- Vastgezette dailies ----------
+
+    /// <summary>De vastgezette dailies van vandaag en later, in volgorde van datum.</summary>
+    public async Task<List<DailyPinInfo>> PinsAsync()
+    {
+        var today = QuizClock.Today(clock);
+        var pins = await db.DailyPins.Include(p => p.QuizItem).Where(p => p.Date >= today).OrderBy(p => p.Date).ToListAsync();
+        var dates = pins.Select(p => p.Date).ToList();
+        var started = (await db.DailyChallenges.Where(c => c.SpecialEventId == null && dates.Contains(c.Date)).Select(c => c.Date).ToListAsync())
+            .ToHashSet();
+        return pins.Select(p => new DailyPinInfo(p.Date, p.QuizItemId, p.QuizItem.Type, QuestionEngine.Describe(p.QuizItem.Type, p.QuizItem.Data).Label,
+            started.Contains(p.Date), p.CreatedBy, PinProblem(p.QuizItem, p.Date))).ToList();
+    }
+
+    /// <summary>Waarom een vastgezette vraag op <paramref name="date"/> niet zal spelen, of null. Zoals de picker.</summary>
+    private static string? PinProblem(QuizItem item, DateOnly date) =>
+        !QuestionRules.CanPin(item.Type) ? $"Een vraag van het type {QuestionTypes.Get(item.Type).Name} kan je niet vastzetten."
+        : item.Status != PlayerStatus.Approved ? "Deze vraag is niet goedgekeurd."
+        : QuestionRules.IsStale(item.AsOf, date) ? "De peildatum is dan verouderd: werk de vraag eerst bij."
+        : null;
+
+    /// <summary>
+    /// Zet een vraag vast als daily van een datum (een andere vraag op die datum wordt vervangen). Kan niet voor een dag
+    /// die voorbij of al aangemaakt is, niet op zondag (De Zondag), en enkel met een goedgekeurde vraag die dan nog geldt.
+    /// </summary>
+    public async Task PinAsync(DailyPinRequest req, string adminName)
+    {
+        var item = await db.QuizItems.FindAsync(req.QuizItemId) ?? throw new QuizException("Vraag niet gevonden.");
+        if (PinProblem(item, req.Date) is { } problem) throw new QuizException(problem);
+        if (!QuestionRules.CanPinOn(req.Date)) throw new QuizException("Zondag is altijd De Zondag: kies een andere dag.");
+        await EnsureNotStartedAsync(req.Date);
+        var other = await db.DailyPins.Where(p => p.QuizItemId == item.Id && p.Date >= QuizClock.Today(clock) && p.Date != req.Date)
+            .Select(p => (DateOnly?)p.Date).FirstOrDefaultAsync();
+        if (other is { } d) throw new QuizException($"Deze vraag staat al vast op {d:dd'/'MM'/'yyyy}.");
+
+        var pin = await db.DailyPins.SingleOrDefaultAsync(p => p.Date == req.Date);
+        if (pin is null) db.DailyPins.Add(pin = new DailyPin { Date = req.Date, CreatedBy = adminName });
+        pin.QuizItemId = item.Id;
+        pin.CreatedBy = adminName;
+        pin.CreatedAt = Now;
+        await db.SaveChangesAsync();
+    }
+
+    /// <summary>Haalt de vastgezette vraag van een datum weg: die dag geldt weer de weekplanning.</summary>
+    public async Task UnpinAsync(DateOnly date)
+    {
+        await EnsureNotStartedAsync(date);
+        await db.DailyPins.Where(p => p.Date == date).ExecuteDeleteAsync();
+    }
+
+    private async Task EnsureNotStartedAsync(DateOnly date)
+    {
+        if (date < QuizClock.Today(clock)) throw new QuizException("Die dag is al voorbij.");
+        if (await db.DailyChallenges.AnyAsync(c => c.Date == date && c.SpecialEventId == null))
+            throw new QuizException("De daily van die dag is al gestart: die ligt vast.");
     }
 
     /// <summary>Kaart: per land (ISO-code) hoeveel goedgekeurde kaarten er zijn; elk land met een kaart staat erin, ook met 0.</summary>
@@ -287,8 +344,11 @@ public class AdminService(QuizDbContext db, QuestionPicker picker, TimeProvider 
     {
         var i = await db.QuizItems.FindAsync(id) ?? throw new QuizException("Vraag niet gevonden.");
         var used = await db.DailyQuestions.CountAsync(q => q.QuizItemId == id);
+        var lastUsed = await db.DailyQuestions.Where(q => q.QuizItemId == id).MaxAsync(q => (DateOnly?)q.DailyChallenge.Date);
+        var today = QuizClock.Today(clock);
+        var pinned = await db.DailyPins.Where(p => p.QuizItemId == id && p.Date >= today).OrderBy(p => p.Date).Select(p => p.Date).ToListAsync();
         return new QuizItemEdit(i.Id, i.Type, i.Data, i.Difficulty, i.Sources, i.Tags, i.Status, i.ReviewNote, i.CheckedAt, i.UpdatedBy, used,
-            await InPlayAsync(q => q.QuizItemId == id), i.AsOf);
+            await InPlayAsync(q => q.QuizItemId == id), i.AsOf, lastUsed, pinned);
     }
 
     private static List<(string Answer, int? Number)> KrantGaps(string data) => QuestionEngine.KrantGaps(data);

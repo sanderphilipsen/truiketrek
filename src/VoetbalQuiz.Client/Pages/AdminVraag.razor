@@ -356,7 +356,7 @@
                             }
                             else
                             {
-                                <p class="muted">@lijst.Names.Count namen, @lijst.Rows.Count rijen · klok @QuestionRules.LijstSeconds seconden</p>
+                                <p class="muted">@lijst.Names.Count namen, @lijst.Rows.Count rijen · klok @QuestionRules.LijstSecondsFor(lijst.Names.Count) seconden</p>
                                 <LijstGrid Slots="@(lijst.Rows.Select(r => new LijstSlot(r.Label, r.Answer ?? r.Note, r.Answer is not null)).ToList())" />
                             }
                             break;
@@ -470,7 +470,7 @@
                         <span class="pill @AdminSpelers.StatusCss(status)">@AdminSpelers.StatusLabel(status)</span>
                         @if (_dirty) { <span class="unsaved">● Niet opgeslagen</span> }
                     </div>
-                    @if (_original is not null) { <small class="muted">@_original.TimesUsed× gevraagd</small> }
+                    @if (_original is not null) { <small class="muted">@_original.TimesUsed× gevraagd@(_original.LastUsed is { } last ? $", laatst op {last:dd'/'MM'/'yyyy}" : "")</small> }
                     @if (_original?.InPlay is { } live)
                     {
                         <p class="in-play" role="status"><Icon Name="warning" /> Deze vraag zit nu in @live. Aanpassen mag, maar wie ze nog speelt, ziet je wijziging meteen.</p>
@@ -491,6 +491,32 @@
                         <button class="btn danger" @onclick="() => SaveAsync(PlayerStatus.Rejected)" disabled="@_busy">Afwijzen</button>
                     }
                 </section>
+                @if (QuestionRules.CanPin(_type) && _original is not null)
+                {
+                    <section class="card stack pin-card">
+                        <h3><Icon Name="calendar-blank" /> Als daily</h3>
+                        @foreach (var date in _original.PinnedOn ?? [])
+                        {
+                            var d = date;
+                            <div class="pin-row">
+                                <span>Vast op <b>@QuestionTypes.DayName(d.DayOfWeek).ToLowerInvariant() @d.ToString("dd'/'MM'/'yyyy")</b></span>
+                                <button class="linkish" title="Niet meer vastzetten" @onclick="() => UnpinAsync(d)" disabled="@_busy">✕</button>
+                            </div>
+                        }
+                        @if (status != PlayerStatus.Approved)
+                        {
+                            <small class="muted">Keur de lijst eerst goed, dan kan je ze op een dag vastzetten.</small>
+                        }
+                        else
+                        {
+                            <small class="muted">Kies een dag (niet op zondag): die dag is deze lijst de daily, wat de weekplanning ook zegt.</small>
+                            <div class="add-source">
+                                <input type="date" min="@QuizDay.Today().ToString("yyyy-MM-dd")" @bind="_pinDate" />
+                                <button class="btn" @onclick="PinAsync" disabled="@(_busy || _dirty || _pinDate is null)">Vastzetten</button>
+                            </div>
+                        }
+                    </section>
+                }
             </aside>
         </div>
     }
@@ -903,6 +929,38 @@
             _message = status == PlayerStatus.Approved ? "Opgeslagen en goedgekeurd." : "Opgeslagen.";
             if (Id == 0) Nav.NavigateTo($"admin/vragen/{id}");
             else _original = await Api.GetQuizItemAsync(id);
+        }
+        catch (ApiException ex) { _error = ex.Message; }
+        finally { _busy = false; }
+    }
+
+    // ---------- Vastzetten als daily (QuestionRules.CanPin) ----------
+
+    private DateOnly? _pinDate;
+
+    private async Task PinAsync()
+    {
+        if (_pinDate is not { } date) return;
+        (_busy, _error, _message) = (true, null, null);
+        try
+        {
+            await Api.PinDailyAsync(new DailyPinRequest(date, Id));
+            _message = $"Vastgezet als daily op {QuestionTypes.DayName(date.DayOfWeek).ToLowerInvariant()} {date:dd'/'MM'/'yyyy}.";
+            _pinDate = null;
+            _original = await Api.GetQuizItemAsync(Id);
+        }
+        catch (ApiException ex) { _error = ex.Message; }
+        finally { _busy = false; }
+    }
+
+    private async Task UnpinAsync(DateOnly date)
+    {
+        (_busy, _error, _message) = (true, null, null);
+        try
+        {
+            await Api.UnpinDailyAsync(date);
+            _message = $"Niet meer vastgezet op {date:dd'/'MM'/'yyyy}: die dag geldt weer de weekplanning.";
+            _original = await Api.GetQuizItemAsync(Id);
         }
         catch (ApiException ex) { _error = ex.Message; }
         finally { _busy = false; }

@@ -463,6 +463,38 @@ namespace VoetbalQuiz.Server.Data.Migrations
                     b.ToTable("DailyChallenges");
                 });
 
+            modelBuilder.Entity("VoetbalQuiz.Server.Data.DailyPin", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("integer");
+
+                    NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("Id"));
+
+                    b.Property<DateTime>("CreatedAt")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.Property<string>("CreatedBy")
+                        .IsRequired()
+                        .HasMaxLength(256)
+                        .HasColumnType("character varying(256)");
+
+                    b.Property<DateOnly>("Date")
+                        .HasColumnType("date");
+
+                    b.Property<int>("QuizItemId")
+                        .HasColumnType("integer");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("Date")
+                        .IsUnique();
+
+                    b.HasIndex("QuizItemId");
+
+                    b.ToTable("DailyPins");
+                });
+
             modelBuilder.Entity("VoetbalQuiz.Server.Data.DailyQuestion", b =>
                 {
                     b.Property<int>("Id")
@@ -1411,6 +1443,17 @@ namespace VoetbalQuiz.Server.Data.Migrations
                     b.Navigation("SpecialEvent");
 
                     b.Navigation("Winner");
+                });
+
+            modelBuilder.Entity("VoetbalQuiz.Server.Data.DailyPin", b =>
+                {
+                    b.HasOne("VoetbalQuiz.Server.Data.QuizItem", "QuizItem")
+                        .WithMany()
+                        .HasForeignKey("QuizItemId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("QuizItem");
                 });
 
             modelBuilder.Entity("VoetbalQuiz.Server.Data.DailyQuestion", b =>

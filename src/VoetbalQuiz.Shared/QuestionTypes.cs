@@ -43,7 +43,8 @@ public static class QuestionTypes
             QuestionRules.KaartParts, QuestionRules.KaartPartPoints, "kaart", Alone: true),
         new(QuestionType.Lijst, "Lijst", "clipboard-text",
             $"Vul een hele lijst aan, bv. alle winnaars van een prijs. Eén naam vult al zijn jaren en telt als één juist antwoord. " +
-            $"Je hebt {(int)QuestionRules.LijstSeconds} seconden.",
+            $"Je hebt {(int)QuestionRules.LijstShortSeconds / 60} minuten voor een korte lijst (tot {QuestionRules.LijstShortNames} namen), " +
+            $"anders {(int)QuestionRules.LijstSeconds / 60} minuten.",
             1, QuestionTypes.DayMaxPoints, "lijst", Alone: true),
         new(QuestionType.Fiche, "Spelersfiche", "identification-card",
             "Een fiche zonder naam: lengte, geboortejaar en positie staan meteen open, daarna klappen interlands, land en club één voor één open. Een foute naam opent het volgende veld.",
@@ -689,8 +690,23 @@ public static class QuestionRules
         };
     }
 
-    /// <summary>Lijst: één klok voor de hele lijst.</summary>
+    /// <summary>Lijst: één klok voor de hele lijst (zie <see cref="LijstSecondsFor"/>).</summary>
     public const double LijstSeconds = 240;
+
+    /// <summary>Lijst: een korte lijst (tot <see cref="LijstShortNames"/> namen, bv. een top 10) krijgt een kortere klok.</summary>
+    public const double LijstShortSeconds = 120;
+    public const int LijstShortNames = 12;
+
+    /// <summary>Lijst: de klok voor een lijst met <paramref name="names"/> namen.</summary>
+    public static double LijstSecondsFor(int names) => names <= LijstShortNames ? LijstShortSeconds : LijstSeconds;
+
+    /// <summary>
+    /// Welke vragen de admin op een datum kan vastzetten als daily (zie /admin/planning): een type dat in zijn eentje een
+    /// hele dag vult met één vraag. Voorlopig enkel een lijst. Zondag blijft De Zondag (<see cref="QuestionTypes.ZondagDay"/>).
+    /// </summary>
+    public static bool CanPin(QuestionType type) => type == QuestionType.Lijst;
+
+    public static bool CanPinOn(DateOnly date) => date.DayOfWeek != QuestionTypes.ZondagDay;
 
     /// <summary>
     /// Lijst: zoveel pogingen voor de hele lijst. Een foute naam kost niets, dus je probeert er veel; het blijft een rem op

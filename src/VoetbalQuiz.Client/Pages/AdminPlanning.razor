@@ -74,6 +74,43 @@
             <button class="btn primary" @onclick="SaveAsync" disabled="@(!_dirty || _busy)">Planning opslaan</button>
         </section>
 
+        <section class="card stack">
+            <h2>Vastgezette lijstdagen</h2>
+            <p class="muted">
+                Een lijst die je op een dag vastzet, is die dag de daily, wat de weekplanning ook zegt. Vastzetten doe je bij de lijst zelf
+                in de <a href="admin/vragen?type=@QuestionType.Lijst">vragenbank</a>. Tot dan komt ze niet vanzelf in een andere daily.
+            </p>
+            @if (_overview.Pins is not { Count: > 0 } pins)
+            {
+                <small class="muted">Er staat niets vast.</small>
+            }
+            else
+            {
+                <div class="pin-list">
+                    @foreach (var p in pins)
+                    {
+                        var pin = p;
+                        <div class="pin-row @(pin.Problem is not null ? "warn" : "")">
+                            <span class="pin-date"><b>@QuestionTypes.DayName(pin.Date.DayOfWeek)</b> @pin.Date.ToString("dd'/'MM")</span>
+                            <a href="admin/vragen/@pin.QuizItemId" class="pin-label">@pin.Label</a>
+                            @if (pin.Problem is not null)
+                            {
+                                <small class="warn"><Icon Name="warning" /> Speelt niet: @pin.Problem</small>
+                            }
+                            @if (pin.Started)
+                            {
+                                <small class="muted">gestart</small>
+                            }
+                            else
+                            {
+                                <button class="linkish" title="Niet meer vastzetten" @onclick="() => UnpinAsync(pin.Date)" disabled="@_busy">✕</button>
+                            }
+                        </div>
+                    }
+                </div>
+            }
+        </section>
+
         <section class="card">
             <h2>Vraagtypes aan of uit</h2>
             <p class="muted">
@@ -195,6 +232,20 @@
         }
         var mix = QuestionTypes.Mix(types);
         return $"Mix: {string.Join(" · ", mix.Select(m => $"{m.Value}× {QuestionTypes.Get(m.Key).Name}"))}";
+    }
+
+    private async Task UnpinAsync(DateOnly date)
+    {
+        _busy = true;
+        _error = null;
+        try
+        {
+            await Api.UnpinDailyAsync(date);
+            // Enkel de vastgezette dagen opnieuw laden: niet-opgeslagen wijzigingen aan de weekplanning blijven staan.
+            _overview = _overview! with { Pins = (await Api.GetScheduleAsync()).Pins };
+        }
+        catch (ApiException ex) { _error = ex.Message; }
+        finally { _busy = false; }
     }
 
     private async Task SetEnabledAsync(QuestionType type, bool enabled)

@@ -81,6 +81,8 @@ public class ApiClient(HttpClient http)
     public async Task SaveScheduleAsync(List<ScheduleDay> days) => await EnsureOkAsync(await http.PostAsJsonAsync("api/admin/schedule", days));
     public async Task SetTypeEnabledAsync(QuestionType type, bool enabled) =>
         await EnsureOkAsync(await http.PostAsync($"api/admin/schedule/types/{type}?enabled={(enabled ? "true" : "false")}", null));
+    public async Task PinDailyAsync(DailyPinRequest req) => await EnsureOkAsync(await http.PostAsJsonAsync("api/admin/schedule/pins", req));
+    public async Task UnpinDailyAsync(DateOnly date) => await EnsureOkAsync(await http.DeleteAsync($"api/admin/schedule/pins/{date:yyyy-MM-dd}"));
     public Task<List<QuizItemListItem>> GetQuizItemsAsync(QuestionType? type, PlayerStatus? status, string? search)
     {
         var query = new List<string>();

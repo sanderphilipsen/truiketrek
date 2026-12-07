@@ -50,12 +50,29 @@ public class QuestionPicker(QuizDbContext db, TimeProvider clock, ILogger<Questi
     /// </summary>
     public async Task<List<DailyQuestion>?> BuildDailyAsync(DateOnly date)
     {
+        // Een vraag die de admin op deze datum vastzette, gaat boven de weekplanning.
+        if (await PinnedAsync(date) is { } pinned) return [pinned];
         var types = await TypesForAsync(date);
         // Een kaartdag: het land dat de admin in de weekplanning koos (null = willekeurig).
         var country = (await db.DailySchedule.SingleOrDefaultAsync(d => d.Day == date.DayOfWeek))?.KaartCountry;
         return await BuildMixAsync(types, null, kaartCountry: country)
                ?? await BuildAsync(QuestionType.WieBenIk, GameRules.QuestionsPerDay, null,
                    targets: Difficulty.Plan(GameRules.QuestionsPerDay), vrouwenLeft: QuestionRules.MaxVrouwenPerDay);
+    }
+
+    /// <summary>
+    /// De vraag die de admin op <paramref name="date"/> vastzette, of null: geen, of ze mag niet (meer) spelen (afgewezen,
+    /// niet goedgekeurd, verouderd, een type dat niet vastgezet kan worden). Dan geldt gewoon de weekplanning.
+    /// </summary>
+    private async Task<DailyQuestion?> PinnedAsync(DateOnly date)
+    {
+        var item = await db.DailyPins.Where(p => p.Date == date).Select(p => p.QuizItem).SingleOrDefaultAsync();
+        if (item is null || !QuestionRules.CanPin(item.Type) || item.Status != PlayerStatus.Approved || (item.AsOf is { } asOf && asOf < Fresh))
+        {
+            if (item is not null) logger?.LogWarning("Vastgezette vraag {Id} op {Date} speelt niet: weekplanning gebruikt", item.Id, date);
+            return null;
+        }
+        return new DailyQuestion { Type = item.Type, QuizItemId = item.Id, QuizItem = item };
     }
 
     /// <summary>De vragen van een special (thema en spelerspool van de special); null als een type te weinig vragen heeft.</summary>
@@ -397,9 +414,14 @@ public class QuestionPicker(QuizDbContext db, TimeProvider clock, ILogger<Questi
         var approvedOnly = ApprovedOnly(type);
         var fresh = Fresh;
         var bank = QuestionTypes.Bank(type);
+        // Een vraag die later vastgezet is als daily, bewaren we voor die dag.
+        var today = Today;
+        var pinned = QuestionRules.CanPin(type)
+            ? (await db.DailyPins.Where(p => p.Date > today).Select(p => p.QuizItemId).ToListAsync()).ToHashSet()
+            : [];
         var ordered = (await db.QuizItems.Where(i => i.Type == bank && i.Status != PlayerStatus.Rejected && (i.AsOf == null || i.AsOf >= fresh)
                 && (!approvedOnly || i.Status == PlayerStatus.Approved)).ToListAsync())
-            .Where(i => exclude?.Contains(i.Id) != true)
+            .Where(i => exclude?.Contains(i.Id) != true && !pinned.Contains(i.Id))
             // Het Gat: enkel paden met een plaats die als gat kan (zie HetGat.Gaps).
             .Where(i => type != QuestionType.Gat || HetGat.Gaps(QuestionEngine.Parse<CarriereData>(i.Data)).Count > 0)
             // Eindstand: enkel geldige tabellen (een gat en genoeg lokkers, zie Eindstanden.Problems).

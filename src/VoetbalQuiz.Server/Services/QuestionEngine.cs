@@ -74,7 +74,8 @@ public static class QuestionEngine
         QuestionType.Krant => QuestionRules.KrantSeconds,
         QuestionType.Detective => QuestionRules.DetectiveSeconds,
         QuestionType.Kaart => QuestionRules.KaartSeconds,
-        QuestionType.Lijst => QuestionRules.LijstSeconds,
+        // Lijst: een korte lijst (een top 10) krijgt minder tijd. Zonder geladen vraag de lange klok.
+        QuestionType.Lijst => q.QuizItem is null ? QuestionRules.LijstSeconds : QuestionRules.LijstSecondsFor(Data<LijstData>(q).Names.Count),
         QuestionType.Fiche => QuestionRules.FicheLimit,
         QuestionType.Makelaar => QuestionRules.MakelaarSeconds,
         QuestionType.Gat => QuestionRules.GatSeconds,

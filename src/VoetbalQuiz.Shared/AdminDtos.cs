@@ -343,7 +343,9 @@ public record QuizItemEdit(
     int Id, QuestionType Type, string Data, int Difficulty, List<string> Sources, List<string> Tags,
     PlayerStatus Status, string? ReviewNote, DateOnly? CheckedAt, string? UpdatedBy, int TimesUsed, string? InPlay = null,
     // Peildatum van tijdgevoelige inhoud (QuestionRules.MaxAgeDays); null = tijdloos. Bij een spelersfiche die van het fiche.
-    DateOnly? AsOf = null);
+    DateOnly? AsOf = null,
+    // Wanneer de vraag het laatst in een daily zat, en (QuestionRules.CanPin) op welke komende dagen ze vastgezet is.
+    DateOnly? LastUsed = null, List<DateOnly>? PinnedOn = null);
 
 /// <summary>Close-up: de afmetingen van een foto en de adressen van zijn stappen (1 = het wazigst).</summary>
 public record CloseUpPreview(int Width, int Height, List<string> Steps);
@@ -368,4 +370,13 @@ public record TypeStock(QuestionType Type, int Approved, int Review, int NeverUs
 /// voor de keuze van het land bij een kaartdag of kaartspecial.
 /// </summary>
 public record ScheduleOverview(List<ScheduleDay> Days, List<TypeStock> Stock, List<QuestionType>? Disabled = null,
-    Dictionary<string, int>? KaartMaps = null);
+    Dictionary<string, int>? KaartMaps = null, List<DailyPinInfo>? Pins = null);
+
+/// <summary>
+/// Een vraag die de admin vastzette als daily van een datum (zie <see cref="QuestionRules.CanPin"/>). Started: de daily van die
+/// dag is al aangemaakt, de keuze ligt vast. Problem: waarom ze niet zal spelen (niet goedgekeurd, verouderd), anders null.
+/// </summary>
+public record DailyPinInfo(DateOnly Date, int QuizItemId, QuestionType Type, string Label, bool Started, string CreatedBy,
+    string? Problem = null);
+
+public record DailyPinRequest(DateOnly Date, int QuizItemId);
