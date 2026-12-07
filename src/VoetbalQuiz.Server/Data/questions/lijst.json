@@ -1801,9 +1801,9 @@
       { "name": "Jaime Ruiz", "aliases": ["Ruiz","Jaime Alfonso Ruiz","Jaime Alfonso Ruiz Cuadros"] },
       { "name": "Romelu Lukaku", "aliases": ["Lukaku","Romelu"] }
     ],
-    "difficulty": 4, "status": "review",
+    "difficulty": 4, "status": "approved",
     "sources": ["https://en.wikipedia.org/wiki/Belgian_Pro_League_top_scorers","https://nl.wikipedia.org/wiki/Lijst_van_topscorers_Belgische_Eerste_Klasse"],
-    "tags": ["belgie","jupiler-pro-league"], "asOf": "2026-12-07"
+    "tags": ["belgie","jupiler-pro-league"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul alle topschutters van de Belgische hoogste klasse aan, van 2010-11 tot en met 2019-20. Bij evenveel doelpunten beslist de Gouden Stier (de meeste goals op verplaatsing). In 2019-20 werd de competitie door corona afgebroken; de stand na 29 speeldagen telde.",
@@ -1828,9 +1828,9 @@
       { "name": "Łukasz Teodorczyk", "aliases": ["Teodorczyk","Lukasz Teodorczyk"] },
       { "name": "Dieumerci Mbokani", "aliases": ["Mbokani"] }
     ],
-    "difficulty": 3, "status": "review",
+    "difficulty": 3, "status": "approved",
     "sources": ["https://en.wikipedia.org/wiki/Belgian_Pro_League_top_scorers","https://nl.wikipedia.org/wiki/Lijst_van_topscorers_Belgische_Eerste_Klasse"],
-    "tags": ["belgie","jupiler-pro-league"], "asOf": "2026-12-07"
+    "tags": ["belgie","jupiler-pro-league"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul alle winnaars van de Gouden Schoen aan, van 2000 tot en met 2009. De prijs gaat telkens naar de beste speler van het voorbije kalenderjaar.",
@@ -1858,9 +1858,9 @@
       { "name": "Axel Witsel", "aliases": ["Witsel"] },
       { "name": "Milan Jovanović", "aliases": ["Jovanović","Jovanovic","Milan Jovanovic"] }
     ],
-    "difficulty": 3, "status": "review",
+    "difficulty": 3, "status": "approved",
     "sources": ["https://en.wikipedia.org/wiki/Belgian_Golden_Shoe","https://nl.wikipedia.org/wiki/Gouden_Schoen_(Belgi%C3%AB)"],
-    "tags": ["belgie","gouden-schoen","jupiler-pro-league"], "asOf": "2026-12-07"
+    "tags": ["belgie","gouden-schoen","jupiler-pro-league"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul alle winnaars van de Gouden Schoen aan, van 2010 tot en met 2019. De prijs gaat telkens naar de beste speler van het voorbije kalenderjaar.",
@@ -1887,9 +1887,9 @@
       { "name": "Ruud Vormer", "aliases": ["Vormer"] },
       { "name": "Hans Vanaken", "aliases": ["Vanaken"] }
     ],
-    "difficulty": 3, "status": "review",
+    "difficulty": 3, "status": "approved",
     "sources": ["https://en.wikipedia.org/wiki/Belgian_Golden_Shoe","https://nl.wikipedia.org/wiki/Gouden_Schoen_(Belgi%C3%AB)"],
-    "tags": ["belgie","gouden-schoen","jupiler-pro-league"], "asOf": "2026-12-07"
+    "tags": ["belgie","gouden-schoen","jupiler-pro-league"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de tien topschutters aller tijden van het WK aan (stand na het WK 2026). Drie spelers delen plaats 9, dus er staan elf namen in de lijst. Per rij: land, WK-jaren waarin hij scoorde of speelde, en aantal doelpunten.",
@@ -1919,9 +1919,9 @@
       { "name": "Jürgen Klinsmann", "aliases": ["Klinsmann","Jurgen Klinsmann"] },
       { "name": "Cristiano Ronaldo", "aliases": ["Cristiano","CR7"] }
     ],
-    "difficulty": 3, "status": "review",
+    "difficulty": 3, "status": "approved",
     "sources": ["https://www.thestar.com.my/sport/football/2026/07/19/factbox-soccer-list-of-all-time-top-scorers-at-world-cup","https://theanalyst.com/articles/most-world-cup-goals","https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_top_goalscorers"],
-    "tags": ["wk"], "asOf": "2026-12-07"
+    "tags": ["wk"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de negen spelers aan met de meeste competitiewedstrijden voor Anderlecht aller tijden (enkel eerste klasse, geen beker of Europa).",
@@ -1947,9 +1947,9 @@
       { "name": "Pierre Hanon", "aliases": ["Hanon"] },
       { "name": "Hugo Broos", "aliases": ["Broos"] }
     ],
-    "difficulty": 4, "status": "review",
+    "difficulty": 4, "status": "approved",
     "sources": ["https://en.wikipedia.org/wiki/List_of_R.S.C._Anderlecht_players"],
-    "tags": ["anderlecht","belgie","jupiler-pro-league"], "asOf": "2026-12-07"
+    "tags": ["anderlecht","belgie","jupiler-pro-league"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de tien spelers aan met de meeste wedstrijden voor Genk aller tijden (stand eind 2026).",
@@ -1977,9 +1977,9 @@
       { "name": "Wilfried Delbroek", "aliases": ["Delbroek"] },
       { "name": "Domenico Olivieri", "aliases": ["Olivieri"] }
     ],
-    "difficulty": 4, "status": "review",
+    "difficulty": 4, "status": "approved",
     "sources": ["https://nl.wikipedia.org/wiki/KRC_Genk","https://en.wikipedia.org/wiki/Jelle_Vossen"],
-    "tags": ["genk","belgie","jupiler-pro-league"], "asOf": "2026-12-07"
+    "tags": ["genk","belgie","jupiler-pro-league"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de tien spelers aan met de meeste officiële wedstrijden voor KV Mechelen sinds 1980 (alle wedstrijden met inzet: competitie, play-offs, beker, Europa).",
@@ -2007,23 +2007,23 @@
       { "name": "Piet den Boer", "aliases": ["den Boer","Den Boer","Denboer"] },
       { "name": "Lei Clijsters", "aliases": ["Clijsters"] }
     ],
-    "difficulty": 5, "status": "review",
+    "difficulty": 5, "status": "approved",
     "sources": ["https://nl.wikipedia.org/wiki/KV_Mechelen","https://www.voetbalkrant.com/nieuws/2024-10-05/sterkhouder-kv-mechelen-voetbalt-zich-in-geschiedenisboeken-dat-is-moeilijk-te-voorspellen","https://nl.wikipedia.org/wiki/Koen_Sanders","https://nl.wikipedia.org/wiki/Michel_Preud%27homme","https://nl.wikipedia.org/wiki/Rob_Schoofs","https://nl.wikipedia.org/wiki/Kenny_Van_Hoevelen","https://nl.wikipedia.org/wiki/Frank_Leen","https://nl.wikipedia.org/wiki/Geert_Deferm","https://nl.wikipedia.org/wiki/Seth_De_Witte","https://nl.wikipedia.org/wiki/Nikola_Storm","https://nl.wikipedia.org/wiki/Piet_den_Boer_(voetballer)","https://nl.wikipedia.org/wiki/Lei_Clijsters"],
-    "tags": ["jupiler-pro-league","belgie"], "asOf": "2026-12-07"
+    "tags": ["jupiler-pro-league","belgie"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
-    "question": "Vul de tien spelers aan met de meeste wedstrijden voor OH Leuven aller tijden (stand begin december 2026; twee spelers zijn nog actief).",
+    "question": "Vul de tien spelers aan met de meeste wedstrijden voor OH Leuven aller tijden, volgens Transfermarkt (stand 7 december 2026; twee spelers zijn nog actief).",
     "rows": [
-      { "label": "BEL · 2004-2014 · 284", "answer": "Bjorn Ruytinx" },
       { "label": "BEL · 2017-2026 · 254", "answer": "Mathieu Maertens" },
-      { "label": "BEL · 2005-2011 · 190", "answer": "Joeri Vastmans" },
-      { "label": "BEL · 2021-nu · 176", "answer": "Siebe Schrijvers" },
-      { "label": "BEL · 2011-2018 · 172", "answer": "Thomas Azevedo" },
-      { "label": "BEL · 2015-2024 · 146", "answer": "Pierre-Yves Ngawa" },
-      { "label": "BEL · 2004-2012 · 144", "answer": "Tail Schoonjans" },
-      { "label": "BEL · 2022-nu · 132", "answer": "Ewoud Pletinckx" },
-      { "label": "MKD · 2013-2019 · 125", "answer": "Jovan Kostovski" },
-      { "label": "BEL · 2010-2016 · 120", "answer": "Kenneth Van Goethem" }
+      { "label": "BEL · 2004-2014 · 251", "answer": "Bjorn Ruytinx" },
+      { "label": "BEL · 2021-nu · 190", "answer": "Siebe Schrijvers" },
+      { "label": "BEL · 2005-2012 · 184", "answer": "Joeri Vastmans" },
+      { "label": "BEL · 2011-2018 · 171", "answer": "Thomas Azevedo" },
+      { "label": "BEL · 2022-nu · 146", "answer": "Ewoud Pletinckx" },
+      { "label": "BEL · 2015-2024 · 134", "answer": "Pierre-Yves Ngawa" },
+      { "label": "BEL · 2005-2012 · 134", "answer": "Tail Schoonjans" },
+      { "label": "MKD · 2013-2019 · 124", "answer": "Jovan Kostovski" },
+      { "label": "BEL · 2010-2016 · 119", "answer": "Kenneth Van Goethem" }
     ],
     "names": [
       { "name": "Bjorn Ruytinx", "aliases": ["Ruytinx","Bjorn Ruytinks"] },
@@ -2037,9 +2037,9 @@
       { "name": "Jovan Kostovski", "aliases": ["Kostovski"] },
       { "name": "Kenneth Van Goethem", "aliases": ["Van Goethem","Vangoethem"] }
     ],
-    "difficulty": 4, "status": "review",
-    "sources": ["https://nl.wikipedia.org/wiki/Oud-Heverlee_Leuven"],
-    "tags": ["jupiler-pro-league","belgie"], "asOf": "2026-12-07"
+    "difficulty": 4, "status": "approved",
+    "sources": ["https://www.transfermarkt.com/oud-heverlee-leuven/rekordspieler/verein/2727"],
+    "tags": ["jupiler-pro-league","belgie"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de tien spelers aan met de meeste wedstrijden voor Zulte Waregem aller tijden (stand eind seizoen 2025-26).",
@@ -2067,9 +2067,9 @@
       { "name": "Jelle Vossen", "aliases": ["Vossen"] },
       { "name": "Marvin Baudry", "aliases": ["Baudry"] }
     ],
-    "difficulty": 4, "status": "review",
+    "difficulty": 4, "status": "approved",
     "sources": ["https://sporza.be/nl/2026/05/09/-serieuze-pleister-op-de-wonde-maar-alles-is-niet-plots-vergeten-jelle-vossen-krijgt-groots-afscheid-bij-zulte-waregem~1778344951500/","https://nl.wikipedia.org/wiki/SV_Zulte_Waregem","https://sporza.be/nl/2020/04/22/davy-de-fauw-38-ruilt-plunje-van-speler-voor-dat-van-assistent/","https://sporza.be/nl/2026/05/09/-serieuze-pleister-op-de-wonde-maar-alles-is-niet-plots-vergeten-jelle-vossen-krijgt-groots-afscheid-bij-zulte-waregem~1778344951500/"],
-    "tags": ["jupiler-pro-league","belgie"], "asOf": "2026-12-07"
+    "tags": ["jupiler-pro-league","belgie"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de laatste tien hoofdtrainers van KRC Genk aan (stand 7 december 2026). Interimtrainers tellen enkel mee met minstens 5 officiële wedstrijden. Wie twee keer aan de slag was, vult twee rijen.",
@@ -2096,9 +2096,9 @@
       { "name": "Hannes Wolf", "aliases": ["Wolf"] },
       { "name": "Felice Mazzù", "aliases": ["Mazzù","Mazzu"] }
     ],
-    "difficulty": 4, "status": "review",
+    "difficulty": 4, "status": "approved",
     "sources": ["https://en.wikipedia.org/wiki/KRC_Genk","https://en.wikipedia.org/wiki/Jess_Thorup","https://en.wikipedia.org/wiki/Timmy_Simons","https://sporza.be/nl/2026/11/17/nu-is-het-officieel-timmy-simons-volgt-ontslagen-jess-thorup-op-bij-racing-genk-igor-de-camargo-wordt-assistent~1794905814848/"],
-    "tags": ["genk","belgie","jupiler-pro-league"], "asOf": "2026-12-07"
+    "tags": ["genk","belgie","jupiler-pro-league"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de laatste tien hoofdtrainers van Club Brugge aan (stand 7 december 2026). Interimtrainers tellen enkel mee met minstens 5 officiële wedstrijden. Wie twee keer aan de slag was, vult twee rijen.",
@@ -2125,9 +2125,9 @@
       { "name": "Philippe Clement", "aliases": ["Clement"] },
       { "name": "Michel Preud'homme", "aliases": ["Preud'homme","Preudhomme","Preud homme","MPH"] }
     ],
-    "difficulty": 3, "status": "review",
+    "difficulty": 3, "status": "approved",
     "sources": ["https://nl.wikipedia.org/wiki/Lijst_van_trainers_van_Club_Brugge","https://sporza.be/nl/2023/03/09/al-een-3e-keer-de-brugse-reddingsboei-wie-is-interim-coach-rik-de-mil~1678370983103/","https://en.wikipedia.org/wiki/List_of_Club_Brugge_KV_head_coaches","https://en.wikipedia.org/wiki/Ivan_Leko","https://sporza.be/nl/2025/12/08/breaking-club-brugge-ontslaat-trainer-nicky-hayen-en-haalt-ivan-leko-als-opvolger-bij-kaa-gent~1765208539937/","https://sporza.be/nl/2023/03/04/onhoudbaar-na-dramatisch-rapport-club-brugge-stuurt-scott-parker-al-na-2-maanden-de-laan-uit~1677920615774/","https://www.flashscore.nl/news/soccer-jupiler-pro-league-ex-celtic-manager-ronny-deila-takes-charge-at-club-brugge/tfuXodGN/"],
-    "tags": ["club-brugge","belgie","jupiler-pro-league"], "asOf": "2026-12-07"
+    "tags": ["club-brugge","belgie","jupiler-pro-league"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de laatste tien hoofdtrainers van Standard Luik aan (stand 7 december 2026). Interimtrainers tellen enkel mee met minstens 5 officiële wedstrijden.",
@@ -2155,9 +2155,9 @@
       { "name": "Michel Preud'homme", "aliases": ["Preud'homme","Preudhomme","Preud homme","MPH"] },
       { "name": "Ricardo Sá Pinto", "aliases": ["Sá Pinto","Sa Pinto","Ricardo Sa Pinto","Pinto"] }
     ],
-    "difficulty": 4, "status": "review",
+    "difficulty": 4, "status": "approved",
     "sources": ["https://en.wikipedia.org/wiki/Standard_Li%C3%A8ge","https://nl.wikipedia.org/wiki/Lijst_van_trainers_van_Standard_Luik","https://en.wikipedia.org/wiki/Ivan_Leko","https://en.wikipedia.org/wiki/Mircea_Rednic","https://en.wikipedia.org/wiki/Luka_Elsner","https://sporza.be/nl/2025/08/27/eerste-trainerswissel-na-amper-5-speeldagen-vincent-euvrard-springt-van-rode-lantaarn-dender-naar-standard~1756280564705/","https://sporza.be/nl/2022/04/20/standard-eindigt-zijn-lijkbleek-seizoen-met-trainersontslag~1650456132665/"],
-    "tags": ["standard","belgie","jupiler-pro-league"], "asOf": "2026-12-07"
+    "tags": ["standard","belgie","jupiler-pro-league"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de laatste tien hoofdtrainers van FC Barcelona aan (stand 7 december 2026). Interimtrainers tellen enkel mee met minstens 5 officiële wedstrijden.",
@@ -2185,9 +2185,9 @@
       { "name": "Tito Vilanova", "aliases": ["Vilanova","Tito"] },
       { "name": "Pep Guardiola", "aliases": ["Guardiola","Pep"] }
     ],
-    "difficulty": 3, "status": "review",
+    "difficulty": 3, "status": "approved",
     "sources": ["https://en.wikipedia.org/wiki/List_of_FC_Barcelona_managers","https://en.wikipedia.org/wiki/Hansi_Flick","https://en.wikipedia.org/wiki/Jordi_Roura"],
-    "tags": ["la-liga"], "asOf": "2026-12-07"
+    "tags": ["la-liga"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de laatste tien hoofdtrainers van Real Madrid aan (stand 7 december 2026). Interimtrainers tellen enkel mee met minstens 5 officiële wedstrijden. Wie twee keer aan de slag was, vult twee rijen.",
@@ -2213,9 +2213,9 @@
       { "name": "Julen Lopetegui", "aliases": ["Lopetegui"] },
       { "name": "Rafael Benítez", "aliases": ["Benítez","Benitez","Rafa Benítez","Rafa Benitez","Rafael Benitez"] }
     ],
-    "difficulty": 3, "status": "review",
+    "difficulty": 3, "status": "approved",
     "sources": ["https://en.wikipedia.org/wiki/List_of_Real_Madrid_CF_managers","https://en.wikipedia.org/wiki/Jos%C3%A9_Mourinho"],
-    "tags": ["la-liga"], "asOf": "2026-12-07"
+    "tags": ["la-liga"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de laatste tien hoofdtrainers van Chelsea aan (stand 7 december 2026). Interimtrainers tellen enkel mee met minstens 5 officiële wedstrijden. Wie twee keer aan de slag was, vult twee rijen.",
@@ -2242,9 +2242,9 @@
       { "name": "Thomas Tuchel", "aliases": ["Tuchel"] },
       { "name": "Maurizio Sarri", "aliases": ["Sarri"] }
     ],
-    "difficulty": 3, "status": "review",
+    "difficulty": 3, "status": "approved",
     "sources": ["https://en.wikipedia.org/wiki/List_of_Chelsea_F.C._managers"],
-    "tags": ["premier-league"], "asOf": "2026-12-07"
+    "tags": ["premier-league"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de laatste tien hoofdtrainers van Manchester United aan (stand 7 december 2026). Interimtrainers tellen enkel mee met minstens 5 officiële wedstrijden.",
@@ -2272,9 +2272,9 @@
       { "name": "David Moyes", "aliases": ["Moyes"] },
       { "name": "Alex Ferguson", "aliases": ["Ferguson","Sir Alex Ferguson","Sir Alex","Fergie"] }
     ],
-    "difficulty": 3, "status": "review",
+    "difficulty": 3, "status": "approved",
     "sources": ["https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._managers"],
-    "tags": ["premier-league"], "asOf": "2026-12-07"
+    "tags": ["premier-league"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de laatste tien hoofdtrainers van Bayern München aan (stand 7 december 2026). Interimtrainers tellen enkel mee met minstens 5 officiële wedstrijden. Wie twee keer aan de slag was, vult twee rijen.",
@@ -2301,9 +2301,9 @@
       { "name": "Pep Guardiola", "aliases": ["Guardiola","Pep"] },
       { "name": "Andries Jonker", "aliases": ["Jonker"] }
     ],
-    "difficulty": 3, "status": "review",
+    "difficulty": 3, "status": "approved",
     "sources": ["https://en.wikipedia.org/wiki/Andries_Jonker","https://en.wikipedia.org/wiki/List_of_FC_Bayern_Munich_records_and_statistics","https://nl.wikipedia.org/wiki/Lijst_van_trainers_van_FC_Bayern_M%C3%BCnchen","https://en.wikipedia.org/wiki/Vincent_Kompany"],
-    "tags": ["bundesliga"], "asOf": "2026-12-07"
+    "tags": ["bundesliga"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de laatste tien hoofdtrainers van Juventus aan (stand 7 december 2026). Interimtrainers tellen enkel mee met minstens 5 officiële wedstrijden. Wie twee keer aan de slag was, vult twee rijen.",
@@ -2330,9 +2330,9 @@
       { "name": "Luigi Delneri", "aliases": ["Delneri","Del Neri","Gigi Delneri","Luigi Del Neri"] },
       { "name": "Alberto Zaccheroni", "aliases": ["Zaccheroni"] }
     ],
-    "difficulty": 4, "status": "review",
+    "difficulty": 4, "status": "approved",
     "sources": ["https://en.wikipedia.org/wiki/List_of_Juventus_F.C._managers","https://en.wikipedia.org/wiki/Paolo_Montero","https://en.wikipedia.org/wiki/Luciano_Spalletti"],
-    "tags": ["serie-a"], "asOf": "2026-12-07"
+    "tags": ["serie-a"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de laatste tien hoofdtrainers van Ajax aan (stand 7 december 2026). Interimtrainers tellen enkel mee met minstens 5 officiële wedstrijden. Wie twee keer aan de slag was, vult twee rijen.",
@@ -2359,9 +2359,9 @@
       { "name": "Alfred Schreuder", "aliases": ["Schreuder"] },
       { "name": "Erik ten Hag", "aliases": ["Ten Hag","Tenhag"] }
     ],
-    "difficulty": 4, "status": "review",
+    "difficulty": 4, "status": "approved",
     "sources": ["https://nl.wikipedia.org/wiki/Lijst_van_trainers_van_AFC_Ajax","https://en.wikipedia.org/wiki/Fred_Grim","https://en.wikipedia.org/wiki/%C3%93scar_Garc%C3%ADa_(footballer,_born_1973)","https://en.wikipedia.org/wiki/Hedwiges_Maduro","https://www.voetbalprimeur.nl/nieuws/2096207/witte-rook-uit-de-johan-cruijff-arena-ajax-bevestigt-komst-van-michel.html"],
-    "tags": ["eredivisie"], "asOf": "2026-12-07"
+    "tags": ["eredivisie"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de tien recentste spelers aan die zowel voor Manchester City als FC Barcelona speelden (stand 7 december 2026). Enkel wie in het eerste elftal zat telt mee (minstens één officiële wedstrijd, ook op huurbasis), jeugdspelers niet. 'Recentst' volgt het jaar waarin de speler aankwam bij de tweede van de twee clubs (de eerste keer dat hij daar speelde); bij hetzelfde jaar beslist de datum.",
@@ -2389,9 +2389,9 @@
       { "name": "Claudio Bravo", "aliases": ["Bravo"] },
       { "name": "Denis Suárez", "aliases": ["Suárez","Suarez","Denis Suarez"] }
     ],
-    "difficulty": 3, "status": "review",
+    "difficulty": 3, "status": "approved",
     "sources": ["https://www.wikidata.org/wiki/Q50602","https://www.fcbarcelona.com/en/news/2650760/beat-the-clock-who-has-played-for-fc-barcelona-and-manchester-city","https://footballgenius.pages.dev/players/who-played-for-barcelona-and-man-city","https://www.aljazeera.com/sports/2026/8/17/rodri-headed-to-barcelona-after-man-city-accepts-transfer-bid","https://www.fcbarcelona.com/en/football/first-team/news/4570072/gabriel-jesus-signs-for-fc-barcelona","https://en.wikipedia.org/wiki/Nico_González_(footballer,_born_2002)","https://en.wikipedia.org/wiki/João_Cancelo","https://en.wikipedia.org/wiki/İlkay_Gündoğan","https://en.wikipedia.org/wiki/Ferran_Torres","https://en.wikipedia.org/wiki/Eric_García","https://en.wikipedia.org/wiki/Sergio_Agüero","https://en.wikipedia.org/wiki/Claudio_Bravo_(footballer)","https://en.wikipedia.org/wiki/Denis_Suárez"],
-    "tags": ["premier-league","la-liga"], "asOf": "2026-12-07"
+    "tags": ["premier-league","la-liga"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de tien recentste spelers aan die zowel voor Chelsea als Real Madrid speelden (stand 7 december 2026). Enkel wie in het eerste elftal zat telt mee (minstens één officiële wedstrijd, ook op huurbasis), jeugdspelers niet. 'Recentst' volgt het jaar waarin de speler aankwam bij de tweede van de twee clubs (de eerste keer dat hij daar speelde); bij hetzelfde jaar beslist de datum.",
@@ -2419,9 +2419,9 @@
       { "name": "Marcos Alonso", "aliases": ["Alonso","Marcos Alonso Mendoza"] },
       { "name": "Samuel Eto'o", "aliases": ["Eto'o","Etoo","Eto"] }
     ],
-    "difficulty": 3, "status": "review",
+    "difficulty": 3, "status": "approved",
     "sources": ["https://www.wikidata.org/wiki/Q9616","https://khelnow.com/football/2023-04-world-football-players-play-both-real-madrid-chelsea","https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2021/04/from-makelele-to-hazard-7-players-who-played-for-both-chelsea-and-real-madrid","https://www.skysports.com/football/news/11095/13555253/ibrahima-konate-joins-real-madrid-jose-mourinho-completes-third-signing-as-laliga-club-confirm-deal-for-defender","https://en.wikipedia.org/wiki/Marc_Cucurella","https://en.wikipedia.org/wiki/Kepa_Arrizabalaga","https://en.wikipedia.org/wiki/Antonio_Rüdiger","https://en.wikipedia.org/wiki/Eden_Hazard","https://en.wikipedia.org/wiki/Gonzalo_Higuaín","https://en.wikipedia.org/wiki/Thibaut_Courtois","https://en.wikipedia.org/wiki/Mateo_Kovačić","https://en.wikipedia.org/wiki/Álvaro_Morata","https://en.wikipedia.org/wiki/Marcos_Alonso_Mendoza","https://en.wikipedia.org/wiki/Samuel_Eto'o"],
-    "tags": ["premier-league","la-liga"], "asOf": "2026-12-07"
+    "tags": ["premier-league","la-liga"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de tien recentste spelers aan die zowel voor Juventus als Real Madrid speelden (stand 7 december 2026). Enkel wie in het eerste elftal zat telt mee (minstens één officiële wedstrijd, ook op huurbasis), jeugdspelers niet. 'Recentst' volgt het jaar waarin de speler aankwam bij de tweede van de twee clubs (de eerste keer dat hij daar speelde); bij hetzelfde jaar beslist de datum.",
@@ -2449,9 +2449,9 @@
       { "name": "Fabio Cannavaro", "aliases": ["Cannavaro"] },
       { "name": "Emerson", "aliases": [] }
     ],
-    "difficulty": 3, "status": "review",
+    "difficulty": 3, "status": "approved",
     "sources": ["https://www.wikidata.org/wiki/Q1422","https://news.bet365.com/en-gb/article/players-to-have-played-for-real-madrid-and-juventus/2025100615063149555","https://www.fourfourtwo.com/news/ronaldo-juventus-stars-who-played-real-madrid-and-italian-champions","https://en.wikipedia.org/wiki/Dean_Huijsen","https://en.wikipedia.org/wiki/Ángel_Di_María","https://en.wikipedia.org/wiki/Danilo_(footballer,_born_July_1991)","https://en.wikipedia.org/wiki/Cristiano_Ronaldo","https://en.wikipedia.org/wiki/Gonzalo_Higuaín","https://en.wikipedia.org/wiki/Sami_Khedira","https://en.wikipedia.org/wiki/Álvaro_Morata","https://en.wikipedia.org/wiki/Nicolas_Anelka","https://en.wikipedia.org/wiki/Fabio_Cannavaro","https://en.wikipedia.org/wiki/Emerson_(footballer,_born_1976)"],
-    "tags": ["serie-a","la-liga"], "asOf": "2026-12-07"
+    "tags": ["serie-a","la-liga"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de tien recentste spelers aan die zowel voor FC Barcelona als Paris Saint-Germain speelden (stand 7 december 2026). Enkel wie in het eerste elftal zat telt mee (minstens één officiële wedstrijd, ook op huurbasis), jeugdspelers niet. 'Recentst' volgt het jaar waarin de speler aankwam bij de tweede van de twee clubs (de eerste keer dat hij daar speelde); bij hetzelfde jaar beslist de datum.",
@@ -2479,9 +2479,9 @@
       { "name": "Zlatan Ibrahimović", "aliases": ["Ibrahimović","Ibrahimovic","Ibra","Zlatan","Zlatan Ibrahimovic"] },
       { "name": "Thiago Motta", "aliases": ["Motta"] }
     ],
-    "difficulty": 2, "status": "review",
+    "difficulty": 2, "status": "approved",
     "sources": ["https://www.wikidata.org/wiki/Q483020","https://www.aljazeera.com/sports/2026/8/15/world-cup-winner-ferran-torres-joins-paris-saint-germain-from-barcelona","https://africa.espn.com/football/story/_/id/47659940/psg-complete-signing-starlet-dro-fernandez-barcelona","https://en.wikipedia.org/wiki/Dro_Fernández","https://en.wikipedia.org/wiki/Ousmane_Dembélé","https://en.wikipedia.org/wiki/Lionel_Messi","https://en.wikipedia.org/wiki/Rafinha_(footballer,_born_February_1993)","https://en.wikipedia.org/wiki/Neymar","https://en.wikipedia.org/wiki/Dani_Alves","https://en.wikipedia.org/wiki/Lucas_Digne","https://en.wikipedia.org/wiki/Zlatan_Ibrahimović","https://en.wikipedia.org/wiki/Thiago_Motta"],
-    "tags": ["la-liga","frankrijk"], "asOf": "2026-12-07"
+    "tags": ["la-liga","frankrijk"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de tien recentste spelers aan die zowel voor Arsenal als FC Barcelona speelden (stand 7 december 2026). Enkel wie in het eerste elftal zat telt mee (minstens één officiële wedstrijd, ook op huurbasis), jeugdspelers niet. 'Recentst' volgt het jaar waarin de speler aankwam bij de tweede van de twee clubs (de eerste keer dat hij daar speelde); bij hetzelfde jaar beslist de datum.",
@@ -2509,9 +2509,9 @@
       { "name": "Cesc Fàbregas", "aliases": ["Fàbregas","Fabregas","Cesc","Cesc Fabregas"] },
       { "name": "Neto", "aliases": ["Neto Murara","Norberto Murara"] }
     ],
-    "difficulty": 3, "status": "review",
+    "difficulty": 3, "status": "approved",
     "sources": ["https://en.wikipedia.org/wiki/Neto_(footballer,_born_1989)","https://www.wikidata.org/wiki/Q9617","https://www.fcbarcelona.com/en/football/first-team/news/4570072/gabriel-jesus-signs-for-fc-barcelona","https://en.wikipedia.org/wiki/Wojciech_Szczęsny","https://en.wikipedia.org/wiki/Héctor_Bellerín","https://en.wikipedia.org/wiki/Pierre-Emerick_Aubameyang","https://en.wikipedia.org/wiki/Denis_Suárez","https://en.wikipedia.org/wiki/Thomas_Vermaelen","https://en.wikipedia.org/wiki/Alexis_Sánchez","https://en.wikipedia.org/wiki/Alex_Song","https://en.wikipedia.org/wiki/Cesc_Fàbregas","https://en.wikipedia.org/wiki/Aliaksandr_Hleb"],
-    "tags": ["premier-league","la-liga"], "asOf": "2026-12-07"
+    "tags": ["premier-league","la-liga"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de tien recentste spelers aan die zowel voor Liverpool als Real Madrid speelden (stand 7 december 2026). Enkel wie in het eerste elftal zat telt mee (minstens één officiële wedstrijd, ook op huurbasis), jeugdspelers niet. 'Recentst' volgt het jaar waarin de speler aankwam bij de tweede van de twee clubs (de eerste keer dat hij daar speelde); bij hetzelfde jaar beslist de datum.",
@@ -2539,9 +2539,9 @@
       { "name": "Michael Owen", "aliases": ["Owen"] },
       { "name": "Antonio Núñez", "aliases": ["Núñez","Nunez","Antonio Nunez"] }
     ],
-    "difficulty": 4, "status": "review",
+    "difficulty": 4, "status": "approved",
     "sources": ["https://www.wikidata.org/wiki/Q1130849","https://www.skysports.com/football/news/11095/13555253/ibrahima-konate-joins-real-madrid-jose-mourinho-completes-third-signing-as-laliga-club-confirm-deal-for-defender","https://en.wikipedia.org/wiki/Ibrahima_Konaté","https://en.wikipedia.org/wiki/Trent_Alexander-Arnold","https://en.wikipedia.org/wiki/Fabinho_(footballer,_born_1993)","https://en.wikipedia.org/wiki/Nuri_Şahin","https://en.wikipedia.org/wiki/Xabi_Alonso","https://en.wikipedia.org/wiki/Jerzy_Dudek","https://en.wikipedia.org/wiki/Álvaro_Arbeloa","https://en.wikipedia.org/wiki/Fernando_Morientes","https://en.wikipedia.org/wiki/Michael_Owen","https://en.wikipedia.org/wiki/Antonio_Núñez"],
-    "tags": ["premier-league","la-liga"], "asOf": "2026-12-07"
+    "tags": ["premier-league","la-liga"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de tien recentste spelers aan die zowel voor Bayern München als Borussia Dortmund speelden (stand 7 december 2026). Enkel wie in het eerste elftal zat telt mee (minstens één officiële wedstrijd, ook op huurbasis), jeugdspelers niet. 'Recentst' volgt het jaar waarin de speler aankwam bij de tweede van de twee clubs (de eerste keer dat hij daar speelde); bij hetzelfde jaar beslist de datum.",
@@ -2569,9 +2569,9 @@
       { "name": "Markus Feulner", "aliases": ["Feulner"] },
       { "name": "Mats Hummels", "aliases": ["Hummels"] }
     ],
-    "difficulty": 3, "status": "review",
+    "difficulty": 3, "status": "approved",
     "sources": ["https://www.wikidata.org/wiki/Q15789","https://www.bundesliga.com/en/bundesliga/news/played-for-bayern-munich-and-borussia-dortmund-lewandowski-gotze-hummels-3233","https://en.wikipedia.org/wiki/Marcel_Sabitzer","https://en.wikipedia.org/wiki/Raphaël_Guerreiro","https://en.wikipedia.org/wiki/Niklas_Süle","https://en.wikipedia.org/wiki/Emre_Can","https://en.wikipedia.org/wiki/Ivan_Perišić","https://en.wikipedia.org/wiki/Sebastian_Rode","https://en.wikipedia.org/wiki/Robert_Lewandowski","https://en.wikipedia.org/wiki/Mario_Götze","https://en.wikipedia.org/wiki/Markus_Feulner","https://en.wikipedia.org/wiki/Mats_Hummels"],
-    "tags": ["bundesliga"], "asOf": "2026-12-07"
+    "tags": ["bundesliga"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de tien recentste spelers aan die zowel voor Inter als AC Milan speelden (stand 7 december 2026). Enkel wie in het eerste elftal zat telt mee (minstens één officiële wedstrijd, ook op huurbasis), jeugdspelers niet. 'Recentst' volgt het jaar waarin de speler aankwam bij de tweede van de twee clubs (de eerste keer dat hij daar speelde); bij hetzelfde jaar beslist de datum.",
@@ -2599,9 +2599,9 @@
       { "name": "Antonio Cassano", "aliases": ["Cassano","Fantantonio"] },
       { "name": "Sulley Muntari", "aliases": ["Muntari"] }
     ],
-    "difficulty": 4, "status": "review",
+    "difficulty": 4, "status": "approved",
     "sources": ["https://www.wikidata.org/wiki/Q631","https://www.planetfootball.com/quick-reads/ranking-all-26-players-to-have-played-for-ac-milan-and-inter-since-1995","https://en.wikipedia.org/wiki/Francesco_Acerbi","https://en.wikipedia.org/wiki/Hakan_Çalhanoğlu","https://en.wikipedia.org/wiki/Matteo_Darmian","https://en.wikipedia.org/wiki/Leonardo_Bonucci","https://en.wikipedia.org/wiki/Matías_Silvestre","https://en.wikipedia.org/wiki/Andrea_Poli","https://en.wikipedia.org/wiki/Mario_Balotelli","https://en.wikipedia.org/wiki/Giampaolo_Pazzini","https://en.wikipedia.org/wiki/Antonio_Cassano","https://en.wikipedia.org/wiki/Sulley_Muntari"],
-    "tags": ["serie-a"], "asOf": "2026-12-07"
+    "tags": ["serie-a"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de tien recentste spelers aan die zowel voor Juventus als Inter speelden (stand 7 december 2026). Enkel wie in het eerste elftal zat telt mee (minstens één officiële wedstrijd, ook op huurbasis), jeugdspelers niet. 'Recentst' volgt het jaar waarin de speler aankwam bij de tweede van de twee clubs (de eerste keer dat hij daar speelde); bij hetzelfde jaar beslist de datum.",
@@ -2629,9 +2629,9 @@
       { "name": "Lúcio", "aliases": ["Lucio"] },
       { "name": "Andrea Pirlo", "aliases": ["Pirlo","L'Architetto"] }
     ],
-    "difficulty": 4, "status": "review",
+    "difficulty": 4, "status": "approved",
     "sources": ["https://www.wikidata.org/wiki/Q1422","https://www.goal.com/en/lists/inter-vs-juventus-players-played-for-both-teams-derby-d-italia/bltb3c43a15117b2447","https://en.wikipedia.org/wiki/Juan_Cuadrado","https://en.wikipedia.org/wiki/Arturo_Vidal","https://en.wikipedia.org/wiki/Kwadwo_Asamoah","https://en.wikipedia.org/wiki/João_Cancelo","https://en.wikipedia.org/wiki/Antonio_Candreva","https://en.wikipedia.org/wiki/Hernanes","https://en.wikipedia.org/wiki/Felipe_Melo","https://en.wikipedia.org/wiki/Dani_Osvaldo","https://en.wikipedia.org/wiki/Lúcio","https://en.wikipedia.org/wiki/Andrea_Pirlo"],
-    "tags": ["serie-a"], "asOf": "2026-12-07"
+    "tags": ["serie-a"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de tien recentste spelers aan die zowel voor Ajax als FC Barcelona speelden (stand 7 december 2026). Enkel wie in het eerste elftal zat telt mee (minstens één officiële wedstrijd, ook op huurbasis), jeugdspelers niet. 'Recentst' volgt het jaar waarin de speler aankwam bij de tweede van de twee clubs (de eerste keer dat hij daar speelde); bij hetzelfde jaar beslist de datum.",
@@ -2659,9 +2659,9 @@
       { "name": "Isaac Cuenca", "aliases": ["Cuenca"] },
       { "name": "Zlatan Ibrahimović", "aliases": ["Ibrahimović","Ibrahimovic","Ibra","Zlatan","Zlatan Ibrahimovic"] }
     ],
-    "difficulty": 3, "status": "review",
+    "difficulty": 3, "status": "approved",
     "sources": ["https://www.wikidata.org/wiki/Q81888","https://www.ajaxdaily.com/2025/which-players-have-played-for-ajax-and-barcelona/","https://en.wikipedia.org/wiki/Jofre_Torrents","https://en.wikipedia.org/wiki/Marc-André_ter_Stegen","https://en.wikipedia.org/wiki/Sergiño_Dest","https://en.wikipedia.org/wiki/Frenkie_de_Jong","https://en.wikipedia.org/wiki/Jasper_Cillessen","https://en.wikipedia.org/wiki/Thomas_Vermaelen","https://en.wikipedia.org/wiki/Luis_Suárez","https://en.wikipedia.org/wiki/Bojan_Krkić","https://en.wikipedia.org/wiki/Isaac_Cuenca","https://en.wikipedia.org/wiki/Zlatan_Ibrahimović"],
-    "tags": ["eredivisie","la-liga"], "asOf": "2026-12-07"
+    "tags": ["eredivisie","la-liga"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de tien recentste spelers aan die zowel voor Manchester United als Real Madrid speelden (stand 7 december 2026). Enkel wie in het eerste elftal zat telt mee (minstens één officiële wedstrijd, ook op huurbasis), jeugdspelers niet. 'Recentst' volgt het jaar waarin de speler aankwam bij de tweede van de twee clubs (de eerste keer dat hij daar speelde); bij hetzelfde jaar beslist de datum.",
@@ -2689,9 +2689,9 @@
       { "name": "Ruud van Nistelrooy", "aliases": ["Van Nistelrooy","Nistelrooy","Ruud"] },
       { "name": "David Beckham", "aliases": ["Beckham"] }
     ],
-    "difficulty": 2, "status": "review",
+    "difficulty": 2, "status": "approved",
     "sources": ["https://www.wikidata.org/wiki/Q18656","https://www.planetfootball.com/quick-reads/varane-next-the-eight-players-to-play-for-both-man-utd-and-real-madrid","https://www.unitedinfocus.com/news/beckham-ronaldo-casemiro-every-player-to-play-for-both-manchester-united-and-real-madrid/","https://en.wikipedia.org/wiki/Sergio_Reguilón","https://en.wikipedia.org/wiki/Casemiro","https://en.wikipedia.org/wiki/Raphaël_Varane","https://en.wikipedia.org/wiki/Javier_Hernández_(footballer,_born_1988)","https://en.wikipedia.org/wiki/Ángel_Di_María","https://en.wikipedia.org/wiki/Michael_Owen","https://en.wikipedia.org/wiki/Cristiano_Ronaldo","https://en.wikipedia.org/wiki/Gabriel_Heinze","https://en.wikipedia.org/wiki/Ruud_van_Nistelrooy","https://en.wikipedia.org/wiki/David_Beckham"],
-    "tags": ["premier-league","la-liga"], "asOf": "2026-12-07"
+    "tags": ["premier-league","la-liga"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de tien recentste spelers aan die zowel voor Chelsea als voor Arsenal speelden (stand 7 december 2026). Enkel wie in het eerste elftal zat telt mee (minstens één officiële wedstrijd, ook op huurbasis); jeugdspelers tellen niet. 'Recentst' volgt het jaar waarin de speler bij de tweede van de twee clubs aankwam; bij hetzelfde jaar beslist de datum van de overstap.",
@@ -2719,9 +2719,9 @@
       { "name": "Willian", "aliases": ["Willian Borges","Willian Borges da Silva"] },
       { "name": "David Luiz", "aliases": ["Luiz","David Luis"] }
     ],
-    "difficulty": 2, "status": "review",
+    "difficulty": 2, "status": "approved",
     "sources": ["https://en.wikipedia.org/wiki/Emiliano_Martínez","https://www.aljazeera.com/sports/2026/8/30/chelsea-sign-argentina-goalkeeper-emiliano-martinez-from-aston-villa","https://en.wikipedia.org/wiki/Danny_Welbeck","https://www.chelseafc.com/en/news/article/danny-welbeck-signs-for-chelsea","https://en.wikipedia.org/wiki/Noni_Madueke","https://en.wikipedia.org/wiki/Kepa_Arrizabalaga","https://en.wikipedia.org/wiki/Raheem_Sterling","https://en.wikipedia.org/wiki/Kai_Havertz","https://en.wikipedia.org/wiki/Jorginho_(footballer,_born_December_1991)","https://en.wikipedia.org/wiki/Pierre-Emerick_Aubameyang","https://en.wikipedia.org/wiki/Willian_(footballer,_born_August_1988)","https://en.wikipedia.org/wiki/David_Luiz","https://www.footballtransfers.com/us/transfer-news/uk-premier-league/2025/11/noni-madueke-and-eight-players-who-played-for-both-chelsea-and-arsenal"],
-    "tags": ["premier-league"], "asOf": "2026-12-07"
+    "tags": ["premier-league"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de tien recentste spelers aan die zowel voor Manchester United als voor Manchester City speelden (stand 7 december 2026). Enkel wie in het eerste elftal zat telt mee (minstens één officiële wedstrijd, ook op huurbasis); jeugdspelers tellen niet. 'Recentst' volgt het jaar waarin de speler bij de tweede van de twee clubs aankwam; bij hetzelfde jaar beslist de datum van de overstap.",
@@ -2749,9 +2749,9 @@
       { "name": "John Gidman", "aliases": ["Gidman"] },
       { "name": "Sammy McIlroy", "aliases": ["McIlroy","Mcilroy"] }
     ],
-    "difficulty": 4, "status": "review",
+    "difficulty": 4, "status": "approved",
     "sources": ["https://en.wikipedia.org/wiki/Owen_Hargreaves","https://en.wikipedia.org/wiki/Carlos_Tevez","https://en.wikipedia.org/wiki/Andy_Cole","https://en.wikipedia.org/wiki/Peter_Schmeichel","https://en.wikipedia.org/wiki/Andrei_Kanchelskis","https://www.11v11.com/players/andrei-kanchelskis-3416/team/manchester-city/","https://en.wikipedia.org/wiki/Terry_Cooke","https://en.wikipedia.org/wiki/Mark_Robins","https://en.wikipedia.org/wiki/Peter_Beardsley","https://en.wikipedia.org/wiki/John_Gidman","https://en.wikipedia.org/wiki/Sammy_McIlroy","https://en.wikipedia.org/wiki/Peter_Barnes_(footballer)"],
-    "tags": ["premier-league"], "asOf": "2026-12-07"
+    "tags": ["premier-league"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de tien recentste spelers aan die zowel voor Atlético Madrid als voor Real Madrid speelden (stand 7 december 2026). Enkel wie in het eerste elftal zat telt mee (minstens één officiële wedstrijd, ook op huurbasis); jeugdspelers tellen niet. 'Recentst' volgt het jaar waarin de speler bij de tweede van de twee clubs aankwam; bij hetzelfde jaar beslist de datum van de overstap.",
@@ -2779,9 +2779,9 @@
       { "name": "José Antonio García Calvo", "aliases": ["García Calvo","Garcia Calvo","Jose Antonio Garcia Calvo","Calvo"] },
       { "name": "Santiago Solari", "aliases": ["Solari"] }
     ],
-    "difficulty": 3, "status": "review",
+    "difficulty": 3, "status": "approved",
     "sources": ["https://en.wikipedia.org/wiki/Sergio_Reguilón","https://en.wikipedia.org/wiki/Marcos_Llorente","https://en.wikipedia.org/wiki/Álvaro_Morata","https://en.wikipedia.org/wiki/Thibaut_Courtois","https://en.wikipedia.org/wiki/Antonio_Adán","https://en.wikipedia.org/wiki/Juanfran_(footballer,_born_1985)","https://en.wikipedia.org/wiki/José_Antonio_Reyes","https://en.wikipedia.org/wiki/José_Manuel_Jurado","https://en.wikipedia.org/wiki/José_Antonio_García_Calvo","https://en.wikipedia.org/wiki/Santiago_Solari","https://www.uefa.com/uefachampionsleague/news/0250-0c511bc70ddf-1751320eab86-1000--who-has-played-for-atletico-and-real-madrid"],
-    "tags": ["la-liga"], "asOf": "2026-12-07"
+    "tags": ["la-liga"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de tien recentste spelers aan die zowel voor Paris Saint-Germain als voor Olympique Marseille speelden (stand 7 december 2026). Enkel wie in het eerste elftal zat telt mee (minstens één officiële wedstrijd, ook op huurbasis); jeugdspelers tellen niet. 'Recentst' volgt het jaar waarin de speler bij de tweede van de twee clubs aankwam; bij hetzelfde jaar beslist de datum van de overstap.",
@@ -2809,9 +2809,9 @@
       { "name": "Péguy Luyindula", "aliases": ["Luyindula","Peguy Luyindula"] },
       { "name": "Modeste M'Bami", "aliases": ["M'Bami","Mbami","Modeste Mbami"] }
     ],
-    "difficulty": 4, "status": "review",
+    "difficulty": 4, "status": "approved",
     "sources": ["https://en.wikipedia.org/wiki/Timothy_Weah","https://en.wikipedia.org/wiki/Adrien_Rabiot","https://en.wikipedia.org/wiki/Lassana_Diarra","https://en.wikipedia.org/wiki/Hatem_Ben_Arfa","https://en.wikipedia.org/wiki/Gabriel_Heinze","https://en.wikipedia.org/wiki/Fabrice_Abriel","https://en.wikipedia.org/wiki/Édouard_Cissé","https://en.wikipedia.org/wiki/Zoumana_Camara","https://en.wikipedia.org/wiki/Péguy_Luyindula","https://en.wikipedia.org/wiki/Modeste_M'bami"],
-    "tags": ["frankrijk"], "asOf": "2026-12-07"
+    "tags": ["frankrijk"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de tien recentste spelers aan die zowel voor Chelsea als voor Inter speelden (stand 7 december 2026). Enkel wie in het eerste elftal zat telt mee (minstens één officiële wedstrijd, ook op huurbasis); jeugdspelers tellen niet. 'Recentst' volgt het jaar waarin de speler bij de tweede van de twee clubs aankwam; bij hetzelfde jaar beslist de datum van de overstap.",
@@ -2839,9 +2839,9 @@
       { "name": "Hernán Crespo", "aliases": ["Crespo","Hernan Crespo"] },
       { "name": "Adrian Mutu", "aliases": ["Mutu"] }
     ],
-    "difficulty": 3, "status": "review",
+    "difficulty": 3, "status": "approved",
     "sources": ["https://en.wikipedia.org/wiki/Juan_Cuadrado","https://en.wikipedia.org/wiki/Victor_Moses","https://en.wikipedia.org/wiki/Romelu_Lukaku","https://en.wikipedia.org/wiki/Mateo_Kovačić","https://en.wikipedia.org/wiki/Samuel_Eto'o","https://en.wikipedia.org/wiki/Ricardo_Quaresma","https://en.wikipedia.org/wiki/Maniche","https://en.wikipedia.org/wiki/Juan_Sebastián_Verón","https://en.wikipedia.org/wiki/Hernán_Crespo","https://en.wikipedia.org/wiki/Adrian_Mutu"],
-    "tags": ["premier-league","serie-a"], "asOf": "2026-12-07"
+    "tags": ["premier-league","serie-a"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de tien recentste spelers aan die zowel voor Arsenal als voor Tottenham speelden (stand 7 december 2026). Enkel wie in het eerste elftal zat telt mee (minstens één officiële wedstrijd, ook op huurbasis); jeugdspelers tellen niet. 'Recentst' volgt het jaar waarin de speler bij de tweede van de twee clubs aankwam; bij hetzelfde jaar beslist de datum van de overstap.",
@@ -2855,7 +2855,7 @@
       { "label": "ENG · Arsenal 1977-81 · Tottenham 1975-77", "answer": "Steve Walford" },
       { "label": "SCO · Arsenal 1977-81 · Tottenham 1975-77", "answer": "Willie Young" },
       { "label": "SCO · Arsenal 1968-70 · Tottenham 1964-68", "answer": "Jimmy Robertson" },
-      { "label": "ENG · Arsenal 1966-68 · Tottenham 1968-70", "answer": "David Jenkins" }
+      { "label": "ENG · Arsenal 1966-68 · Tottenham 1968-72", "answer": "David Jenkins" }
     ],
     "names": [
       { "name": "Emmanuel Adebayor", "aliases": ["Adebayor"] },
@@ -2869,9 +2869,9 @@
       { "name": "Jimmy Robertson", "aliases": ["Robertson"] },
       { "name": "David Jenkins", "aliases": ["Jenkins"] }
     ],
-    "difficulty": 5, "status": "review",
+    "difficulty": 5, "status": "approved",
     "sources": ["https://en.wikipedia.org/wiki/David_Jenkins_(footballer)","https://90min.com/posts/tottenham-arsenal-north-london-derby-players-both-clubs","https://en.wikipedia.org/wiki/Emmanuel_Adebayor","https://en.wikipedia.org/wiki/William_Gallas","https://en.wikipedia.org/wiki/David_Bentley","https://en.wikipedia.org/wiki/Rohan_Ricketts","https://en.wikipedia.org/wiki/Sol_Campbell","https://en.wikipedia.org/wiki/Pat_Jennings","https://en.wikipedia.org/wiki/Steve_Walford","https://en.wikipedia.org/wiki/Willie_Young_(footballer,_born_1951)","https://en.wikipedia.org/wiki/Jimmy_Robertson_(footballer,_born_1944)","https://en.wikipedia.org/wiki/Laurie_Brown_(footballer)","https://blog.woolwicharsenal.co.uk/archives/10836"],
-    "tags": ["premier-league"], "asOf": "2026-12-07"
+    "tags": ["premier-league"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de tien recentste spelers aan die zowel voor Liverpool als voor Chelsea speelden (stand 7 december 2026). Enkel wie in het eerste elftal zat telt mee (minstens één officiële wedstrijd, ook op huurbasis); jeugdspelers tellen niet. 'Recentst' volgt het jaar waarin de speler bij de tweede van de twee clubs aankwam; bij hetzelfde jaar beslist de datum van de overstap.",
@@ -2899,9 +2899,9 @@
       { "name": "Raul Meireles", "aliases": ["Meireles","Raúl Meireles"] },
       { "name": "Joe Cole", "aliases": ["Cole"] }
     ],
-    "difficulty": 2, "status": "review",
+    "difficulty": 2, "status": "approved",
     "sources": ["https://en.wikipedia.org/wiki/Jordan_Henderson","https://www.chelseafc.com/en/news/article/jordan-henderson-joins-chelsea-transfer","https://en.wikipedia.org/wiki/Raheem_Sterling","https://en.wikipedia.org/wiki/Dominic_Solanke","https://en.wikipedia.org/wiki/Mohamed_Salah","https://en.wikipedia.org/wiki/Victor_Moses","https://en.wikipedia.org/wiki/Daniel_Sturridge","https://en.wikipedia.org/wiki/Fabio_Borini","https://en.wikipedia.org/wiki/Fernando_Torres","https://en.wikipedia.org/wiki/Raul_Meireles","https://en.wikipedia.org/wiki/Joe_Cole","https://en.wikipedia.org/wiki/Yossi_Benayoun"],
-    "tags": ["premier-league"], "asOf": "2026-12-07"
+    "tags": ["premier-league"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de tien recentste spelers aan die zowel voor Napoli als voor Juventus speelden (stand 7 december 2026). Enkel wie in het eerste elftal zat telt mee (minstens één officiële wedstrijd, ook op huurbasis); jeugdspelers tellen niet. 'Recentst' volgt het jaar waarin de speler bij de tweede van de twee clubs aankwam; bij hetzelfde jaar beslist de datum van de overstap.",
@@ -2929,9 +2929,9 @@
       { "name": "Marco Storari", "aliases": ["Storari"] },
       { "name": "Morgan De Sanctis", "aliases": ["De Sanctis","Desanctis"] }
     ],
-    "difficulty": 4, "status": "review",
+    "difficulty": 4, "status": "approved",
     "sources": ["https://en.wikipedia.org/wiki/Leonardo_Spinazzola","https://en.wikipedia.org/wiki/Arkadiusz_Milik","https://www.juventus.com/en/news/articles/arkadiusz-milik-extends-contract-with-juventus-until-2027","https://en.wikipedia.org/wiki/Fernando_Llorente","https://en.wikipedia.org/wiki/Gonzalo_Higuaín","https://en.wikipedia.org/wiki/Emanuele_Giaccherini","https://en.wikipedia.org/wiki/Michele_Pazienza","https://en.wikipedia.org/wiki/Leandro_Rinaudo","https://en.wikipedia.org/wiki/Fabio_Quagliarella","https://en.wikipedia.org/wiki/Marco_Storari","https://en.wikipedia.org/wiki/Morgan_De_Sanctis"],
-    "tags": ["serie-a"], "asOf": "2026-12-07"
+    "tags": ["serie-a"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de tien recentste spelers aan die zowel voor AS Roma als voor Lazio speelden (stand 7 december 2026). Enkel wie in het eerste elftal zat telt mee (ook op huurbasis), jeugdspelers niet. 'Recentst' wil zeggen: volgens het jaar waarin hij bij de tweede van de twee clubs aankwam.",
@@ -2959,9 +2959,9 @@
       { "name": "Francesco Colonnese", "aliases": ["Colonnese"] },
       { "name": "Siniša Mihajlović", "aliases": ["Mihajlović","Mihajlovic","Sinisa Mihajlovic","Mihailovic","Sinisa"] }
     ],
-    "difficulty": 4, "status": "review",
+    "difficulty": 4, "status": "approved",
     "sources": ["https://en.wikipedia.org/wiki/Rome_derby","https://www.asroma.com/en/news/45222/10-players-who-turned-out-for-both-roma-and-lazio","https://en.wikipedia.org/wiki/Alessio_Romagnoli","https://en.wikipedia.org/wiki/Luca_Pellegrini_(footballer,_born_1999)","https://en.wikipedia.org/wiki/Pedro_(footballer,_born_1987)","https://en.wikipedia.org/wiki/Aleksandar_Kolarov","https://en.wikipedia.org/wiki/Sebastiano_Siviglia","https://en.wikipedia.org/wiki/Roberto_Muzzi","https://en.wikipedia.org/wiki/Diego_Fuser","https://en.wikipedia.org/wiki/Angelo_Peruzzi","https://en.wikipedia.org/wiki/Francesco_Colonnese","https://en.wikipedia.org/wiki/Siniša_Mihajlović"],
-    "tags": ["serie-a"], "asOf": "2026-12-07"
+    "tags": ["serie-a"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de zeven spelers aan die zowel voor FC Porto als voor Benfica speelden en bij hun tweede club aankwamen in 2005 of later (stand 7 december 2026). Enkel wie in het eerste elftal zat telt mee (ook op huurbasis), jeugdspelers niet. 'Recentst' wil zeggen: volgens het jaar waarin hij bij de tweede van de twee clubs aankwam.",
@@ -2983,9 +2983,9 @@
       { "name": "Marco Ferreira", "aliases": ["Ferreira"] },
       { "name": "Tomo Šokota", "aliases": ["Šokota","Sokota","Tomo Sokota","Tomislav Šokota"] }
     ],
-    "difficulty": 4, "status": "review",
+    "difficulty": 4, "status": "approved",
     "sources": ["https://en.wikipedia.org/wiki/O_Clássico","https://en.wikipedia.org/wiki/Nicolás_Otamendi","https://en.wikipedia.org/wiki/Maxi_Pereira","https://en.wikipedia.org/wiki/César_Peixoto","https://en.wikipedia.org/wiki/Cristian_Rodríguez_(footballer,_born_1985)","https://en.wikipedia.org/wiki/Derlei","https://en.wikipedia.org/wiki/Marco_Ferreira","https://en.wikipedia.org/wiki/Tomo_Šokota"],
-    "tags": ["portugal"], "asOf": "2026-12-07"
+    "tags": ["portugal"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de negen spelers aan die zowel voor Benfica als voor Sporting CP speelden en bij hun tweede club aankwamen in 2011 of later (stand 7 december 2026). Enkel wie in het eerste elftal zat telt mee (ook op huurbasis), jeugdspelers niet. 'Recentst' wil zeggen: volgens het jaar waarin hij bij de tweede van de twee clubs aankwam.",
@@ -3011,9 +3011,9 @@
       { "name": "Bruno César", "aliases": ["César","Cesar","Bruno Cesar"] },
       { "name": "Yannick Djaló", "aliases": ["Djaló","Djalo","Yannick Djalo"] }
     ],
-    "difficulty": 4, "status": "review",
+    "difficulty": 4, "status": "approved",
     "sources": ["https://en.wikipedia.org/wiki/Derby_de_Lisboa","https://en.wikipedia.org/wiki/João_Palhinha","https://en.wikipedia.org/wiki/Bruma_(footballer)","https://en.wikipedia.org/wiki/Nuno_Santos_(footballer,_born_1995)","https://en.wikipedia.org/wiki/Fábio_Coentrão","https://en.wikipedia.org/wiki/André_Carrillo","https://en.wikipedia.org/wiki/Lazar_Marković","https://en.wikipedia.org/wiki/Bruno_César","https://en.wikipedia.org/wiki/Yannick_Djaló"],
-    "tags": ["portugal"], "asOf": "2026-12-07"
+    "tags": ["portugal"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de tien recentste spelers aan die zowel voor Ajax als voor Feyenoord speelden (stand 7 december 2026). Enkel wie in het eerste elftal zat telt mee (ook op huurbasis), jeugdspelers en Jong Ajax niet. 'Recentst' wil zeggen: volgens het jaar waarin hij bij de tweede van de twee clubs aankwam (bij wie heen en weer ging, telt de eerste keer).",
@@ -3041,9 +3041,9 @@
       { "name": "Leonardo", "aliases": ["Leonardo Vitor Santiago","Leonardo Santiago","Vitor Santiago"] },
       { "name": "Angelos Charisteas", "aliases": ["Charisteas","Angelos Charisteas","Charisteas Angelos"] }
     ],
-    "difficulty": 4, "status": "review",
+    "difficulty": 4, "status": "approved",
     "sources": ["https://en.wikipedia.org/wiki/De_Klassieker","https://en.wikipedia.org/wiki/Sofyan_Amrabat","https://en.wikipedia.org/wiki/Danilo_Pereira_da_Silva","https://en.wikipedia.org/wiki/Oussama_Idrissi","https://en.wikipedia.org/wiki/Steven_Berghuis","https://en.wikipedia.org/wiki/Kostas_Lamprou","https://en.wikipedia.org/wiki/Jan-Arie_van_der_Heijden","https://en.wikipedia.org/wiki/Kenneth_Vermeer","https://en.wikipedia.org/wiki/Tim_de_Cler","https://en.wikipedia.org/wiki/Leonardo_(footballer,_born_1983)","https://en.wikipedia.org/wiki/Angelos_Charisteas"],
-    "tags": ["eredivisie"], "asOf": "2026-12-07"
+    "tags": ["eredivisie"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de tien recentste spelers aan die zowel voor AS Monaco als voor Paris Saint-Germain speelden (stand 7 december 2026). Enkel wie in het eerste elftal zat telt mee (ook op huurbasis), jeugdspelers niet. 'Recentst' wil zeggen: volgens het jaar waarin hij bij de tweede van de twee clubs aankwam.",
@@ -3071,9 +3071,9 @@
       { "name": "Ludovic Giuly", "aliases": ["Giuly"] },
       { "name": "Marcelo Gallardo", "aliases": ["Gallardo","Muñeco Gallardo","Muneco Gallardo"] }
     ],
-    "difficulty": 4, "status": "review",
+    "difficulty": 4, "status": "approved",
     "sources": ["https://ligue1.com/en/articles/l1_article_4383-mbappe-giuly-weah-monaco-and-psg-a-shared-history","https://www.asmonaco.com/en/news/ils-ont-porte-le-maillot-de-las-monaco-et-du-psg","https://en.wikipedia.org/wiki/Thilo_Kehrer","https://en.wikipedia.org/wiki/Abdou_Diallo","https://en.wikipedia.org/wiki/Jean-Kévin_Augustin","https://en.wikipedia.org/wiki/Arthur_Zagre","https://en.wikipedia.org/wiki/Kylian_Mbappé","https://en.wikipedia.org/wiki/Layvin_Kurzawa","https://en.wikipedia.org/wiki/Jérémy_Ménez","https://en.wikipedia.org/wiki/Nenê_(footballer,_born_1981)","https://en.wikipedia.org/wiki/Ludovic_Giuly","https://en.wikipedia.org/wiki/Marcelo_Gallardo"],
-    "tags": ["frankrijk"], "asOf": "2026-12-07"
+    "tags": ["frankrijk"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de tien recentste spelers aan die zowel voor Chelsea als voor AC Milan speelden (stand 7 december 2026). Enkel wie in het eerste elftal zat telt mee (ook op huurbasis), jeugdspelers niet. 'Recentst' wil zeggen: volgens het jaar waarin hij bij de tweede van de twee clubs aankwam.",
@@ -3101,9 +3101,9 @@
       { "name": "Gonzalo Higuaín", "aliases": ["Higuaín","Higuain","Gonzalo Higuain","El Pipita","Pipita"] },
       { "name": "Tiémoué Bakayoko", "aliases": ["Bakayoko","Tiemoue Bakayoko","Tiémoué Bakayoko","Timothée Bakayoko"] }
     ],
-    "difficulty": 3, "status": "review",
+    "difficulty": 3, "status": "approved",
     "sources": ["https://sempremilan.com/complex-transfer-history-between-milan-and-chelsea","https://www.planetfootball.com/quick-reads/the-10-players-to-move-from-chelsea-to-ac-milan-fikayo-tomori-jimmy-greaves","https://en.wikipedia.org/wiki/Christopher_Nkunku","https://en.wikipedia.org/wiki/João_Félix","https://en.wikipedia.org/wiki/Álvaro_Morata","https://en.wikipedia.org/wiki/Tammy_Abraham","https://en.wikipedia.org/wiki/Christian_Pulisic","https://en.wikipedia.org/wiki/Ruben_Loftus-Cheek","https://en.wikipedia.org/wiki/Olivier_Giroud","https://en.wikipedia.org/wiki/Fikayo_Tomori","https://en.wikipedia.org/wiki/Gonzalo_Higuaín","https://en.wikipedia.org/wiki/Tiémoué_Bakayoko"],
-    "tags": ["premier-league","serie-a"], "asOf": "2026-12-07"
+    "tags": ["premier-league","serie-a"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de tien recentste spelers aan die zowel voor Ajax als voor PSV speelden (stand 7 december 2026). Enkel wie in het eerste elftal zat telt mee (ook op huurbasis), jeugdspelers en reserveploegen niet. 'Recentst' wil zeggen: volgens het jaar waarin hij bij de tweede van de twee clubs aankwam.",
@@ -3131,9 +3131,9 @@
       { "name": "Siem de Jong", "aliases": ["De Jong","Siem De Jong","Dejong"] },
       { "name": "Florian Jozefzoon", "aliases": ["Jozefzoon"] }
     ],
-    "difficulty": 3, "status": "review",
+    "difficulty": 3, "status": "approved",
     "sources": ["https://www.voetbalnieuws.nl/nieuws/29132/deze-spelers-speelden-voor-ajax-en-psv.html","https://www.afc-ajax.info/en/club/psv/transfers-and-media","https://en.wikipedia.org/wiki/Anass_Salah-Eddine","https://en.wikipedia.org/wiki/Sergiño_Dest","https://en.wikipedia.org/wiki/Noa_Lang","https://en.wikipedia.org/wiki/Anwar_El_Ghazi","https://en.wikipedia.org/wiki/Steven_Bergwijn","https://en.wikipedia.org/wiki/Mohamed_Ihattaren","https://en.wikipedia.org/wiki/Zakaria_Labyad","https://en.wikipedia.org/wiki/Nick_Viergever","https://en.wikipedia.org/wiki/Siem_de_Jong","https://en.wikipedia.org/wiki/Florian_Jozefzoon"],
-    "tags": ["eredivisie","psv"], "asOf": "2026-12-07"
+    "tags": ["eredivisie","psv"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de zeven spelers aan die zowel voor RSC Anderlecht als voor Ajax speelden en bij hun tweede club aankwamen in 2006 of later (stand 7 december 2026). Enkel wie in het eerste elftal zat telt mee (ook op huurbasis), jeugdspelers en reserveploegen niet. 'Recentst' wil zeggen: volgens het jaar waarin hij bij de tweede van de twee clubs aankwam.",
@@ -3155,9 +3155,9 @@
       { "name": "Laurent Delorge", "aliases": ["Delorge"] },
       { "name": "Jelle Van Damme", "aliases": ["Van Damme","Vandamme","Jelle Vandamme"] }
     ],
-    "difficulty": 5, "status": "review",
+    "difficulty": 5, "status": "approved",
     "sources": ["https://www.afc-ajax.info/en/club/anderlecht/transfers-and-media","https://en.wikipedia.org/wiki/Kasper_Dolberg","https://en.wikipedia.org/wiki/Jan_Vertonghen","https://en.wikipedia.org/wiki/Lisandro_Magallán","https://en.wikipedia.org/wiki/Demy_de_Zeeuw","https://en.wikipedia.org/wiki/Dmitri_Bulykin","https://en.wikipedia.org/wiki/Laurent_Delorge","https://en.wikipedia.org/wiki/Jelle_Van_Damme"],
-    "tags": ["anderlecht","belgie","jupiler-pro-league","eredivisie"], "asOf": "2026-12-07"
+    "tags": ["anderlecht","belgie","jupiler-pro-league","eredivisie"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de tien recentste spelers aan die zowel voor Club Brugge als voor Ajax speelden (stand 7 december 2026). Enkel wie in het eerste elftal zat telt mee (ook op huurbasis), jeugdspelers en reserveploegen niet. 'Recentst' wil zeggen: volgens het jaar waarin hij bij de tweede van de twee clubs aankwam.",
@@ -3185,9 +3185,9 @@
       { "name": "Ronald Spelbos", "aliases": ["Spelbos"] },
       { "name": "Ray Clarke", "aliases": ["Clarke"] }
     ],
-    "difficulty": 5, "status": "review",
+    "difficulty": 5, "status": "approved",
     "sources": ["https://www.afc-ajax.info/en/club/club-brugge/transfers-and-media","https://www.afc-ajax.info/nl/club/Club-Brugge","https://en.wikipedia.org/wiki/Carlos_Forbs","https://en.wikipedia.org/wiki/Noa_Lang","https://en.wikipedia.org/wiki/Kenneth_Vermeer","https://en.wikipedia.org/wiki/Ricardo_van_Rhijn","https://en.wikipedia.org/wiki/Stefano_Denswil","https://en.wikipedia.org/wiki/Niki_Zimling","https://en.wikipedia.org/wiki/Jan_S%C3%B8rensen","https://en.wikipedia.org/wiki/Dennis_van_Wijk","https://en.wikipedia.org/wiki/Ronald_Spelbos","https://nl.wikipedia.org/wiki/Ray_Clarke","https://en.wikipedia.org/wiki/Ray_Clarke_(English_footballer)"],
-    "tags": ["club-brugge","belgie","jupiler-pro-league","eredivisie"], "asOf": "2026-12-07"
+    "tags": ["club-brugge","belgie","jupiler-pro-league","eredivisie"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de tien spelers aan met de meeste officiële wedstrijden voor Club Brugge, volgens Transfermarkt (stand 7 december 2026). Van wedstrijden van vóór de jaren 80 heeft Transfermarkt niet altijd alles.",
@@ -3215,9 +3215,9 @@
       { "name": "Timmy Simons", "aliases": ["Simons"] },
       { "name": "Sven Vermant", "aliases": ["Vermant"] }
     ],
-    "difficulty": 3, "status": "review",
+    "difficulty": 3, "status": "approved",
     "sources": ["https://www.transfermarkt.com/club-brugge-kv/rekordspieler/verein/2282"],
-    "tags": ["belgie","jupiler-pro-league","club-brugge"], "asOf": "2026-12-07"
+    "tags": ["belgie","jupiler-pro-league","club-brugge"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de tien spelers aan met de meeste officiële wedstrijden voor Royal Antwerp FC, volgens Transfermarkt (stand 7 december 2026). Van wedstrijden van vóór de jaren 80 heeft Transfermarkt niet altijd alles.",
@@ -3245,9 +3245,9 @@
       { "name": "Bob Geens", "aliases": ["Geens"] },
       { "name": "Harry Cnops", "aliases": ["Cnops"] }
     ],
-    "difficulty": 4, "status": "review",
+    "difficulty": 4, "status": "approved",
     "sources": ["https://www.transfermarkt.com/royal-antwerp-fc/rekordspieler/verein/1096"],
-    "tags": ["belgie","jupiler-pro-league"], "asOf": "2026-12-07"
+    "tags": ["belgie","jupiler-pro-league"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de elf spelers (twee spelers delen de tiende plaats) aan met de meeste officiële wedstrijden voor SK Beveren (met zijn voorgangers Waasland-Beveren en Red Star Waasland, niet het oude KSK Beveren), volgens Transfermarkt (stand 7 december 2026).",
@@ -3277,9 +3277,9 @@
       { "name": "Louis Verstraete", "aliases": ["Verstraete"] },
       { "name": "Hervé Onana", "aliases": ["Onana","Herve Onana"] }
     ],
-    "difficulty": 5, "status": "review",
+    "difficulty": 5, "status": "approved",
     "sources": ["https://www.transfermarkt.com/sk-beveren/rekordspieler/verein/28643"],
-    "tags": ["belgie","jupiler-pro-league"], "asOf": "2026-12-07"
+    "tags": ["belgie","jupiler-pro-league"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de tien spelers aan met de meeste officiële wedstrijden voor Cercle Brugge, volgens Transfermarkt (stand 7 december 2026). Van wedstrijden van vóór de jaren 80 heeft Transfermarkt niet altijd alles.",
@@ -3307,9 +3307,9 @@
       { "name": "Dirk Beheydt", "aliases": ["Beheydt"] },
       { "name": "Yves Feys", "aliases": ["Feys"] }
     ],
-    "difficulty": 5, "status": "review",
+    "difficulty": 5, "status": "approved",
     "sources": ["https://www.transfermarkt.com/cercle-brugge/rekordspieler/verein/520"],
-    "tags": ["belgie","jupiler-pro-league"], "asOf": "2026-12-07"
+    "tags": ["belgie","jupiler-pro-league"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de tien spelers aan met de meeste officiële wedstrijden voor Sporting Charleroi, volgens Transfermarkt (stand 7 december 2026). Van wedstrijden van vóór de jaren 80 heeft Transfermarkt niet altijd alles.",
@@ -3337,9 +3337,9 @@
       { "name": "Nicolas Penneteau", "aliases": ["Penneteau"] },
       { "name": "Theo Vermeir", "aliases": ["Vermeir"] }
     ],
-    "difficulty": 4, "status": "review",
+    "difficulty": 4, "status": "approved",
     "sources": ["https://www.transfermarkt.com/sporting-charleroi/rekordspieler/verein/172"],
-    "tags": ["belgie","jupiler-pro-league"], "asOf": "2026-12-07"
+    "tags": ["belgie","jupiler-pro-league"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de tien spelers aan met de meeste officiële wedstrijden voor KAA Gent, volgens Transfermarkt (stand 7 december 2026). Van wedstrijden van vóór de jaren 80 heeft Transfermarkt niet altijd alles.",
@@ -3367,9 +3367,9 @@
       { "name": "Matisse Samoise", "aliases": ["Samoise"] },
       { "name": "Edin Ramcic", "aliases": ["Ramcic"] }
     ],
-    "difficulty": 4, "status": "review",
+    "difficulty": 4, "status": "approved",
     "sources": ["https://www.transfermarkt.com/kaa-gent/rekordspieler/verein/157"],
-    "tags": ["belgie","jupiler-pro-league"], "asOf": "2026-12-07"
+    "tags": ["belgie","jupiler-pro-league"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de tien spelers aan met de meeste officiële wedstrijden voor KV Kortrijk, volgens Transfermarkt (stand 7 december 2026). Van wedstrijden van vóór de jaren 80 heeft Transfermarkt niet altijd alles.",
@@ -3397,9 +3397,9 @@
       { "name": "Gertjan De Mets", "aliases": ["De Mets"] },
       { "name": "Nico Broeckaert", "aliases": ["Broeckaert"] }
     ],
-    "difficulty": 5, "status": "review",
+    "difficulty": 5, "status": "approved",
     "sources": ["https://www.transfermarkt.com/kv-kortrijk/rekordspieler/verein/601"],
-    "tags": ["belgie","jupiler-pro-league"], "asOf": "2026-12-07"
+    "tags": ["belgie","jupiler-pro-league"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de tien spelers aan met de meeste officiële wedstrijden voor Standard Luik, volgens Transfermarkt (stand 7 december 2026). Van wedstrijden van vóór de jaren 80 heeft Transfermarkt niet altijd alles.",
@@ -3427,9 +3427,9 @@
       { "name": "Étienne Delangre", "aliases": ["Delangre","Etienne Delangre"] },
       { "name": "Michel Preud'homme", "aliases": ["Preud'homme","Preudhomme"] }
     ],
-    "difficulty": 4, "status": "review",
+    "difficulty": 4, "status": "approved",
     "sources": ["https://www.transfermarkt.com/standard-luttich/rekordspieler/verein/3057"],
-    "tags": ["belgie","jupiler-pro-league","standard"], "asOf": "2026-12-07"
+    "tags": ["belgie","jupiler-pro-league","standard"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de tien spelers aan met de meeste officiële wedstrijden voor Sint-Truidense VV, volgens Transfermarkt (stand 7 december 2026). Van wedstrijden van vóór de jaren 80 heeft Transfermarkt niet altijd alles.",
@@ -3457,9 +3457,9 @@
       { "name": "Kris Buvens", "aliases": ["Buvens"] },
       { "name": "Wouter Vrancken", "aliases": ["Vrancken"] }
     ],
-    "difficulty": 5, "status": "review",
+    "difficulty": 5, "status": "approved",
     "sources": ["https://www.transfermarkt.com/vv-sint-truiden/rekordspieler/verein/475"],
-    "tags": ["belgie","jupiler-pro-league"], "asOf": "2026-12-07"
+    "tags": ["belgie","jupiler-pro-league"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de tien spelers aan met de meeste officiële wedstrijden voor Union Saint-Gilloise, volgens Transfermarkt (stand 7 december 2026). Van wedstrijden van vóór de jaren 80 heeft Transfermarkt niet altijd alles.",
@@ -3487,9 +3487,9 @@
       { "name": "Lazare Amani", "aliases": ["Amani"] },
       { "name": "Mathias Fixelles", "aliases": ["Fixelles"] }
     ],
-    "difficulty": 3, "status": "review",
+    "difficulty": 3, "status": "approved",
     "sources": ["https://www.transfermarkt.com/royale-union-saint-gilloise/rekordspieler/verein/3948"],
-    "tags": ["belgie","jupiler-pro-league"], "asOf": "2026-12-07"
+    "tags": ["belgie","jupiler-pro-league"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de elf spelers (twee spelers delen de tiende plaats) aan met de meeste officiële wedstrijden voor KVC Westerlo, volgens Transfermarkt (stand 7 december 2026).",
@@ -3519,9 +3519,9 @@
       { "name": "Jens Cools", "aliases": ["Cools"] },
       { "name": "Toni Brogno", "aliases": ["Brogno"] }
     ],
-    "difficulty": 4, "status": "review",
+    "difficulty": 4, "status": "approved",
     "sources": ["https://www.transfermarkt.com/kvc-westerlo/rekordspieler/verein/968"],
-    "tags": ["belgie","jupiler-pro-league"], "asOf": "2026-12-07"
+    "tags": ["belgie","jupiler-pro-league"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de tien spelers aan met de meeste officiële wedstrijden voor Lommel SK (de club van na 2003, niet het oude KFC Lommel SK), volgens Transfermarkt (stand 7 december 2026).",
@@ -3534,7 +3534,7 @@
       { "label": "BEL · 2008-2016 · 210", "answer": "Sam Vanaken" },
       { "label": "BEL · 2012-2019 · 210", "answer": "Jentl Gaethofs" },
       { "label": "BEL · 2007-2012 · 191", "answer": "Mike De Koninck" },
-      { "label": "BEL · 2014-nu · 180", "answer": "Lucas Schoofs" },
+      { "label": "BEL · 2014-16, 2023-nu · 180", "answer": "Lucas Schoofs" },
       { "label": "BEL · 2009-2016 · 170", "answer": "Ken Debauve" }
     ],
     "names": [
@@ -3549,9 +3549,9 @@
       { "name": "Lucas Schoofs", "aliases": ["Schoofs"] },
       { "name": "Ken Debauve", "aliases": ["Debauve"] }
     ],
-    "difficulty": 5, "status": "review",
+    "difficulty": 5, "status": "approved",
     "sources": ["https://www.transfermarkt.com/lommel-sk/rekordspieler/verein/5026"],
-    "tags": ["belgie","jupiler-pro-league"], "asOf": "2026-12-07"
+    "tags": ["belgie","jupiler-pro-league"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   },
   {
     "question": "Vul de tien spelers aan met de meeste officiële wedstrijden voor RAAL La Louvière (de huidige club, niet de oude RAA Louviéroise), volgens Transfermarkt (stand 7 december 2026).",
@@ -3579,8 +3579,8 @@
       { "name": "Mohamed Soumaré", "aliases": ["Soumaré","Soumare","Mohamed Soumare"] },
       { "name": "Thomas Vanhecke", "aliases": ["Vanhecke"] }
     ],
-    "difficulty": 5, "status": "review",
+    "difficulty": 5, "status": "approved",
     "sources": ["https://www.transfermarkt.com/raal-la-louviere/rekordspieler/verein/3901"],
-    "tags": ["belgie","jupiler-pro-league"], "asOf": "2026-12-07"
+    "tags": ["belgie","jupiler-pro-league"], "asOf": "2026-12-07", "checkedAt": "2026-12-07"
   }
 ]
