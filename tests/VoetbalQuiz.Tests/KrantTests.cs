@@ -387,6 +387,45 @@ public sealed class KrantTests : IDisposable
     }
 
     /// <summary>
+    /// Regressie: met maar één artikel van 1 ster en één van 5 sterren kwamen die elke zondag terug als eerste en laatste
+    /// artikel, en werden die van 2 en 4 sterren nooit gekozen. Met speling (QuestionRules.KrantDifficultyMargin) beslist
+    /// de rotatie: drie zondagen na elkaar telkens een andere opwarmer en een andere uitsmijter.
+    /// </summary>
+    [Fact]
+    public async Task Opener_and_closer_rotate_over_neighbouring_difficulties()
+    {
+        foreach (var item in _db.QuizItems) item.Status = PlayerStatus.Rejected;
+        int[] difficulties = [1, .. Enumerable.Repeat(2, 9), .. Enumerable.Repeat(3, 6), .. Enumerable.Repeat(4, 9), 5];
+        for (var i = 0; i < difficulties.Length; i++)
+            _db.QuizItems.Add(new QuizItem
+            {
+                Type = QuestionType.Krant, Key = $"Rotatie {i:D2}", Status = PlayerStatus.Approved, Difficulty = difficulties[i],
+                Data = QuestionEngine.Serialize(new KrantData("verslag", $"Rotatie {i:D2}", "",
+                    $"[[Naam{i:D2}x : speler]] scoorde in [[Stad{i:D2}y : stad]] na [[#{100 + i} : minuten]].")),
+            });
+        await _db.SaveChangesAsync();
+
+        await ToSundayAsync();
+        var openers = new List<int?>();
+        var closers = new List<int?>();
+        for (var week = 0; week < 3; week++)
+        {
+            var questions = (await _t.Quiz.GetOrCreateChallengeAsync(_t.Quiz.Today)).Questions;
+            Assert.Equal(4, questions.Count);
+            openers.Add(questions[0].QuizItemId);
+            closers.Add(questions[^1].QuizItemId);
+            _t.Clock.Advance(TimeSpan.FromDays(7));
+        }
+
+        Assert.Equal(3, openers.Distinct().Count());
+        Assert.Equal(3, closers.Distinct().Count());
+        var low = _db.QuizItems.Where(i => i.Difficulty <= 2).Select(i => (int?)i.Id).ToHashSet();
+        var high = _db.QuizItems.Where(i => i.Difficulty >= 4).Select(i => (int?)i.Id).ToHashSet();
+        Assert.All(openers, id => Assert.Contains(id, low));
+        Assert.All(closers, id => Assert.Contains(id, high));
+    }
+
+    /// <summary>
     /// De echte artikels (krant.json): elk artikel is geldig, en elk kan op een zondag komen met drie andere die zijn
     /// antwoorden niet tonen (en omgekeerd). Botsende artikels houdt de kiezer uit elkaar.
     /// </summary>

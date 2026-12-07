@@ -472,6 +472,13 @@ public static class QuestionRules
     /// </summary>
     public const int EindstandMaxBuitenland = 2;
 
+    /// <summary>
+    /// De Zondag: zoveel sterren speling rond het moeilijkheidsplan (1-3-3-5). Zo komt de opwarmer uit 1-2 sterren, het
+    /// midden uit 2-4 en de uitsmijter uit 4-5, en beslist daarbinnen de rotatie (langst niet gebruikt). Zonder speling
+    /// kwamen elke zondag dezelfde twee artikels van 1 en van 5 sterren terug, en die van 2 en 4 sterren nooit.
+    /// </summary>
+    public const int KrantDifficultyMargin = 1;
+
     /// <summary>Eindstand: een tabel met een van deze tags is Belgisch (onze competitie of een groep van de Rode Duivels).</summary>
     public static readonly string[] EindstandBelgischeTags = ["belgie", "rode-duivels"];
 

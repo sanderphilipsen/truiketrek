@@ -438,7 +438,8 @@ public class QuestionPicker(QuizDbContext db, TimeProvider clock, ILogger<Questi
                                && (vrouwenLeft is not { } left || !QuestionRules.IsVrouwen(i.Tags)
                                    || picked.Count(p => QuestionRules.IsVrouwen(p.Tags)) < left),
                 // Eindstand: een buitenlandse tabel boven de grens enkel als er geen andere meer is (een volle reeks gaat voor).
-                avoid: (picked, i) => !RoomFor(picked, i));
+                avoid: (picked, i) => !RoomFor(picked, i),
+                margin: type == QuestionType.Krant ? QuestionRules.KrantDifficultyMargin : 0);
             // De Zondag: geen twee artikels die elkaars antwoorden tonen. Lukt dat niet (bv. een kleine special), dan toch.
             if (type != QuestionType.Krant) return Plan(apart: false);
             var apart = Plan(apart: true);
@@ -526,9 +527,12 @@ public class QuestionPicker(QuizDbContext db, TimeProvider clock, ILogger<Questi
     /// Meer vragen van 1 of 5 sterren dan gepland komen er enkel in als er niets anders over is, net als een kandidaat
     /// die <paramref name="avoid"/> liever niet heeft (bv. een buitenlandse eindstand boven de grens).
     /// Geeft minder terug dan gevraagd als de kandidaten op zijn.
+    /// <paramref name="margin"/>: zoveel sterren naast het doel tellen als raak, zodat daarbinnen de rotatie beslist
+    /// (bv. De Zondag, zie <see cref="QuestionRules.KrantDifficultyMargin"/>).
     /// </summary>
     internal static List<T> PickByPlan<T>(IReadOnlyList<T> candidates, IReadOnlyList<int> targets,
-        Func<T, int> difficulty, Func<T, int> tier, Func<List<T>, T, bool> allowed, Func<List<T>, T, bool>? avoid = null) where T : class
+        Func<T, int> difficulty, Func<T, int> tier, Func<List<T>, T, bool> allowed, Func<List<T>, T, bool>? avoid = null,
+        int margin = 0) where T : class
     {
         var picked = new List<T>();
         var left = candidates.ToList();
@@ -543,7 +547,7 @@ public class QuestionPicker(QuizDbContext db, TimeProvider clock, ILogger<Questi
                 .OrderBy(x => avoid?.Invoke(picked, x.c) == true ? 1 : 0)
                 .ThenBy(x => TooMany(x.c) ? 1 : 0)
                 .ThenBy(x => tier(x.c))
-                .ThenBy(x => Math.Abs(difficulty(x.c) - target))
+                .ThenBy(x => Math.Max(0, Math.Abs(difficulty(x.c) - target) - margin))
                 .ThenBy(x => x.index)
                 .Select(x => x.c)
                 .FirstOrDefault();
