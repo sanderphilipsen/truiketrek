@@ -2,7 +2,6 @@ using Microsoft.AspNetCore.Authentication;
 using Microsoft.AspNetCore.DataProtection;
 using Microsoft.AspNetCore.HttpOverrides;
 using Microsoft.AspNetCore.Identity;
-using System.Text.Json;
 using Microsoft.EntityFrameworkCore;
 using VoetbalQuiz.Server.Data;
 using VoetbalQuiz.Server.Endpoints;
@@ -116,34 +115,35 @@ builder.Services.AddSignalR();
 builder.Services.AddQuizRateLimits();
 builder.Services.AddScoped<PlayerSeeder>();
 builder.Services.AddScoped<QuestionSeeder>();
+builder.Services.AddHostedService<StartupSeeding>();
 builder.Services.AddScoped<Herbeoordeling>();
 // Eenmalig: de daily van 4/12/2026 (Eto en Gillet), zie HerbeoordelingRunner. Doet na die dag niets meer.
 builder.Services.AddHostedService<HerbeoordelingRunner>();
 
 var app = builder.Build();
 
-using (var scope = app.Services.CreateScope())
+// Enkel de migraties vóór het opstarten: het schema moet kloppen voor het eerste verzoek. De spelers, de vragenbank en
+// de releasenota laden daarna (StartupSeeding), zodat de app binnen de opstartlimiet van Azure antwoordt.
+// Een time-out naar de database (zoals bij de deploy van 4/12/2026) krijgt nog twee kansen.
+for (var poging = 1; ; poging++)
 {
-    var db = scope.ServiceProvider.GetRequiredService<QuizDbContext>();
-    await db.Database.MigrateAsync();
-    await scope.ServiceProvider.GetRequiredService<PlayerSeeder>().SeedAsync();
-    await scope.ServiceProvider.GetRequiredService<QuestionSeeder>().SeedAsync();
-
-    // Releasenota die het deployscript meegaf: als "Wat is er nieuw" naar alle spelers. Een fout hierin mag de app niet tegenhouden.
-    var releaseNote = Path.Combine(app.Environment.ContentRootPath, "release-note.json");
-    if (File.Exists(releaseNote))
+    try
     {
-        try
+        using var scope = app.Services.CreateScope();
+        var db = scope.ServiceProvider.GetRequiredService<QuizDbContext>();
+        await db.Database.MigrateAsync();
+        // Een lege database (nieuwe omgeving): eerst de inhoud, anders zou de eerste daily zonder vragen gemaakt worden.
+        if (!await db.Players.AnyAsync())
         {
-            var note = JsonSerializer.Deserialize<ReleaseNote>(await File.ReadAllTextAsync(releaseNote), JsonSerializerOptions.Web);
-            if (note is not { Version.Length: > 0 }) throw new JsonException("Geen versie in de releasenota.");
-            if (await scope.ServiceProvider.GetRequiredService<NotificationService>().AddReleaseNoteAsync(new AnnouncementRequest(note.Title, note.Text, note.Link), note.Version))
-                app.Logger.LogInformation("Releasenota {Version} verstuurd: {Title}", note.Version, note.Title);
+            await scope.ServiceProvider.GetRequiredService<PlayerSeeder>().SeedAsync();
+            await scope.ServiceProvider.GetRequiredService<QuestionSeeder>().SeedAsync();
         }
-        catch (Exception ex) when (ex is JsonException or QuizException)
-        {
-            app.Logger.LogWarning(ex, "Releasenota in {File} niet verstuurd", releaseNote);
-        }
+        break;
+    }
+    catch (Exception ex) when (poging < 3 && ex is Npgsql.NpgsqlException or TimeoutException)
+    {
+        app.Logger.LogWarning(ex, "Migraties: poging {Poging} mislukt, opnieuw over 10 seconden", poging);
+        await Task.Delay(TimeSpan.FromSeconds(10));
     }
 }
 
